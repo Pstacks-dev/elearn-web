@@ -9,7 +9,7 @@ const courseImageRules: Array<[RegExp, string, string]> = [
   [/english studies|literature in english/i, "English", "photo-1506880018603-83d5b814b5a6"],
   [/physical and health education|physical education/i, "Health & PE", "photo-1517836357463-d25dfeac3438"],
   [/basic technology/i, "Technology", "photo-1581091226825-a6a2a5aee158"],
-  [/computer studies|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/i, "Computer Science", "photo-1498050108023-c5249f4df085"],
+  [/computer studies|^(c\\+\\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/i, "Computer Science", "photo-1498050108023-c5249f4df085"],
 ];
 
 const subjectImages: Record<string, string> = {
@@ -31,10 +31,17 @@ function imageUrl(photoId: string) {
 }
 
 export function getCourseImage(title: string, subject?: string, savedUrl?: string | null) {
+  // Course records may already have their own curated thumbnail. Always prefer it:
+  // the previous order replaced saved course images with one generic image per subject,
+  // which made every Business or Agriculture card look identical.
+  if (savedUrl?.startsWith("/media/course-images/")) return savedUrl;
+
   const courseImage = courseImageRules.find(([pattern]) => pattern.test(title))?.[2];
   if (courseImage) return imageUrl(courseImage);
+
   const subjectImage = subjectImages[subject || ""];
   if (subjectImage) return imageUrl(subjectImage);
+
   if (savedUrl?.startsWith("/")) return savedUrl;
   return imageUrl("photo-1503676260728-1c00da094a0b");
 }
