@@ -3,29 +3,34 @@
 import Link from "next/link";
 import {
   ArrowRight, Atom, BookOpen, BriefcaseBusiness, Calculator, Code2,
-  Compass, GraduationCap, HeartPulse, Landmark, Languages, Music2, Palette,
-  RefreshCw, Sparkles, Users, ClipboardCheck, Award, PlayCircle,
-  type LucideIcon,
+  GraduationCap, Landmark, Palette, Users, ClipboardCheck, Award,
+  PlayCircle, Laptop, BookMarked, type LucideIcon,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { CourseSummary } from "@/lib/course-types";
 import { getCourseImage } from "@/lib/course-images";
-import SubjectArtwork from "@/components/subject-artwork";
 import styles from "./landing.module.css";
 
 type LoadState = "loading" | "ready" | "error";
 
 const subjectIcons: Record<string, LucideIcon> = {
   Science: Atom, Mathematics: Calculator, English: BookOpen, History: Landmark,
-  Technology: Code2, Business: BriefcaseBusiness, Art: Palette, Languages,
-  Geography: Compass, "Computer Science": Code2, Health: HeartPulse, Music: Music2,
+  Technology: Code2, Business: BriefcaseBusiness, Art: Palette,
+  "Computer Science": Laptop, "Social Studies": GraduationCap,
+  Agriculture: BookMarked,
 };
 
-const steps = [
-  { number: "01", title: "Choose your course", body: "Explore subjects and find lessons that match your class and learning goals.", icon: BookOpen },
-  { number: "02", title: "Learn at your pace", body: "Work through clear lessons, examples and activities whenever you are ready.", icon: PlayCircle },
-  { number: "03", title: "Practice and improve", body: "Check your understanding with quizzes and track the topics you have completed.", icon: ClipboardCheck },
-  { number: "04", title: "See your progress", body: "Build confidence as you complete modules and prepare for your assessments.", icon: Award },
+const howSteps = [
+  { number: "01", title: "Choose a course", body: "Browse subjects and choose a course that matches your interests and class level." },
+  { number: "02", title: "Learn from clear lessons", body: "Follow structured lessons, examples and helpful learning materials at your own pace." },
+  { number: "03", title: "Practice what you learn", body: "Take short quizzes and activities to check your understanding as you go." },
+  { number: "04", title: "Track your progress", body: "See what you have completed and keep moving towards your learning goals." },
+];
+
+const fallbackCourses = [
+  { title: "Science", subject: "Science", image: "/media/course-images/photo-1532094349884-543bc11b234d.jpg", description: "Explore the world through experiments, ideas and discovery." },
+  { title: "Technology", subject: "Technology", image: "/media/course-images/photo-1498050108023-c5249f4df085.jpg", description: "Understand the technology shaping the world around us." },
+  { title: "Business Studies", subject: "Business", image: "/media/course-images/photo-1556761175-b413da4baf72.jpg", description: "Learn how businesses, markets and organisations work." },
 ];
 
 export default function LandingPage() {
@@ -50,7 +55,7 @@ export default function LandingPage() {
 
   const totalLessons = courses.reduce((sum, course) => sum + course.lessonCount, 0);
   const subjects = Array.from(new Set(courses.map((course) => course.subject)));
-  const featuredCourses = courses.slice(0, 6);
+  const featuredCourses = courses.slice(0, 3);
 
   return (
     <div className={styles.site}>
@@ -66,7 +71,7 @@ export default function LandingPage() {
           <Link href="/feedback">Feedback</Link>
           <Link href="/assistant">Study assistant</Link>
           <Link href="/login" className={styles.loginLink}>Log in</Link>
-          <Link href="/signup" className={styles.navCta}>Join for free <ArrowRight size={15} /></Link>
+          <Link href="/signup" className={styles.navCta}>Join now <ArrowRight size={15} /></Link>
         </nav>
       </header>
 
@@ -74,76 +79,81 @@ export default function LandingPage() {
         <section className={styles.hero}>
           <div className={styles.heroInner}>
             <div className={styles.heroCopy}>
-              <span className={styles.eyebrow}><Sparkles size={14} /> LEARN SOMETHING NEW EVERY DAY</span>
-              <h1>Learn more.<br /><em>Become more.</em></h1>
-              <p className={styles.heroLead}>A better way to learn, revise and grow. Explore engaging secondary school courses, build real understanding and make progress at your own pace.</p>
+              <span className={styles.eyebrow}> <BookOpen size={14} /> LEARNING THAT MOVES YOU FORWARD</span>
+              <h1>Learn anything.<br /><em>Build your future.</em></h1>
+              <p className={styles.heroLead}>Explore secondary school subjects, learn through clear lessons and put your knowledge into practice. Your next step starts here.</p>
               <div className={styles.heroActions}>
                 <Link href="/explore" className={styles.primaryButton}>Start learning free <ArrowRight size={17} /></Link>
                 <Link href="/courses" className={styles.secondaryButton}>Browse all courses</Link>
               </div>
-              <div className={styles.heroProof}>
-                <div className={styles.avatarStack} aria-hidden="true"><span>F</span><span>L</span><span>S</span><span>+</span></div>
-                <div><strong>Learning made clearer</strong><small>Lessons, practice and progress in one place</small></div>
+              <div className={styles.heroStats}>
+                <div><strong>{loadState === "ready" ? courses.length : "75"}</strong><span>Courses</span></div>
+                <div><strong>{loadState === "ready" ? totalLessons.toLocaleString() : "2,025"}</strong><span>Lessons</span></div>
+                <div><strong>{loadState === "ready" ? subjects.length : "9"}</strong><span>Subjects</span></div>
               </div>
             </div>
-            <div className={styles.heroMedia}>
-              <img src="/media/lesson-images/photo-1503676260728-1c00da094a0b.jpg" alt="Students learning together in a classroom" />
-              <div className={styles.imageTag}><span><Users size={17} /></span><div><strong>Made for curious minds</strong><small>Learn at your own pace</small></div></div>
-              <div className={styles.floatingStat}><strong>{loadState === "ready" ? courses.length : "—"}</strong><span>Courses to explore</span></div>
+            <div className={styles.heroVisual}>
+              <img src="/media/course-images/photo-1503676260728-1c00da094a0b.jpg" alt="Students learning together in a bright classroom" fetchPriority="high" />
+              <div className={styles.heroImageCaption}><span><Users size={19} /></span><div><strong>Learn at your own pace</strong><small>Lessons, practice and progress in one place</small></div></div>
+              <div className={styles.heroImageLabel}>A place to grow your knowledge</div>
             </div>
-          </div>
-          <div className={styles.heroBottom}>
-            <div><strong>{loadState === "ready" ? courses.length : "—"}</strong><span>Available courses</span></div>
-            <div><strong>{loadState === "ready" ? totalLessons.toLocaleString() : "—"}</strong><span>Learning lessons</span></div>
-            <div><strong>{loadState === "ready" ? subjects.length : "—"}</strong><span>Subject areas</span></div>
-            <div className={styles.heroBottomNote}>A little progress every day adds up.</div>
           </div>
         </section>
 
         <section className={styles.programs} id="programs">
           <div className={styles.sectionHeading}>
-            <div><span className={styles.sectionEyebrow}>EXPLORE OUR PROGRAMS</span><h2>Find the right course<br />for your next step.</h2></div>
-            <div className={styles.headingAside}><p>Build strong foundations with structured courses, helpful lessons and activities designed to support your learning journey.</p><Link href="/courses">View all courses <ArrowRight size={16} /></Link></div>
+            <div><span className={styles.sectionEyebrow}>EXPLORE OUR TRAINING PROGRAMS</span><h2>Find a subject.<br />Discover what you can do.</h2></div>
+            <div className={styles.headingAside}><p>Build strong foundations with guided courses and practical learning resources across a range of subjects.</p><Link href="/courses">Browse all courses <ArrowRight size={16} /></Link></div>
           </div>
 
           {loadState === "loading" && <div className={styles.courseGrid}>{[1,2,3].map((item) => <div className={styles.skeletonCard} key={item}><div /><span /><span /></div>)}</div>}
-          {loadState === "error" && <div className={styles.stateCard}><p>We couldn’t load the course library right now.</p><button onClick={() => { setLoadState("loading"); setReload((value) => value + 1); }}><RefreshCw size={15} /> Try again</button></div>}
-          {loadState === "ready" && featuredCourses.length === 0 && <div className={styles.stateCard}><p>New courses are on the way. Please check back soon.</p></div>}
+          {loadState === "error" && <div className={styles.stateCard}><p>We couldn’t load the course library right now.</p><button onClick={() => { setLoadState("loading"); setReload((value) => value + 1); }}>Try again <ArrowRight size={15} /></button></div>}
           {loadState === "ready" && featuredCourses.length > 0 && <div className={styles.courseGrid}>
-            {featuredCourses.slice(0, 3).map((course) => {
+            {featuredCourses.map((course) => {
               const Icon = subjectIcons[course.subject] ?? GraduationCap;
               return <Link href={`/courses/${course.id}`} className={styles.courseCard} key={course.id}>
-                <div className={styles.courseImage}><img src={getCourseImage(course.title, course.subject, course.thumbnailUrl)} alt="" loading="lazy" /><span className={styles.imagePill}><Icon size={13} /> {course.subject}</span></div>
-                <div className={styles.courseBody}><span className={styles.courseLevel}>{course.level}</span><h3>{course.title}</h3><p>Build your understanding with guided lessons and practice.</p><div className={styles.courseFooter}><span>{course.lessonCount} lessons <i /> {course.quizCount} quizzes</span><b><ArrowRight size={17} /></b></div></div>
+                <div className={styles.courseImage}><img src={getCourseImage(course.title, course.subject, course.thumbnailUrl)} alt={course.title} loading="lazy" /><span className={styles.imagePill}>{course.subject}</span></div>
+                <div className={styles.courseBody}><span className={styles.courseLevel}>{course.level}</span><h3>{course.title}</h3><p>Build your understanding with guided lessons and practice.</p><div className={styles.courseFooter}><span>{course.lessonCount} lessons · {course.quizCount} quizzes</span><b><ArrowRight size={17} /></b></div></div>
               </Link>;
             })}
           </div>}
-          <div className={styles.programsFoot}><span>Discover a subject you enjoy. Start learning today.</span><Link href="/explore">Explore the course library <ArrowRight size={16} /></Link></div>
+          {loadState === "ready" && featuredCourses.length === 0 && <div className={styles.courseGrid}>
+            {fallbackCourses.map((course) => <Link href="/courses" className={styles.courseCard} key={course.title}><div className={styles.courseImage}><img src={course.image} alt={course.title} loading="lazy" /><span className={styles.imagePill}>{course.subject}</span></div><div className={styles.courseBody}><span className={styles.courseLevel}>EXPLORE SUBJECT</span><h3>{course.title}</h3><p>{course.description}</p><div className={styles.courseFooter}><span>Explore courses</span><b><ArrowRight size={17} /></b></div></div></Link>)}
+          </div>}
+          <div className={styles.programsFoot}><span>Choose a subject that interests you and get started.</span><Link href="/explore">Explore all subjects <ArrowRight size={16} /></Link></div>
         </section>
 
-        <section className={styles.outcomes}>
-          <div className={styles.outcomesIntro}><span className={styles.sectionEyebrow}>YOUR LEARNING JOURNEY</span><h2>Everything you need<br />to move forward.</h2><p>More than a collection of notes. Fieldnote brings the tools and structure together to help you understand, practice and keep growing.</p><Link href="/signup" className={styles.lightButton}>Create your free account <ArrowRight size={16} /></Link></div>
-          <div className={styles.outcomeGrid}>
-            <article><span><BookOpen size={20} /></span><h3>Clear lessons</h3><p>Understand topics through structured explanations and examples.</p><small>LEARN WITH CONFIDENCE</small></article>
-            <article><span><ClipboardCheck size={20} /></span><h3>Practice activities</h3><p>Use quizzes to check what you know and spot what to revisit.</p><small>MAKE IT STICK</small></article>
-            <article><span><Award size={20} /></span><h3>Progress that counts</h3><p>Keep track of your learning and celebrate each completed step.</p><small>SEE HOW FAR YOU’VE COME</small></article>
+        <section className={styles.achieve}>
+          <div className={styles.achieveHeading}><span className={styles.sectionEyebrow}>WHAT YOU’LL ACHIEVE</span><h2>Build knowledge<br />that stays with you.</h2><p>Make learning active with the right mix of lessons, practice and progress tools.</p></div>
+          <div className={styles.achieveGrid}>
+            <article><span><BookOpen size={21} /></span><h3>Strong subject knowledge</h3><p>Learn key ideas through structured lessons and clear explanations.</p><small>LEARN WITH CONFIDENCE</small></article>
+            <article><span><ClipboardCheck size={21} /></span><h3>Practice and assignments</h3><p>Check your understanding with quizzes and activities as you learn.</p><small>PUT KNOWLEDGE TO WORK</small></article>
+            <article><span><Award size={21} /></span><h3>Visible progress</h3><p>Keep track of completed lessons and the progress you are making.</p><small>SEE HOW FAR YOU’VE COME</small></article>
           </div>
         </section>
 
         <section className={styles.howSection} id="how-it-works">
-          <div className={styles.sectionHeading}><div><span className={styles.sectionEyebrow}>SIMPLE BY DESIGN</span><h2>How Fieldnote works.</h2></div><p className={styles.howIntro}>A straightforward path from choosing a topic to feeling confident in what you have learned.</p></div>
-          <div className={styles.stepsGrid}>{steps.map((step) => { const Icon = step.icon; return <article className={styles.stepCard} key={step.number}><span className={styles.stepNumber}>{step.number}</span><span className={styles.stepIcon}><Icon size={20} /></span><h3>{step.title}</h3><p>{step.body}</p><ArrowRight className={styles.stepArrow} size={17} /></article>; })}</div>
+          <div className={styles.howInner}>
+            <div className={styles.howIntro}><span className={styles.sectionEyebrow}>A CLEAR PATH TO LEARNING</span><h2>How it works.</h2><p>Get started in a few simple steps. Learn at a pace that works for you and keep building your skills.</p><Link href="/explore" className={styles.lightButton}>Explore courses <ArrowRight size={16} /></Link></div>
+            <div className={styles.howList}>{howSteps.map((step) => <article key={step.number}><span>{step.number}</span><div><h3>{step.title}</h3><p>{step.body}</p></div><ArrowRight size={18} /></article>)}</div>
+          </div>
         </section>
 
-        {loadState === "ready" && subjects.length > 0 && <section className={styles.subjectSection}>
+        <section className={styles.subjectSection}>
           <div className={styles.sectionHeading}><div><span className={styles.sectionEyebrow}>LEARN ACROSS SUBJECTS</span><h2>Explore your interests.</h2></div><Link href="/courses" className={styles.textLink}>All subjects <ArrowRight size={16} /></Link></div>
-          <div className={styles.subjectGrid}>{subjects.slice(0, 6).map((subject) => { const Icon = subjectIcons[subject] ?? GraduationCap; return <Link href={`/courses?subject=${encodeURIComponent(subject)}`} className={styles.subjectCard} key={subject}><div className={styles.subjectArtwork}><SubjectArtwork subject={subject} /></div><span><Icon size={18} /></span><strong>{subject}</strong><ArrowRight size={16} /></Link>; })}</div>
-        </section>}
+          <div className={styles.subjectGrid}>
+            {(subjects.length ? subjects.slice(0, 6) : ["Business", "Agriculture", "Science", "Technology", "Computer Science", "Social Studies"]).map((subject, index) => {
+              const Icon = subjectIcons[subject] ?? GraduationCap;
+              const art = ["/media/course-images/photo-1556761175-b413da4baf72.jpg", "/media/course-images/photo-1500382017468-9049fed747ef.jpg", "/media/course-images/photo-1532094349884-543bc11b234d.jpg", "/media/course-images/photo-1498050108023-c5249f4df085.jpg", "/media/course-images/photo-1581091226825-a6a2a5aee158.jpg", "/media/course-images/photo-1529107386315-e1a2ed48a620.jpg"][index % 6];
+              return <Link href={`/courses?subject=${encodeURIComponent(subject)}`} className={styles.subjectCard} key={subject}><img src={art} alt="" loading="lazy" /><span className={styles.subjectIcon}><Icon size={19} /></span><strong>{subject}</strong><ArrowRight size={17} /></Link>;
+            })}
+          </div>
+        </section>
 
-        <section className={styles.finalCta}><div><span className={styles.sectionEyebrow}>YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to make learning<br />part of your everyday?</h2><p>Join Fieldnote and take the next step, one lesson at a time.</p></div><Link href="/signup" className={styles.primaryButton}>Start learning free <ArrowRight size={17} /></Link></section>
+        <section className={styles.finalCta}><div><span className={styles.sectionEyebrow}>YOUR NEXT CHAPTER STARTS HERE</span><h2>Make learning part<br />of your everyday.</h2><p>Join Fieldnote and take the next step, one lesson at a time.</p></div><Link href="/signup" className={styles.primaryButton}>Create your free account <ArrowRight size={17} /></Link></section>
       </main>
 
-      <footer className={styles.footer}><Link href="/" className={styles.brand}><span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>Fieldnote</Link><p>Make every lesson count.</p><div><Link href="/courses">Courses</Link><Link href="/feedback">Feedback</Link><Link href="/login">Log in</Link><Link href="/signup">Sign up</Link></div><small>© {new Date().getFullYear()} Fieldnote. Keep learning.</small></footer>
+      <footer className={styles.footer}><Link href="/" className={styles.brand}><span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>Fieldnote</Link><p>Learn more. Become more.</p><div><Link href="/courses">Courses</Link><Link href="/feedback">Feedback</Link><Link href="/assistant">Study assistant</Link><Link href="/login">Log in</Link><Link href="/signup">Sign up</Link></div><small>© {new Date().getFullYear()} Fieldnote. Keep learning.</small></footer>
     </div>
   );
 }
