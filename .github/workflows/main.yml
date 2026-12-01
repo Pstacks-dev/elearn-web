@@ -32,11 +32,18 @@ jobs:
         run: npm run build
 
       - name: Run Curriculum Seed Script (If Modified)
+        env:
+          DB_HOST: ${{ secrets.DB_HOST }}
+          DB_PORT: ${{ secrets.DB_PORT }}
+          DB_NAME: ${{ secrets.DB_NAME }}
+          DB_USER: ${{ secrets.DB_USER }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
         run: |
-          if git diff --name-only HEAD~1 HEAD | grep -q "curriculum.json"; then
+          if [ -z "${DB_HOST:-}" ] || [ -z "${DB_NAME:-}" ] || [ -z "${DB_USER:-}" ] || [ -z "${DB_PASSWORD:-}" ]; then
+            echo "⏭️ Database secrets are not configured. Skipping curriculum seeding."
+          elif git diff --name-only HEAD~1 HEAD | grep -q "curriculum.json"; then
             echo "🚀 curriculum.json change detected. Running seed script..."
-            touch .env.local
-            node --env-file=.env.local scripts/seed-curriculum.mjs
+            node scripts/seed-curriculum.mjs
           else
             echo "⏭️ No changes to curriculum.json. Skipping seed script."
           fi
