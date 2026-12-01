@@ -1,418 +1,149 @@
-
 "use client";
 
 import Link from "next/link";
 import {
-  ArrowRight,
-  Atom,
-  BookOpen,
-  BriefcaseBusiness,
-  Calculator,
-  ChevronLeft,
-  ChevronRight,
-  Code2,
-  Compass,
-  GraduationCap,
-  HeartPulse,
-  Landmark,
-  Languages,
-  Music2,
-  Palette,
-  RefreshCw,
-  Sparkles,
+  ArrowRight, Atom, BookOpen, BriefcaseBusiness, Calculator, Code2,
+  Compass, GraduationCap, HeartPulse, Landmark, Languages, Music2, Palette,
+  RefreshCw, Sparkles, Users, ClipboardCheck, Award, PlayCircle,
   type LucideIcon,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { CourseSummary } from "@/lib/course-types";
-import { getCourseImage as resolveCourseImage } from "@/lib/course-images";
+import { getCourseImage } from "@/lib/course-images";
 import SubjectArtwork from "@/components/subject-artwork";
 import styles from "./landing.module.css";
 
 type LoadState = "loading" | "ready" | "error";
 
 const subjectIcons: Record<string, LucideIcon> = {
-  Science: Atom,
-  Mathematics: Calculator,
-  English: BookOpen,
-  History: Landmark,
-  Technology: Code2,
-  Business: BriefcaseBusiness,
-  Art: Palette,
-  Languages,
-  Geography: Compass,
-  "Computer Science": Code2,
-  Health: HeartPulse,
-  Music: Music2,
+  Science: Atom, Mathematics: Calculator, English: BookOpen, History: Landmark,
+  Technology: Code2, Business: BriefcaseBusiness, Art: Palette, Languages,
+  Geography: Compass, "Computer Science": Code2, Health: HeartPulse, Music: Music2,
 };
 
-function getCourseImage(title: string, subject: string, thumbnailUrl?: string | null) {
-  return resolveCourseImage(title, subject, thumbnailUrl);
-}
-
-function SkeletonCard() {
-  return (
-    <div className={styles.skeletonCard}>
-      <div className={`${styles.skeleton} ${styles.skeletonImage}`} />
-      <div className={styles.skeletonBody}>
-        <div className={`${styles.skeleton} ${styles.skeletonSmall}`} />
-        <div className={`${styles.skeleton} ${styles.skeletonTitle}`} />
-        <div className={`${styles.skeleton} ${styles.skeletonLine}`} />
-      </div>
-    </div>
-  );
-}
+const steps = [
+  { number: "01", title: "Choose your course", body: "Explore subjects and find lessons that match your class and learning goals.", icon: BookOpen },
+  { number: "02", title: "Learn at your pace", body: "Work through clear lessons, examples and activities whenever you are ready.", icon: PlayCircle },
+  { number: "03", title: "Practice and improve", body: "Check your understanding with quizzes and track the topics you have completed.", icon: ClipboardCheck },
+  { number: "04", title: "See your progress", body: "Build confidence as you complete modules and prepare for your assessments.", icon: Award },
+];
 
 export default function LandingPage() {
   const [courses, setCourses] = useState<CourseSummary[]>([]);
   const [loadState, setLoadState] = useState<LoadState>("loading");
   const [reload, setReload] = useState(0);
-  const [activeSlide, setActiveSlide] = useState(0);
-  const [note, setNote] = useState("");
-  const [noteLoaded, setNoteLoaded] = useState(false);
-  const [noteSaveError, setNoteSaveError] = useState(false);
-
-  useEffect(() => {
-    const frame = window.requestAnimationFrame(() => {
-      try {
-        setNote(window.localStorage.getItem("fieldnote-landing-note") ?? "");
-      } catch {
-        setNoteSaveError(true);
-      }
-      setNoteLoaded(true);
-    });
-
-    return () => window.cancelAnimationFrame(frame);
-  }, []);
-
-  function updateNote(value: string) {
-    setNote(value);
-    try {
-      window.localStorage.setItem("fieldnote-landing-note", value);
-      setNoteSaveError(false);
-    } catch {
-      setNoteSaveError(true);
-    }
-  }
 
   useEffect(() => {
     const controller = new AbortController();
-
     fetch("/api/courses", { cache: "no-store", signal: controller.signal })
       .then(async (response) => {
         if (!response.ok) throw new Error("Course list unavailable");
         return (await response.json()) as CourseSummary[];
       })
-      .then((data) => {
-        setCourses(data);
-        setActiveSlide(0);
-        setLoadState("ready");
-      })
+      .then((data) => { setCourses(data); setLoadState("ready"); })
       .catch((error: unknown) => {
         if (error instanceof Error && error.name === "AbortError") return;
         setLoadState("error");
       });
-
     return () => controller.abort();
   }, [reload]);
 
+  const totalLessons = courses.reduce((sum, course) => sum + course.lessonCount, 0);
+  const subjects = Array.from(new Set(courses.map((course) => course.subject)));
   const featuredCourses = courses.slice(0, 6);
-  const activeCourse = featuredCourses[activeSlide];
-  const totalLessons = courses.reduce(
-    (total, course) => total + course.lessonCount,
-    0,
-  );
-  const allSubjects = Array.from(new Set(courses.map((course) => course.subject)));
-  const subjects = allSubjects.slice(0, 6);
-
-  function moveSlide(direction: number) {
-    setActiveSlide((current) =>
-      featuredCourses.length
-        ? (current + direction + featuredCourses.length) % featuredCourses.length
-        : 0,
-    );
-  }
 
   return (
     <div className={styles.site}>
       <header className={styles.header}>
         <Link href="/" className={styles.brand} aria-label="Fieldnote home">
-          <span className={styles.brandMark} aria-hidden="true">
-            <i /><i /><i /><i />
-          </span>
+          <span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>
           <span>Fieldnote</span>
         </Link>
-
         <nav className={styles.navigation} aria-label="Main navigation">
           <Link href="/courses">Courses</Link>
-          <a href="#subjects">Subjects</a>
+          <a href="#programs">Subjects</a>
+          <a href="#how-it-works">How it works</a>
           <Link href="/feedback">Feedback</Link>
           <Link href="/assistant">Study assistant</Link>
-          <Link href="/profile">My profile</Link>
-          <Link href="/admin">Teaching hub</Link>
           <Link href="/login" className={styles.loginLink}>Log in</Link>
-          <Link href="/signup" className={styles.navCta}>
-            Sign up <ArrowRight size={15} />
-          </Link>
+          <Link href="/signup" className={styles.navCta}>Join for free <ArrowRight size={15} /></Link>
         </nav>
       </header>
 
       <main>
         <section className={styles.hero}>
-          <div className={styles.heroContent}>
+          <div className={styles.heroInner}>
             <div className={styles.heroCopy}>
-              <div className={styles.heroEyebrow}>
-                <Sparkles size={14} aria-hidden="true" />
-                <span>LEARNING, AT YOUR PACE</span>
-              </div>
-              <h1>
-                Secondary school
-                <br />
-                <em>courses and lessons.</em>
-              </h1>
-
-              <p>
-                Browse courses by subject and level. Open a course to work through its lessons, quizzes, and exam.
-              </p>
-
+              <span className={styles.eyebrow}><Sparkles size={14} /> LEARN SOMETHING NEW EVERY DAY</span>
+              <h1>Learn more.<br /><em>Become more.</em></h1>
+              <p className={styles.heroLead}>A better way to learn, revise and grow. Explore engaging secondary school courses, build real understanding and make progress at your own pace.</p>
               <div className={styles.heroActions}>
-                <Link href="/explore" prefetch={false} className={styles.primaryButton}>
-                  Explore Courses <ArrowRight size={17} />
-                </Link>
-                <Link href="/signup" className={styles.watchButton}>
-                  Create student account
-                </Link>
+                <Link href="/explore" className={styles.primaryButton}>Start learning free <ArrowRight size={17} /></Link>
+                <Link href="/courses" className={styles.secondaryButton}>Browse all courses</Link>
               </div>
-
-              <div className={styles.heroStats}>
-                <div>
-                  <strong>{loadState === "ready" ? courses.length : "—"}</strong>
-                  <span>Courses</span>
-                </div>
-                <div>
-                  <strong>{loadState === "ready" ? totalLessons.toLocaleString() : "—"}</strong>
-                  <span>Lessons</span>
-                </div>
-                <div>
-                  <strong>{loadState === "ready" ? allSubjects.length : "—"}</strong>
-                  <span>Subjects</span>
-                </div>
-              </div>
-
-              <label className={styles.noteField}>
-                <span>QUICK STUDY NOTE</span>
-                <textarea
-                  value={note}
-                  maxLength={500}
-                  disabled={!noteLoaded}
-                  onChange={(event) => updateNote(event.target.value)}
-                  placeholder="Save a thought or a topic to revisit…"
-                  aria-describedby="study-note-status"
-                />
-                <small id="study-note-status" role="status">
-                  {!noteLoaded ? "Loading your note…" : noteSaveError ? "Unable to save on this device" : "Saved on this device"}
-                  <span>{note.length}/500</span>
-                </small>
-              </label>
-            </div>
-
-            <div className={styles.heroVisual}>
-              <div className={styles.heroHalo} aria-hidden="true" />
-              <div className={styles.libraryPreview}>
-                <div className={styles.previewHeader}>
-                  <div>
-                    <span>COURSE LIBRARY</span>
-                    <strong>{loadState === "ready" ? `${courses.length} courses` : "Courses"}</strong>
-                  </div>
-                  <Link href="/courses" aria-label="Open all courses"><ArrowRight size={18} /></Link>
-                </div>
-                {activeCourse ? (
-                  <>
-                    <div className={styles.previewCourses}>
-                      <Link
-                        href={`/courses/${activeCourse.id}`}
-                        className={styles.previewCourse}
-                        key={activeCourse.id}
-                        aria-roledescription="slide"
-                        aria-label={`${activeSlide + 1} of ${featuredCourses.length}`}
-                      >
-                        <span className={styles.previewIndex}>0{activeSlide + 1}</span>
-                        <span className={styles.previewCourseTitle}>
-                          <strong>{activeCourse.title}</strong>
-                          <small>{activeCourse.subject} · {activeCourse.level}</small>
-                        </span>
-                        <ArrowRight size={15} />
-                      </Link>
-                    </div>
-                    {featuredCourses.length > 1 && (
-                      <div className={styles.sliderControls} aria-label="Featured courses">
-                        <button
-                          type="button"
-                          onClick={() => moveSlide(-1)}
-                          aria-label="Previous featured course"
-                        >
-                          <ChevronLeft size={16} />
-                        </button>
-                        <div>
-                          {featuredCourses.map((course, index) => (
-                            <button
-                              type="button"
-                              key={course.id}
-                              className={index === activeSlide ? styles.activeDot : ""}
-                              onClick={() => setActiveSlide(index)}
-                              aria-label={`Show ${course.title}`}
-                              aria-current={index === activeSlide ? "true" : undefined}
-                            />
-                          ))}
-                        </div>
-                        <button
-                          type="button"
-                          onClick={() => moveSlide(1)}
-                          aria-label="Next featured course"
-                        >
-                          <ChevronRight size={16} />
-                        </button>
-                      </div>
-                    )}
-                  </>
-                ) : (
-                  <p className={styles.previewEmpty}>
-                    {loadState === "loading" ? "Loading courses…" : loadState === "error" ? "Course list unavailable." : "No courses published."}
-                  </p>
-                )}
-              </div>
-              <div className={styles.heroAnnotation}>
-                <span className={styles.annotationIcon}><BookOpen size={16} /></span>
-                <span>
-                  <small>YOUR NEXT STEP</small>
-                  <strong>One lesson at a time</strong>
-                </span>
+              <div className={styles.heroProof}>
+                <div className={styles.avatarStack} aria-hidden="true"><span>F</span><span>L</span><span>S</span><span>+</span></div>
+                <div><strong>Learning made clearer</strong><small>Lessons, practice and progress in one place</small></div>
               </div>
             </div>
+            <div className={styles.heroMedia}>
+              <img src="/media/lesson-images/photo-1503676260728-1c00da094a0b.jpg" alt="Students learning together in a classroom" />
+              <div className={styles.imageTag}><span><Users size={17} /></span><div><strong>Made for curious minds</strong><small>Learn at your own pace</small></div></div>
+              <div className={styles.floatingStat}><strong>{loadState === "ready" ? courses.length : "—"}</strong><span>Courses to explore</span></div>
+            </div>
+          </div>
+          <div className={styles.heroBottom}>
+            <div><strong>{loadState === "ready" ? courses.length : "—"}</strong><span>Available courses</span></div>
+            <div><strong>{loadState === "ready" ? totalLessons.toLocaleString() : "—"}</strong><span>Learning lessons</span></div>
+            <div><strong>{loadState === "ready" ? subjects.length : "—"}</strong><span>Subject areas</span></div>
+            <div className={styles.heroBottomNote}>A little progress every day adds up.</div>
           </div>
         </section>
 
-        <section className={styles.coursesSection}>
-          <div className={styles.sectionHeader}>
-            <div>
-              <span className={styles.sectionEyebrow}>COURSES</span>
-              <h2>Browse the latest courses.</h2>
-              <p>Each course includes its available lessons, quizzes, and assessment details.</p>
-            </div>
-            <Link href="/courses" className={styles.viewAll}>
-              All courses <ArrowRight size={16} />
-            </Link>
+        <section className={styles.programs} id="programs">
+          <div className={styles.sectionHeading}>
+            <div><span className={styles.sectionEyebrow}>EXPLORE OUR PROGRAMS</span><h2>Find the right course<br />for your next step.</h2></div>
+            <div className={styles.headingAside}><p>Build strong foundations with structured courses, helpful lessons and activities designed to support your learning journey.</p><Link href="/courses">View all courses <ArrowRight size={16} /></Link></div>
           </div>
 
-          {loadState === "loading" && (
-            <div className={styles.courseGrid} aria-busy="true">
-              <SkeletonCard /><SkeletonCard /><SkeletonCard />
-            </div>
-          )}
-
-          {loadState === "error" && (
-            <div className={styles.stateCard}>
-              <div className={styles.stateIcon}><RefreshCw size={24} /></div>
-              <h3>We couldn&apos;t load the courses</h3>
-              <p>There was a problem connecting to the course library. Please try again.</p>
-              <button
-                type="button"
-                onClick={() => {
-                  setLoadState("loading");
-                  setReload((value) => value + 1);
-                }}
-                className={styles.retryButton}
-              >
-                <RefreshCw size={15} /> Try again
-              </button>
-            </div>
-          )}
-
-          {loadState === "ready" && featuredCourses.length === 0 && (
-            <div className={styles.stateCard}>
-              <div className={styles.stateIcon}><BookOpen size={24} /></div>
-              <h3>No published courses</h3>
-              <Link href="/courses" className={styles.retryButton}>
-                Open course library <ArrowRight size={15} />
-              </Link>
-            </div>
-          )}
-
-          {loadState === "ready" && featuredCourses.length > 0 && (
-            <div className={styles.courseGrid}>
-              {featuredCourses.map((course) => {
-                const CourseIcon = subjectIcons[course.subject] ?? GraduationCap;
-                return (
-                  <Link href={`/courses/${course.id}`} className={styles.courseCard} key={course.id}>
-                    <div className={styles.courseImage}>
-                      <img src={getCourseImage(course.title, course.subject, course.thumbnailUrl)} alt="" loading="lazy" />
-                      <span className={styles.courseSubject}>
-                        <CourseIcon size={13} /> {course.subject}
-                      </span>
-                      <span className={styles.courseLevel}>{course.level}</span>
-                    </div>
-                    <div className={styles.courseBody}>
-                      <h3>{course.title}</h3>
-                      <div className={styles.courseMeta}>
-                        <span>{course.lessonCount} lessons</span><i />
-                        <span>{course.quizCount} quizzes</span>
-                      </div>
-                      <div className={styles.courseFooter}>
-                        <span>Open course</span>
-                        <span className={styles.courseArrow}><ArrowRight size={16} /></span>
-                      </div>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          )}
+          {loadState === "loading" && <div className={styles.courseGrid}>{[1,2,3].map((item) => <div className={styles.skeletonCard} key={item}><div /><span /><span /></div>)}</div>}
+          {loadState === "error" && <div className={styles.stateCard}><p>We couldn’t load the course library right now.</p><button onClick={() => { setLoadState("loading"); setReload((value) => value + 1); }}><RefreshCw size={15} /> Try again</button></div>}
+          {loadState === "ready" && featuredCourses.length === 0 && <div className={styles.stateCard}><p>New courses are on the way. Please check back soon.</p></div>}
+          {loadState === "ready" && featuredCourses.length > 0 && <div className={styles.courseGrid}>
+            {featuredCourses.slice(0, 3).map((course) => {
+              const Icon = subjectIcons[course.subject] ?? GraduationCap;
+              return <Link href={`/courses/${course.id}`} className={styles.courseCard} key={course.id}>
+                <div className={styles.courseImage}><img src={getCourseImage(course.title, course.subject, course.thumbnailUrl)} alt="" loading="lazy" /><span className={styles.imagePill}><Icon size={13} /> {course.subject}</span></div>
+                <div className={styles.courseBody}><span className={styles.courseLevel}>{course.level}</span><h3>{course.title}</h3><p>Build your understanding with guided lessons and practice.</p><div className={styles.courseFooter}><span>{course.lessonCount} lessons <i /> {course.quizCount} quizzes</span><b><ArrowRight size={17} /></b></div></div>
+              </Link>;
+            })}
+          </div>}
+          <div className={styles.programsFoot}><span>Discover a subject you enjoy. Start learning today.</span><Link href="/explore">Explore the course library <ArrowRight size={16} /></Link></div>
         </section>
 
-        {loadState === "ready" && subjects.length > 0 && (
-          <section className={styles.subjectSection} id="subjects">
-            <div className={styles.sectionHeader}>
-              <div>
-                <span className={styles.sectionEyebrow}>SUBJECTS</span>
-                <h2>Browse by subject.</h2>
-                <p>Select a subject to filter the course library.</p>
-              </div>
-            </div>
+        <section className={styles.outcomes}>
+          <div className={styles.outcomesIntro}><span className={styles.sectionEyebrow}>YOUR LEARNING JOURNEY</span><h2>Everything you need<br />to move forward.</h2><p>More than a collection of notes. Fieldnote brings the tools and structure together to help you understand, practice and keep growing.</p><Link href="/signup" className={styles.lightButton}>Create your free account <ArrowRight size={16} /></Link></div>
+          <div className={styles.outcomeGrid}>
+            <article><span><BookOpen size={20} /></span><h3>Clear lessons</h3><p>Understand topics through structured explanations and examples.</p><small>LEARN WITH CONFIDENCE</small></article>
+            <article><span><ClipboardCheck size={20} /></span><h3>Practice activities</h3><p>Use quizzes to check what you know and spot what to revisit.</p><small>MAKE IT STICK</small></article>
+            <article><span><Award size={20} /></span><h3>Progress that counts</h3><p>Keep track of your learning and celebrate each completed step.</p><small>SEE HOW FAR YOU’VE COME</small></article>
+          </div>
+        </section>
 
-            <div className={styles.subjectGrid}>
-              {subjects.map((subject) => {
-                const Icon = subjectIcons[subject] ?? GraduationCap;
-                return (
-                  <Link href={`/courses?subject=${encodeURIComponent(subject)}`} className={styles.subjectCard} key={subject}>
-                    <div className={styles.subjectImage}>
-                      <SubjectArtwork subject={subject} className={styles.subjectArtwork} />
-                      <div />
-                    </div>
-                    <div className={styles.subjectContent}>
-                      <span className={styles.subjectIcon}><Icon size={19} /></span>
-                      <strong>{subject}</strong>
-                      <ArrowRight size={17} />
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </section>
-        )}
+        <section className={styles.howSection} id="how-it-works">
+          <div className={styles.sectionHeading}><div><span className={styles.sectionEyebrow}>SIMPLE BY DESIGN</span><h2>How Fieldnote works.</h2></div><p className={styles.howIntro}>A straightforward path from choosing a topic to feeling confident in what you have learned.</p></div>
+          <div className={styles.stepsGrid}>{steps.map((step) => { const Icon = step.icon; return <article className={styles.stepCard} key={step.number}><span className={styles.stepNumber}>{step.number}</span><span className={styles.stepIcon}><Icon size={20} /></span><h3>{step.title}</h3><p>{step.body}</p><ArrowRight className={styles.stepArrow} size={17} /></article>; })}</div>
+        </section>
 
+        {loadState === "ready" && subjects.length > 0 && <section className={styles.subjectSection}>
+          <div className={styles.sectionHeading}><div><span className={styles.sectionEyebrow}>LEARN ACROSS SUBJECTS</span><h2>Explore your interests.</h2></div><Link href="/courses" className={styles.textLink}>All subjects <ArrowRight size={16} /></Link></div>
+          <div className={styles.subjectGrid}>{subjects.slice(0, 6).map((subject) => { const Icon = subjectIcons[subject] ?? GraduationCap; return <Link href={`/courses?subject=${encodeURIComponent(subject)}`} className={styles.subjectCard} key={subject}><div className={styles.subjectArtwork}><SubjectArtwork subject={subject} /></div><span><Icon size={18} /></span><strong>{subject}</strong><ArrowRight size={16} /></Link>; })}</div>
+        </section>}
+
+        <section className={styles.finalCta}><div><span className={styles.sectionEyebrow}>YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to make learning<br />part of your everyday?</h2><p>Join Fieldnote and take the next step, one lesson at a time.</p></div><Link href="/signup" className={styles.primaryButton}>Start learning free <ArrowRight size={17} /></Link></section>
       </main>
 
-      <footer className={styles.footer}>
-        <Link href="/" className={styles.footerBrand}>
-          <span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>
-          Fieldnote
-        </Link>
-        <div>
-          <Link href="/courses">Courses</Link>
-          <Link href="/login">Log in</Link>
-          <Link href="/signup">Sign up</Link>
-          <Link href="/admin">Teaching hub</Link>
-        </div>
-      </footer>
+      <footer className={styles.footer}><Link href="/" className={styles.brand}><span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>Fieldnote</Link><p>Make every lesson count.</p><div><Link href="/courses">Courses</Link><Link href="/feedback">Feedback</Link><Link href="/login">Log in</Link><Link href="/signup">Sign up</Link></div><small>© {new Date().getFullYear()} Fieldnote. Keep learning.</small></footer>
     </div>
   );
 }
