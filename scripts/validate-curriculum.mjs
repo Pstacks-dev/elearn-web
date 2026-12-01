@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
-const file = path.resolve(process.cwd(), "data", "curriculum.json");
+const file = path.resolve(process.cwd(), "curriculum.json");
 const curriculum = JSON.parse(await fs.readFile(file, "utf8"));
 const fillerPattern = /Level progression:\s*At this level, focus on concrete examples, correct vocabulary and guided practice/i;
 const genericQuestionPattern = /^Which statement is directly supported by the lesson\b/i;
@@ -35,8 +35,8 @@ const failures = [];
 let lessonCount = 0;
 let minimumWordCount = Number.POSITIVE_INFINITY;
 
-if (curriculum.courses?.length !== 75) {
-	failures.push(`Expected 75 courses, found ${curriculum.courses?.length ?? 0}`);
+if (curriculum.courses?.length !== 66) {
+	failures.push(`Expected 66 courses, found ${curriculum.courses?.length ?? 0}`);
 }
 
 for (const course of curriculum.courses ?? []) {

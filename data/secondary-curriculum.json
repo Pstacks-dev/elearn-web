@@ -68,17 +68,8 @@
     { "id": "ss3-fac", "code": "FAC", "title": "Financial Accounting", "class": "SS3" }
   ],
   "programmingCourses": [
-    { "id": "prg-py", "language": "Python", "version": "3.12" },
-    { "id": "prg-php", "language": "PHP", "version": "8.3" },
     { "id": "prg-html", "language": "HTML", "version": "5" },
     { "id": "prg-css", "language": "CSS", "version": "3" },
-    { "id": "prg-java", "language": "Java", "version": "21" },
-    { "id": "prg-js", "language": "JavaScript", "version": "Node 22" },
-    { "id": "prg-dart", "language": "Dart", "version": "3" },
-    { "id": "prg-csharp", "language": "C#", "version": "12 (.NET 8)" },
-    { "id": "prg-cpp", "language": "C++", "version": "20" },
-    { "id": "prg-c", "language": "C", "version": "17" },
-    { "id": "prg-ts", "language": "TypeScript", "version": "5" },
-    { "id": "prg-cobol", "language": "COBOL", "version": "GnuCOBOL 3.2 (free format)" }
+    { "id": "prg-js", "language": "JavaScript", "version": "Node 22" }
   ]
 }

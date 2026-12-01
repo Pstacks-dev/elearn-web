@@ -114,8 +114,8 @@ for (const course of curriculum.courses ?? []) {
   }
 }
 
-if (biologyLessons !== 81 || csharpLessons !== 1 || missing.length) {
-  throw new Error(JSON.stringify({ biologyLessons, expectedBiology: 81, csharpLessons, expectedCsharp: 1, missing }));
+if (biologyLessons !== 81 || csharpLessons !== 0 || missing.length) {
+  throw new Error(JSON.stringify({ biologyLessons, expectedBiology: 81, csharpLessons, expectedCsharp: 0, missing }));
 }
 
 if (applyChanges) await fs.writeFile(file, `${JSON.stringify(curriculum, null, 2)}\n`, "utf8");

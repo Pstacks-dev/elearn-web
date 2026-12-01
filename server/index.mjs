@@ -1470,6 +1470,12 @@ app.get("/api/courses", async (_request, response, next) => {
 
 app.get("/api/courses/:courseId", async (request, response, next) => {
   try {
+    const user = await getSessionUser(request);
+    if (!user) {
+      clearSessionCookie(response);
+      return response.status(401).json({ message: "Create an account or sign in to access course content." });
+    }
+
     const course = await getCourseDetails(request.params.courseId);
     if (!course) return response.status(404).json({ message: "Course not found" });
     return response.set("Cache-Control", "no-store").json(course);

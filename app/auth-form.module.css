@@ -80,6 +80,11 @@
 .formHint { margin: 0; color: #748078; font-size: 11px; line-height: 1.45; }
 .formReady { color: #286843; }
 .pendingState { display: flex; align-items: center; gap: 8px; margin: -4px 0 0; color: #52675a; font-size: 11px; }
+.spinner { animation: authSpinner 800ms linear infinite; }
+@keyframes authSpinner { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .spinner { animation: none; }
+}
 .submitButton { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 9px; margin-top: 2px; border: 1px solid var(--green); background: var(--green); color: #fff; font-size: 13px; font-weight: 650; cursor: pointer; transition: border-color 180ms ease, background-color 180ms ease; }
 .submitButton:hover:not(:disabled) { border-color: #174b34; background: #174b34; }
 .submitButton:disabled { cursor: wait; opacity: .72; }

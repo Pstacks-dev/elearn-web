@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import mysql from "mysql2/promise";
 
-const curriculumPath = path.resolve(process.cwd(), "data", "curriculum.json");
+const curriculumPath = path.resolve(process.cwd(), "curriculum.json");
 const curriculum = JSON.parse(await fs.readFile(curriculumPath, "utf8"));
 const applyChanges = process.argv.includes("--apply");
 const minimumLessonWords = 100;

@@ -175,8 +175,8 @@ export default function LandingPage() {
               </p>
 
               <div className={styles.heroActions}>
-                <Link href="/courses" className={styles.primaryButton}>
-                  Browse courses <ArrowRight size={17} />
+                <Link href="/explore" prefetch={false} className={styles.primaryButton}>
+                  Explore Courses <ArrowRight size={17} />
                 </Link>
                 <Link href="/signup" className={styles.watchButton}>
                   Create student account

@@ -30,17 +30,6 @@ const SUBJECT_TAXONOMY = {
       'Promises and Async/Await'
     ]
   },
-  'Python Fundamentals': {
-    code: 'CS-PY',
-    level: 'Senior Secondary',
-    topics: [
-      'Variables and Data Types',
-      'Control Flow and Conditionals',
-      'Lists, Sets, and Dictionaries',
-      'Functions and Modules',
-      'File Handling and I/O'
-    ]
-  },
   'Web Development & HTML/CSS': {
     code: 'CS-WEB',
     level: 'Junior Secondary',

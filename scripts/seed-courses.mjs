@@ -56,9 +56,9 @@ function validateCurriculum() {
     throw new Error("curriculum.json has no courses array");
   }
 
-  if (curriculum.courses.length !== 75) {
+  if (curriculum.courses.length !== 66) {
     throw new Error(
-      `Expected 75 courses, found ${curriculum.courses.length}`
+      `Expected 66 courses, found ${curriculum.courses.length}`
     );
   }
 

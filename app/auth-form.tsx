@@ -280,14 +280,14 @@ export default function AuthForm({ mode }: AuthFormProps) {
 
             <button className={styles.submitButton} type="submit" disabled={!formValid || busy || (isSignup && stage === "credentials" && formState === "success")}>
               {formState === "loading"
-                ? <><LoaderCircle size={17} /> {stage === "verify" ? "Verifying code…" : isSignup ? "Creating account…" : "Checking details…"}</>
+                ? <><LoaderCircle className={styles.spinner} size={17} aria-hidden="true" /> {stage === "verify" ? "Verifying code…" : isSignup ? "Creating account…" : "Checking details…"}</>
                 : formState === "resending"
-                  ? <><LoaderCircle size={17} /> Sending a new code…</>
+                  ? <><LoaderCircle className={styles.spinner} size={17} aria-hidden="true" /> Sending a new code…</>
                 : isSignup && stage === "credentials" && formState === "success"
                   ? <>Account created <Check size={16} /></>
                 : <>{stage === "verify" ? "Verify code" : isSignup ? "Create account" : "Continue"} <ArrowRight size={16} /></>}
             </button>
-            {busy ? <p className={styles.pendingState} role="status"><LoaderCircle size={15} /> Working securely…</p> : null}
+            {busy ? <p className={styles.pendingState} role="status"><LoaderCircle className={styles.spinner} size={15} aria-hidden="true" /> Working securely…</p> : null}
           </form>
 
           {stage === "verify" ? (

@@ -129,7 +129,7 @@ function mergeSourceAssessment(
 
 async function loadSourceCourses() {
   sourceCoursesPromise ??= readFile(
-    path.join(process.cwd(), "data", "curriculum.json"),
+    path.join(process.cwd(), "curriculum.json"),
     "utf8",
   ).then((text) => {
     const parsed = JSON.parse(text) as { courses?: SourceCourse[] };
@@ -214,7 +214,7 @@ async function applySourceLessons(payload: CoursePayload) {
 }
 
 export async function GET(
-  _request: Request,
+  request: Request,
   { params }: { params: Promise<{ courseId: string }> },
 ) {
   const { courseId } = await params;
@@ -233,11 +233,15 @@ export async function GET(
   console.log("COURSE API REQUEST:", url);
 
   try {
+    const headers = new Headers({
+      Accept: "application/json",
+    });
+    const cookie = request.headers.get("cookie");
+    if (cookie) headers.set("Cookie", cookie);
+
     const upstream = await fetch(url, {
       cache: "no-store",
-      headers: {
-        Accept: "application/json",
-      },
+      headers,
     });
 
     const body = await upstream.text();

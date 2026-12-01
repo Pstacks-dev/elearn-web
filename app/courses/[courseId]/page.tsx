@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { use, useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { getLessonImage } from "@/lib/course-images";
@@ -809,6 +810,7 @@ export default function CourseDetailsPage({
   params: Promise<{ courseId: string }>;
 }) {
   const { courseId } = use(params);
+  const router = useRouter();
 
   const [course, setCourse] = useState<Course | null>(null);
   const [loading, setLoading] = useState(true);
@@ -840,6 +842,11 @@ export default function CourseDetailsPage({
           { cache: "no-store", signal: controller.signal },
         );
 
+        if (response.status === 401) {
+          router.replace("/signup");
+          return;
+        }
+
         if (!response.ok) {
           throw new Error(`Course request failed (${response.status})`);
         }
@@ -864,7 +871,7 @@ export default function CourseDetailsPage({
 
     loadCourse();
     return () => controller.abort();
-  }, [courseId]);
+  }, [courseId, router]);
 
   /* Restore and save progress */
 

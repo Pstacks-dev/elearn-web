@@ -193,9 +193,8 @@ for (const course of curriculum.courses ?? []) {
   for (const module of course.modules ?? []) {
     for (const lesson of module.lessons ?? []) {
       const currentVersion = String(lesson.contentVersion ?? "");
-      const isUneditedVersion = /textbook-(?:2|physics-1|pe-1)$/.test(currentVersion);
       const isFinalVersion = currentVersion === "textbook-3" || currentVersion === "textbook-physics-2" || currentVersion === "textbook-pe-2";
-      if (headingSet && (isUneditedVersion || isFinalVersion)) {
+      if (headingSet) {
         changed[course.title] += 1;
         if (isFinalVersion) continue;
 
