@@ -12,6 +12,8 @@ import styles from "./course-catalog.module.css";
 
 type CatalogState = "loading" | "ready" | "error";
 type SortMode = "title" | "subject" | "lessons";
+type EnrolledProgress = { completedLessons: number; percent: number };
+type ProfileCoursesResponse = { courses?: CourseSummary[] };
 
 const SECONDARY_LEVELS = ["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"] as const;
 const SECONDARY_SUBJECTS = [
@@ -99,6 +101,7 @@ function getCourseBanner(course: CourseSummary) {
 
 export default function CourseCatalog() {
   const [courses, setCourses] = useState<CourseSummary[]>([]);
+  const [enrolledProgress, setEnrolledProgress] = useState<Record<number, EnrolledProgress>>({});
   const [state, setState] = useState<CatalogState>("loading");
   const [search, setSearch] = useState("");
   const [activeSubject, setActiveSubject] = useState("All subjects");
@@ -140,6 +143,41 @@ export default function CourseCatalog() {
 
     return () => controller.abort();
   }, [requestKey]);
+
+  useEffect(() => {
+    if (!courses.length) {
+      setEnrolledProgress({});
+      return;
+    }
+    const controller = new AbortController();
+    fetch("/api/profile", { cache: "no-store", signal: controller.signal })
+      .then(async (response) => response.ok
+        ? await response.json() as ProfileCoursesResponse
+        : null)
+      .then((profile) => {
+        if (!profile) return;
+        const next: Record<number, EnrolledProgress> = {};
+        for (const enrolled of profile.courses ?? []) {
+          try {
+            const saved = localStorage.getItem(`fieldnote-progress-${enrolled.id}`);
+            const parsed = saved ? JSON.parse(saved) as { completedLessons?: unknown } : {};
+            const completedLessons = Array.isArray(parsed.completedLessons) ? parsed.completedLessons.length : 0;
+            const totalLessons = Math.max(0, enrolled.lessonCount || 0);
+            next[enrolled.id] = {
+              completedLessons: Math.min(completedLessons, totalLessons),
+              percent: totalLessons ? Math.min(100, Math.round((completedLessons / totalLessons) * 100)) : 0,
+            };
+          } catch {
+            next[enrolled.id] = { completedLessons: 0, percent: 0 };
+          }
+        }
+        setEnrolledProgress(next);
+      })
+      .catch((error: unknown) => {
+        if (error instanceof Error && error.name === "AbortError") return;
+      });
+    return () => controller.abort();
+  }, [courses]);
 
   const subjects = ["All subjects", ...SECONDARY_SUBJECTS.filter((subject) => courses.some((course) => course.subject === subject))];
   const levels = ["All levels", ...SECONDARY_LEVELS];
@@ -315,6 +353,14 @@ export default function CourseCatalog() {
                   <span><GraduationCap size={14} strokeWidth={1.8} /> {course.quizCount} quizzes</span>
                   {course.examPassingScore !== null ? <span>{course.examQuestionCount} exam questions</span> : <span>No final exam</span>}
                 </div>
+                {enrolledProgress[course.id] && (
+                  <div className={styles.progressInfo}>
+                    <span>Enrolled · {enrolledProgress[course.id].completedLessons}/{course.lessonCount} lessons · {enrolledProgress[course.id].percent}%</span>
+                    <div className={styles.progressTrack} role="progressbar" aria-valuenow={enrolledProgress[course.id].percent} aria-valuemin={0} aria-valuemax={100} aria-label={`${course.title} progress`}>
+                      <span style={{ width: `${enrolledProgress[course.id].percent}%` }} />
+                    </div>
+                  </div>
+                )}
                 <Link href={`/courses/${course.id}`} className={styles.cardLink}>
                   Open course <ArrowRight size={16} strokeWidth={2} />
                 </Link>
