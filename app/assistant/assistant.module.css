@@ -23,3 +23,48 @@
 .chatSection{margin-top:28px}.chatHeading{margin-bottom:10px}.online{display:flex;align-items:center;gap:6px;color:#84948a;font-size:10px}.online i{width:6px;height:6px;border-radius:50%;background:#65a779}.footer{padding:17px 0 0;color:#a0aaa3;font-size:9px;text-align:center}
 @media(max-width:900px){.sidebar{width:205px;flex-basis:205px}.dashboard{width:calc(100% - 44px)}.promptGrid{grid-template-columns:1fr}.promptCard{min-height:65px}}
 @media(max-width:640px){.app{display:block}.sidebar{position:relative;width:100%;height:auto;min-height:0;padding:12px 16px;border-right:0;border-bottom:1px solid #e9eeea}.brand{font-size:16px}.profile,.sidebarDivider,.navLabel,.secondaryNav,.sidebarBottom{display:none}.primaryNav{display:flex;gap:5px;margin-top:12px;overflow-x:auto}.primaryNav a{min-height:34px;flex:0 0 auto;padding:0 10px;font-size:11px}.topbar{height:49px;padding:0 17px}.dashboard{width:calc(100% - 34px);padding:28px 0 24px}.welcome{margin-bottom:20px}.welcome p{font-size:15px}.overviewGrid{grid-template-columns:1fr;gap:9px}.recentCard,.featureCard{min-height:130px;padding:15px}.suggestionsSection{margin-top:23px}.sectionHeading{align-items:start}.suggestionHint{max-width:120px;text-align:right;line-height:1.4}.promptGrid{gap:8px}.chatSection{margin-top:24px}}
+
+
+/* Refined study workspace: quieter surfaces, clearer hierarchy, fewer decorative effects. */
+.app { background: #f7f8f6; color: #26352c; }
+.sidebar { width: 232px; flex-basis: 232px; padding: 24px 14px 16px; border-color: #e4e9e4; background: #fff; }
+.brand { font-family: var(--font-geist-sans), sans-serif; font-size: 16px; font-weight: 700; letter-spacing: -.35px; }
+.brandMark { border-radius: 6px; background: #eaf0eb; color: #315d42; }
+.profile { margin-top: 27px; border-radius: 6px; }
+.primaryNav a, .secondaryNav a, .settingsLink { border-radius: 5px; }
+.primaryNav .activeNav { background: #edf2ed; color: #2f5b3e; }
+.tipCard { border-radius: 6px; background: #f7f9f6; }
+.main { background: #f7f8f6; }
+.topbar { background: #fff; border-color: #e4e9e4; }
+.dashboard { width: min(1010px, calc(100% - 76px)); padding-top: 34px; }
+.welcome { margin-bottom: 23px; }
+.welcomeEyebrow, .sectionKicker { color: #748278; letter-spacing: 1.05px; }
+.welcome h1 { color: #263a2d; font-size: clamp(27px, 3vw, 34px); font-weight: 650; letter-spacing: -1.1px; }
+.welcome h1 span { display: none; }
+.welcome p { color: #737f76; font-size: 15px; }
+.overviewGrid { gap: 12px; }
+.recentCard, .featureCard { min-height: 142px; padding: 17px 18px; border-color: #e3e8e3; border-radius: 7px; background: #fff; }
+.featureCard { background: #f0f4ef; }
+.cardHeading { color: #6f7d73; }
+.recentCard h2, .featureCard h2 { margin-top: 15px; color: #2c4032; font-size: 15px; }
+.recentCard p, .featureCard p { color: #748077; }
+.featureLabel { margin-top: 0; color: #647568; }
+.textLink { color: #315f40; }
+.suggestionsSection, .chatSection { margin-top: 26px; }
+.sectionHeading h2, .chatHeading h2 { color: #2c3d32; font-size: 16px; }
+.promptGrid { gap: 9px; }
+.promptCard { min-height: 75px; gap: 10px; padding: 11px; border-color: #e3e8e3; border-radius: 6px; }
+.promptCard:hover { transform: translateY(-1px); border-color: #bdcdbf; box-shadow: 0 3px 10px rgba(37, 75, 49, .04); }
+.promptIcon { border-radius: 5px; background: #eef2ed; color: #496b51; }
+.promptCard strong { color: #34483a; font-size: 10px; }
+.promptCard small { color: #778279; }
+.promptArrow { color: #718176; }
+.online { color: #66776b; }
+.online i { background: #5b8b65; }
+.footer { color: #7f8981; }
+@media (max-width: 640px) {
+  .sidebar { border-bottom-color: #e4e9e4; }
+  .dashboard { width: calc(100% - 34px); }
+  .welcome h1 { font-size: 27px; }
+  .overviewGrid { gap: 9px; }
+}
