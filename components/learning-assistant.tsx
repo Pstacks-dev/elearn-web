@@ -90,7 +90,7 @@ function formatAnswer(content: string) {
 }
 
 function storageKey(courseId: string) {
-  return `school-note-chat-${courseId}`;
+  return `fieldnote-chat-${courseId}`;
 }
 
 function restoreMessages(courseId: string): ChatMessage[] {
