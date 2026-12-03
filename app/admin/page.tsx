@@ -541,19 +541,19 @@ export default function AdminPage() {
 
   return (
     <div className="adm shell">
-      <aside className="sidebar">
+      <aside className="adminSidebar">
         <div className="brandBlock">
           <div className="brandMark" aria-hidden="true"><i /><i /><i /><i /></div>
           <div><span className="brandLabel">School Note</span><small>Teaching hub</small></div>
         </div>
-        <nav className="sidebarNav" aria-label="Admin dashboard">
+        <nav className="adminSidebarNav" aria-label="Admin dashboard">
           {TABS.map((item) => (
             <button key={item.id} type="button" className={tab === item.id ? "on" : ""} aria-pressed={tab === item.id} onClick={() => setTab(item.id)}>
               {item.label}
             </button>
           ))}
         </nav>
-        <div className="sidebarFooter"><span>Workspace</span><strong>Courses · learners · feedback</strong></div>
+        <div className="adminSidebarFooter"><span>Workspace</span><strong>Courses · learners · feedback</strong></div>
       </aside>
       <main className="dashboardMain">
         <header className="topBar">
