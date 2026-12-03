@@ -518,16 +518,24 @@ function getCourseImage(course) {
 }
 
 function getCourseSubject(title, subject) {
-  const name = String(title ?? "").toLowerCase();
-  if (/agricultural science/.test(name)) return "Agriculture";
-  if (/basic science|biology|chemistry|physics/.test(name)) return "Science";
+  const name = String(title ?? "").toLowerCase().replace(/\s*\([^)]*\)\s*$/, "").trim();
+  if (/further mathematics/.test(name)) return "Further Mathematics";
   if (/mathematics/.test(name)) return "Mathematics";
-  if (/accounting|business studies|economics/.test(name)) return "Business";
-  if (/civic education|government|social studies/.test(name)) return "Social Studies";
-  if (/english studies|literature in english/.test(name)) return "English";
-  if (/physical and health education|physical education/.test(name)) return "Health & PE";
-  if (/basic technology/.test(name)) return "Technology";
-  if (/computer studies|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/.test(name)) return "Computer Science";
+  if (/literature in english/.test(name)) return "Literature in English";
+  if (/english/.test(name)) return "English Language";
+  if (/agricultural science/.test(name)) return "Agricultural Science";
+  if (/computer studies|computer science/.test(name)) return "Computer Studies";
+  if (/basic technology/.test(name)) return "Basic Technology";
+  if (/basic science/.test(name)) return "Basic Science";
+  if (/biology/.test(name)) return "Biology";
+  if (/chemistry/.test(name)) return "Chemistry";
+  if (/physics/.test(name)) return "Physics";
+  if (/social studies/.test(name)) return "Social Studies";
+  if (/civic education/.test(name)) return "Civic Education";
+  if (/government/.test(name)) return "Government";
+  if (/geography/.test(name)) return "Geography";
+  if (/economics/.test(name)) return "Economics";
+  if (/physical and health education|health and physical education|physical education/.test(name)) return "Health and Physical Education";
   return subject;
 }
 
