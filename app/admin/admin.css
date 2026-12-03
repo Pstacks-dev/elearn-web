@@ -7,13 +7,24 @@
 }
 
 .adm.shell {
-	max-width: 1600px;
-	margin: 0 auto;
 	width: 100%;
+	max-width: none;
+	min-height: 100vh;
+	margin: 0;
+	align-items: stretch;
+	box-sizing: border-box;
 }
 
-.adm .sidebar {
+.adm .adminSidebar {
+	position: relative;
+	inset: auto;
+	z-index: auto;
+	flex: 0 0 260px;
 	width: 260px;
+	min-height: 100vh;
+	height: auto;
+	transform: none;
+	box-sizing: border-box;
 	background: linear-gradient(180deg, #102c26 0%, #123c33 100%);
 	padding: 26px 18px;
 	box-shadow: 12px 0 32px rgba(16, 39, 33, 0.08);
@@ -64,7 +75,7 @@
 	text-transform: uppercase;
 }
 
-.adm .sidebar button {
+.adm .adminSidebar button {
 	display: block;
 	width: 100%;
 	padding: 12px 14px;
@@ -80,18 +91,21 @@
 	transition: 150ms ease;
 }
 
-.adm .sidebar button:hover {
+.adm .adminSidebar button:hover {
 	background: rgba(255, 255, 255, 0.05);
 }
 
-.adm .sidebar button.on {
+.adm .adminSidebar button.on {
 	background: linear-gradient(135deg, #1a725f, #0d9185);
 	color: #fff;
 	box-shadow: 0 10px 24px rgba(11, 135, 123, 0.35);
 }
 
 .adm .dashboardMain {
-	flex: 1;
+	flex: 1 1 auto;
+	width: calc(100% - 260px);
+	min-width: 0;
+	box-sizing: border-box;
 	padding: 28px 26px 36px;
 	background: transparent;
 }
@@ -137,7 +151,7 @@
 	text-decoration: none;
 }
 
-.sidebarFooter {
+.adminSidebarFooter {
 	margin-top: 18px;
 	padding: 14px 12px;
 	border: 1px solid rgba(135, 161, 151, 0.32);
@@ -146,7 +160,7 @@
 	color: #e8f4ee;
 }
 
-.sidebarFooter span {
+.adminSidebarFooter span {
 	display: block;
 	margin-bottom: 6px;
 	font-size: 10px;
@@ -155,7 +169,7 @@
 	opacity: 0.7;
 }
 
-.sidebarFooter strong {
+.adminSidebarFooter strong {
 	font-size: 15px;
 	font-weight: 700;
 }
@@ -456,8 +470,15 @@ tbody tr:last-child td {
 		flex-direction: column;
 	}
 
-	.adm .sidebar {
+	.adm .adminSidebar {
+		position: relative;
+		inset: auto;
+		z-index: auto;
+		flex: 0 0 auto;
 		width: 100%;
+		min-height: auto;
+		height: auto;
+		transform: none;
 		padding: 18px 14px 12px;
 	}
 
@@ -465,20 +486,20 @@ tbody tr:last-child td {
 		padding-bottom: 14px;
 	}
 
-	.sidebarNav {
+	.adminSidebarNav {
 		display: flex;
 		gap: 8px;
 		overflow-x: auto;
 		padding-bottom: 4px;
 	}
 
-	.adm .sidebar button {
+	.adm .adminSidebar button {
 		width: auto;
 		flex: 0 0 auto;
 		margin-bottom: 0;
 	}
 
-	.sidebarFooter {
+	.adminSidebarFooter {
 		display: none;
 	}
 
