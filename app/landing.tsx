@@ -36,7 +36,10 @@ const SECONDARY_SUBJECTS = new Set([
   "Animal Husbandry", "Commerce", "Financial Accounting",
 ]);
 function normalizeLevel(value: string) {
-  return value.toUpperCase().replace(/\s+/g, "").replace(/^JUNIORSECONDARY/, "JSS").replace(/^SENIORSECONDARY/, "SS");
+  const normalized = value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  const junior = normalized.match(/^(?:JSS|JUNIORSECONDARY(?:SCHOOL)?)([1-3])$/);
+  const senior = normalized.match(/^(?:SS|SENIORSECONDARY(?:SCHOOL)?)([1-3])$/);
+  return junior ? `JSS${junior[1]}` : senior ? `SS${senior[1]}` : "";
 }
 function isSecondaryCourse(course: CourseSummary) {
   return SECONDARY_LEVELS.has(normalizeLevel(course.level));
@@ -81,7 +84,7 @@ export default function LandingPage() {
 
   const totalLessons = courses.reduce((sum, course) => sum + course.lessonCount, 0);
   const subjects = Array.from(new Set(courses.map((course) => course.subject)));
-  const featuredCourses = courses.slice(0, 3);
+  const featuredCourses = courses;
 
   return (
     <div className={styles.site}>
@@ -129,7 +132,7 @@ export default function LandingPage() {
 
         <section className={styles.programs} id="programs">
           <div className={styles.sectionHeading}>
-            <div><span className={styles.sectionEyebrow}>SECONDARY SCHOOL COURSES</span><h2>Find a subject.<br />Discover what you can do.</h2></div>
+            <div><span className={styles.sectionEyebrow}>SECONDARY SCHOOL COURSES</span><h2>Available courses.<br />Find your next lesson.</h2></div>
             <div className={styles.headingAside}><p>Explore the subjects taught across Junior Secondary (JSS1–JSS3) and Senior Secondary (SS1–SS3).</p><Link href="/courses">Browse all courses <ArrowRight size={16} /></Link></div>
           </div>
 
@@ -140,7 +143,7 @@ export default function LandingPage() {
               const Icon = subjectIcons[course.subject] ?? GraduationCap;
               return <Link href={`/courses/${course.id}`} className={styles.courseCard} key={course.id}>
                 <div className={styles.courseImage}><img src={getCourseImage(course.title, course.subject, course.thumbnailUrl)} alt={course.title} loading="lazy" /><span className={styles.imagePill}>{course.subject}</span></div>
-                <div className={styles.courseBody}><span className={styles.courseLevel}>{course.level}</span><h3>{course.title}</h3><p>Build your understanding with guided lessons and practice.</p><div className={styles.courseFooter}><span>{course.lessonCount} lessons · {course.quizCount} quizzes</span><b><ArrowRight size={17} /></b></div></div>
+                <div className={styles.courseBody}><span className={styles.courseLevel}>{course.level}</span><h3>{course.title}</h3><p>{course.description || `Build your understanding of ${course.title} with guided lessons and practice for ${course.level}.`}</p><div className={styles.courseFooter}><span>{course.lessonCount} lessons · {course.quizCount} quizzes</span><b><ArrowRight size={17} /></b></div></div>
               </Link>;
             })}
           </div>}
