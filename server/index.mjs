@@ -533,7 +533,7 @@ function getCourseImage(course) {
                 : /english|literature in english/.test(title) ? 6
                   : /physical and health education|physical education/.test(title) ? 16
                     : /basic technology/.test(title) ? 17
-                      : /computer studies|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/.test(title) ? 1
+                      : /computer studies|data processing|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/.test(title) ? 1
                         : -1;
   return imageIndex >= 0 ? courseBannerImages[imageIndex] : getSubjectImage(course.subject);
 }
