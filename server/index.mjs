@@ -225,6 +225,19 @@ async function initializeDatabase() {
       );
     }
 
+    const [classLevelColumns] = await connection.execute(
+      `SELECT COLUMN_NAME
+       FROM information_schema.columns
+       WHERE table_schema = DATABASE()
+         AND table_name = 'users'
+         AND column_name = 'class_level'`,
+    );
+    if (classLevelColumns.length === 0) {
+      await connection.query(
+        "ALTER TABLE users ADD COLUMN class_level VARCHAR(10) NULL AFTER profile_image_url",
+      );
+    }
+
     console.log("✅ MySQL database connection successful");
     console.log("✅ 2FA table is ready");
   } finally {
@@ -340,7 +353,7 @@ async function getSessionUser(request) {
   if (!session) return null;
 
   const [rows] = await pool.execute(
-    `SELECT id, full_name, email, role, is_active, profile_image_url
+    `SELECT id, full_name, email, role, is_active, profile_image_url, class_level
      FROM users
      WHERE id = ?
      LIMIT 1`,
@@ -355,6 +368,7 @@ async function getSessionUser(request) {
     email: user.email,
     role: user.role,
     profileImageUrl: user.profile_image_url || null,
+    classLevel: user.class_level || null,
   };
 }
 
@@ -1967,8 +1981,10 @@ app.patch("/api/profile", authLimiter, async (request, response, next) => {
     const hasName = Object.prototype.hasOwnProperty.call(body, "name");
     const hasEmail = Object.prototype.hasOwnProperty.call(body, "email");
     const hasPassword = Object.prototype.hasOwnProperty.call(body, "newPassword");
+    const hasClassLevel = Object.prototype.hasOwnProperty.call(body, "classLevel");
     const name = typeof body.name === "string" ? body.name.trim().replace(/\s+/g, " ") : "";
     const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+    const classLevel = typeof body.classLevel === "string" ? body.classLevel.trim().toUpperCase() : "";
     const currentPassword = typeof body.currentPassword === "string" ? body.currentPassword : "";
 
     if (hasName && (name.length < 2 || name.length > 120)) {
@@ -1976,6 +1992,9 @@ app.patch("/api/profile", authLimiter, async (request, response, next) => {
     }
     if (hasEmail && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) {
       return response.status(400).json({ message: "Enter a valid email address." });
+    }
+    if (hasClassLevel && classLevel && !["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"].includes(classLevel)) {
+      return response.status(400).json({ message: "Choose a valid secondary school class level." });
     }
 
     const emailChanged = hasEmail && email !== user.email;
@@ -2017,6 +2036,10 @@ app.patch("/api/profile", authLimiter, async (request, response, next) => {
     if (hasPassword) {
       updates.push("password_hash = ?");
       values.push(newPasswordHash);
+    }
+    if (hasClassLevel && classLevel !== (user.classLevel || "")) {
+      updates.push("class_level = ?");
+      values.push(classLevel || null);
     }
     if (updates.length === 0) {
       return response.status(400).json({ message: "There are no profile changes to save." });
