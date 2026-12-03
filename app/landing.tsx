@@ -109,8 +109,7 @@ export default function LandingPage() {
         <section className={styles.hero}>
           <div className={styles.heroInner}>
             <div className={styles.heroCopy}>
-              <span className={styles.eyebrow}> <BookOpen size={14} /> LEARNING THAT MOVES YOU FORWARD</span>
-              <h1>Learn smarter.<br /><em>Achieve more.</em></h1>
+              <h1>Making secondary school learning simpler, one lesson at a time.</h1>
               <p className={styles.heroLead}>Everything you need to succeed in secondary school, from clear lessons to practice exercises, all in one place.</p>
               <div className={styles.heroActions}>
                 <Link href="/explore" className={styles.primaryButton}>Start learning free <ArrowRight size={17} /></Link>
