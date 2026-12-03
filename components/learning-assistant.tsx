@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import { Bot, RotateCcw, Send, Sparkles, X } from "lucide-react";
+import { BookOpen, RotateCcw, Send, X } from "lucide-react";
 import styles from "./learning-assistant.module.css";
 
 type ChatMessage = {
@@ -203,9 +203,9 @@ export default function LearningAssistant({
         >
           <header className={styles.header}>
             <div className={styles.identity}>
-              <span className={styles.avatar}><Bot size={19} /></span>
+              <span className={styles.avatar}><BookOpen size={19} /></span>
               <span>
-                <strong>Study assistant</strong>
+                <strong>School Note</strong>
                 <small>{courseTitle}</small>
               </span>
             </div>
@@ -236,7 +236,7 @@ export default function LearningAssistant({
           <div className={styles.transcript} aria-live="polite" aria-relevant="additions text">
             {messages.length === 0 ? (
               <div className={styles.emptyState}>
-                <span className={styles.emptyIcon}><Sparkles size={19} /></span>
+                <span className={styles.emptyIcon}><BookOpen size={19} /></span>
                 <strong>What would you like to explore?</strong>
                 <p>Ask a question, share an idea, or start with one of these.</p>
                 <div className={styles.suggestions}>
@@ -276,7 +276,7 @@ export default function LearningAssistant({
             {pending && (
               <div className={styles.typing} role="status">
                 <span /><span /><span />
-                <span className={styles.srOnly}>Assistant is thinking</span>
+                <span className={styles.srOnly}>Preparing a response</span>
               </div>
             )}
             <div ref={endOfMessages} />
@@ -305,7 +305,7 @@ export default function LearningAssistant({
               <Send size={17} />
             </button>
           </form>
-          <p className={styles.privacyNote}>Saved in this browser. Messages are sent to the learning service for replies.</p>
+          <p className={styles.privacyNote}>Saved in this browser. Your messages are used to provide study support.</p>
         </section>
       )}
 
