@@ -10,7 +10,7 @@ import multer from "multer";
 import nodemailer from "nodemailer";
 
 /*
- * Fieldnote API
+ * School Note API
  *
  * Compatible with the new e-learning schema:
  * users.full_name
@@ -225,6 +225,19 @@ async function initializeDatabase() {
       );
     }
 
+    const [classLevelColumns] = await connection.execute(
+      `SELECT COLUMN_NAME
+       FROM information_schema.columns
+       WHERE table_schema = DATABASE()
+         AND table_name = 'users'
+         AND column_name = 'class_level'`,
+    );
+    if (classLevelColumns.length === 0) {
+      await connection.query(
+        "ALTER TABLE users ADD COLUMN class_level VARCHAR(10) NULL AFTER profile_image_url",
+      );
+    }
+
     console.log("✅ MySQL database connection successful");
     console.log("✅ 2FA table is ready");
   } finally {
@@ -340,7 +353,7 @@ async function getSessionUser(request) {
   if (!session) return null;
 
   const [rows] = await pool.execute(
-    `SELECT id, full_name, email, role, is_active, profile_image_url
+    `SELECT id, full_name, email, role, is_active, profile_image_url, class_level
      FROM users
      WHERE id = ?
      LIMIT 1`,
@@ -355,6 +368,7 @@ async function getSessionUser(request) {
     email: user.email,
     role: user.role,
     profileImageUrl: user.profile_image_url || null,
+    classLevel: user.class_level || null,
   };
 }
 
@@ -434,9 +448,9 @@ async function sendVerificationCode(email, code) {
   await transporter.sendMail({
     from,
     to: email,
-    subject: "Verify your Fieldnote account",
-    text: `Your Fieldnote account verification code is ${code}. It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.`,
-    html: `<p>Your Fieldnote account verification code is:</p><p style="font-size:28px;font-weight:700;letter-spacing:8px">${code}</p><p>It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.</p>`,
+    subject: "Verify your School Note account",
+    text: `Your School Note account verification code is ${code}. It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.`,
+    html: `<p>Your School Note account verification code is:</p><p style="font-size:28px;font-weight:700;letter-spacing:8px">${code}</p><p>It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.</p>`,
   });
 }
 
@@ -462,6 +476,13 @@ const subjectImages = {
   Science: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80",
   Mathematics: "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=900&q=80",
   English: "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80",
+  "Data Processing": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80",
+  "Christian Religious Studies": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80",
+  "Islamic Studies": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80",
+  "Animal Husbandry": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+  Commerce: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
+  "Business Studies": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
+  "Financial Accounting": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
   History: "https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=900&q=80",
   Technology: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
   Business: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
@@ -502,32 +523,48 @@ const courseBannerImages = [
 
 function getCourseImage(course) {
   const title = String(course.title ?? "").toLowerCase();
-  const imageIndex = /agricultural science/.test(title) ? 13
+  const imageIndex = /agricultural science|animal husbandry/.test(title) ? 13
     : /basic science|biology/.test(title) ? 14
       : /chemistry/.test(title) ? 3
         : /physics/.test(title) ? 15
           : /mathematics/.test(title) ? 4
-            : /accounting|business studies|economics/.test(title) ? 7
+            : /accounting|business studies|economics|commerce/.test(title) ? 7
               : /civic education|government|social studies/.test(title) ? 5
-                : /english studies|literature in english/.test(title) ? 6
+                : /english|literature in english/.test(title) ? 6
                   : /physical and health education|physical education/.test(title) ? 16
                     : /basic technology/.test(title) ? 17
-                      : /computer studies|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/.test(title) ? 1
+                      : /computer studies|data processing|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/.test(title) ? 1
                         : -1;
   return imageIndex >= 0 ? courseBannerImages[imageIndex] : getSubjectImage(course.subject);
 }
 
 function getCourseSubject(title, subject) {
-  const name = String(title ?? "").toLowerCase();
-  if (/agricultural science/.test(name)) return "Agriculture";
-  if (/basic science|biology|chemistry|physics/.test(name)) return "Science";
+  const name = String(title ?? "").toLowerCase().replace(/\s*\([^)]*\)\s*$/, "").trim();
+  if (/further mathematics/.test(name)) return "Further Mathematics";
   if (/mathematics/.test(name)) return "Mathematics";
-  if (/accounting|business studies|economics/.test(name)) return "Business";
-  if (/civic education|government|social studies/.test(name)) return "Social Studies";
-  if (/english studies|literature in english/.test(name)) return "English";
-  if (/physical and health education|physical education/.test(name)) return "Health & PE";
-  if (/basic technology/.test(name)) return "Technology";
-  if (/computer studies|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/.test(name)) return "Computer Science";
+  if (/literature in english/.test(name)) return "Literature in English";
+  if (/english/.test(name)) return "English Language";
+  if (/agricultural science/.test(name)) return "Agricultural Science";
+  if (/computer studies|computer science/.test(name)) return "Computer Studies";
+  if (/data processing/.test(name)) return "Data Processing";
+  if (/history/.test(name)) return "History";
+  if (/christian religious studies|\bcrs\b/.test(name)) return "Christian Religious Studies";
+  if (/islamic studies|\birs\b/.test(name)) return "Islamic Studies";
+  if (/animal husbandry/.test(name)) return "Animal Husbandry";
+  if (/business studies/.test(name)) return "Business Studies";
+  if (/commerce/.test(name)) return "Commerce";
+  if (/financial accounting/.test(name)) return "Financial Accounting";
+  if (/basic technology/.test(name)) return "Basic Technology";
+  if (/basic science/.test(name)) return "Basic Science";
+  if (/biology/.test(name)) return "Biology";
+  if (/chemistry/.test(name)) return "Chemistry";
+  if (/physics/.test(name)) return "Physics";
+  if (/social studies/.test(name)) return "Social Studies";
+  if (/civic education/.test(name)) return "Civic Education";
+  if (/government/.test(name)) return "Government";
+  if (/geography/.test(name)) return "Geography";
+  if (/economics/.test(name)) return "Economics";
+  if (/physical and health education|health and physical education|physical education/.test(name)) return "Health and Physical Education";
   return subject;
 }
 
@@ -1959,8 +1996,10 @@ app.patch("/api/profile", authLimiter, async (request, response, next) => {
     const hasName = Object.prototype.hasOwnProperty.call(body, "name");
     const hasEmail = Object.prototype.hasOwnProperty.call(body, "email");
     const hasPassword = Object.prototype.hasOwnProperty.call(body, "newPassword");
+    const hasClassLevel = Object.prototype.hasOwnProperty.call(body, "classLevel");
     const name = typeof body.name === "string" ? body.name.trim().replace(/\s+/g, " ") : "";
     const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+    const classLevel = typeof body.classLevel === "string" ? body.classLevel.trim().toUpperCase() : "";
     const currentPassword = typeof body.currentPassword === "string" ? body.currentPassword : "";
 
     if (hasName && (name.length < 2 || name.length > 120)) {
@@ -1968,6 +2007,9 @@ app.patch("/api/profile", authLimiter, async (request, response, next) => {
     }
     if (hasEmail && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) {
       return response.status(400).json({ message: "Enter a valid email address." });
+    }
+    if (hasClassLevel && classLevel && !["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"].includes(classLevel)) {
+      return response.status(400).json({ message: "Choose a valid secondary school class level." });
     }
 
     const emailChanged = hasEmail && email !== user.email;
@@ -2009,6 +2051,10 @@ app.patch("/api/profile", authLimiter, async (request, response, next) => {
     if (hasPassword) {
       updates.push("password_hash = ?");
       values.push(newPasswordHash);
+    }
+    if (hasClassLevel && classLevel !== (user.classLevel || "")) {
+      updates.push("class_level = ?");
+      values.push(classLevel || null);
     }
     if (updates.length === 0) {
       return response.status(400).json({ message: "There are no profile changes to save." });
@@ -2439,7 +2485,7 @@ async function start() {
     await verifyMailConnection();
 
     server = app.listen(port, host, () => {
-      console.log(`Fieldnote API listening at http://${host}:${port}`);
+      console.log(`School Note API listening at http://${host}:${port}`);
     });
 
     server.on("error", (error) => {

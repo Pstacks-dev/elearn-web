@@ -2,62 +2,98 @@
 
 import Link from "next/link";
 import {
-  Atom,
-  ArrowRight,
-  BookOpen,
-  BriefcaseBusiness,
-  Calculator,
-  Code2,
-  Compass,
-  Cpu,
-  GraduationCap,
-  HeartPulse,
-  Landmark,
-  Languages,
-  LoaderCircle,
-  Music2,
-  Palette,
-  Search,
-  SlidersHorizontal,
-  type LucideIcon,
+  Atom, ArrowRight, BookOpen, Calculator, Compass, GraduationCap,
+  HeartPulse, Landmark, LoaderCircle, Search, SlidersHorizontal, type LucideIcon,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { CourseSummary } from "@/lib/course-types";
-import { getCourseImage, getCourseSubject } from "@/lib/course-images";
+import { getCourseImage } from "@/lib/course-images";
 import styles from "./course-catalog.module.css";
 
 type CatalogState = "loading" | "ready" | "error";
 type SortMode = "title" | "subject" | "lessons";
+type EnrolledProgress = { completedLessons: number; percent: number };
+type ProfileCoursesResponse = { courses?: CourseSummary[] };
+
+const SECONDARY_LEVELS = ["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"] as const;
+const SECONDARY_SUBJECTS = [
+  "Mathematics", "English Language", "Biology", "Chemistry", "Physics",
+  "Agricultural Science", "Computer Studies", "Basic Science", "Basic Technology",
+  "Social Studies", "Civic Education", "Geography", "Government", "Economics",
+  "Literature in English", "Further Mathematics", "Health and Physical Education",
+  "Data Processing", "History", "Christian Religious Studies", "Islamic Studies",
+  "Animal Husbandry", "Commerce", "Financial Accounting", "Business Studies",
+] as const;
 
 const subjectIcons: Record<string, LucideIcon> = {
-  Science: Atom,
-  Mathematics: Calculator,
-  English: BookOpen,
-  History: Landmark,
-  Technology: Cpu,
-  Business: BriefcaseBusiness,
-  Art: Palette,
-  Languages,
-  Geography: Compass,
-  "Computer Science": Code2,
-  Health: HeartPulse,
-  Music: Music2,
+  "Mathematics": Calculator, "English Language": BookOpen, "Biology": Atom,
+  "Chemistry": Atom, "Physics": Atom, "Basic Science": Atom,
+  "Agricultural Science": GraduationCap, "Computer Studies": GraduationCap,
+  "Basic Technology": Compass, "Social Studies": GraduationCap,
+  "Civic Education": GraduationCap, "Geography": Compass, "Government": Landmark,
+  "Economics": GraduationCap, "Literature in English": BookOpen,
+  "Further Mathematics": Calculator, "Health and Physical Education": HeartPulse,
+  "Data Processing": GraduationCap, "History": Landmark,
+  "Christian Religious Studies": BookOpen, "Islamic Studies": BookOpen,
+  "Animal Husbandry": GraduationCap, "Commerce": GraduationCap,
+  "Financial Accounting": Calculator, "Business Studies": GraduationCap,
 };
 
 const subjectTones: Record<string, string> = {
-  Science: "mint",
-  Mathematics: "blue",
-  English: "rose",
-  History: "gold",
-  Technology: "slate",
-  Business: "orange",
-  Art: "coral",
-  Languages: "teal",
-  Geography: "leaf",
-  "Computer Science": "navy",
-  Health: "aqua",
-  Music: "plum",
+  "Mathematics": "blue", "English Language": "rose", "Biology": "mint",
+  "Chemistry": "mint", "Physics": "blue", "Basic Science": "mint",
+  "Agricultural Science": "leaf", "Computer Studies": "navy",
+  "Basic Technology": "slate", "Social Studies": "gold",
+  "Civic Education": "gold", "Geography": "leaf", "Government": "gold",
+  "Economics": "orange", "Literature in English": "rose",
+  "Further Mathematics": "blue", "Health and Physical Education": "aqua",
+  "Data Processing": "navy", "History": "gold",
+  "Christian Religious Studies": "rose", "Islamic Studies": "teal",
+  "Animal Husbandry": "leaf", "Commerce": "orange",
+  "Financial Accounting": "orange", "Business Studies": "orange",
 };
+
+function normalizeLevel(value: string) {
+  const normalized = value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  const junior = normalized.match(/^(?:JSS|JUNIORSECONDARY(?:SCHOOL)?)([1-3])$/);
+  const senior = normalized.match(/^(?:SS|SENIORSECONDARY(?:SCHOOL)?)([1-3])$/);
+  return junior ? `JSS${junior[1]}` : senior ? `SS${senior[1]}` : "";
+}
+
+function secondarySubject(title: string, subject: string) {
+  const name = title.toLowerCase();
+  if (/further mathematics/.test(name)) return "Further Mathematics";
+  if (/mathematics/.test(name)) return "Mathematics";
+  if (/literature in english/.test(name)) return "Literature in English";
+  if (/english/.test(name)) return "English Language";
+  if (/agricultural science/.test(name)) return "Agricultural Science";
+  if (/computer studies|computer science/.test(name)) return "Computer Studies";
+  if (/data processing/.test(name)) return "Data Processing";
+  if (/history/.test(name)) return "History";
+  if (/christian religious studies|\bcrs\b/.test(name)) return "Christian Religious Studies";
+  if (/islamic studies|\birs\b/.test(name)) return "Islamic Studies";
+  if (/animal husbandry/.test(name)) return "Animal Husbandry";
+  if (/business studies/.test(name)) return "Business Studies";
+  if (/commerce/.test(name)) return "Commerce";
+  if (/financial accounting/.test(name)) return "Financial Accounting";
+  if (/basic technology/.test(name)) return "Basic Technology";
+  if (/basic science/.test(name)) return "Basic Science";
+  if (/biology/.test(name)) return "Biology";
+  if (/chemistry/.test(name)) return "Chemistry";
+  if (/physics/.test(name)) return "Physics";
+  if (/social studies/.test(name)) return "Social Studies";
+  if (/civic education/.test(name)) return "Civic Education";
+  if (/government/.test(name)) return "Government";
+  if (/geography/.test(name)) return "Geography";
+  if (/economics/.test(name)) return "Economics";
+  if (/physical and health education|health and physical education|physical education/.test(name)) return "Health and Physical Education";
+  const sourceSubject = String(subject ?? "").toLowerCase();
+  return SECONDARY_SUBJECTS.find((item) => item.toLowerCase() === sourceSubject) ?? "";
+}
+
+function isSecondaryCourse(course: CourseSummary) {
+  return Boolean(normalizeLevel(course.level));
+}
 
 function getCourseBanner(course: CourseSummary) {
   return getCourseImage(course.title, course.subject, course.thumbnailUrl);
@@ -65,12 +101,20 @@ function getCourseBanner(course: CourseSummary) {
 
 export default function CourseCatalog() {
   const [courses, setCourses] = useState<CourseSummary[]>([]);
+  const [enrolledProgress, setEnrolledProgress] = useState<Record<number, EnrolledProgress>>({});
   const [state, setState] = useState<CatalogState>("loading");
   const [search, setSearch] = useState("");
   const [activeSubject, setActiveSubject] = useState("All subjects");
   const [level, setLevel] = useState("All levels");
   const [sort, setSort] = useState<SortMode>("title");
   const [requestKey, setRequestKey] = useState(0);
+
+  useEffect(() => {
+    const selectedSubject = new URLSearchParams(window.location.search).get("subject");
+    if (selectedSubject && SECONDARY_SUBJECTS.some((subject) => subject === selectedSubject)) {
+      setActiveSubject(selectedSubject);
+    }
+  }, []);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -82,10 +126,14 @@ export default function CourseCatalog() {
         return (await response.json()) as CourseSummary[];
       })
       .then((data) => {
-        setCourses(data.map((course) => ({
-          ...course,
-          subject: getCourseSubject(course.title, course.subject),
-        })));
+        setCourses(data
+          .filter(isSecondaryCourse)
+          .map((course) => ({
+            ...course,
+            level: normalizeLevel(course.level),
+            subject: secondarySubject(course.title, course.subject),
+          }))
+          .filter((course) => Boolean(course.subject)));
         setState("ready");
       })
       .catch((error: unknown) => {
@@ -96,8 +144,43 @@ export default function CourseCatalog() {
     return () => controller.abort();
   }, [requestKey]);
 
-  const subjects = ["All subjects", ...new Set(courses.map((course) => course.subject))];
-  const levels = ["All levels", ...new Set(courses.map((course) => course.level))];
+  useEffect(() => {
+    if (!courses.length) {
+      setEnrolledProgress({});
+      return;
+    }
+    const controller = new AbortController();
+    fetch("/api/profile", { cache: "no-store", signal: controller.signal })
+      .then(async (response) => response.ok
+        ? await response.json() as ProfileCoursesResponse
+        : null)
+      .then((profile) => {
+        if (!profile) return;
+        const next: Record<number, EnrolledProgress> = {};
+        for (const enrolled of profile.courses ?? []) {
+          try {
+            const saved = localStorage.getItem(`fieldnote-progress-${enrolled.id}`);
+            const parsed = saved ? JSON.parse(saved) as { completedLessons?: unknown } : {};
+            const completedLessons = Array.isArray(parsed.completedLessons) ? parsed.completedLessons.length : 0;
+            const totalLessons = Math.max(0, enrolled.lessonCount || 0);
+            next[enrolled.id] = {
+              completedLessons: Math.min(completedLessons, totalLessons),
+              percent: totalLessons ? Math.min(100, Math.round((completedLessons / totalLessons) * 100)) : 0,
+            };
+          } catch {
+            next[enrolled.id] = { completedLessons: 0, percent: 0 };
+          }
+        }
+        setEnrolledProgress(next);
+      })
+      .catch((error: unknown) => {
+        if (error instanceof Error && error.name === "AbortError") return;
+      });
+    return () => controller.abort();
+  }, [courses]);
+
+  const subjects = ["All subjects", ...SECONDARY_SUBJECTS.filter((subject) => courses.some((course) => course.subject === subject))];
+  const levels = ["All levels", ...SECONDARY_LEVELS];
   const normalizedSearch = search.trim().toLocaleLowerCase();
   const filteredCourses = courses
     .filter((course) => activeSubject === "All subjects" || course.subject === activeSubject)
@@ -120,9 +203,9 @@ export default function CourseCatalog() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <Link href="/" className={styles.brand} aria-label="Fieldnote home">
+        <Link href="/" className={styles.brand} aria-label="School Note home">
           <span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>
-          <span>Fieldnote</span>
+          <span>School Note</span>
         </Link>
         <nav className={styles.headerNav} aria-label="Primary navigation">
           <span className={styles.currentNav}><BookOpen size={16} strokeWidth={2} /> Course library</span>
@@ -136,9 +219,9 @@ export default function CourseCatalog() {
 
       <section className={styles.intro} aria-labelledby="catalog-title">
         <div>
-          <p className={styles.kicker}>FIELDNOTE COURSES</p>
+          <p className={styles.kicker}>SECONDARY SCHOOL COURSES</p>
           <h1 id="catalog-title">Course library</h1>
-          <p className={styles.introText}>Browse courses by subject or level. Search titles, descriptions, and topics.</p>
+          <p className={styles.introText}>Explore every published course for JSS1–JSS3 and SS1–SS3. Filter by school subject and class level.</p>
         </div>
         <div className={styles.stats} aria-label="Catalog totals">
           <div><strong>{state === "ready" ? courses.length : "—"}</strong><span>courses</span></div>
@@ -264,12 +347,20 @@ export default function CourseCatalog() {
                   </div>
                 </div>
                 <h3>{course.title}</h3>
-                <p className={styles.description}>{course.description}</p>
+                <p className={styles.description}>{course.description?.trim() || `Build your understanding of ${course.title} with structured lessons and practice for ${course.level}.`}</p>
                 <div className={styles.courseCounts}>
                   <span><BookOpen size={14} strokeWidth={1.8} /> {course.lessonCount} lessons</span>
                   <span><GraduationCap size={14} strokeWidth={1.8} /> {course.quizCount} quizzes</span>
                   {course.examPassingScore !== null ? <span>{course.examQuestionCount} exam questions</span> : <span>No final exam</span>}
                 </div>
+                {enrolledProgress[course.id] && (
+                  <div className={styles.progressInfo}>
+                    <span>Enrolled · {enrolledProgress[course.id].completedLessons}/{course.lessonCount} lessons · {enrolledProgress[course.id].percent}%</span>
+                    <div className={styles.progressTrack} role="progressbar" aria-valuenow={enrolledProgress[course.id].percent} aria-valuemin={0} aria-valuemax={100} aria-label={`${course.title} progress`}>
+                      <span style={{ width: `${enrolledProgress[course.id].percent}%` }} />
+                    </div>
+                  </div>
+                )}
                 <Link href={`/courses/${course.id}`} className={styles.cardLink}>
                   Open course <ArrowRight size={16} strokeWidth={2} />
                 </Link>
@@ -280,7 +371,7 @@ export default function CourseCatalog() {
       ) : null}
 
       <footer className={styles.footer}>
-        <span>Fieldnote course library</span>
+        <span>School Note course library</span>
         {state === "ready" ? <span>{courses.length} courses · {lessonTotal.toLocaleString()} lessons</span> : null}
       </footer>
     </main>

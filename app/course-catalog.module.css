@@ -277,6 +277,9 @@
 .courseCounts { display: flex; flex-wrap: wrap; gap: 8px 13px; margin-top: 15px; padding-top: 11px; border-top: 1px solid #e9eeea; color: #5e6c63; font-size: 10px; }
 .courseCounts span { display: inline-flex; align-items: center; gap: 5px; }
 .courseCounts svg { flex: 0 0 auto; color: #577e64; }
+.progressInfo { display: grid; gap: 7px; margin-top: 12px; color: #52705c; font-size: 10px; }
+.progressTrack { height: 6px; overflow: hidden; border-radius: 99px; background: #e9efe9; }
+.progressTrack span { display: block; height: 100%; border-radius: inherit; background: #34724b; transition: width 180ms ease; }
 .cardLink,
 .primaryButton,
 .secondaryButton {

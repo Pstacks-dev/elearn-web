@@ -22,6 +22,7 @@ type ProfileUser = {
   email: string;
   role: string;
   profileImageUrl: string | null;
+  classLevel?: string | null;
 };
 
 type ProfileResponse = {
@@ -31,6 +32,14 @@ type ProfileResponse = {
 };
 
 type ProfileTab = "learning" | "profile" | "settings";
+type CourseProgress = { completedLessons: number; totalLessons: number; percent: number; examScore: number | null };
+const CLASS_LEVELS = ["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"];
+
+function isSecondaryLevel(value: string) {
+  const normalized = value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  return /^(?:JSS|JUNIORSECONDARY(?:SCHOOL)?)[1-3]$/.test(normalized) ||
+    /^(?:SS|SENIORSECONDARY(?:SCHOOL)?)[1-3]$/.test(normalized);
+}
 
 function initials(name: string) {
   return name
@@ -44,6 +53,8 @@ function initials(name: string) {
 export default function ProfilePage() {
   const [user, setUser] = useState<ProfileUser | null>(null);
   const [courses, setCourses] = useState<CourseSummary[]>([]);
+  const [courseProgress, setCourseProgress] = useState<Record<number, CourseProgress>>({});
+  const [classLevel, setClassLevel] = useState("");
   const [activeTab, setActiveTab] = useState<ProfileTab>("learning");
   const [loading, setLoading] = useState(true);
   const [signedOut, setSignedOut] = useState(false);
@@ -74,9 +85,10 @@ export default function ProfilePage() {
         if (!result.user) throw new Error("The profile response did not include your account.");
         setSignedOut(false);
         setUser(result.user);
-        setCourses(result.courses ?? []);
+        setCourses((result.courses ?? []).filter((course) => isSecondaryLevel(course.level)));
         setName(result.user.name);
         setEmail(result.user.email);
+        setClassLevel(result.user.classLevel || "");
       } catch (error) {
         if (error instanceof DOMException && error.name === "AbortError") return;
         setPageError(error instanceof Error ? error.message : "Your profile could not be loaded.");
@@ -88,6 +100,53 @@ export default function ProfilePage() {
     void loadProfile();
     return () => controller.abort();
   }, []);
+
+  useEffect(() => {
+    const next: Record<number, CourseProgress> = {};
+    for (const course of courses) {
+      try {
+        const saved = localStorage.getItem(`fieldnote-progress-${course.id}`);
+        const parsed = saved ? JSON.parse(saved) as { completedLessons?: unknown; examScore?: unknown } : {};
+        const completedLessons = Array.isArray(parsed.completedLessons) ? parsed.completedLessons.length : 0;
+        const totalLessons = Math.max(0, course.lessonCount || 0);
+        const percent = totalLessons ? Math.min(100, Math.round((completedLessons / totalLessons) * 100)) : 0;
+        next[course.id] = {
+          completedLessons: Math.min(completedLessons, totalLessons),
+          totalLessons,
+          percent,
+          examScore: typeof parsed.examScore === "number" ? parsed.examScore : null,
+        };
+      } catch {
+        next[course.id] = { completedLessons: 0, totalLessons: course.lessonCount || 0, percent: 0, examScore: null };
+      }
+    }
+    setCourseProgress(next);
+  }, [courses]);
+
+  async function updateClassLevel(value: string) {
+    if (!user || value === classLevel) return;
+    const previous = classLevel;
+    setClassLevel(value);
+    setPageError("");
+    setNotice("");
+    try {
+      const response = await fetch("/api/profile", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ classLevel: value }),
+      });
+      const result = await response.json() as ProfileResponse;
+      if (!response.ok || !result.user) {
+        throw new Error(result.message || "Your class level could not be saved.");
+      }
+      setUser(result.user);
+      setClassLevel(result.user.classLevel || "");
+      setNotice("Your class level was updated.");
+    } catch (error) {
+      setClassLevel(previous);
+      setPageError(error instanceof Error ? error.message : "Your class level could not be saved.");
+    }
+  }
 
   async function saveProfile(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -185,7 +244,7 @@ export default function ProfilePage() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <Link href="/" className={styles.brand}>Fieldnote</Link>
+        <Link href="/" className={styles.brand}>School Note</Link>
         <nav aria-label="Main navigation">
           <Link href="/courses">Browse courses</Link>
           <Link href="/assistant">Study assistant</Link>
@@ -258,6 +317,21 @@ export default function ProfilePage() {
               </label>
             </section>
 
+            <section className={styles.overviewGrid} aria-label="Learning overview">
+              <article className={styles.metricCard}>
+                <span>Enrolled courses</span>
+                <strong>{courses.length}</strong>
+              </article>
+              <article className={styles.metricCard}>
+                <span>Completed courses</span>
+                <strong>{courses.filter((course) => courseProgress[course.id]?.percent === 100).length}</strong>
+              </article>
+              <article className={styles.metricCard}>
+                <span>Class level</span>
+                <strong>{classLevel || "Not set"}</strong>
+              </article>
+            </section>
+
             <nav className={styles.tabs} aria-label="Profile sections">
               <button
                 type="button"
@@ -316,8 +390,21 @@ export default function ProfilePage() {
                         <div className={styles.courseBody}>
                           <span>{course.subject} · {course.level}</span>
                           <h3>{course.title}</h3>
-                          <p>{course.lessonCount} lessons <ArrowRight size={15} /></p>
+                          <p>{courseProgress[course.id]?.completedLessons ?? 0} of {course.lessonCount} lessons completed <ArrowRight size={15} /></p>
+                          <div className={styles.progressTrack} role="progressbar" aria-valuenow={courseProgress[course.id]?.percent ?? 0} aria-valuemin={0} aria-valuemax={100} aria-label={`${course.title} progress`}>
+                            <span style={{ width: `${courseProgress[course.id]?.percent ?? 0}%` }} />
+                          </div>
                         </div>
+                      </Link>
+                    ))}
+                  </div>
+                )}
+                {courses.some((course) => courseProgress[course.id]?.percent === 100) && (
+                  <div className={styles.completedCourses}>
+                    <h3><CheckCircle2 size={17} /> Completed courses</h3>
+                    {courses.filter((course) => courseProgress[course.id]?.percent === 100).map((course) => (
+                      <Link key={course.id} href={`/courses/${course.id}`}>
+                        <span>{course.title}</span><small>{course.level} · {course.lessonCount} lessons completed</small><ArrowRight size={15} />
                       </Link>
                     ))}
                   </div>
@@ -344,6 +431,16 @@ export default function ProfilePage() {
                       maxLength={120}
                       required
                     />
+                  </label>
+                  <label>
+                    Class level
+                    <select
+                      value={classLevel}
+                      onChange={(event) => updateClassLevel(event.target.value)}
+                    >
+                      <option value="">Select your class level</option>
+                      {CLASS_LEVELS.map((level) => <option key={level} value={level}>{level}</option>)}
+                    </select>
                   </label>
                   <label>
                     Email address

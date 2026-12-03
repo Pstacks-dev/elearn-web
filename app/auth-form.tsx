@@ -202,9 +202,9 @@ export default function AuthForm({ mode }: AuthFormProps) {
   return (
     <main className={`${styles.page} ${mode === "login" ? styles.loginPage : ""}`}>
       <header className={styles.header}>
-        <Link href="/" className={styles.brand} aria-label="Fieldnote home">
+        <Link href="/" className={styles.brand} aria-label="School Note home">
           <span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>
-          <span>Fieldnote</span>
+          <span>School Note</span>
         </Link>
         <Link href="/courses" className={styles.backLink}><ArrowLeft size={15} /> Browse courses</Link>
       </header>
@@ -212,7 +212,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
       <section className={styles.authLayout} aria-labelledby="auth-title">
         <div className={styles.formPanel}>
           <p className={styles.eyebrow}>{isSignup ? "STUDENT REGISTRATION" : "STUDENT SIGN IN"}</p>
-          <h1 id="auth-title">{stage === "verify" ? "Verify your email." : isSignup ? "Create your account." : "Log in to Fieldnote."}</h1>
+          <h1 id="auth-title">{stage === "verify" ? "Verify your email." : isSignup ? "Create your account." : "Log in to School Note."}</h1>
           <p className={styles.intro}>
             {stage === "verify"
               ? `Enter the six-digit verification code sent to ${challengeEmail}. It expires in 10 minutes.`
@@ -298,7 +298,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
           ) : null}
 
           <p className={styles.switchMode}>
-            {isSignup ? "Already have an account? " : "New to Fieldnote? "}
+            {isSignup ? "Already have an account? " : "New to School Note? "}
             <Link href={isSignup ? "/login" : "/signup"}>{isSignup ? "Log in" : "Create an account"}</Link>
           </p>
           <p className={styles.privacyNote}>Your password is sent only to the configured authentication service over the app’s server-side route.</p>
@@ -315,7 +315,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
         </aside>
       </section>
 
-      <footer className={styles.footer}><span>Fieldnote</span><span>Course access</span></footer>
+      <footer className={styles.footer}><span>School Note</span><span>Course access</span></footer>
     </main>
   );
 }

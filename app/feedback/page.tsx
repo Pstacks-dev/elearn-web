@@ -44,9 +44,9 @@ export default function FeedbackPage() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <Link href="/" className={styles.brand} aria-label="Fieldnote home">
+        <Link href="/" className={styles.brand} aria-label="School Note home">
           <span className={styles.brandMark} aria-hidden="true"><i /><i /><i /><i /></span>
-          <span>Fieldnote</span>
+          <span>School Note</span>
         </Link>
         <nav className={styles.nav} aria-label="Student navigation">
           <Link href="/courses">Course library</Link>
