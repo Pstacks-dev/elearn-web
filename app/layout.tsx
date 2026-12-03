@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fieldnote | Secondary school courses",
+  title: "School Note | Secondary school courses",
   description: "Browse secondary school courses, lessons, quizzes, and exams.",
 };
 
