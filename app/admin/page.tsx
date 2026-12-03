@@ -544,7 +544,7 @@ export default function AdminPage() {
       <aside className="sidebar">
         <div className="brandBlock">
           <div className="brandMark" aria-hidden="true"><i /><i /><i /><i /></div>
-          <div><span className="brandLabel">School Note</span><small>Teaching hub</small></div>
+          <div><span className="brandLabel">School Note</span></div>
         </div>
         <nav className="sidebarNav" aria-label="Admin dashboard">
           {TABS.map((item) => (
