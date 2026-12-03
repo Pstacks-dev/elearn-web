@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --webpack",
     "build": "next build",
     "api:dev": "node --env-file=.env.local server/index.mjs",
     "api:start": "node server/index.mjs",
