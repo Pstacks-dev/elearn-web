@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { CourseSummary } from "@/lib/course-types";
-import { getCourseImage, getCourseSubject } from "@/lib/course-images";
+import { getCourseImage } from "@/lib/course-images";
 import styles from "./course-catalog.module.css";
 
 type CatalogState = "loading" | "ready" | "error";
@@ -42,7 +42,7 @@ const subjectTones: Record<string, string> = {
 };
 
 function normalizeLevel(value: string) {
-  const normalized = value.toUpperCase().replace(/\\s+/g, "");
+  const normalized = value.toUpperCase().replace(/\s+/g, "");
   const match = normalized.match(/^(JSS|SS)([1-3])$/);
   return match ? `${match[1]}${match[2]}` : "";
 }
