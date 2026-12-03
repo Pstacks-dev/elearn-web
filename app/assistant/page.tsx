@@ -8,7 +8,7 @@ export default function AssistantPage() {
   return <main className={styles.app}>
     <aside className={styles.sidebar}>
       <Link href="/" className={styles.brand}><span className={styles.brandMark}><BookOpen size={17}/></span>School Note</Link>
-      <div className={styles.profile}><span className={styles.profileAvatar}>F</span><span><strong>My study space</strong><small>Independent learning</small></span><ChevronLeft size={15} className={styles.collapseIcon}/></div>
+      <div className={styles.profile}><span className={styles.profileAvatar}>S</span><span><strong>My study space</strong><small>Independent learning</small></span><ChevronLeft size={15} className={styles.collapseIcon}/></div>
       <nav className={styles.primaryNav} aria-label="Assistant navigation">
         <a href="#home" className={styles.activeNav}><Home size={16}/>Home</a><a href="#assistant"><Plus size={16}/>New Chat</a><a href="#tasks"><Target size={16}/>My Tasks</a>
       </nav>
