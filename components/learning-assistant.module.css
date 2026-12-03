@@ -471,3 +471,42 @@
     transition: none;
   }
 }
+
+/* Calm, editorial chat styling. Keep the existing transcript and composer layout. */
+.root { color: #26372d; }
+.panel { border: 1px solid #dfe6df; border-radius: 7px; box-shadow: 0 10px 30px rgb(28 48 34 / 9%); }
+.embeddedPanel { border-radius: 7px; box-shadow: 0 4px 16px rgb(28 48 34 / 5%); }
+.header { min-height: 61px; padding: 10px 14px; border-bottom-color: #e5eae5; background: #fff; }
+.identity strong { color: #2d4033; font-size: 13px; font-weight: 650; }
+.identity small { color: #77837a; }
+.avatar { width: 32px; height: 32px; border-radius: 5px; background: #edf2ed; color: #42644a; }
+.iconButton { border-radius: 4px; }
+.transcript { gap: 11px; padding: 17px 16px; background: #fff; }
+.emptyState { max-width: 340px; gap: 9px; }
+.emptyIcon { width: 36px; height: 36px; border-radius: 5px; background: #edf2ed; color: #49694e; }
+.emptyState strong { color: #2c4033; font-size: 14px; font-weight: 650; }
+.emptyState p { color: #718077; font-size: 11px; }
+.suggestions { gap: 7px; }
+.suggestions button { padding: 7px 10px; border-color: #dfe6df; border-radius: 5px; color: #405d47; font-size: 10px; }
+.suggestions button:hover { border-color: #b8c9ba; background: #f5f8f4; }
+.messages { gap: 13px; }
+.message { max-width: 88%; padding: 10px 12px; border-radius: 6px; }
+.assistantMessage { border-color: #e6ebe6; background: #f7f9f6; }
+.userMessage { background: #355d42; }
+.messageRole { color: #69786d; font-size: 9px; letter-spacing: .15px; }
+.userMessage .messageRole { color: #dce8dd; }
+.message p, .answerContent { font-size: 12px; line-height: 1.65; }
+.answerContent { color: #34483a; }
+.answerContent h3, .answerContent h4 { color: #2b4032; font-family: var(--font-geist-sans), sans-serif; font-weight: 650; }
+.answerContent code { background: #e9eee8; color: #315b3d; }
+.typing > span:not(.srOnly) { background: #6f8674; }
+.composer { padding: 10px 12px 7px; border-top-color: #e5eae5; background: #fff; }
+.composer input { height: 41px; border-color: #dce4dc; border-radius: 5px; font-size: 12px; }
+.composer input:focus { border-color: #78977b; box-shadow: 0 0 0 2px rgb(74 132 100 / 9%); }
+.composer button { width: 41px; height: 41px; border-radius: 5px; background: #355d42; }
+.composer button:hover:not(:disabled) { background: #294d35; }
+.privacyNote { color: #7b877e; font-size: 9px; }
+.launcher { border-radius: 5px; background: #355d42; box-shadow: 0 5px 16px rgb(20 55 42 / 12%); font-size: 12px; }
+.launcher:hover { background: #294d35; }
+.errorNotice { border-radius: 5px; }
+@media (prefers-reduced-motion: reduce) { .panel, .launcher, .typing > span:not(.srOnly) { animation: none; transition: none; } }
