@@ -87,6 +87,13 @@ export default function CourseCatalog() {
   const [requestKey, setRequestKey] = useState(0);
 
   useEffect(() => {
+    const selectedSubject = new URLSearchParams(window.location.search).get("subject");
+    if (selectedSubject && SECONDARY_SUBJECTS.some((subject) => subject === selectedSubject)) {
+      setActiveSubject(selectedSubject);
+    }
+  }, []);
+
+  useEffect(() => {
     const controller = new AbortController();
     setState("loading");
 
@@ -282,7 +289,7 @@ export default function CourseCatalog() {
                   </div>
                 </div>
                 <h3>{course.title}</h3>
-                <p className={styles.description}>{course.description}</p>
+                <p className={styles.description}>{course.description?.trim() || `Build your understanding of ${course.title} with structured lessons and practice for ${course.level}.`}</p>
                 <div className={styles.courseCounts}>
                   <span><BookOpen size={14} strokeWidth={1.8} /> {course.lessonCount} lessons</span>
                   <span><GraduationCap size={14} strokeWidth={1.8} /> {course.quizCount} quizzes</span>
