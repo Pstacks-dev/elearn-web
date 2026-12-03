@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { CourseSummary } from "@/lib/course-types";
-import { getCourseImage } from "@/lib/course-images";
+import { getCourseImage, getCourseSubject } from "@/lib/course-images";
 import styles from "./landing.module.css";
 
 type LoadState = "loading" | "ready" | "error";
@@ -23,6 +23,12 @@ const subjectIcons: Record<string, LucideIcon> = {
 };
 
 const SECONDARY_LEVELS = new Set(["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"]);
+const SECONDARY_SUBJECTS = new Set([
+  "Mathematics", "English Language", "Biology", "Chemistry", "Physics",
+  "Agricultural Science", "Computer Studies", "Basic Science", "Basic Technology",
+  "Social Studies", "Civic Education", "Geography", "Government", "Economics",
+  "Literature in English", "Further Mathematics", "Health and Physical Education",
+]);
 function normalizeLevel(value: string) {
   return value.toUpperCase().replace(/\s+/g, "").replace(/^JUNIORSECONDARY/, "JSS").replace(/^SENIORSECONDARY/, "SS");
 }
@@ -50,7 +56,14 @@ export default function LandingPage() {
         return (await response.json()) as CourseSummary[];
       })
       .then((data) => {
-        setCourses(data.filter(isSecondaryCourse));
+        setCourses(data
+          .filter(isSecondaryCourse)
+          .map((course) => ({
+            ...course,
+            subject: getCourseSubject(course.title, course.subject),
+            level: normalizeLevel(course.level),
+          }))
+          .filter((course) => SECONDARY_SUBJECTS.has(course.subject)));
         setLoadState("ready");
       })
       .catch((error: unknown) => {
