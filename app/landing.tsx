@@ -23,7 +23,7 @@ const subjectIcons: Record<string, LucideIcon> = {
   "Data Processing": GraduationCap, "History": Landmark,
   "Christian Religious Studies": BookOpen, "Islamic Studies": BookOpen,
   "Animal Husbandry": GraduationCap, "Commerce": GraduationCap,
-  "Financial Accounting": Calculator,
+  "Financial Accounting": Calculator, "Business Studies": GraduationCap,
 };
 
 const SECONDARY_LEVELS = new Set(["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"]);
@@ -33,7 +33,7 @@ const SECONDARY_SUBJECTS = new Set([
   "Social Studies", "Civic Education", "Geography", "Government", "Economics",
   "Literature in English", "Further Mathematics", "Health and Physical Education",
   "Data Processing", "History", "Christian Religious Studies", "Islamic Studies",
-  "Animal Husbandry", "Commerce", "Financial Accounting",
+  "Animal Husbandry", "Commerce", "Financial Accounting", "Business Studies",
 ]);
 function normalizeLevel(value: string) {
   const normalized = value.toUpperCase().replace(/[^A-Z0-9]/g, "");
