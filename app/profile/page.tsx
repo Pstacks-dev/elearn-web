@@ -375,7 +375,10 @@ export default function ProfilePage() {
                         <div className={styles.courseBody}>
                           <span>{course.subject} · {course.level}</span>
                           <h3>{course.title}</h3>
-                          <p>{course.lessonCount} lessons <ArrowRight size={15} /></p>
+                          <p>{courseProgress[course.id]?.completedLessons ?? 0} of {course.lessonCount} lessons completed <ArrowRight size={15} /></p>
+                          <div className={styles.progressTrack} role="progressbar" aria-valuenow={courseProgress[course.id]?.percent ?? 0} aria-valuemin={0} aria-valuemax={100} aria-label={`${course.title} progress`}>
+                            <span style={{ width: `${courseProgress[course.id]?.percent ?? 0}%` }} />
+                          </div>
                         </div>
                       </Link>
                     ))}
