@@ -193,6 +193,31 @@
   background: #34724b;
   transition: width 180ms ease;
 }
+.completedCourses {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e8eee8;
+}
+.completedCourses h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: #315f42;
+  font: 500 19px Georgia, serif;
+}
+.completedCourses a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #eef2ee;
+  color: #294b36;
+  text-decoration: none;
+}
+.completedCourses a span { font-size: 12px; font-weight: 650; }
+.completedCourses a small { margin-left: auto; color: #78867c; font-size: 10px; }
 .form select {
   width: 100%;
   min-height: 43px;
