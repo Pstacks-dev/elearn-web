@@ -10,7 +10,7 @@ import multer from "multer";
 import nodemailer from "nodemailer";
 
 /*
- * Fieldnote API
+ * School Note API
  *
  * Compatible with the new e-learning schema:
  * users.full_name
@@ -25,7 +25,7 @@ import nodemailer from "nodemailer";
 
 const port = getPositiveInt(process.env.API_PORT, 4000);
 const host = process.env.API_HOST?.trim() || "127.0.0.1";
-const sessionCookie = "fieldnote_session";
+const sessionCookie = "school-note_session";
 const sessionLifetimeSeconds = 60 * 60 * 24 * 7;
 const verificationCodeLifetimeMinutes = 10;
 const maxVerificationCodeAttempts = 5;
@@ -434,9 +434,9 @@ async function sendVerificationCode(email, code) {
   await transporter.sendMail({
     from,
     to: email,
-    subject: "Verify your Fieldnote account",
-    text: `Your Fieldnote account verification code is ${code}. It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.`,
-    html: `<p>Your Fieldnote account verification code is:</p><p style="font-size:28px;font-weight:700;letter-spacing:8px">${code}</p><p>It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.</p>`,
+    subject: "Verify your School Note account",
+    text: `Your School Note account verification code is ${code}. It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.`,
+    html: `<p>Your School Note account verification code is:</p><p style="font-size:28px;font-weight:700;letter-spacing:8px">${code}</p><p>It expires in ${verificationCodeLifetimeMinutes} minutes. If you did not request this code, you can ignore this email.</p>`,
   });
 }
 
@@ -2439,7 +2439,7 @@ async function start() {
     await verifyMailConnection();
 
     server = app.listen(port, host, () => {
-      console.log(`Fieldnote API listening at http://${host}:${port}`);
+      console.log(`School Note API listening at http://${host}:${port}`);
     });
 
     server.on("error", (error) => {
