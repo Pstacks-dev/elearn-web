@@ -94,6 +94,7 @@ export default function LandingPage() {
           <Link href="/courses">Courses</Link>
           <a href="#programs">Subjects</a>
           <a href="#how-it-works">How it works</a>
+          <Link href="/profile">My profile</Link>
           <Link href="/feedback">Feedback</Link>
           <Link href="/assistant">Study assistant</Link>
           <Link href="/login" className={styles.loginLink}>Log in</Link>
