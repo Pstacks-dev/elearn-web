@@ -25,7 +25,7 @@ import nodemailer from "nodemailer";
 
 const port = getPositiveInt(process.env.API_PORT, 4000);
 const host = process.env.API_HOST?.trim() || "127.0.0.1";
-const sessionCookie = "school-note_session";
+const sessionCookie = "fieldnote_session";
 const sessionLifetimeSeconds = 60 * 60 * 24 * 7;
 const verificationCodeLifetimeMinutes = 10;
 const maxVerificationCodeAttempts = 5;
