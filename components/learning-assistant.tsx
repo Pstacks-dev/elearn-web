@@ -90,7 +90,7 @@ function formatAnswer(content: string) {
 }
 
 function storageKey(courseId: string) {
-  return `fieldnote-chat-${courseId}`;
+  return `school-note-chat-${courseId}`;
 }
 
 function restoreMessages(courseId: string): ChatMessage[] {
@@ -262,7 +262,7 @@ export default function LearningAssistant({
                     key={`${index}-${message.role}`}
                   >
                     <span className={styles.messageRole}>
-                      {message.role === "user" ? "You" : "Fieldnote"}
+                      {message.role === "user" ? "You" : "School Note"}
                     </span>
                     {message.role === "assistant" ? (
                       <div className={styles.answerContent}>{formatAnswer(message.content)}</div>
@@ -317,7 +317,7 @@ export default function LearningAssistant({
           aria-expanded={open}
           aria-label={open ? "Close learning assistant" : "Open learning assistant"}
         >
-          {open ? <X size={20} /> : <><Bot size={20} /><span>Ask Fieldnote</span></>}
+          {open ? <X size={20} /> : <><Bot size={20} /><span>Ask School Note</span></>}
         </button>
       )}
     </div>
