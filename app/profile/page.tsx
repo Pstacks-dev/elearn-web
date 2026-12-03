@@ -35,6 +35,12 @@ type ProfileTab = "learning" | "profile" | "settings";
 type CourseProgress = { completedLessons: number; totalLessons: number; percent: number; examScore: number | null };
 const CLASS_LEVELS = ["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"];
 
+function isSecondaryLevel(value: string) {
+  const normalized = value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  return /^(?:JSS|JUNIORSECONDARY(?:SCHOOL)?)[1-3]$/.test(normalized) ||
+    /^(?:SS|SENIORSECONDARY(?:SCHOOL)?)[1-3]$/.test(normalized);
+}
+
 function initials(name: string) {
   return name
     .trim()
@@ -79,7 +85,7 @@ export default function ProfilePage() {
         if (!result.user) throw new Error("The profile response did not include your account.");
         setSignedOut(false);
         setUser(result.user);
-        setCourses(result.courses ?? []);
+        setCourses((result.courses ?? []).filter((course) => isSecondaryLevel(course.level)));
         setName(result.user.name);
         setEmail(result.user.email);
         setClassLevel(result.user.classLevel || "");
