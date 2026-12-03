@@ -307,8 +307,9 @@ export default function AuthForm({ mode }: AuthFormProps) {
         </div>
 
         <aside className={styles.sidePanel}>
+          <img className={styles.schoolPhoto} src="/media/course-images/photo-1503676260728-1c00da094a0b.jpg" alt="Secondary school students studying together in a classroom" />
           <span className={styles.panelIcon}><LockKeyhole size={20} strokeWidth={1.7} /></span>
-          <p className={styles.sideEyebrow}>FIELDNOTE COURSES</p>
+          <p className={styles.sideEyebrow}>SECONDARY SCHOOL LEARNING</p>
           <h2>Courses, lessons, and assessments.</h2>
           <p>Browse the course library before or after signing in.</p>
           <Link href="/courses" className={styles.sideLink}>Open course library <ArrowRight size={15} /></Link>
