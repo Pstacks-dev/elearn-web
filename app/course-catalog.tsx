@@ -214,7 +214,7 @@ export default function CourseCatalog() {
           <Link href="/feedback">Feedback</Link>
           <Link href="/courses">All courses <ArrowRight size={14} strokeWidth={2} /></Link>
         </nav>
-        <Link href="/admin" className={styles.headerNote}>Teaching hub</Link>
+        
       </header>
 
       <section className={styles.intro} aria-labelledby="catalog-title">
