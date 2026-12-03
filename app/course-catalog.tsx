@@ -20,7 +20,7 @@ const SECONDARY_SUBJECTS = [
   "Social Studies", "Civic Education", "Geography", "Government", "Economics",
   "Literature in English", "Further Mathematics", "Health and Physical Education",
   "Data Processing", "History", "Christian Religious Studies", "Islamic Studies",
-  "Animal Husbandry", "Commerce", "Financial Accounting",
+  "Animal Husbandry", "Commerce", "Financial Accounting", "Business Studies",
 ] as const;
 
 const subjectIcons: Record<string, LucideIcon> = {
@@ -34,7 +34,7 @@ const subjectIcons: Record<string, LucideIcon> = {
   "Data Processing": GraduationCap, "History": Landmark,
   "Christian Religious Studies": BookOpen, "Islamic Studies": BookOpen,
   "Animal Husbandry": GraduationCap, "Commerce": GraduationCap,
-  "Financial Accounting": Calculator,
+  "Financial Accounting": Calculator, "Business Studies": GraduationCap,
 };
 
 const subjectTones: Record<string, string> = {
@@ -48,7 +48,7 @@ const subjectTones: Record<string, string> = {
   "Data Processing": "navy", "History": "gold",
   "Christian Religious Studies": "rose", "Islamic Studies": "teal",
   "Animal Husbandry": "leaf", "Commerce": "orange",
-  "Financial Accounting": "orange",
+  "Financial Accounting": "orange", "Business Studies": "orange",
 };
 
 function normalizeLevel(value: string) {
@@ -71,6 +71,7 @@ function secondarySubject(title: string, subject: string) {
   if (/christian religious studies|\bcrs\b/.test(name)) return "Christian Religious Studies";
   if (/islamic studies|\birs\b/.test(name)) return "Islamic Studies";
   if (/animal husbandry/.test(name)) return "Animal Husbandry";
+  if (/business studies/.test(name)) return "Business Studies";
   if (/commerce/.test(name)) return "Commerce";
   if (/financial accounting/.test(name)) return "Financial Accounting";
   if (/basic technology/.test(name)) return "Basic Technology";
