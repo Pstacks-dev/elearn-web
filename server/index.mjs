@@ -481,6 +481,7 @@ const subjectImages = {
   "Islamic Studies": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80",
   "Animal Husbandry": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
   Commerce: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
+  "Business Studies": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
   "Financial Accounting": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
   History: "https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=900&q=80",
   Technology: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
@@ -550,6 +551,7 @@ function getCourseSubject(title, subject) {
   if (/christian religious studies|\bcrs\b/.test(name)) return "Christian Religious Studies";
   if (/islamic studies|\birs\b/.test(name)) return "Islamic Studies";
   if (/animal husbandry/.test(name)) return "Animal Husbandry";
+  if (/business studies/.test(name)) return "Business Studies";
   if (/commerce/.test(name)) return "Commerce";
   if (/financial accounting/.test(name)) return "Financial Accounting";
   if (/basic technology/.test(name)) return "Basic Technology";
