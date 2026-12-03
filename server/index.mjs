@@ -539,6 +539,13 @@ function getCourseSubject(title, subject) {
   if (/english/.test(name)) return "English Language";
   if (/agricultural science/.test(name)) return "Agricultural Science";
   if (/computer studies|computer science/.test(name)) return "Computer Studies";
+  if (/data processing/.test(name)) return "Data Processing";
+  if (/history/.test(name)) return "History";
+  if (/christian religious studies|\\bcrs\\b/.test(name)) return "Christian Religious Studies";
+  if (/islamic studies|\\birs\\b/.test(name)) return "Islamic Studies";
+  if (/animal husbandry/.test(name)) return "Animal Husbandry";
+  if (/commerce/.test(name)) return "Commerce";
+  if (/financial accounting/.test(name)) return "Financial Accounting";
   if (/basic technology/.test(name)) return "Basic Technology";
   if (/basic science/.test(name)) return "Basic Science";
   if (/biology/.test(name)) return "Biology";
