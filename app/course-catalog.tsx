@@ -42,7 +42,9 @@ const subjectTones: Record<string, string> = {
 };
 
 function normalizeLevel(value: string) {
-  const normalized = value.toUpperCase().replace(/\s+/g, "");
+  const normalized = value.toUpperCase().replace(/\s+/g, "")
+    .replace(/^JUNIORSECONDARY/, "JSS")
+    .replace(/^SENIORSECONDARY/, "SS");
   const match = normalized.match(/^(JSS|SS)([1-3])$/);
   return match ? `${match[1]}${match[2]}` : "";
 }
