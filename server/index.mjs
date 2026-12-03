@@ -476,6 +476,12 @@ const subjectImages = {
   Science: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80",
   Mathematics: "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=900&q=80",
   English: "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80",
+  "Data Processing": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80",
+  "Christian Religious Studies": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80",
+  "Islamic Studies": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80",
+  "Animal Husbandry": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+  Commerce: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
+  "Financial Accounting": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
   History: "https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=900&q=80",
   Technology: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
   Business: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
@@ -516,12 +522,12 @@ const courseBannerImages = [
 
 function getCourseImage(course) {
   const title = String(course.title ?? "").toLowerCase();
-  const imageIndex = /agricultural science/.test(title) ? 13
+  const imageIndex = /agricultural science|animal husbandry/.test(title) ? 13
     : /basic science|biology/.test(title) ? 14
       : /chemistry/.test(title) ? 3
         : /physics/.test(title) ? 15
           : /mathematics/.test(title) ? 4
-            : /accounting|business studies|economics/.test(title) ? 7
+            : /accounting|business studies|economics|commerce/.test(title) ? 7
               : /civic education|government|social studies/.test(title) ? 5
                 : /english studies|literature in english/.test(title) ? 6
                   : /physical and health education|physical education/.test(title) ? 16
