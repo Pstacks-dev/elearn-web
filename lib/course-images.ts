@@ -51,7 +51,6 @@ const subjectImages: Record<string, string> = {
   "Geography": "photo-1501785888041-af3ef285b470",
   "Health and Physical Education": "photo-1517836357463-d25dfeac3438",
   English: "photo-1506880018603-83d5b814b5a6",
-  History: "photo-1461360228754-6e81c478b882",
   Technology: "photo-1518770660439-4636190af475",
   Business: "photo-1556761175-b413da4baf72",
   Art: "photo-1561214115-f2f134cc4912",
