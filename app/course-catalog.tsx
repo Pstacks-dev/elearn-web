@@ -19,6 +19,8 @@ const SECONDARY_SUBJECTS = [
   "Agricultural Science", "Computer Studies", "Basic Science", "Basic Technology",
   "Social Studies", "Civic Education", "Geography", "Government", "Economics",
   "Literature in English", "Further Mathematics", "Health and Physical Education",
+  "Data Processing", "History", "Christian Religious Studies", "Islamic Studies",
+  "Animal Husbandry", "Commerce", "Financial Accounting",
 ] as const;
 
 const subjectIcons: Record<string, LucideIcon> = {
@@ -29,6 +31,10 @@ const subjectIcons: Record<string, LucideIcon> = {
   "Civic Education": GraduationCap, "Geography": Compass, "Government": Landmark,
   "Economics": GraduationCap, "Literature in English": BookOpen,
   "Further Mathematics": Calculator, "Health and Physical Education": HeartPulse,
+  "Data Processing": GraduationCap, "History": Landmark,
+  "Christian Religious Studies": BookOpen, "Islamic Studies": BookOpen,
+  "Animal Husbandry": GraduationCap, "Commerce": GraduationCap,
+  "Financial Accounting": Calculator,
 };
 
 const subjectTones: Record<string, string> = {
@@ -39,6 +45,10 @@ const subjectTones: Record<string, string> = {
   "Civic Education": "gold", "Geography": "leaf", "Government": "gold",
   "Economics": "orange", "Literature in English": "rose",
   "Further Mathematics": "blue", "Health and Physical Education": "aqua",
+  "Data Processing": "navy", "History": "gold",
+  "Christian Religious Studies": "rose", "Islamic Studies": "teal",
+  "Animal Husbandry": "leaf", "Commerce": "orange",
+  "Financial Accounting": "orange",
 };
 
 function normalizeLevel(value: string) {
@@ -57,6 +67,13 @@ function secondarySubject(title: string, subject: string) {
   if (/english/.test(name)) return "English Language";
   if (/agricultural science/.test(name)) return "Agricultural Science";
   if (/computer studies|computer science/.test(name)) return "Computer Studies";
+  if (/data processing/.test(name)) return "Data Processing";
+  if (/history/.test(name)) return "History";
+  if (/christian religious studies|\\bcrs\\b/.test(name)) return "Christian Religious Studies";
+  if (/islamic studies|\\birs\\b/.test(name)) return "Islamic Studies";
+  if (/animal husbandry/.test(name)) return "Animal Husbandry";
+  if (/commerce/.test(name)) return "Commerce";
+  if (/financial accounting/.test(name)) return "Financial Accounting";
   if (/basic technology/.test(name)) return "Basic Technology";
   if (/basic science/.test(name)) return "Basic Science";
   if (/biology/.test(name)) return "Biology";
@@ -68,7 +85,8 @@ function secondarySubject(title: string, subject: string) {
   if (/geography/.test(name)) return "Geography";
   if (/economics/.test(name)) return "Economics";
   if (/physical and health education|health and physical education|physical education/.test(name)) return "Health and Physical Education";
-  return SECONDARY_SUBJECTS.find((item) => item.toLowerCase() === subject.toLowerCase()) ?? "";
+  const sourceSubject = String(subject ?? "").toLowerCase();
+  return SECONDARY_SUBJECTS.find((item) => item.toLowerCase() === sourceSubject) ?? "";
 }
 
 function isSecondaryCourse(course: CourseSummary) {
