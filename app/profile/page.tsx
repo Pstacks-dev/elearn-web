@@ -22,6 +22,7 @@ type ProfileUser = {
   email: string;
   role: string;
   profileImageUrl: string | null;
+  classLevel?: string | null;
 };
 
 type ProfileResponse = {
@@ -81,6 +82,7 @@ export default function ProfilePage() {
         setCourses(result.courses ?? []);
         setName(result.user.name);
         setEmail(result.user.email);
+        setClassLevel(result.user.classLevel || "");
       } catch (error) {
         if (error instanceof DOMException && error.name === "AbortError") return;
         setPageError(error instanceof Error ? error.message : "Your profile could not be loaded.");
@@ -91,14 +93,6 @@ export default function ProfilePage() {
 
     void loadProfile();
     return () => controller.abort();
-  }, []);
-
-  useEffect(() => {
-    try {
-      setClassLevel(localStorage.getItem("school-note-class-level") || "");
-    } catch {
-      setClassLevel("");
-    }
   }, []);
 
   useEffect(() => {
@@ -123,13 +117,28 @@ export default function ProfilePage() {
     setCourseProgress(next);
   }, [courses]);
 
-  function updateClassLevel(value: string) {
+  async function updateClassLevel(value: string) {
+    if (!user || value === classLevel) return;
+    const previous = classLevel;
     setClassLevel(value);
+    setPageError("");
+    setNotice("");
     try {
-      if (value) localStorage.setItem("school-note-class-level", value);
-      else localStorage.removeItem("school-note-class-level");
-    } catch {
-      setPageError("Your class level could not be saved in this browser.");
+      const response = await fetch("/api/profile", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ classLevel: value }),
+      });
+      const result = await response.json() as ProfileResponse;
+      if (!response.ok || !result.user) {
+        throw new Error(result.message || "Your class level could not be saved.");
+      }
+      setUser(result.user);
+      setClassLevel(result.user.classLevel || "");
+      setNotice("Your class level was updated.");
+    } catch (error) {
+      setClassLevel(previous);
+      setPageError(error instanceof Error ? error.message : "Your class level could not be saved.");
     }
   }
 
