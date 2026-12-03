@@ -32,7 +32,7 @@ export default function AssistantPage() {
             <a href="#assistant" className={styles.promptCard}><span className={styles.promptIcon}><BookOpen size={17}/></span><span><strong>Give me a practice question</strong><small>Test your understanding with a new question</small></span><span className={styles.promptArrow}>↗</span></a>
           </div>
         </section>
-        <section className={styles.chatSection} id="assistant"><div className={styles.chatHeading}><div><span className={styles.sectionKicker}>FIELDNOTE AI</span><h2>Ask School Note</h2></div><span className={styles.online}><i/> Ready to help</span></div><LearningAssistant courseId="independent-study" courseTitle="Independent study" variant="embedded"/></section>
+        <section className={styles.chatSection} id="assistant"><div className={styles.chatHeading}><div><span className={styles.sectionKicker}>SCHOOL NOTE AI</span><h2>Ask School Note</h2></div><span className={styles.online}><i/> Ready to help</span></div><LearningAssistant courseId="independent-study" courseTitle="Independent study" variant="embedded"/></section>
         <footer className={styles.footer} id="help">School Note helps you understand, practise, and learn independently.</footer>
       </div>
     </section>
