@@ -384,6 +384,16 @@ export default function ProfilePage() {
                     ))}
                   </div>
                 )}
+                {courses.some((course) => courseProgress[course.id]?.percent === 100) && (
+                  <div className={styles.completedCourses}>
+                    <h3><CheckCircle2 size={17} /> Completed courses</h3>
+                    {courses.filter((course) => courseProgress[course.id]?.percent === 100).map((course) => (
+                      <Link key={course.id} href={`/courses/${course.id}`}>
+                        <span>{course.title}</span><small>{course.level} · {course.lessonCount} lessons completed</small><ArrowRight size={15} />
+                      </Link>
+                    ))}
+                  </div>
+                )}
               </section>
             )}
 
