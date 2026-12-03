@@ -94,9 +94,9 @@ export default function LandingPage() {
                 <Link href="/courses" className={styles.secondaryButton}>Browse all courses</Link>
               </div>
               <div className={styles.heroStats}>
-                <div><strong>{loadState === "ready" ? courses.length : "75"}</strong><span>Courses</span></div>
-                <div><strong>{loadState === "ready" ? totalLessons.toLocaleString() : "2,025"}</strong><span>Lessons</span></div>
-                <div><strong>{loadState === "ready" ? subjects.length : "9"}</strong><span>Subjects</span></div>
+                <div><strong>{loadState === "ready" ? courses.length : "—"}</strong><span>Courses</span></div>
+                <div><strong>{loadState === "ready" ? totalLessons.toLocaleString() : "—"}</strong><span>Lessons</span></div>
+                <div><strong>{loadState === "ready" ? subjects.length : "—"}</strong><span>Subjects</span></div>
               </div>
             </div>
             <div className={styles.heroVisual}>
