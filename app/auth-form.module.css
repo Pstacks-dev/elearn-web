@@ -246,3 +246,39 @@
 @media (prefers-reduced-motion: reduce) {
   .page, .page * { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Real classroom photography anchors the School Note authentication panel. */
+.sidePanel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 100%;
+  background: #183c2e;
+  color: #fff;
+}
+.schoolPhoto {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.sidePanel::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 35, 25, .28), rgba(10, 35, 25, .88));
+  content: "";
+}
+.sidePanel .panelIcon {
+  background: rgba(255, 255, 255, .16);
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+.sidePanel .sideEyebrow { color: #d3ead7; }
+.sidePanel h2 { color: #fff; }
+.sidePanel > p:not(.sideEyebrow) { color: rgba(255, 255, 255, .84); }
+.sidePanel .sideLink { color: #fff; }
