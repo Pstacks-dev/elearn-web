@@ -530,7 +530,7 @@ function getCourseImage(course) {
           : /mathematics/.test(title) ? 4
             : /accounting|business studies|economics|commerce/.test(title) ? 7
               : /civic education|government|social studies/.test(title) ? 5
-                : /english studies|literature in english/.test(title) ? 6
+                : /english|literature in english/.test(title) ? 6
                   : /physical and health education|physical education/.test(title) ? 16
                     : /basic technology/.test(title) ? 17
                       : /computer studies|^(c\+\+|c#|cobol|css|dart|html|java|javascript|php|python|ruby|typescript)$/.test(title) ? 1
