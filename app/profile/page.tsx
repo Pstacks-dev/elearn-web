@@ -31,6 +31,8 @@ type ProfileResponse = {
 };
 
 type ProfileTab = "learning" | "profile" | "settings";
+type CourseProgress = { completedLessons: number; totalLessons: number; percent: number; examScore: number | null };
+const CLASS_LEVELS = ["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"];
 
 function initials(name: string) {
   return name
@@ -44,6 +46,8 @@ function initials(name: string) {
 export default function ProfilePage() {
   const [user, setUser] = useState<ProfileUser | null>(null);
   const [courses, setCourses] = useState<CourseSummary[]>([]);
+  const [courseProgress, setCourseProgress] = useState<Record<number, CourseProgress>>({});
+  const [classLevel, setClassLevel] = useState("");
   const [activeTab, setActiveTab] = useState<ProfileTab>("learning");
   const [loading, setLoading] = useState(true);
   const [signedOut, setSignedOut] = useState(false);
@@ -88,6 +92,46 @@ export default function ProfilePage() {
     void loadProfile();
     return () => controller.abort();
   }, []);
+
+  useEffect(() => {
+    try {
+      setClassLevel(localStorage.getItem("school-note-class-level") || "");
+    } catch {
+      setClassLevel("");
+    }
+  }, []);
+
+  useEffect(() => {
+    const next: Record<number, CourseProgress> = {};
+    for (const course of courses) {
+      try {
+        const saved = localStorage.getItem(`fieldnote-progress-${course.id}`);
+        const parsed = saved ? JSON.parse(saved) as { completedLessons?: unknown; examScore?: unknown } : {};
+        const completedLessons = Array.isArray(parsed.completedLessons) ? parsed.completedLessons.length : 0;
+        const totalLessons = Math.max(0, course.lessonCount || 0);
+        const percent = totalLessons ? Math.min(100, Math.round((completedLessons / totalLessons) * 100)) : 0;
+        next[course.id] = {
+          completedLessons: Math.min(completedLessons, totalLessons),
+          totalLessons,
+          percent,
+          examScore: typeof parsed.examScore === "number" ? parsed.examScore : null,
+        };
+      } catch {
+        next[course.id] = { completedLessons: 0, totalLessons: course.lessonCount || 0, percent: 0, examScore: null };
+      }
+    }
+    setCourseProgress(next);
+  }, [courses]);
+
+  function updateClassLevel(value: string) {
+    setClassLevel(value);
+    try {
+      if (value) localStorage.setItem("school-note-class-level", value);
+      else localStorage.removeItem("school-note-class-level");
+    } catch {
+      setPageError("Your class level could not be saved in this browser.");
+    }
+  }
 
   async function saveProfile(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -185,7 +229,7 @@ export default function ProfilePage() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <Link href="/" className={styles.brand}>Fieldnote</Link>
+        <Link href="/" className={styles.brand}>School Note</Link>
         <nav aria-label="Main navigation">
           <Link href="/courses">Browse courses</Link>
           <Link href="/assistant">Study assistant</Link>
@@ -256,6 +300,21 @@ export default function ProfilePage() {
                   aria-label="Upload profile picture"
                 />
               </label>
+            </section>
+
+            <section className={styles.overviewGrid} aria-label="Learning overview">
+              <article className={styles.metricCard}>
+                <span>Enrolled courses</span>
+                <strong>{courses.length}</strong>
+              </article>
+              <article className={styles.metricCard}>
+                <span>Completed courses</span>
+                <strong>{courses.filter((course) => courseProgress[course.id]?.percent === 100).length}</strong>
+              </article>
+              <article className={styles.metricCard}>
+                <span>Class level</span>
+                <strong>{classLevel || "Not set"}</strong>
+              </article>
             </section>
 
             <nav className={styles.tabs} aria-label="Profile sections">
@@ -344,6 +403,16 @@ export default function ProfilePage() {
                       maxLength={120}
                       required
                     />
+                  </label>
+                  <label>
+                    Class level
+                    <select
+                      value={classLevel}
+                      onChange={(event) => updateClassLevel(event.target.value)}
+                    >
+                      <option value="">Select your class level</option>
+                      {CLASS_LEVELS.map((level) => <option key={level} value={level}>{level}</option>)}
+                    </select>
                   </label>
                   <label>
                     Email address
