@@ -1,0 +1,188 @@
+{
+  "level": "JSS",
+  "subject": "Business Studies",
+  "course": {
+    "title": "Mergers and Acquisitions",
+    "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions",
+    "lesson_count": 9,
+    "word_count": 2594,
+    "pages_found": 9,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "Introduction",
+        "lessons": [
+          {
+            "title": "Introduction",
+            "content_markdown": "Welcome to Introduction to Mergers and Acquisitions, M&A 1000. This course is being designed to introduce the basic skills needed in the field of mergers and acquisitions.\n\n## Course Outline\n\nCourse Outline Course Outline & Syllabus\n\n## Sessions\n\nSession 1: Basic Principles and Concepts Session 1 will focus on .",
+            "word_count": 47,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/Introduction",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1672245",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/Introduction&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Course Outline",
+            "content_markdown": "### The Role of the Transactional Lawyer\n\n1. Adding value to the Transaction\n2. By structuring the transaction to enhance financial return, reduce risk and limit costs.\n3. Using multiple skill sets to shepherd the Transaction.\n4. Working as a member of a team, including the client and other professionals.\n5. Facilitating the consummation of a beneficial Transaction.\n6. Reduction of Risk\n7. Planning and assisting the investigatory due diligence process\n8. Identifying business, regulatory and legal risks\n9. The attorney as the negotiator\n10. Enhancing value through negotiation\n11. Negotiating the allocation of financial and legal risk between the parties\n12. Creating mutually beneficial solution\n13. Empathize with the position of both the Buyer and the Seller\n14. Be a facilitator who finds solutions to issues which accommodates both the Buyer and Seller\n15. Documentation of a Transaction\n16. Providing congruency among the expectations of the business client, the negotiated transaction and the documentation of the transaction.\n17. Facilitating the transaction by coordinating the documentation with the results of due diligence\n18. Using familiar formats and procedures of documentation that reflect the Transaction.\n\n### Motivations for Mergers and Acquisitions\n\n1. Exogenous and Endogenous factors Affecting, Motivating and Dissuading Acquisitions\n2. Motivations of the Purchaser and the Seller of a Business\n3. The acquisitive business\n4. The motivated seller\n\n### Merger and Acquisition Basics\n\n1. Mergers vs. Acquisitions\n2. Horizontal vs. vertical vs. conglomerate\n3. Public vs. Private Targets\n4. Basic Acquisition Structures\n5. Stock Acquisition\n6. Asset Acquisition\n7. Stock Merger\n\n### Metamorphosis of an Acquisition/Divestiture\n\n1. General Stages of Selling a Business\n2. The Issue of Confidentiality and the Utility of Confidentiality Agreements\n\n### Elementary Accounting for Business Lawyers\n\n1. The concept of Generally Accepted Accounting Principles (GAAP).\n2. The role of the Financial Accounting Standards Board\n3. The role of the Securities and Exchange Commission\n\n1. Formation and analysis of Financial Statements\n2. Income Statement, Balance Sheet and Statement of Cash Flows\n3. Analysis of Notes to Financial Statements\n4. The accounting for Goodwill and Other Intangible Assets\n\n1. Accounting for Acquisitions\n2. Former Rules APB No. 16 and 17\n3. Criticism of Pooling of Interests Accounting\n4. Possible alternative methods of Accounting\n5. New Rules FAS 141 and 142\n6. Elimination of Pooling of Interest for Business Combinations\n7. Elimination of prescribed amortization of goodwill\n8. The new concept of “Impairment” of goodwill\n9. Effect upon M&A activity\n\nVI. Elementary Valuation Techniques\n\nA. Valuation Analysis\n\n```\n  1.\n```\n\n```\n      Balance sheet analysis \n```\n\n```\n   a)                 Liquidation Value  \n   b)                 Replacement Value\n```\n\n```\n    2.    Value Based upon Multiples of Earnings or Cash Flow\n```\n\n```\n   a)                 The concept of EBITDA  \n   b)                 Adjustments to EBITDA\n```\n\n```\n     3.      Value Based upon Comparable Companies or Transactions\n```\n\n```\n     4.      Discounted Cash Flow Analysis\n```\n\n```\n   a)                 Determination of future cash flow\n   b)                 “Add-Backs” to determine seller’s cash flow  \n   c)                  Methods for the Determination of the Discount Rate\n```\n\nB. Synergistic Transactions\n\n```\n  1.\n```\n\n```\n      Identification of synergies \n```\n\n```\n   a)                 Market synergies  \n   b)                 Cost synergies\n```\n\n```\n   2.        Allocation of synergistic benefits between the parties \n   3.        Relationship to valuation analysis \n   4.         Relationship to Structure of Purchase Price\n```\n\nVII. PRELIMINARY NEGOTIATIONS, INVESTIGATION AND\n\n```\n       THE LETTER OF INTENT\n```\n\nA. Preliminary Contact and Negotiations\n\n```\n  1.\n```\n\n```\n        Confidentiality Agreements  \n  2.\n```\n\n```\n        The Confidential Memorandum phase \n  3.\n```\n\n```\n        The “auction” process \n```\n\nB. Letters of Intent\n\n```\n  1.\n```\n\n```\n      Pros and Cons from the perspective of Buyer and Seller  \n  2.\n```\n\n```\n      Its “non-binding” effect\n  3.\n```\n\n```\n      Binding provisions \n```\n\n```\n   a)        Exclusivity provisions  \n   b)       Cooperation with due diligence process\n```\n\n```\n    4.       Other typical provisions\n```\n\nVIII. STRUCTURING THE TRANSACTION\n\nA. Considerations for the structure of the transaction\n\n```\n  1.\n```\n\n```\n         Acquisition and assumption of assets, contracts, obligations and liabilities  \n  2.\n```\n\n```\n        Accounting issues\n  3.\n```\n\n```\n        Tax issues \n```\n\nB. General Description of Basic Acquisition Structures\n\n```\n  1.\n```\n\n```\n      The asset purchase of a business\n  2.\n```\n\n```\n      The stock purchase\n  3.\n```\n\n```\n      The cash-out merger\n  4.\n```\n\n```\n      The stock for stock merger \n```\n\nC. The Asset Purchase\n\n```\n  1.       Issues regarding acquisition of assets\n```\n\n```\n   a)                 Contracts  \n   b)                 Other Assets\n```\n\n```\n  2.     Assumption of liabilities and obligations\n```\n\n```\n   a)                 Liabilities intended to be assumed  \n   b)                 Liabilities not intended to be assumed  \n   c)                 The Seller’s problem with non-assumed liabilities\n```\n\n```\n   3.      Tax Consequences\n```\n\n```\n   a)                 The concept of “stepped up” basis in tangible and intangible acquired assets  \n   b)                 The concept of double taxation to Seller’s shareholders\n```\n\nD. The Stock Purchase\n\n```\n   1.       Issues regarding acquisition of assets and assumption of liabilities\n```\n\n```\n   a)                 Buyer’s problem of assumption of unwanted, contingent and unexpected liabilities  \n   b)                 Retention of assets intended to be retained by the Shareholders of the Target\n```\n\n```\n    2.     Problem of multiple shareholder parties to Acquisition Agreement\n```\n\nE. Asset vs. Stock Transaction from the Perspective of the Buyer and Seller\n\nF. The Cash-Out Merger Transaction\n\n```\n  1.\n```\n\n```\n     Forward Mergers\n  2.\n```\n\n```\n     Reverse Mergers \n```\n\nG. Tax Deferred Reorganizations\n\n```\n  1.\n```\n\n```\n      A Reorganization  (Merger)\n  2.\n```\n\n```\n      B Reorganization  (Stock for Stock)\n  3.\n```\n\n```\n      C Reorganization (Assets for Stock) \n```\n\nH. Special Tax Issues and Opportunities Involving S Corporations\n\nI. Other Tax Concepts\n\n```\n  1.\n```\n\n```\n     Section 338 Elections\n  2.\n```\n\n```\n     Installment Sale\n  3.\n```\n\n```\n      Treatment of Contingent Purchase Price and Earn-Outs \n```\n\nIX. DOCUMENTATION OF THE TRANSACTION\n\nA. The Definitive Acquisition Agreement\n\n```\n  1.\n```\n\n```\n       The anatomy of a typical acquisition agreement\n  2.\n```\n\n```\n        Definition of what is being acquired \n```\n\nB. Purchase price payment provisions\n\n```\n  1.\n```\n\n```\n       Payment at closing\n  2.\n```\n\n```\n       Installment payments\n  3.\n```\n\n```\n       Seller financing\n  4.\n```\n\n```\n       Closing and post closing adjustments to the Purchase Price\n  5.\n```\n\n```\n       Contingent purchase price provisions \n```\n\nC. ALLOCATION OF RISK BETWEEN BUYER AND SELLER\n\n```\n  1.\n```\n\n```\n      Due Diligence Investigation \n```\n\n```\n   a)                 The investigation of a potential transaction\n   b)                 Confidentiality concerns  \n   c)                  Process of facilitating or conducting due diligence  \n   d)                 Review of a Due Diligence Checklist\n```\n\n```\n   2.      Representations, warranties and indemnities\n```\n\n```\n   a)                 The negotiated allocation of risk\n```\n\n```\n       (1)               Certain common concepts  \n       (2)               The issue of “materiality”  \n       (3)               “Material adverse change”  \n       (4)               “Ordinary course of business”  \n       (5)               “to the best of knowledge”\n```\n\n```\n   b)                 Specific representation and warranties\n```\n\n```\n       (1)               Authority\n       (2)               Title to assets  \n       (3)               Financial statements  \n       (4)               Unrecorded unknown or contingent liabilities  \n       (5)               Quality of certain assets\n```\n\n```\n           (a)               Accounts receivable  \n           (b)               Inventory\n```\n\n```\n       (6)               Intellectual property  \n       (7)               Transaction is not effected by existing agreements  \n       (8)               Taxes\n       (9)               Absence of certain changes or events\n```\n\n```\n   3.       Indemnity provisions\n```\n\n```\n   a)                 Security for indemnity  \n   b)                 Time limitations  \n   c)                  “window” (threshold) and “basket” (deductible)\n   d)                 limitation periods for indemnification provisions\n```\n\n```\n  4.       General issues regarding successor liability\n```\n\n```\n   a)                 Product liability issues  \n   b)                 Practical non-legalistic successor issues  \n   c)                  The role of insurance to protect against potential liability\n```\n\nD. Covenants\n\n```\n  1.\n```\n\n```\n     Manner of conducting business until closing\n  2.\n```\n\n```\n     Cooperation and facilitating the closing of the transaction \n```\n\nE. Conditions for Closing and Termination\n\n```\n  1.\n```\n\n```\n      Typical conditions for Closing \n```\n\n```\n   a)                 Compliance with covenants  \n   b)                 No breach of representations and warranties\n```\n\n```\n       (1)               The issue of minor breaches  \n       (2)               Breaches that will cause a material adverse effect\n```\n\n```\n   c)                  Compliance with legal requirements\n```\n\n```\n       (1)               Regulatory requirements  \n       (2)               Contractual consents\n```\n\n```\n   d)                 Necessary corporate approvals in the context of publicly held corporation\n```\n\n```\n   2.      Time limitations  \n   3.      Termination provisions\n```\n\nX. PARTICULAR RECURRING LEGAL AND BUSINESS ISSUES\n\nA. Labor issues\n\n```\n  1.\n```\n\n```\n     Union recognition issues\n  2.\n```\n\n```\n     The “successors and assigns” issue \n```\n\nB. Retention of Employees\n\nC. Issues Relating to Intellectual Property\n\nD. Environmental issues\n\nXI. Financing the transaction\n\nA. Determination of the Amount of Financing Necessary to Complete a Transaction\n\nB. Basic Financing Techniques\n\n```\n  1.\n```\n\n```\n     Tranches of debt \n```\n\n```\n   a)                 Secured Debt  \n   b)                 Unsecured Senior Debt  \n   c)                  Subordinated Debt  \n   d)                 Mezzanine Debt  \n   e)                 Equity Financing\n```\n\n```\n   2.     Seller Financing\n```\n\nC. Special issues related to highly leveraged transactions\n\n```\n  1.\n```\n\n```\n     Statutory and Common Law Fraudulent Conveyances\n  2.\n```\n\n```\n     §548 of the Bankruptcy Code \n```\n\nXII. ISSUES RELATING TO THE ACQUISITION OF A PUBLICLY HELD\n\n```\n       CORPORATION\n```\n\nA. Alternate Processes Of Acquiring A Publicly Held Company\n\n```\n  1.\n```\n\n```\n      Negotiate a Merger Agreement (Cash or for Stock)  \n  2.\n```\n\n```\n      Tender Offer Followed by a Merger  \n  3.\n```\n\n```\n      Three-piece Suit \n```\n\n```\n   a)                 Acquire or lock-up significant stock ownership  \n   b)                 Tender Offer at the Same Price  \n   c)                  Back-end Merger\n```\n\nB. Security Law Issues\n\n```\n  1.\n```\n\n```\n     Regulation of Open Market Purchases (§ 13(d))\n  2.\n```\n\n```\n     Tender Offers Under the Securities and Exchange Act (The Williams Act) \n```\n\nC. State Anti-Takeover Provisions\n\nD. Duties of the Board of Directors\n\n```\n  1.\n```\n\n```\n          Duty of Loyalty and Duty of Due Care (Van Gorkam, et. al)\n  2.\n```\n\n```\n         Application of the Business Judgment Rule\n  3.\n```\n\n```\n        Revlon Duties\n  4.\n```\n\n```\n       The \"Entire Fairness\" Test and Follow-Up Mergers \n```\n\nE. The Friendly Negotiated Merger\n\n```\n  1.\n```\n\n```\n      The Process\n  2.\n```\n\n```\n      Techniques favoring the friendly suitor \n```\n\n```\n   a)                 By a No Shop Clause\n   b)                 By a Lock-Up on the Target’s Stock  \n   c)                  Reservation of Important (Crown Jewel) Assets  \n   d)                 Termination or Break-Up Fee  \n   e)                 Poison Pill Used Against Competitors (But Not Against Buyer)\n```\n\n```\n    3.    The Fiduciary Duties of the Board in the Context of a Friendly Sale\n```\n\n```\n   a)                 The \"Fiduciary Out\" provision  \n   b)                 The continuing duty to Auction\n```\n\nF. Defensive Techniques and the Response to the Hostile Offer\n\n```\n  1.\n```\n\n```\n      The ability of a Board to \"Just Say No\" to an uninvited offer\n  2.\n```\n\n```\n      The techniques and legality of the \"Poison Pill\" defense\n  3.\n```\n\n```\n      Obligation of the Board of Directors to redeem Poison Pill shareholder rights\n  4.\n```\n\n```\n       The allocation of authority among the Board, the public shareholders, and the court system in determining the outcome of hostile tender offers \n```\n\nG. State Anti-Takeover Provisions\n\nH. Second Step Freezeout Mergers\n\nXIII. ANTITRUST ASPECTS OF ACQUISITIONS\n\nA. Principal Antitrust Laws Governing Mergers (§7 of the Clayton Act)\n\nB. Determination of an \"undue share of market\"\n\n```\n  1.\n```\n\n```\n     Definition of the relevant market\n  2.\n```\n\n```\n      Economic basis for determination of concentration of the Market (DOJ/FTC and NAAG Guidelines)\n  3.\n```\n\n```\n      Common defenses against assertion that acquisition violates Antitrust laws \n```\n\nC. Hart-Scott-Rodino Premerger Notification Requirements",
+            "word_count": 1546,
+            "images": [],
+            "warnings": [
+              "nested lists: flattened",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/Introduction/Course_Outline",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2146206",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/Introduction/Course_Outline&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Session 1",
+            "content_markdown": "Merge for \"Economies of Scale\" Spin-Off for \"Shareholder Value\"",
+            "word_count": 9,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/Introduction/Session_1",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1202361",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/Introduction/Session_1&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      },
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "The Deal Cycle",
+            "content_markdown": "Welcome to M&A and the Deal Cycle, M&A 5200. This course is designed to introduce the student to essential concepts and cycles of mergers and acquisitions.\n\n## Course Outline\n\nCourse Outline Course Outline & Syllabus\n\n## Sessions\n\nSession 1: Basic Principles and Concepts Session 2: Building Your Team Session 3: Screening Prospects and Potential Candidates Session 4: Initial Negotiations and Letter of Intent Session 5: Due Diligence and Valuations Session 6: Finalizing the Deal Session 7: Closing the Deal Session 8: Postmortem Analysis\n\n## Required Reading\n\nHBR: Mergers and Acquisitions Wikipedia book on Mergers and Acquisitions\n\n## Suggested Reading\n\nThe Art of M&A Due Diligence\n\n- M&A Ukraine",
+            "word_count": 106,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/The_Deal_Cycle",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1510716",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/The_Deal_Cycle&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "The Due Diligence Process",
+            "content_markdown": "Welcome to The Due Diligence Process, M&A 5400. This course is designed to introduce the student to essential concepts and practices of Due Diligence within Mergers and Acquisitions.\n\n## Course Outline\n\nCourse Outline Course Outline & Syllabus\n\n## Sessions\n\nSession 1: An Overview of Due Diligence Session 2: Session 3: Reviewing Financial Statements Session 4: Session 5: Operations and Management Review Session 6: Session 7: Legal Compliance Review Session 8: Contracts, Checklists, and Document Lists\n\n## Required Reading\n\nThe Art of M&A Due Diligence\n\n## Suggested Reading",
+            "word_count": 84,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/The_Due_Diligence_Process",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2146051",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/The_Due_Diligence_Process&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Transactional Due Diligence",
+            "content_markdown": "Welcome to Transactional Due Diligence, M&A 5410. This course is designed to introduce the student to Transactional Due Diligence - analysing the transaction's (aquisition agreement's) design and structure against securities, tax and accounting regulations.\n\n## Course Outline\n\nCourse Outline Course Outline & Syllabus\n\n## Sessions\n\nSession 1: An Overview of Transactional Due Diligence Session 2: Session 3: Reviewing Transaction and Documentation Session 4: Session 5: Analysing Exposure Under Securities Law Session 6: Session 7: Analysing Exposure Under Tax Law and Accounting Regulations Session 8:\n\n## Required Reading\n\nThe Art of M&A Due Diligence\n\n## Suggested Reading",
+            "word_count": 92,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/Transactional_Due_Diligence",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1510718",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/Transactional_Due_Diligence&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      },
+      {
+        "title": "Business Plan",
+        "lessons": [
+          {
+            "title": "Business Plan",
+            "content_markdown": "Welcome to The Business Plan, M&A 5300. This course is designed to introduce the student to essential constructs and uses of the Business Plan.\n\n## Course Outline\n\nCourse Outline Course Outline & Syllabus\n\n## Sessions\n\nSession 1: The Purpose of a Business Plan Session 1: Suggested Structure\n\n### 1. Introduction\n\n1.1 – Introduction 1.2 – Criteria for Feasibility\n\nA successful business or entrepreneur must take in more money than they pay out. A cash flow analysis is a critical piece of preliminary planning. Create a spreadsheet with all anticipated expenses, all sources of capital, and estimated sales curves for the first three years of the proposed business. Analyze the cash balances and cash flow and vary some assumptions such as sales figures and available capital to determine breakeven points and net profits or losses. If you start out day one profitable congratulations, but keep planning. Business conditions and outlooks can change swiftly and an orderly shutdown can be critical to sustaining an overall profit for the venture. Typically successful businesses will take between six months to three years to show their full profit potential. Once you begin operating you can plug real data into your cash flow analysis and begin refining it to demonstrate where errors and inaccuracies exist in your planning assumptions and process.\n\n### 2. Background\n\n2.1 – Business Type/Set-up 2.2 – Loans and Overdrafts 2.3 – Sources of Finance 2.4 – Law & Legal 2.5 – The Economy\n\n### 3. Market Research\n\nThe purpose of market research is to analyze customers, volumes, and competition.\n\n3.1 – Customer Research 3.2 – Competition Research 3.3 – Current Market Situation\n\n### 4. Marketing Plan\n\n4.1 - Marketing Mix 4.2 - Advertising Costs 4.3 - Pricing Strategy\n\n### 5. Property and Location\n\n5.1 – The Area and Location 5.2 – The Property 5.3 – Layout of the Shop\n\n### 6. Costs and Revenues\n\nThis section may be completely redundant to a good detailed cash flow projection as per 7.1\n\n6.1 – Sales and Revenue Predictions 6.2 – Running Cost Predictions 6.3 – Start-Up Cost Predictions\n\n### 7. Financial Planning\n\n7.1 – Cash Flow Forecasts[1][2] 7.2 – Balance Sheets -- Sample balance sheet[3] 7.3 – Profit and Loss Accounts 7.4 – Ratio Analysis 7.5 – Investment Appraisal 7.6 – Break Even Analysis\n\n### 8. Conclusion\n\n8.1 – SWOT Analysis 8.2 – Conclusion from Criteria\n\n### 9. Bibliography\n\nAppendices A – Economy B – Questionnaires C – Products D – Competitors E – Financial Planning\n\nSession 2: Executive Summary Session 3: Company Summary Session 4: Products Session 5: Marketing Analysis Summary Session 6: Strategy Implementation Summary Session 7: Management Summary Session 8: Financial Summary Session 9: Exit Strategy\n\n## Required Reading\n\n## Suggested Media\n\n- http://www.sba.gov/smallbusinessplanner/plan/writeabusinessplan/index.html\n- Startup Studio - Interviews with entrepreneurs on how they started their businesses and suggestions for other entrepreneurs",
+            "word_count": 461,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/Business_Plan",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1822481",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/Business_Plan&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Session 2",
+            "content_markdown": "What to Include in Your Executive Summary\n\nBelow are several key points that your executive summary should include based on the stage of your business.\n\nIf You Are an Established Business If you are an established business, be sure to include the following information:\n\nThe Mission Statement – This explains what your business is all about. It should be between several sentences and a paragraph. Company information – Include a short statement that covers when your business was formed, the names of the founders and their roles, your number of employees, and your business location(s). Growth highlights – Include examples of company growth, such as financial or market highlights (for example, “XYZ Firm increased profit margins and market share year-over-year since its foundation). Graphs and charts can be helpful in this section. Your Products/Services -- Briefly describe the products or services you provide. Financial information – If you are seeking financing, include any information about your current bank and investors. Summarize future plans – Explain where you would like to take your business.",
+            "word_count": 169,
+            "images": [],
+            "warnings": [
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/Business_Plan/Session_2",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1202369",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/Business_Plan/Session_2&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Session 5",
+            "content_markdown": "What is a business plan? A business plan is any plan that works for a business to look ahead, allocate resources, focus on key points, and prepare for problems and opportunities.\n\nUnfortunately, many people think of business plans only for starting a new business or applying for business loans. But they are also vital for running a business, whether or not the business needs new loans or new investments. Businesses need plans to optimize growth and development according to priorities.",
+            "word_count": 80,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mergers_and_Acquisitions/Business_Plan/Session_5",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1202371",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mergers_and_Acquisitions/Business_Plan/Session_5&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Business Studies"
+    }
+  ]
+}

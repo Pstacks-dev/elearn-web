@@ -1,0 +1,57 @@
+{
+  "level": "JSS",
+  "subject": "Fashion Design and Garment Making",
+  "course": {
+    "title": "Sewing",
+    "source_url": "https://en.wikiversity.org/wiki/Sewing",
+    "lesson_count": 1,
+    "word_count": 506,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Sewing",
+            "content_markdown": " | Educational level: this is a non-formal education resource.\n\n | Type classification: this is an essay resource.\n\n## Basic Sewing Skills\n\nThis page shows articles about basic skills in the field of sewing.\n\nBasic sewing skills include hand sewing and sewing by machine. Functional sewing holds two or more layers of material together, and woven fabric is the most commonly used of sewing materials.\n\nThere are two types of needles used in hand sewing as well as machine sewing. These are the ball needle and the sharp needle. The ball needle is used on fine fabrics such as silks, rayon and knits, and the sharp needle is used on cottons and linens. The ball needle will not tear or break the threads. The sharp needle is for fibers that are stronger and need a point to get through the fabric. Both types of needles are useful for various tasks, and many variants of these two basic types exist.\n\n## Hand Sewing\n\nHand sewing uses a needle and thread. The needle has a hole through which the thread is passed, and this is called the \"eye\" of the needle. By passing a thread through the eye, the needle can carry the thread through one or more layers of material with ease. Sometimes, the thread does not want to go through the eye, but moistening the thread solves this easily. The repeated penetrations of the material can serve to fasten two or more layers together: each serves as a tiny nail or thumbtack holding the material in relation to one another.\n\n### Temporary Hand Sewing\n\nTemporary hand sewing is called \"basting\". It serves to hold pieces of material in position to one another until the article can be examined for size or fit. While basting thread is commonly removed from the article before completion, basting that does not show may be left in place. Leaving it may save time or may add strength to the project.\n\nThe \"running stitch\" is a useful basting stitch. It is used to fasten seams together in a garment in order to check the fit. It can also be used to attach decorations before they are permanently fastened.\n\nChoose a hand sewing needle in a size suitable to the materials being basted. A loosely woven fabric might require a large needle, while a fine fabric will need a small size or fine needle to avoid making large holes. A non-woven material such as plastic or suede requires a leather needle to pierce it instead of tearing. Thread appropriate for basting is weak rather than strong.\n\n### Embroidery\n\nEmbroidery is a form of decorative hand sewing. Embroidery is sewn so that a decorative design shows on the surface of the material. There are many different styles and methods of creating embroidery. This particular form of sewing was a popular ladies pastime in the Victorian era, and designs from this period are often intricate and beautiful, taking months or even years to make the sumptuously decorated fabrics.\n\n## See Also\n\n- Wikipedia: Sewing\n- Wikipedia: Clothing\n- Wikipedia: Accessories\n- Wikipedia: Home furnishings\n- Commons:Category:Sewing",
+            "word_count": 506,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Chess.svg/40px-Chess.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/38254-new_folder-12.svg/40px-38254-new_folder-12.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Sewing",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2637441",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Sewing&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Fashion Design and Garment Making"
+    },
+    {
+      "level": "SSS",
+      "subject": "Fashion Design and Garment Making"
+    }
+  ]
+}

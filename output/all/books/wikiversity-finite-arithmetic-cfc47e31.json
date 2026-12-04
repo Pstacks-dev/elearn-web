@@ -1,0 +1,62 @@
+{
+  "level": "JSS",
+  "subject": "Mathematics",
+  "course": {
+    "title": "Finite Arithmetic",
+    "source_url": "https://en.wikiversity.org/wiki/Finite_Arithmetic",
+    "lesson_count": 1,
+    "word_count": 684,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Finite Arithmetic",
+            "content_markdown": " | Subject classification: this is a computer science resource.\n\n | This resource is currently unmaintained. Please feel welcome to adopt it and then change this tag.\n\n## Summary\n\nThis course belongs to the track Numerical Algorithms in the Department of Scientific Computing in the School of Computer Science.\n\nIn this course, students will learn how numbers are represented on modern-day computers, where the limits and problems of such numbers are and how they may be overcome.\n\n## Representation\n\nOn binary computers, whole numbers (Integers) are stored in bit arrays of fixed size. These arrays contain the binary representation of the decimal number.\n\nThe decimal number 37, for instance, can be converted to binary and stored in an 8-bit variable\n\n$$\n\nThe range of numbers that can be stored in $$ bits is $$ .\n\nThis trivial scheme works rather well, since binary arrays are integer by nature. However, mathematics is usually not restricted to integer arithmetic, so a different representation has to be found for real-valued numbers, such as $$ , $$ , $$ and the like.\n\nThe most trivial approach for real-valued numbers would be to pack them into two integers, one representing the integer part, the other the fraction.\n\n$$\n\nNotice that the fractional part is not $$ , yet $$ . The $$ th digit to the right of the \".\" in binary is $$\n\n$$ | $$\n$$ | $$\n$$ | $$\n$$ | $$\n$$ | $$\n\nUsing such a representation -- generally called a fixed-point representation -- results in very simple operations (addition, multiplication, division, etc...) yet it's range would be limited from\n\n$$\n\nwhere $$ and $$ are the number of bits in the integer and fractional parts respectively. This is not a very wide range.\n\nFurthermore, for large numbers, we are carrying around a lot of lower-order bits which we probably don't need since, as we will see later, we are usually interested in relative accuracy (i.e. the first few digits of a number) as opposed to the absolute accuracy of the last digits of the fractional part. Likewise, for small numbers of the order of $$ , we are only precise up to a few digits although we are carrying around a bunch of zeros we don't really need.\n\nInstead of using two number additively, as in the example above, we could represent our real numbers as the product of a fixed precision number and a factor of 2\n\n$$\n\nThis is equivalent to shifting $$ by $$ bits. The \".\" in $$ can therefore be set arbitrarily. for all practical purposes, we set it after the first digit.\n\n$$\n\nThis is the concept of modern floating-point numbers as described in IEEE 754. The range of numbers that can be represented is from $$ to $$ .\n\nTODO: Show how sum, multiplication and division are computed.\n\n### Exercises\n\n- The smallest and biggest numbers representable by $$ are given as $$ and $$ respectively. Show what these numbers would look like for $$ .\n\n- Addition in Finite Arithmetic Modulo 5 The addition tables in this arithmetic can be written as a bordered square too, tough addition can be performed by adding in the ordinary way and then subtracting an appropriate, multiple of 5; e.g to find 4+3+4+2 we add as in ordinary arithmetic, which results in 13, and then subtract 10, giving\n\n```\n                 4+3+4+2=3 (mod 5)\n```\n\n## IEEE 754 Floating Point Numbers\n\nShow representation for single and double precision, sizes of mantissa and exponent\n\nFirst bit of mantissa is always 1, normalized numbers, exponent is biased for easier arithmetic.\n\n- Special values, such as 0, Nan and Inf have special representations.\n\nExplain different rounding modes.\n\n## Useful/Important Values\n\nConcept of $$ . Definition as $$ and spacing between numbers 1.0 and 2.0.\n\nRealmin and Realmax\n\nShow how these values can be computed in Matlab, C and Pascal\n\nNote on problem with extra bits (90 bits) on Intel Pentiums.\n\n## Truncation\n\nBasic explanation of the problem with an example, preferrably with a figure.\n\nExplain how it can be avoided by sorting or with Kahan summation.\n\n## Cancellation\n\nGive an example illustrating the problem.\n\nNo trick, problems need to be re-formulated to avoid subtracting numbers of similar magnitude.\n\nShow some examples how this can be done.\n\n## Exercises\n\n- Compute eps for some special representation, realmax, realmin.\n- how could a*2^n be implemented efficiently?\n- re-write some equation to avoid truncation and/or cancellation.",
+            "word_count": 684,
+            "images": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/PC_ICON_-_Blue_Screen.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Document_spider_web.svg/40px-Document_spider_web.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://upload.wikimedia.org/wikiversity/en/7/78/Binary_37.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+                "alt": ""
+              },
+              {
+                "url": "https://upload.wikimedia.org/wikiversity/en/f/f7/Fixed-point.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "equations: check rendering",
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Finite_Arithmetic",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2849086",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Finite_Arithmetic&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Mathematics"
+    }
+  ]
+}

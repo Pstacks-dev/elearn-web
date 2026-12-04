@@ -1,0 +1,49 @@
+{
+  "level": "JSS",
+  "subject": "Business Studies",
+  "course": {
+    "title": "Preliminary WikiJournal of Business and Economics",
+    "source_url": "https://en.wikiversity.org/wiki/Preliminary_WikiJournal_of_Business_and_Economics",
+    "lesson_count": 1,
+    "word_count": 703,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Preliminary WikiJournal of Business and Economics",
+            "content_markdown": " | Subject classification: this is an economics resource.\n\nThis is the WikiJournal of Business and Economics. This journal is meant to publish original research related to educational facets of business and economics.\n\nResearch related to ideas involved with business, such as profit can be created and disseminated here. Please keep what is here in line with what might typically be accepted for publication in academic business journals.\n\nResearch questions Can a revenue sharing social media site be used to implement a form of basic income? Can cryptocurrencies be used to implement a basic income for all humans? Where does futurism, business, and economics intersect? In what ways? How? Research ideas Social organizing: In many cities you see that people are collaborating on platforms like Part-up (www.part-up.com). Can we start a journal about social organizing? You could start Preliminary WikiJournal of Progressive Sociology or Preliminary WikiJournal of Community Organizing and Development - College of New Jersey links to PROGRESSIVE SOCIOLOGISTS NETWORK. Seems research, discourse, and writings related to progressive sociology could be something that could fit with in the scope of this site. Community Planning, Organizing & Development can be focused on at University of Chicago. Social media sites, email, and an Internet search engine can potentially function as a way to initiate a basic income. These could integrate with a credit union. Perhaps one can have one account per telephone number. Text messages can be used to verify users potentially. Basic income cryptocurrency (this is most related to economics) Cryptoeconomics | Potential upcoming articles Revenue sharing social media site as form of basic income What might be the Netflix of social media? Netflix does not show advertisements. Can a social media site thrive without showing advertisements? Can a social media site use a freemium model to not show advertisements to paying users? Crowdfunding a method of starting a revenue sharing social media site Should equity crowd funding be utilized? Should a revenue sharing social media site be a benefit corporation, or a pure not for profit organization? Social media sites without advertising Could a social media site take the place of Facebook, Twitter, Reddit, Instagram, and LinkedIn? Could such an organization be a not for profit organization, or a benefit corporation? A not for profit social media site distributing revenue back to users Forming a nonprofit social media site/app that will distribute net advertising profits to charities and users/members - For profit social media companies currently earn large profits for shareholders by monetizing original content from the general public. Does this arrangement fairly benefit all? Can a nonprofit organization serve the business function of providing social media services, while benefiting more of the stakeholders involved?\n\n## See also\n\n- WikiJournal of Medicine\n- WikiJournal of Science\n- WikiJournal of Humanities\n- Decentralized autonomous organizations\n\n## External links\n\n- Open access business journals\n\nOpen Access Business Journals Journal of Emerging Knowledge on Emerging Markets RESEARCH AND PRACTICE IN HUMAN RESOURCE MANAGEMENT Journal of ENTREPRENEURSHIP, MANAGEMENT and INNOVATION Journal of Electronic Commerce Research Global Advances in Business Communication Case Studies in Business, Industry, & Government Statistics B-Quest: A journal of applied topics in business and economics - from Richards College of Business, University of West Georgia Australasian Accounting, Business and Finance Journal Emerging Leadership Journeys | Open Access Research papers These are academic articles published on .edu sites in open access journals that relate to facets business and economics. Developing Business Acumen in Chinese Business School Graduates Have China & India achieved their potential in attracting Foreign Direct Investment? Management Innovation and Its Measurement Spinning Them Off: Entrepreneuring practices in Corporate Spin-Offs WHERE TO PLACE ONLINE ADVERTISEMENTS? THE COMMERCIALIZATION CONGRUENCE BETWEEN ONLINE ADVERTISING AND WEB SITE CONTEXT A new critique of the traditional method for empirically estimating the returns associated with strategies of stock investment: impact of fixing the investment horizon Building a Disruptive Business Australia is Facing a Housing Affordability Crisis: Is the Solution to this Problem the Singapore Model of Housing? The Accounting Profession: Serving the public interest or capital interest? Technical Note: The Effect of The Fed’s Quantitative Easing Policy on the Performance of Listed Companies and the Banking Sector in Indonesia Qualities Distinctive to Christian Researchers: A Quest for Spiritual Significance Love as a Replacement for Fear in the Workplace Literature Review: e-Leadership",
+            "word_count": 703,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Macroeconomic_indicators_icon_%28COVID19.GOV.PH%29.svg/40px-Macroeconomic_indicators_icon_%28COVID19.GOV.PH%29.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Preliminary_WikiJournal_of_Business_and_Economics",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2138251",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Preliminary_WikiJournal_of_Business_and_Economics&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Business Studies"
+    }
+  ]
+}

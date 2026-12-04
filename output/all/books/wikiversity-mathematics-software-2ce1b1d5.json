@@ -1,0 +1,41 @@
+{
+  "level": "JSS",
+  "subject": "Mathematics",
+  "course": {
+    "title": "Mathematics software",
+    "source_url": "https://en.wikiversity.org/wiki/Mathematics_software",
+    "lesson_count": 1,
+    "word_count": 554,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Mathematics software",
+            "content_markdown": "Wikiversity:School of Mathematics\n\nThe links on this page and the software itself have not been validated or verified to be free of risk. Unless otherwise noted, they have been added by anonymous editors. If any registered editor with a substantial contribution history is willing to validate and certify these programs, please sign the listing as \"validated.\" Otherwise this page exists for research purposes. I suggest googling a name before loading it, to find reviews, unless you very much know what you are doing.\n\nTo-do: Validate these programs as safe. Eliminate dead links. To-do: Review these programs, comparing them. --Abd (discuss • contribs) 13:32, 4 April 2014 (UTC)\n\n## Free mathematics software (freeware)\n\nThe below are open source tools and mostly available on GNU/Linux, and can run on other platforms too:\n\n- Flox Calc free, powerful script based offline graphing program for windows. Includes special functions to model relativistic travel scenarios.\n- GeoGebra - open source software for dynamic geometry, algebra and calculus for middle/high school and college. Exports interactive web pages.\n- Kig[1] A GUI based geometry editor. Includes some analytical functions and conic sections. Exports to several formats including SVG.\n- Newt - free graphing program for windows\n- Maxima - open source symbolic maths program, like Mathematica and Maple\n- SymPy - open source computer algebra software, written in Python.\n- Axiom - another open source symbolic maths program\n- r- open source version of S-plus, a statistics program\n- TeXmacs - WYSIWYG LaTeX\n- Calc - an interactive RPN calculator package for numerical and symbolic calculations in Emacs\n- Calcpad - free programmable engineering calculator for cloud and desktop\n- gnuplot is a free graphing program for Linux, Windows and Mac\n- GraphCalc - A free, open source 2D/3D graphing application. (Windows)\n- Graph - Graph is an open source application used to draw mathematical graphs in a coordinate system (Windows)\n- GNU Octave - Matlab clone for Linux, Windows and Mac\n- Python numarray, powerful numerical calculations in a powerful programming language\n- scilab - Matlab clone\n- DataMelt - Java clone of Matlab. Also includes scripting languages (Python, Groovy etc) on Java for math and data analysis\n- Qalculate - Multipurpose and very powerful desktop calculator\n- SAGE - is a free open-source computer algebra system that includes programs for research and teaching in algebra, geometry, number theory, and cryptography. SAGE is mainly written in Python and provides interfaces to other mathematics packages.\n- SciPy - SciPy is an open source library of scientific tools for Python\n- Formulator Tarsia - is a free mathematical editor designed for teachers of mathematics creating the activities in a form of jigsaws, rectangular cards or dominos for later use in a class.\n- Armadillo - Fast C++ matrix library with optional interfaces to LAPACK and ATLAS\n- Pari/GP - number theory computations\n- Microsoft Mathematics - very useful math app for Windows\n- Algosim - a fairly advanced numerical mathematical system with graphics and SVG support for Windows\n\n## Non-free software\n\n- SOWISO - Online learning and testing environment for STEM subjects (like Mathematics, Statistics, Physics, Chemistry, etc). Teachers can use plug-and-play expert created interactive courseware or create their own materials.\n- Mathematica - Advanced commercial math program. (Linux, Macintosh, Windows)\n- Maple - Mature commercial math program. (Linux, Macintosh, Windows)\n- Maple Studio Free online worksheet for plotting, based on Maple. (Browser with Java-Plugin like Mozilla, Internet Explorer, Safari)\n- MuPad - Another advanced math program with free versions available. (Linux, Macintosh, Windows)\n- Magma - Powerful package for solving computational problems in algebra.\n- Matlab\n- MathCAD\n- MatDeck - Advanced mathematical software with programming at affordable cost",
+            "word_count": 554,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Mathematics_software",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2638632",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Mathematics_software&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Mathematics"
+    }
+  ]
+}

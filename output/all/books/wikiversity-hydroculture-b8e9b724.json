@@ -1,0 +1,242 @@
+{
+  "level": "JSS",
+  "subject": "Horticulture and Crop Production",
+  "course": {
+    "title": "Hydroculture",
+    "source_url": "https://en.wikiversity.org/wiki/Hydroculture",
+    "lesson_count": 7,
+    "word_count": 3043,
+    "pages_found": 7,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "Horticultural aquaponics",
+        "lessons": [
+          {
+            "title": "Horticultural aquaponics",
+            "content_markdown": "This is a leisurely or educational resource for making or understanding aquaponic systems. The purpose is to use waste from ornamental fish to fertilize plants. This guide is for horticultural purposes with ornamental fish. Aquaponics may be used in conjunction with other forms of hydroculture.\n\n## Aquaponic specific fundamentals\n\n### Nutrients\n\nInitially, nutrient solutions or fish establishment of the water is necessary for aquaponic gardening. New propagation tissue, like seeds and stem cuttings, can tolerate the lack of nutrients, until the levels build up from fish wastes. Aquatic animals do the work of maintaining proper plant nutrition and maintaining salt levels. Once fish are established, nutrient solutions are no longer necessary for maintaining aquaponic gardens, since fish waste provides all of the nutrients necessary. Adding nutrient solutions after this point can be detrimental to the plants, while this may not readily affect fish.\n\nIf the water is changed, the correct nutrient solution has to be compensated. Rooted or established plants may quickly die of nutrient deficiencies.\n\nDilute the nutrient solutions in a liter or more of water before adding to the system. The water should always be clear after application. Some initial nutrient solutions are:\n\n- Hoagland solution\n- non-hydroponic fertilizers - use 1/10 of the label dosing, with the amount of water in the container in mind\n- hydroponic fertilizers - labeled directions\n- sterilized soil - sterilize fertile soil in enclosed metal container for 10 minutes at 100°C, afterwards run it through a cheese cloth. (use caution with this method)\n- adding less fertilizer is safer than adding too much, especially since aquatic animals immediately make up for the difference\n\n### Plant and symbiotic animal life\n\n- Propagation material: seeds, bulbs, tubers, stem cuttings\n- Fertilizer solution may be optional\n- Hardy freshwater aquarium animals: goldfish, minnows, catfish algae eater, snails or shrimp (3 fish is plenty, 2 fish keep them from being lonely; goldfish seem to graze on algae)\n- algae wafers, and flakes\n- Aquatic life needs to be in a connected container that is open from above for health and maintenance.\n\n### Substrates\n\nSubstrate that carries a higher air to water ratio is less susceptible to moldy or rotting conditions. Subtrates with a higher air to water ratio include: expanded clay aggregate, parboiled rice hulls, growstones, wood fibre, coconut fiber, gravel or sand. Preformed clay can optionally be used to contain small seeds: useful to keep them from falling through the net-pot. The clay should give good structure, then break apart when the seed sprouts.\n\n### Oxygenation\n\nRoots must breathe oxygen. There is a limit to the amount of dissolved gasses that can be contained in water: this is where suspended roots fare better than submerged aerated roots. Aquatic plant roots do not need direct access to oxygen from their root system, because these plants are adapted to transport oxygen throughout its physiological system.\n\nOxygenation is also essential for aquatic animals and microorganism symbiosis. Aeration also reduces unwanted anaerobic microorganisms and conditions, such as root rot.\n\nOxygenation can be provided by a fountain, fine bubble aeration, by draining of water, and/or direct air access to roots.\n\n### Light\n\nPlenty of light is required for plants to survive. A 500 lumen light bulb in addition to sunlight through a curtained window is not enough light. The light must be on a timer set to be on about 8 hours during daytime.\n\n## Projects\n\nEasy top-drip aquaponics system - Standalone project\nAquatic subsystem - Connect to hydroculture system or growbed\nInstructional hints and tweaks - Additional instruction\n\n## See also\n\n- Aquaculture Project\n- Botany\n- Ecoversity\n- Limits To Growth\n- Low-cost, tropical, private food production system\n- Plant physiology\n- Plant propagation - The science of horticulture is useful in the understanding of aquaponics\n- Sustainability\n\n## External links\n\n | Completion status: this resource has reached a high level of completion.\n\n- Aquaponics (Appropedia)\n\n## References\n\nPage Views",
+            "word_count": 619,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2009-03-30_Lettuce_roots.jpg/120px-2009-03-30_Lettuce_roots.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pomacea_bridgesii_MdE_1.jpg/120px-Pomacea_bridgesii_MdE_1.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aeroponic_Plants.jpg/120px-Aeroponic_Plants.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aquaponics_with_catfish.jpg/120px-Aquaponics_with_catfish.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Emblem-extra-cool.svg/40px-Emblem-extra-cool.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Hydroculture/Horticultural_aquaponics",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2146317",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Hydroculture/Horticultural_aquaponics&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Aquatic subsystem",
+            "content_markdown": "This project is an aquaponic cylinder tank for aquatic animals. Uses can be for a miniature outdoor pond or for a high capacity ornamental fish tank. An external growbed or auxiliary hydroculture unit may be required for this setup. For additional instruction hints, See Horticultural aquaponics/Instructional hints and tweaks.\n\n### Components\n\nAll component materials should be nonhazardous/noncancerous. See Horticultural aquaponics/Instructional hints and tweaks\n\n- cylindrical plastic container: new plastic recycle bin, barrel or over-sized bucket\n- o-rings\n- threaded elbow\n- corresponding threaded adapters\n- water pump\n- washer with screen\n- Additional pipe, o-rings and connectors: use 1/2in to 1in pipe and smaller tubing for water flow.\n- smaller size tubing and pipes are suitable for drainage. 1in piping offers less restriction, and larger sizes are unnecessary for water flow.\n\n### Construction\n\nFor an outdoor aquatic tank an overflow connection with a screen must be installed close to the top. Use two threaded fittings, with a washer with screen in between: it may not be necessary for this connection to be especially watertight.\n\n### Watertight seals\n\nTo make a watertight seal: put one o-ring on the male connection, place through hole in plastic material. Then, on the other side of the plastic material, add another o-ring to the male connection, and screw on the female connector. Corresponding components must be of the same size. Connection must be snug. Check for drips.\n\nThreaded fittings with o-rings can reduce or eliminate the need for pipe cement. If the desired threaded fitting is not available in PVC form, galvanized or brass fittings will connect to PVC fittings. Any metallic connector should contain no lead. PVC primer and glue can also be used.\n\n### Water pump options\n\nExtreme precaution must be practiced when using high voltage components\n\nHigh voltage water pumps can be a hazard if damaged or mishandled. BLDC pumps are efficient and usually operate on a much safer voltage. An airlift pump may also work, if the aquaponics system doesn't require high water pressure. Use wider diameter pipe to carry the water above the height of the tank, then it can be diverted into multiple smaller channels. No electrical connections or not watertight components may be exposed to water. Plug components higher than water-level or have a drip loop, so water does not drip into an electrical socket or other connection. The choices of how to transfer water from the aquatic tank to the plants are as follows.\n\n#### External\n\nFor an external water pump, a hole has to be cut into the side of the cylindrical container, 1/3 way from the bottom.\n\n#### Internal\n\nMake connections from water pump connection to wider diameter pipe, using proper connectors. The pump's electrical wire must be long enough, and it cannot be exposed to potential damage, and the connection away from potential water contact. On the side top of the aquatic tank, drill a hole to insert a threaded plug and o-ring from the outside. From the inside fit on pvc threaded snap tee, o-rings to the threaded plug. The snap tee is to hold the pipe attached to the pump vertically inside the tank.\n\n#### Airlift pump\n\nSee:Horticultural aquaponics/Easy top-drip aquaponics system#Airlift pump\n\nFor an airlift pump, smaller diameter pipe or tubing keeps air and water pressure higher allowing water to flow further. This can limit the water-flow pressure, but it may allow the water to travel a farther distance. Micro-sprinklers may be useful as micro-drippers in this case.\n\n### Growbed or component hydroculture\n\nThis setup may require an external growbed. Alternatively, this aquaponic setup can connect to an auxiliary aeroponic or hydroponic system.",
+            "word_count": 594,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/AmericanShubunkinRodsan18c.jpg/250px-AmericanShubunkinRodsan18c.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Hydroculture/Horticultural_aquaponics/Aquatic_subsystem",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2671976",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Hydroculture/Horticultural_aquaponics/Aquatic_subsystem&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Easy top-drip aquaponics system",
+            "content_markdown": "This is representative of a hybrid bubbleponics and aquaponics system.\n\n### Components\n\nAll component materials should be nonhazardous/noncancerous. See Horticultural aquaponics/Instructional hints and tweaks\n\n- tote (or a 5 gallon bucket) with lid\n- additional container with open lid for easy fish feeding and maintenance. see Hydroculture/Horticultural aquaponics/Aquatic subsystem\n- air pump, and tubing\n- micro-tubing connectors\n\n### Lid\n\nPlace net-pots upside-down on the tote-lid, and leave a space vacant in the center for the micro-tubing adapter to come through. Mark the outline of the net-pots, and the center of the tote with a pencil. Use a marker to mark about 1/4in inside of the outline of the net-pots. (The lip of the net-pot must rest on the lid) Use a (hand or power) drill, that is the same outer diameter as the micro-tubing coupler, to make a hole in the center of the tote-lid. The center hole needs to be narrow enough so the micro-tube cannot go through, but wide enough for the micro-tubing connector to fit. If a mistake is made here, a wider size microtubing is one way of fixing this, or making a hole to insert a test-cap, to try this again, is another way. Cut holes out for the net-pots. (As mentioned before, make sure the hole is smaller than the outer diameter of the net-pot, so the net-pot won't fall through.)\n\n### Airlift pump\n\nThe benefits using an air-pump is: that it is convenient to buy, that it is not allowed to be underwater causing an electrical hazard and that not a lot of water pressure is required in this system. The aquarium pump will sit higher than and outside the aquaponics unit, and it will serve the function of an airlift pump.\n\nAn airlift can be made with microtubing and a T connector. First, connect the middle part of the T to the air supply in. Then, connect a short length of microtubing to one end of the T, and the fountain out to the opposite end. A micro barb coupling can be inserted on the fountain end of the microtubing to allow a narrow opening to make the water sputter further. This can also be used to connect the fountain end of the microtubing to the top of the tote lid. The water input should be lower than the air input, and a weight may be necessary.\n\nIf done properly, once the tote is filled with water, the air inside of the microtubing will push the water up to spill on the top of the container-lid.\n\n### Timer\n\nThe timer only needs to be on to run the air pump enough to wet the substrate material, and needs to turn on a few times a day, at minimum for plant health. This eliminates the need for buying an expensive timer (required for a true aeroponic system), or having to build your own through dc circuitry. The substrate material does enough to keep the plant's roots moist between waterings. However, the timer should turn on often, or be left on without the timer, to aerate the fish and the tank and for improved plant growth. (a mechanical timer with settings for 30 or 15 minutes on/off will work) Plants need about 6 hours a day of darkness. Water falling back towards the tote aerates the water. Hook the timer to both the led (or fluorescent) light and air pump. Choose a bright light, and put the system near a window. (Its ok to have both turn on at the same time, allow the timer to turn on less often at night)\n\n### Final steps\n\nWipe down inside of tote, cleaning up fragments. Add water and fertilizer solution (see above) to the tote. Use de-chlorinated water or let system run for a few minutes beforehand to de-chlorinate: chlorine dissipates on contact with air, and chloramine takes longer to dissipate. Set in lid and net-pots. 1 net pot can be left out to let light in for the fish, but not too much light should be let in, for plant root health. Fill the net-pots half way with substrate material. Add bulbs, stem cuttings or seeds. (Don't use plants dangerous to fish). Let plant stems grow before adding the rest of the material. Rockwool is not aerated enough, so it may be ideal for balling around small seeds or for layering around a stem cutting. Most material needs to be a porous. Coco-peat helps prevent fungus formation.\n\n### Ornamental fish\n\nUse a connected container with the top uncovered for fish. This makes it easier to feed and maintenance the fish. Add goldfish: goldfish seem to graze on algae. Algae eaters, shrimp and snails are optional for cleaning up algae. Feed fish daily. The fish in this type of aquaponic system are hardier than plants. Once the fish are established they do the work of keeping the fertilizer level stable.",
+            "word_count": 810,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aeroponics_Tomato_and_Lettuce.jpg/250px-Aeroponics_Tomato_and_Lettuce.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Airliftpump1.PNG/250px-Airliftpump1.PNG?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Comet_Goldfish_With_Fry.JPG/250px-Comet_Goldfish_With_Fry.JPG?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Hydroculture/Horticultural_aquaponics/Easy_top-drip_aquaponics_system",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2671977",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Hydroculture/Horticultural_aquaponics/Easy_top-drip_aquaponics_system&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Instructional hints and tweaks",
+            "content_markdown": "Here are additional hints and instructions for building aquaponics related projects.\n\n### Common tools\n\n- drill bit\n- A hand socket screwdriver and a drill bit will work as a hand-drill\n- hole saw or gardening clippers\n- with guiding drill works well for smaller hole saw sizes with a hex-bit hand screwdriver; gardening clippers are as capable of making as neat of holes as a hole saw; for an electrical drill a short guiding drill may slip easily\n- For advanced projects\n- pipe cutter, pvc primer and cement\n\n#### Safety precautions\n\nSome tools can be dangerous if misused or if extra care is not taken. Razor blades are more dangerous than kitchen knives, and should always point away from the body including fingers when used. It is important to read handtool safety and General Hand and Power Tool safety (OSHA) before continuing.\n\n### Common materials\n\nAll component materials should be nonhazardous/noncancerous.\n\n- basic timer with output plugin (enough to turn on for at least a few minutes 3 times a day)\n- substrates that have a high air to water ratio, such as: expanded clay, parboiled rice husks (I'm uncertain if growstones being of glass material are safe for the fish)\n- net-pots\n- led (or other type) high lumen output light bulb (lamp or candelabra type may be practical)\n\n### Watertight seals\n\nTo make a watertight seal: put one o-ring on the male connection, place through hole in plastic material. Then, on the other side of the plastic material, add another o-ring, and screw on the female connector to the male connector. Corresponding components must be of the same size. Connection must be snug. Check for drips.\n\nThreaded fittings with o-rings can reduce or eliminate the need for pipe cement. If the desired threaded fitting is not available in PVC form, galvanized or brass fittings will connect to PVC fittings. Any metallic connector should be non-lead. PVC primer and glue can also be used.\n\n## Tweaks\n\nAdd a second tote solely for the fish. (leave the lid off of this tote). Obviously both containers are to be at the same level. Run a tube with required o-rings and connectors between totes. Place halfway between bottom and water level, in case of a failure, not all of the water will drain out. Make sure this setup is watertight and ready before adding fish. Water will transfer passively. A second air pump and a aeration stone is required in this setup.\n\nTo make this system even fancier, have a pipe with a diameter enough for fish to travel between both totes.\n\nAlternatively like in typical aquaponic systems, use a pump to periodically transfer water between totes.\n\nOther tweaks include: having separate timers for the air-lift pumps, water pumps, and lighting. Running DC made components on solar power is another tweak.",
+            "word_count": 457,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Leca_pellets.jpg/120px-Leca_pellets.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Led_lamp.jpg/120px-Led_lamp.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Hydroculture/Horticultural_aquaponics/Instructional_hints_and_tweaks",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2671978",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Hydroculture/Horticultural_aquaponics/Instructional_hints_and_tweaks&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Instructional hints and tweaks / Tool safety",
+            "content_markdown": "Some tools can be dangerous if misused or if extra care is not taken. Razorblades are very dangerous, and should always point away from the body including fingers when used. It is important to read handtool safety and General Hand and Power Tool safety (OSHA).",
+            "word_count": 45,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Hydroculture/Horticultural_aquaponics/Instructional_hints_and_tweaks/Tool_safety",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2671979",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Hydroculture/Horticultural_aquaponics/Instructional_hints_and_tweaks/Tool_safety&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      },
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Passive hydroponics",
+            "content_markdown": "Supporting subjects\nBotany Ecoversity Permaculture Plant physiology Plant propagation Practical food production system Sustainability\nTopics\nHorticulture Plant physiology\nHydroculture book Hydroculture Hydroculture multimedia\nvte\n\nPassive hydroponics is a subset of hydroculture.\n\nA bottle or jar filled halfway with a combination of substrate material will function as a passive hydroponic system. In this setup, a bottle garden can serve the purpose of a passive hydroponic system. Certain combinations of substrates (expanded clay pellets, growstones, soilless mix, parboiled rice hulls) will wick water above water-level while maintaining aeration. Too much water retaining material (such as rockwool) will promote root rot, while other materials (expanded clay rocks, parboiled rice hulls) alone may not wick water high enough. It is important that most of the roots stay above water-level, unless this plant is semi-aquatic. Paint (use nontoxic) the bottom half of the container to reduce light around the plant's root-zone. A bottle works better as it allows water to condense, keeping roots moist. Unless this is a glass container, a valve drain may help rid of excess salts. When necessary, drain the water, partially at a time, by placing this valve halfway between the substrate level and the bottom of the container.",
+            "word_count": 198,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2009-03-30_Lettuce_roots.jpg/250px-2009-03-30_Lettuce_roots.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Wikibooks-logo-en-noslogan.svg/20px-Wikibooks-logo-en-noslogan.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/20px-Wikipedia-logo-v2.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Commons-logo.svg/20px-Commons-logo.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Hydroculture/Passive_hydroponics",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1130360",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Hydroculture/Passive_hydroponics&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Historical",
+            "content_markdown": "This is a history of notable hydroculture phenomena. Ancient hydroculture proposed sites, and modern revolutionary works are mentioned. Included in this history are all forms of aquatic and semi-aquatic based horticulture that focus on flora: aquatic gardening, semi-aquatic crop farming, hydroponics, aquaponics, passive hydroponics, and modern aeroponics.\n\n## Hanging Gardens of Babylon\n\nOne of the wonders of the ancient world, was irrigated by the Euphrates River. It is uncertain if Sammu-ramat or Nebuchadrezzar II ordered them to be built between 8th and 7th century BC Babylonia. The gardens were built partially on top of ziggurats, and plants were irrigated on channels. No direct evidence of the Hanging Gardens of Babylon exists. However, there is archeological evidence, uncovered by Robert Koldewey, that ancient structures exist to support the technology used for these gardens. Ancient Greeks Diodorus Siculus and Strabo have noted the Hanging Babylonian Gardens.\n\n## Precolonial America\n\nA Chinampa is a floating garden armada in a lake from the Xochimilco region, once Chinampan, of Mexico. This floating garden, still in use, can have an area of up to 10 meters by 200 meters.\n\nThe agricultural output of the chinampa allowed the postclassic Aztec civilization to flourish.\n\n## Historical Orient\n\nHistorically, fish have been raised within flooded rice fields in Indochina and China.\n\n## Living root bridges\n\nThere are 500 year old bridges made by living roots in India, sculpted by the War-Khasis. These trees span rivers, and may be limited in connectivity to hydroculture.\n\n## Modern\n\n## Hydroculture found in nature\n\nOrchids are well known for their aerial roots.\n\nŌhi'a Lehua, Metrosideros polymorpha, is a Hawaiian plant with roots that can grow suspended in extinct lava tubes. The roots of this plant are able to penetrate deep into the volcanic rock, to reach these hollow tubes, where they can collect moisture.\n\n## See also\n\n- w:Botanical garden#Historical_development\n- w:History of agriculture\n- w:History of gardening\n- w:Horticulture\n- w:Incan agriculture#Land use\n- w:Water garden\n\n## References",
+            "word_count": 320,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jardins_de_Babylone_Century-Vol_56.jpg/250px-Jardins_de_Babylone_Century-Vol_56.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/BasoliAntonio_StageSet1_Meyerbeer_Semiramide.jpg/250px-BasoliAntonio_StageSet1_Meyerbeer_Semiramide.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/ChinampaScaleModel.JPG/250px-ChinampaScaleModel.JPG?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Hydroculture/Historical",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1130401",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Hydroculture/Historical&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Horticulture and Crop Production"
+    },
+    {
+      "level": "SSS",
+      "subject": "Horticulture and Crop Production"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "level": "JSS",
+  "subject": "Cultural and Creative Arts",
+  "course": {
+    "title": "Music appreciation and history",
+    "source_url": "https://en.wikiversity.org/wiki/Music_appreciation_and_history",
+    "lesson_count": 1,
+    "word_count": 298,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Why we need essays about music",
+            "content_markdown": "I'm not sure why we need essays about music. Personally, I need music, but can't explain why.\n\nBut I have lots to say about why we need essays.\n\nI am a retired physics professor who also taught a lot of courses for people with little or no interest in science. A typical example would be Introductory Astronomy. I tried to make the course relevant to students by hinting at either the history of the subject, or why an understanding of science is essential to everybody in a democratic society. At all levels of everything we do, communication is essential. Scientific knowledge is developed and verified through scientific publications. These publications are an essential part of what we call the scientific method. And democracies make decisions based on knowledge that is created by scientific publications and communicated to the public through other publications (called secondary sources.)\n\nWhen I look around the world, almost without exception, the only places I would want to live are democracies. I can't say whether the link between livability and democracy is causal: Perhaps only wealthy countries can afford democracy, or perhaps democracy itself is a source of wealth. Either way, supporting democracy is a safe bet. And democracies require an educated public, and that means we need to learn to communicate.\n\nWhen I look at social media, political dialogue, and even much of what appears in the news, I do not see much communication. Instead I see a desert of cliches and meaningless attempts at rhetoric. So that brings us to the idea that you should learn how to write a thoughtful essay. I wrote a thoughtful essay, not on music, but on the need to write essays. It rambles a bit, but here it is:\n\n- Socialism/Is it a thing of the left?",
+            "word_count": 298,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Music_appreciation_and_history/Why_we_need_essays_about_music",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2812981",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Music_appreciation_and_history/Why_we_need_essays_about_music&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Cultural and Creative Arts"
+    },
+    {
+      "level": "SSS",
+      "subject": "Music"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "level": "JSS",
+  "subject": "Cultural and Creative Arts",
+  "course": {
+    "title": "Drama school",
+    "source_url": "https://en.wikiversity.org/wiki/Drama_school",
+    "lesson_count": 1,
+    "word_count": 125,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Drama school",
+            "content_markdown": "A drama school can be initiated involving learning materials for dramaturgy, acting, directing, set design, properties, special effects, costume design, makeup, lighting, sound, stage management, front-of-house activities, and promotional materials for marketing.And when on stage you have to feel every word you say\n\n## Dramaturgy\n\nSee\n\nCollaborative play writing\n\n## Acting\n\nThe actor’s craft, imagination and sense of play are developed through classes in acting in a prescribed play, improvisation, vocal training, movement of all kinds to hold the audience's attention, singing, dancing, fighting with or without a weapon, and vocal storytelling.\n\n## Set design\n\n## Properties\n\n## Special effects\n\n## Costume design\n\n## Makeup\n\n## Lighting\n\n## Sound\n\n## Directing\n\n## Stage management\n\n## Front-of-house activities\n\n## Promotional marketing\n\n## External links to drama schools\n\nNational Theatre School of Canada http://www.ent-nts.ca/en/programs/acting/",
+            "word_count": 125,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Drama_school",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2365292",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Drama_school&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Cultural and Creative Arts"
+    }
+  ]
+}

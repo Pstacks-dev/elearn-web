@@ -1,0 +1,303 @@
+{
+  "level": "JSS",
+  "subject": "English Studies",
+  "course": {
+    "title": "TESOL Materials",
+    "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials",
+    "lesson_count": 13,
+    "word_count": 2457,
+    "pages_found": 13,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Guide",
+            "content_markdown": "\"Knowledge must come through action\" -Sophocles | \"Knowledge must come through action\" -Sophocles | Electronic engineering\n\"Knowledge must come through action\" -Sophocles\n\nWelcome to the TESOL Materials Guide at Wikiversity. --Stevesilsbee 13:54, 20 February 2008 (UTC)\n\n## Project Goals\n\n- Establish and develop an open educational resource tool that allows teachers to:\n- contribute lessons/activities/ideas that they use in the EFL/ESL classroom\n- modify and/or use materials left by other teachers\n- Raise awareness of free resources available on the Internet that may benefit EFL/ESL teachers\n- Foster a sharing, supportive teacher community\n- Create an alternative to traditional textbook teaching\n\n## Structure\n\nContent is organized in a hierarchical system starting with the main category page(TESOL Materials). The main category page offers an index of subcategories related to language teaching. Each subcategory is then broken down into smaller subcategories or resource pages which link to specific submissions or external links. The result is a cross-referenced library of TESOL materials.\n\nTESOL Materials Category page Subcategories/Resource pages Submissions | TESOL Materials Category page | Subcategories/Resource pages | Submissions | TESOL Materials Category page (subcategory) Computer Assisted Language Learning (CALL) (subcategory) New Dynamic English (resource) New Dynamic English- Module 1:1 (Names and Places) (Submission) Simple English Introductions | TESOL Materials Category page | (subcategory) Computer Assisted Language Learning (CALL) | (subcategory) New Dynamic English | (resource) New Dynamic English- Module 1:1 (Names and Places) | (Submission) Simple English Introductions\nTESOL Materials Category page\nSubcategories/Resource pages\nSubmissions\nTESOL Materials Category page\n(subcategory) Computer Assisted Language Learning (CALL)\n(subcategory) New Dynamic English\n(resource) New Dynamic English- Module 1:1 (Names and Places)\n(Submission) Simple English Introductions\n\n## Getting Started\n\nBefore adding content, it might be a good idea to familiarize yourself with how Wikiversity works. Some good places to start would be:\n\n- Main Page- offers a broad overview of Wikiversity\n- Help:Contents- links to several other vital information pages (strongly recommended)\n- Wiki 101- contains very useful and easy to understand information about submitting and editing content (good for when it comes time to submit)\n- Media Files- lists the types of audio/video/text files currently allowed at Wikiversity\n\nAnother good idea is to look at other pages and see how they are constructed in terms of format. To see how different pages are formatted, go to a page and click on the \"edit this page\" tab at the top. You will be able to see the formulas used for that particular page. navigation will look and function better if we all try to remain constant. On the other hand, if you want to follow your own style or think something needs to be changed within existing pages, feel free to do so! As a courtesy, whenever major changes are made, it's polite to leave a comment as to why the change was made. If you are inexperienced, don't feel too overwhelmed. Chances are you will be able to start contributing after even the briefest of introductions. Even if you're not sure, take a chance. Don't worry about making mistakes; they can be undone. As stated above, one of the goals here is to foster a supportive community, so let's all work together to see what we can build.\n\n## Content and Format\n\n- Content- While this project is aimed at high school and university students, all content is welcome. In the early stages it will be very important to get a nice sampling of materials in order for the project to take shape, so any contributions at that time are much appreciated. Make sure \"original\" materials are not plagiarized and sources are cited when needed (citation templates can be found here). One important note about content is that all material posted must be free, so links to sites that require registration, charge for access or try to sell a product are not allowed.\n- Format- Although there are no absolute right or wrong ways to submit, format and organize content here, it should be noted that Wikiversity does have set policies that need to be adhered to. Navigation will look and function better if format remains consistant, but you are free to submit in any style so long as it is acceptable to Wikiversity. Since pages are open source you can change the content of an existing page or the way it is formatted (just remember that somebody probably worked hard to make that page, so comments are appreciated to justify making major changes). A basic submission template has been created as a starting off point, but there is no obligation to use it.\n\n## Submitting Material\n\n- Checking Categories and Pages- Go to the TESOL Materials Category page and see what categories and pages are listed. Make a note of which ones could be linked to your submission. Submissions may be linked to several pages (e.g. a listening exercise might make use of a specific grammatical structure and could therefore be linked to both the \"Listening\" and \"Grammar\" categories). If you don't see a category or resource page that would link to your submission, create it (see \"Creating a New Page\" below).\n- Creating a New Page- The easiest way to create a new page is to go here. In the shortcut box, type the name of your page and click \"Create page\". Make sure your page is appropriately titled. If your submission is similar to another, then note that in your page name (e.g. taking messages 2). It might also be a good idea to incorporate \"TESOL\" into the page name to eliminate confusion for other users, but this decision is left up to you. After clicking \"Create Page\" you will be directed to the edit box for your new page, where it would be a good idea to link the page to other resource and/or category pages (see \"Linking section below).\n- creating resource pages- type the name of your page and click \"Create Page\".\n- creating category pages- type \"Category:the name of your page\" and click \"Create Page\".\n- Template- If you decide to submit an activity using the submission template, open the Activity Submission template, click edit this page and copy the formula. Then follow the process above to create a new page. When the edit box appears, paste the formula into the edit box and replace the information under each area with your activity information. Preview the page and save. This is your new page ready to be linked into the project.\n- Linking- When making a page, it is important for it to be linked to an existing category or resource page so that it becomes part of the project. Pages that are not linked will be invisible. Since links are case sensitive, it is important that links are titled exactly as their page names. For more on links see the links page. You can link any one page to several other pages.\n- linking to category pages- insert the link into the page that you wish to be listed on a category page. For example, The category page Category:New Dynamic English is linked to the category page Category:Computer Assisted Language Learning (CALL). This is done by clicking the \"edit this page\" tab on the \"New Dynamic English\" page and inserting the link [[Category:Computer Assisted Language Learning (CALL)]] into the edit box. The page \"New Dynamic English\" will then show up as a subcategory on the CALL page. Similarly, this resource page, TESOL Materials Guide is linked to the category page Category:TESOL Materials. The link [[Category:TESOL Materials]] is inserted into this page and shows up as a linked page on the \"TESOL Materials\" category page.\n- linking to resource pages- insert the link into the page that will direct you to the desired material. For example, a resource page has been made under the name Simple English Introductions. This page is linked to another resource page, New_Dynamic_English-Module_1:1_(Names_and_Places), another resource page that offers different links to materials. More specifically, it's linked to the \"Hello Max and Kathy!\" section of the page. To insert the link, click the edit key next to the desired section and type the name of the page to which the link will lead. In this case, we would click the edit key next to \"Hello Max and Kathy!\" and type [[Simple English Introductions]] in the edit box, and save. The \"Simple English Introductions\" page is now linked to the \"New_Dynamic_English-Module_1:1_(Names_and_Places)\" page.\n\n## Templates\n\nThese are some templates that are used in the design and layout of pages in TESOL Materials:\n\n- Activity Submission- This template is used as a format for submitting activities. Copy and paste the formula for this template on the page you want it to appear on.\n- Category Welcome Header- This template is used as a welcome header for category pages. Copy and paste the formula for this template on the page you want it to appear on.\n- Resource Welcome Header- This template is used as a welcome header for resource pages. Copy and paste the formula for this template on the page you want it to appear on.\n- Navigation Box- This template was originally created to be used as a page navigation tool, but has been replaced by the navigation bar (below).\n- Quick Navigation Bar- This template is used as a page navigator at the top of each page. When adding this template, type {{TESOL Materials Quick Navigation Bar}} on the top line in the edit box of the page you want it to appear on.\n\nComments and questions can be left on the discussion page\n\n## See also\n\n- Topic:TESOL\n- English as a second language\n- Open Educational Resources\n\n### Wikibooks\n\n- English as an Additional Language\n- First Certificate of English (help for the Cambridge examination)\n\n### Wikipedia\n\n- English language learning and teaching\n\n## External links\n\n- Open Directory listing of ELLT-related websites\n- TESL-EJ: Teaching English as a Second or Foreign Language - Journal\n- Linguapress - freely accessible online resources for learners of English - Journal",
+            "word_count": 1637,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nuvola_apps_klipper.png/60px-Nuvola_apps_klipper.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Electronic engineering"
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/Guide",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2189362",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/Guide&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English-Grammar (Names and Places)",
+            "content_markdown": "## Present Forms of \"BE\"\n\n | + | – | ?\nI | am | am not | Am I...?\nyou | are | are not (aren't) | Are you...?\nwe | are | are not (aren't) | Are we...?\nthey | are | are not (aren't) | Are they...?\nhe | is | is not (isn't) | Is he...?\nshe | is | is not (isn't) | Is she...?\nit | is | is not (isn't) | Is it...?\n\n### Exercises:\n\n1. Fill in each blank with the correct form of \"Be\"\n\nEx: They are teachers.\n\nPierre _____ from France.His name _____ Max._____ Max and Kathy from America?Pierre _____ American. | Max and Kathy _____ from the U.S._____ Kathy from New York?Kathy _____ from San Francisco.Pierre _____ French.\n\n2. Look at the pictures and write the correct statements and questions\n\nEx: RocioArgentinaBuenos Aires | ChuckCanadaOttowa | VanessaItalyRome | CarlSwedenOrebro\n\nEx: Rocio\n\n(+) Rocio is Argentinian/from Argentina. (-) Rocio isn't from France/Germany/Brazil/etc.. (?) Is Rocio from Miami/Argentina/Moscow/etc.?\n\nChuck\n\n(+) ______________________________________\n\n(-) ______________________________________\n\n(?) ______________________________________\n\nVanessa\n\n(+) ______________________________________\n\n(-) ______________________________________\n\n(?) ______________________________________\n\nCarl\n\n(+) ______________________________________\n\n(-) ______________________________________\n\n(?) ______________________________________",
+            "word_count": 157,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/RocioMarengo.jpg/120px-RocioMarengo.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/ChuckCampbellPegasus2.jpg/120px-ChuckCampbellPegasus2.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Vanessa_Hessler.jpg/250px-Vanessa_Hessler.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Carl_Jan_Granqvist.jpg/120px-Carl_Jan_Granqvist.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-Grammar_%28Names_and_Places%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2647965",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-Grammar_%28Names_and_Places%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English-Module 1:2 (Jobs and Family)",
+            "content_markdown": "Welcome to the \"Jobs and Family\" page for New Dynamic English- Module 1. This page is part of the TESOL Materials project. Please insert links to relevant categories and resources on this page. Electronic engineering\n\n## Richard Chin\n\n## Sara Scott\n\n## Henry Thornton\n\n## Word Practice\n\n## Questions\n\n## External links",
+            "word_count": 46,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nuvola_apps_klipper.png/60px-Nuvola_apps_klipper.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Electronic engineering"
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-Module_1:2_%28Jobs_and_Family%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2189427",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-Module_1%3A2_%28Jobs_and_Family%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English-Module 1:3 (Numbers and Times)",
+            "content_markdown": "Welcome to the \"Numbers and Times\" page for New Dynamic English- Module 1. This page is part of the TESOL Materials project. Please insert links to relevant categories and resources on this page. Electronic engineering\n\n## One to One Hundred\n\n### Cardinals\n\n0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\nzero | one | two | three | four | five | six | seven | eight | nine\nten | eleven | twelve | thirteen | fourteen | fifteen | sixteen | seventeen | eighteen | nineteen\ntwenty | twenty one | twenty two | twenty three | twenty four | twenty five | twenty six | twenty seven | twenty eight | twenty nine\nthirty | thirty one | thirty two | thirty three | thirty four | thirty five | thirty six | thirty seven | thirty eight | thirty nine\nforty | forty one | forty two | forty three | forty four | forty five | forty six | forty seven | forty eight | forty nine\nfifty | fifty one | fifty two | fifty three | fifty four | fifty five | fifty six | fifty seven | fifty eight | fifty nine\nsixty | sixty one | sixty two | sixty three | sixty four | sixty five | sixty six | sixty seven | sixty eight | sixty nine\nseventy | seventy one | seventy two | seventy three | seventy four | seventy five | seventy six | seventy seven | seventy eight | seventy nine\neighty | eighty one | eighty two | eighty three | eighty four | eighty five | eighty six | eighty seven | eighty eight | eighty nine\nninety | ninety one | ninety two | ninety three | ninety four | ninety five | ninety six | ninety seven | ninety eight | ninety nine\n\nOne hundred!\n\n#### Quiz\n\nPoint added for a correct answer: | \nPoints for an incorrect answer: | \nIgnore the questions' coefficients: | \n\n1\n\n | forteen\n | fourteen\n | forten\n | fortean\n\n2\n\n | thirty six\n | sixdy three\n | sixty three\n | sixtythree\n\n3\n\n | eity\n | eighdy\n | eightty\n | eighty\n\n### Ordinals\n\n0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\nzeroth | first | second | third | fourth | fifth | sixth | seventh | eighth | ninth\ntenth | eleventh | twelfth | thirteenth | fourteenth | fifteenth | sixteenth | seventeenth | eighteenth | nineteenth\ntwentieth | twenty first | twenty second | twenty third | twenty fourth | twenty fifth | twenty sixth | twenty seventh | twenty eighth | twenty ninth\nthirtieth | thirty first | thirty second | thirty third | thirty fourth | thirty fifth | thirty sixth | thirty seventh | thirty eighth | thirty ninth\nfortieth | forty first | forty second | forty third | forty fourth | forty fifth | forty sixth | forty seventh | forty eighth | forty ninth\nfiftieth | fifty first | fifty second | fifty third | fifty fourth | fifty fifth | fifty sixth | fifty seventh | fifty eighth | fifty ninth\nsixtieth | sixty first | sixty second | sixty third | sixty fourth | sixty fifth | sixty sixth | sixty seventh | sixty eighth | sixty ninth\nseventieth | seventy first | seventy second | seventy third | seventy fourth | seventy fifth | seventy sixth | seventy seventh | seventy eighth | seventy ninth\neightieth | eighty first | eighty second | eighty third | eighty fourth | eighty fifth | eighty sixth | eighty seventh | eighty eighth | eighty ninth\nninetieth | ninety first | ninety second | ninety third | ninety fourth | ninety fifth | ninety sixth | ninety seventh | ninety eighth | ninety ninth\n\n... one hundredth!\n\n## Time\n\n## External links",
+            "word_count": 446,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nuvola_apps_klipper.png/60px-Nuvola_apps_klipper.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Electronic engineering"
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-Module_1:3_%28Numbers_and_Times%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2109906",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-Module_1%3A3_%28Numbers_and_Times%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English-Module 1:4 (Review Exercises)",
+            "content_markdown": "Welcome to the \"Review Exercises\" page for New Dynamic English- Module 1. This page is part of the TESOL Materials project. Please insert links to relevant categories and resources on this page. Electronic engineering\n\n## Dictations\n\n## Fill-Ins\n\n## Speech Practice\n\n## External links",
+            "word_count": 40,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nuvola_apps_klipper.png/60px-Nuvola_apps_klipper.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Electronic engineering"
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-Module_1:4_%28Review_Exercises%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2189428",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-Module_1%3A4_%28Review_Exercises%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English-Module 1:5 (Video Interactions)",
+            "content_markdown": "Welcome to the \"Video Interactions\" page for New Dynamic English- Module 1. This page is part of the TESOL Materials project. Please insert links to relevant categories and resources on this page. Electronic engineering\n\n## Introductions\n\n## At a Party\n\n## At an Office\n\n## Telephone\n\n## Interview\n\n## Hot Seats\n\n## External links",
+            "word_count": 47,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nuvola_apps_klipper.png/60px-Nuvola_apps_klipper.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Electronic engineering"
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-Module_1:5_%28Video_Interactions%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2189429",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-Module_1%3A5_%28Video_Interactions%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English-Module 2:4 (Review Exercises)",
+            "content_markdown": "Welcome to the New Dynamic English- Module 2 (Review Exercises) page for TESOL Materials",
+            "word_count": 14,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-Module_2:4_%28Review_Exercises%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2094482",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-Module_2%3A4_%28Review_Exercises%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English-Module 2:5 (Video Interactions)",
+            "content_markdown": "Welcome to the New Dynamic English-Module 2 (Video Interactions) page for TESOL Materials",
+            "word_count": 13,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-Module_2:5_%28Video_Interactions%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2094911",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-Module_2%3A5_%28Video_Interactions%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English- Module 2 (Family Schedule)",
+            "content_markdown": "Welcome to the New Dynamic English-Module 2 (Family Schedule) page for TESOL Materials",
+            "word_count": 13,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-_Module_2_%28Family_Schedule%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2108753",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-_Module_2_%28Family_Schedule%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English- Module 2 (Matrix Vocabulary)",
+            "content_markdown": "Welcome to the New Dynamic English- Module 2 (Matrix Vocabulary) page for TESOL Materials",
+            "word_count": 14,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-_Module_2_%28Matrix_Vocabulary%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1864618",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-_Module_2_%28Matrix_Vocabulary%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "New Dynamic English- Module 2 (Video Interactions)",
+            "content_markdown": "Welcome to the New Dynamic English- Module 2 (Video Interactions) page for TESOL Materials",
+            "word_count": 14,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/New_Dynamic_English-_Module_2_%28Video_Interactions%29",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1416180",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/New_Dynamic_English-_Module_2_%28Video_Interactions%29&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Reading",
+            "content_markdown": "Welcome to the Reading page for TESOL Materials",
+            "word_count": 8,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/Reading",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1416179",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/Reading&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Speaking",
+            "content_markdown": "Welcome to the Speaking page for TESOL Materials",
+            "word_count": 8,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/TESOL_Materials/Speaking",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1416182",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=TESOL_Materials/Speaking&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "English Studies"
+    },
+    {
+      "level": "SSS",
+      "subject": "English Language"
+    }
+  ]
+}

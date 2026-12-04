@@ -1,0 +1,60 @@
+{
+  "level": "JSS",
+  "subject": "Solar Photovoltaic Installation and Maintenance",
+  "course": {
+    "title": "Build Your Own Solar Power Generator",
+    "source_url": "https://en.wikibooks.org/wiki/Build_Your_Own_Solar_Power_Generator",
+    "lesson_count": 1,
+    "word_count": 552,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Build Your Own Solar Power Generator",
+            "content_markdown": "## Introduction\n\nIn remote areas it may be necessary to power conventional electronics longer then a battery will hold. A solar power generator can help provide power for quite some time.\n\n## Conversion\n\nA solar cell converts light directly into electricity using the “Photovoltaic Effect”. There is no fuel or steam involved. When light hits a solar cell, it instantly produces electricity. Solar cells, however, do not store electricity. In other words, when the cell no longer receives light, it stops producing electricity. It is therefore necessary to store the electricity generated from a solar cell in a battery.\n\nYou can store electricity generated from a solar panel in a battery such as a typical car battery or you could use a Deep Cycle battery for more storage capacity. Typical car batteries are not recommended for use in solar power systems. They have a very small range of operating voltage and if discharged too deeply, the battery will be irreparably damaged. Deep cycle batteries have a wider operating voltage range and are more suitable for use in solar power systems. If you are using a large solar panel to charge your battery, it would be wise to purchase a charge controller to regulate the current flow.\n\nOnce the battery is charged you can connect an inverter to the terminals. Connect the negative terminal first. An inverter will convert the battery's DC current to usable AC current which you can use to power AC appliances.\n\n## Ac vs Dc\n\nAC and DC voltage waveforms. Alternating Current (AC) is the type of electricity found in the outlet in your home. DC Direct Current is what you would find in the outlet of your car. DC electricity is also the type of electricity stored in batteries. Generators at big power plants use rotating alternators to produce AC electricity while the dynamo found in your bicycle (still a rotating machine) produces DC. Commercially available solar cells only produce DC electricity and their excess power output is most readily stored in deep cycle batteries. In order to run most appliances in your home, you will need to use a power inverter which changes the DC voltage to AC. Inverters range in size from the very small 50 watts all the way up to 5Kw. You should consider what appliances and equipment you intend to run off your power inverter. Cheaper power inverters will typically use a square wave output signal to create the AC voltage. More sensitive equipment such as computers will require pure sine wave outputs. Pure sine wave power inverters are typically more expensive.\n\nSome solar panels contain built in inverters, making their use more straightforward.\n\n## Putting it together\n\nTailor these steps to the instructions included with your specific equipment. Consult an expert before going forward for safety.\n\nHook up the Solar panel to a battery charger circuit, and that circuit to the battery. Charge. Then use an inverter if AC power is needed, and use until charge is depleted. Repeat.\n\n## Maintain\n\nYour solar panel needs to be pointed at the sun for it to work well. This means that it may require adjustment throughout the day if it can't automatically track sunlight.\n\nYour solar panel needs to be clean and free of obstructions. Less light directly results in less power.\n\nBatteries will eventually degrade and require replacement.",
+            "word_count": 552,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Solar_energy_icon.png/250px-Solar_energy_icon.png?utm_source=en.wikibooks.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Icon of solar panels and the sun."
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Coyle_Industries_Portable_Solar_Power_System.jpg/250px-Coyle_Industries_Portable_Solar_Power_System.jpg?utm_source=en.wikibooks.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Inverter_%26_Battery-_The_power_cut_fighter.jpg/250px-Inverter_%26_Battery-_The_power_cut_fighter.jpg?utm_source=en.wikibooks.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Build_Your_Own_Solar_Power_Generator",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4496514",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Build_Your_Own_Solar_Power_Generator&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Solar Photovoltaic Installation and Maintenance"
+    },
+    {
+      "level": "SSS",
+      "subject": "Solar Photovoltaic Installation and Maintenance"
+    }
+  ]
+}

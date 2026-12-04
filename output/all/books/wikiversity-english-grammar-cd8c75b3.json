@@ -1,0 +1,53 @@
+{
+  "level": "JSS",
+  "subject": "English Studies",
+  "course": {
+    "title": "English grammar",
+    "source_url": "https://en.wikiversity.org/wiki/English_grammar",
+    "lesson_count": 1,
+    "word_count": 1015,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "English grammar",
+            "content_markdown": " | Completion status: this resource is just getting off the ground. Please feel welcome to help!\n\n## Introduction\n\nEnglish grammar is the set of structural rules that govern the English language. English is a West Germanic language in the Indo-European language family, whose speakers, called Anglophones, originated in early medieval England on the island of Great Britain.\n\n## Origins of English\n\nEnglish is a West Germanic language. It came from Anglo-Frisian dialects brought to Britain in the mid-5th to 7th centuries AD by Anglo-Saxons who migrated from what is now northwest Germany, southern Denmark and the Netherlands.\n\nIt is also heavily based on Latin, the language used by the Roman Empire, that existed from 27 BC to around 1453.\n\n## English Grammar\n\n### Alphabet, Pronunciation, and an Introduction to Basic Pronunciation\n\n### Parts of Speech\n\nThere are nine different parts of speech, each with several subcategories.\n\n- noun - a word that names a person, animal, place, thing, or idea. (Examples: girl, firefighter, dog, church, computer, friendship.) A common noun is lower-cased and names any person, animal, place, thing, or idea, while a proper noun denotes someone or something's name with a capital letter at the beginning of the word. (Examples: Penelope, Russia.)\n- verb - a word that describes an action or state of existence. The most common verbs you'll see are action verbs (such as run, jump, like, want), but many other kinds of verbs exist, such as the auxiliary verb, which gives functional or grammatical meaning to the sentence in which it appears (such as is, was).\n- pronoun - a word used in place of a noun to decrease redundancy. The pronoun 'I' is always capitalized. (Examples: I, you, he, she, we, they.)\n- adjective - a word that describes a noun. (Examples: big, red, dark.)\n- adverb - a word that modifies a verb or adjective, describing when, where, or how. (Examples: quickly, yesterday, everywhere.)\n- preposition - a word that connects a noun or pronoun to a sentence. (Examples: on, at, by, as, after.)\n- conjunction - a word that links two words, phrases, or sentences. (Examples: and, or, because.)\n- interjection - a word that conveys emotion. (Examples: ahem, egad, hey, ouch.)\n- article - a word that introduces a noun. (Examples: a, an, the.) Note that grammarians traditionally recognize eight parts of speech. Articles used to be a type of adjective, but are now considered a part of speech due to how differently from adjectives they behave.\n\n### Noun Basics\n\n### Verb Basics\n\n#### Transitivity\n\n#### Verb Tenses\n\n##### Past Tense\n\n###### Helping Verbs in the Past Tense\n\nTo obtain a clear understanding of the helping verb in the English past tense, we must review the simple past, since that is what we will use for our examples. The simple past includes sentences like 'Bob jumped' or 'Bob flew.' However, when we add a helping verb that does not change the actual tense, the main verb reverts to the infinitive.\n\nExamples:\n\nBob jumped. Bob flew. Bob did jump. Bob did fly.\n\n### Pronoun Basics\n\n### Adjective Basics\n\n## Syntax, or Sentence Formation\n\n### What is a Sentence?\n\nAt its most basic, a sentence is a word or grouping of words that expresses a complete thought, begins with a capital letter, and ends with a punctuation mark. A sentence can make a statement (declarative), ask a question (interrogative), give an order (imperative), or express strong feeling (exclamatory).\n\nExamples:\n\nDeclarative:\n\nBob jumped and caught the ball.\n\nThis sentence states what happened, with no excitement, so it ends with a period. Interrogative:\n\nWhen Bob jumped, did he catch the ball?\n\nSince this sentence is a question, it ends with a question mark. Imperative:\n\nJump, Bob! Catch the ball!\n\nImperative sentences can end with a period or exclamation point, depending on the level of urgency. Single-word imperative, with the implied noun you:\n\nJump. Catch the ball.\n\nExclamatory:\n\nBob jumped and caught the ball!\n\nExclamatory sentences and declarative sentences are basically the same except for the ending punctuation, determined by how much excitement the sentence should convey.\n\n### Simple Sentences\n\nA simple sentence begins with a capital letter and includes a subject (noun), predicate (verb), and ending punctuation. It should express a complete thought.\n\nExample:\n\nBob jumped.\n\n### Compound Sentences\n\nA compound sentence expresses more than one thought through the use of conjunctions or, if the two thoughts are very closely related, a semicolon.\n\nExamples:\n\nBob jumped, and he caught the ball. Bob jumped; he caught the ball.\n\nNote that a semicolon is only appropriate if the two thoughts it joins are closely related and each can stand alone as a complete sentence.\n\n## Subjects and Predicates\n\nA complete sentence has a subject and a predicate.\n\n### Simple Subject\n\nA simple subject is a noun that tells who or what the sentence is about. Usually a simple subject is one word.\n\nExample:\n\nBob jumped.\n\nIn the sentence, Bob is the simple subject, the who or what of the sentence. Example:\n\nBob the basketball star jumped three feet in the air.\n\nBob is still the simple subject of the sentence.\n\n### Simple Predicate\n\nThe simple predicate is the verb or verb phrase. It tells what the subject did, is doing, or will do.\n\nRead the following example sentence\n\nBob jumped.\n\nIn the sentence, jumped is the simple predicate, the 'what did he do?' of the sentence. Read the following example sentence:\n\nBob the basketball star jumped three feet in the air.\n\nJumped is still the simple predicate of the sentence.\n\n### Compound Subjects and Predicates\n\nIn a compound subject, two or more nouns, usually joined by a conjunction, share the same verb; in a compound predicate, two or more verbs, usually joined by a conjunction, share the same noun.\n\nExamples:\n\nBob and Rick jumped.\n\nTwo subjects did one thing, so Bob and Rick is a compound subject.\n\nRick jumped and caught the ball.\n\nOne subject did two things, so jumped and caught the ball is a compound predicate. (While the ball is a noun, it is the object of the second verb, not part of a compound subject.)\n\n## Conventions\n\n## Mood\n\n## Confusing Words, Idioms, Colloquialisms, and Slang\n\n- Situation / Position / Condition\n- Animal idioms\n\n## See also\n\n- Apostrophe misuse\n- Andrew Rossiter (2020). A Descriptive Grammar of English. 207 pp. ISBN 979-8645611750\n\nGo to the Department of English",
+            "word_count": 1015,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tulliana_launch.png/40px-Tulliana_launch.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/English_grammar",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2823193",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=English_grammar&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "English Studies"
+    },
+    {
+      "level": "SSS",
+      "subject": "English Language"
+    }
+  ]
+}

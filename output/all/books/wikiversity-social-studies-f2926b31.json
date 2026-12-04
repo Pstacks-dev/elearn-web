@@ -1,0 +1,41 @@
+{
+  "level": "JSS",
+  "subject": "National Values Education",
+  "course": {
+    "title": "Social Studies",
+    "source_url": "https://en.wikiversity.org/wiki/Social_Studies",
+    "lesson_count": 1,
+    "word_count": 149,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Social Studies",
+            "content_markdown": "This page is designed for research, improvements and advanced studying on society, culture and human life.\n\n## Introduction\n\nThe way people live has a gigantic effect on the world around us. The way we live is determined mostly by what role we play in society and what role society plays in us, society is what builds human civilisation. Research on Society is the key to human development and advanced culture which can lead to affectionate improvements in everyday life and can bring an end to problems such as racism, sexism, elitism and corruption.\n\n## Research pages\n\n- Geographic Regions\n- Bodies of Water and Land Features\n- Ethnography\n- Social information\n- Effects of society\n- Society in the United States\n- Society in the United Kingdom\n- Social improvements\n- Social projects\n- Social groups\n- Social thought\n- Free culture movement\n- Civilization and society\n- Ethnical allingments\n- Racism\n- Social domination theory\n- Topic:Social theory\n- Internet Society\n- Social Problems\n\n## Portals\n\n- Portal:Social Research",
+            "word_count": 149,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Social_Studies",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1604515",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Social_Studies&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Social and Citizenship Studies"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "level": "JSS",
+  "subject": "Basic Science and Technology",
+  "course": {
+    "title": "Information technology",
+    "source_url": "https://en.wikiversity.org/wiki/Information_technology",
+    "lesson_count": 1,
+    "word_count": 159,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Information technology",
+            "content_markdown": "Main Course Launch Page - Data Size and Speeds Exit Supplmental Material\n\nSupplemental Course Navigation\n\n<< Previous - Software |  |  |  | Course Page - Introduction to Computers >>\n\nThis is a lesson in the course Introduction to Computers, which is a part of The School of Computer Science\n\n | Subject classification: this is an information technology resource.\n\n | Educational level: this is a secondary education resource.\n\n | Type classification: this is a lesson resource.\n\n | Completion status: this resource is ~25% complete.\n\n### Information Technology Overview\n\nInformation Technology(IT) is a field concerned with the use of technology in managing and processing data. IT provides support for the use of electronic computers and computer software to convert, store, protect, process, transmit, and retrieve information. IT is a field which aids in making useful and sustainable the technology which Computer Science provides. For example:\n\n- Management Information Systems\n- Customer Relationship Management\n- Knowledge Management\n- E-Learning\n- E-Banking\n- E-‍Commerce\n- E-Books\n- Weblog\n\n## See Also\n\n- IT Fundamentals\n\nSupplemental Course Navigation\n\n<< Previous - Software |  |  |  | Course Page - Introduction to Computers >>",
+            "word_count": 159,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gnome-fs-client.svg/40px-Gnome-fs-client.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Books-aj.svg_aj_ashton_01b.svg/40px-Books-aj.svg_aj_ashton_01b.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nuvola_apps_edu_miscellaneous.svg/40px-Nuvola_apps_edu_miscellaneous.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Progress-0250.svg/40px-Progress-0250.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Information_technology",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2421766",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Information_technology&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Digital Technologies"
+    },
+    {
+      "level": "SSS",
+      "subject": "Digital Technologies"
+    }
+  ]
+}

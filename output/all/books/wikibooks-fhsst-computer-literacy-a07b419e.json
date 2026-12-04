@@ -1,0 +1,120 @@
+{
+  "level": "JSS",
+  "subject": "Basic Science and Technology",
+  "course": {
+    "title": "FHSST Computer Literacy",
+    "source_url": "https://en.wikibooks.org/wiki/FHSST_Computer_Literacy",
+    "lesson_count": 5,
+    "word_count": 2264,
+    "pages_found": 5,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "To do",
+            "content_markdown": "# Learning Outcome 1: Operational Knowledge of Information and Communication Technologies\n\nThe learner is able to demonstrate operational knowledge of information and communication technologies and the environments in which they operate. This Learning Outcome requires learners to operate competently in an electronic environment and encapsulates basic operational knowledge of:\n\n- computer hardware and software;\n- networked environments;\n- information and communication technologies in different environments;\n- computer ethics, security and viruses;\n- ergonomics, health and safety issues;\n- social and environmental issues;\n- using an operating system including file management; and\n- general trouble shooting.\n\n## Outcomes for Grade 10\n\n- Briefly describe the basic operation and\n\nterminology of relevant computer hardware and software and the aims and objectives of networked environments.\n\n- Install, configure and use input and output\n\ndevices.\n\n- Describe the concept of file organisation in\n\nmulti-level directories.\n\n- Identify legal, ethical and security issues related\n\nto information technology.\n\n- Describe certain basic issues related to the\n\nimpact of information and communication technologies on the local environment and society.\n\n## Outcomes for Grade 11\n\n- Report on relevant computer hardware, software\n\nand local area networks.\n\n- Use suitable utility software to carry out basic\n\ntrouble shooting functions.\n\n- Develop and maintain multi-level organisational\n\nstructures in multiple storage media.\n\n- Discuss legal, ethical and security issues related\n\nto information technology.\n\n- Describe the impact of information and\n\ncommunication technologies on the environment and society in a national context.\n\n## Outcomes for Grade 12\n\n- Demonstrate a knowledge of relevant computer\n\nhardware, software and wide area network environments.\n\n- Demonstrate an understanding in trouble\n\nshooting simple end-user computer-related hardware and software problems.\n\n- Adequately manipulate files and folders.\n- Identify, describe and illustrate legal, ethical and\n\nsecurity issues related to information technology.\n\n- Identify, discuss, value and illustrate issues\n\nrelated to the impact of information and communication technologies on the environment and society in a global context.\n\n## Must include\n\n- Computers in all walks of life.\n- General concepts of information technology including hardware, software and networked environments.\n- Types of computer systems.\n- Typical components and characteristics of a computer.\n- Input and output devices.\n- Types of system software and application software.\n- Computer ethics, security and viruses.\n- Impact of computers on the environment and society.\n- Safety and health issues.\n- File management and trouble shooting simple end-user computer-related hardware and software problems.\n- Utilising the features of a typical operating system.\n\n# Learning Outcome 2: Integrated End-user Computer Applications Skills and Knowledge in Problem Solving\n\nThe learner is able to apply and integrate end-user computer applications skills and knowledge to solve problems related to the processing, presentation and communication of information. This Learning Outcome concentrates on:\n\n- competence in input and manipulating data;\n- effective use of various end-user computer application programmes;\n- problem solving and creative thinking;\n- integration of various end-user computer application programmes in a variety of contexts;\n- transfer of generic end-user computer applications skills to new situations and contexts;\n- effective communication; and\n- accuracy, proficiency, productivity and flexibility.\n\n## Outcomes for Grade 10\n\n- Demonstrate a basic level of competence and\n\naccuracy in the input of data.\n\n- Enter, edit and format text, numerical data and\n\ngraphics using basic techniques in a word processing programme.\n\n- Enter, edit and format text and numerical data\n\nusing basic functions and formulae in a spreadsheet programme by applying appropriate techniques.\n\n- Demonstrate the ability to utilise basic\n\nintegration techniques using word processing and spreadsheet programmes.\n\n- Interpret written layout and editing instructions\n\nto produce accurate output.\n\n- Demonstrate understanding of a variety of\n\ncommunication modes and tools.\n\n## Outcomes for Grade 11\n\n- Use essential procedures, techniques and\n\noperations in the accurate input of data.\n\n- Enter, edit and format text, numerical data and\n\ngraphics using advanced techniques in a word processing programme.\n\n- Use logical functions and formulae to process\n\ndata and create and edit charts in a spreadsheet programme by applying appropriate techniques.\n\n- Create a single table data source and generate\n\nsimple forms, queries and reports using a database programme. on of data;\n\n- Enter, edit and process text, numerical data\n\nand/or graphics in any end-user computer application programme other than word processing, spreadsheet or database programmes.\n\n- Demonstrate the ability to utilise advanced\n\nintegration techniques using appropriate programmes.\n\n- Use written and simple electronic reviewing and\n\nediting instructions to produce accurate output.\n\n- Communicate information effectively by using a\n\nvariety of communication modes and tools.\n\n## Outcomes for Grade 12\n\n- Apply productive methods, procedures and\n\ntechniques to accurately input data.\n\n- Apply advanced word processing techniques in\n\nvarious contexts.\n\n- Apply knowledge and skills of a spreadsheet\n\nprogramme in various contexts.\n\n- Apply knowledge and skills of a database\n\nprogramme in various contexts.\n\n- Apply knowledge and skills in various contexts\n\nby using any end-user computer application programme other than word processing, spreadsheet or database programmes.\n\n- Apply logical thinking to respond to challenges\n\nin a variety of contexts in the end-user computer application environment using techniques of integration.\n\n- Interpret written and electronic layout and\n\nediting instructions to produce accurate output in a competent fashion.\n\n- Communicate information effectively by\n\nselecting and using appropriate communication modes and tools.\n\n## Must include\n\n- Processing of text, number and graphics at an advanced level, using a word processing programme:\n- proficiency in the input of data;\n- entering, editing and formatting text, numbers and graphics;\n- creation of visual and printed matter;\n- design and layout of documents;\n- use of templates.\n- Basic processing of numerical data, using a spreadsheet programme:\n- working with cells and ranges;\n- formatting cells and worksheets;\n- basic functions and formulae, including SUM, AVERAGE, COUNT, IF, COUNTIF, MIN, MAX;\n- creating and editing charts.\n- Creation of single-table data sources to generate forms, queries and reports, using a database programme:\n- creation of a single-table data source;\n- manipulation of records and fields;\n- generation of forms, queries and reports.\n- Presentations or web authoring tools or desktop publishing software or any other application software of\n\nown choice:\n\n- \n- entering, editing and formatting text, numbers and graphics;\n- application of good design principles.\n- Integration of end-user computer application programmes:\n- working between applications;\n- linking and exchanging (importing/exporting) data with other applications.\n- Effective communication of information:\n- different types of communication tools;\n- different modes of communication;\n- use different modes and tools of communication;\n- select appropriate communication modes and tools.\n\n# Learning Outcome 3: Information Management\n\nThe learner is able to apply information management processes and skills using end-user computer applications. This Learning Outcome deals with the processes of information management:\n\n- find, collect, analyse and critically evaluate data;\n- organise and process information in various formats; and\n- present and communicate information.\n\n## Outcomes for Grade 10\n\n- Use technologies to locate and collect specific\n\ndata using relevant methods.\n\n- Extract and record information in appropriate\n\nelectronic formats.\n\n- Present and communicate information in\n\nelectronic formats.\n\n## Outcomes for Grade 11\n\n- Use technologies to locate, collect and analyse\n\nvarious forms of data using relevant methods.\n\n- Organise, record and summarise information in\n\nappropriate electronic formats.\n\n- Present and communicate information in\n\nappropriate formats.\n\n## Outcomes for Grade 12\n\n- Make informed decisions in the data collection\n\nprocess.\n\n- Apply logical thinking skills when processing\n\ninformation.\n\n- Formulate responses and present and\n\ncommunicate information in a professional fashion.\n\n## Must include\n\n- Task definition:\n- recognising information needs;\n- defining problems;\n- identifying the type and amount of information needed to solve problems.\n- Information-finding strategies:\n- considering possible information sources (e.g. various types of electronic resources for data gathering\n\nincluding databases, CD-ROM resources, commercial and Internet online resources, electronic reference works, community and government information electronic resources) as well as primary resources including interviews, surveys, experiments and documents that are accessible through electronic means;\n\n- \n- developing a plan/strategy for searching;\n- identifying and applying specific criteria for evaluating resources;\n- identifying and applying specific criteria for constructing meaningful data gathering tools;\n- using a computer to generate modifiable flow charts, timelines, organisational charts and calendars\n\nwhich will help the learner to plan and organise complex or group information problem-solving tasks;\n\n- \n- using a computer or other devices to manage the process (e.g. track contacts and create to-do lists and\n\nschedules).\n\n- Access information:\n- locating information from a variety of resources using appropriate computer resources and available\n\ntechnologies;\n\n- \n- accessing specific information found within individual sources by using organisational systems and\n\ntools specific to electronic information sources that assist in finding specific and general information.\n\n- Use of information:\n- engaging with information to determine its relevance;\n- extracting relevant information through, for example, citations, note taking and summaries;\n- processing and analysing statistical data;\n- saving and backing up data gathered.\n- Synthesis:\n- organising results of information gathering and processing;\n- presenting results by selectively creating or generating printed reports, computer-generated graphics, charts,\n\ntables and graphs, original databases, electronic slide shows, overhead transparencies, Web pages, etc.\n\n- Evaluation of the effectiveness and efficiency of information management:\n- content, format and design;\n- spell and grammar checking capabilities;\n- legal principles and ethical conduct related to information technology with special attention to copyright\n\nand plagiarism;\n\n- netiquette when using Internet, e-mail, etc.;\n- information problem-solving process (efficiency).\n\ntype correctly",
+            "word_count": 1428,
+            "images": [],
+            "warnings": [
+              "nested lists: flattened"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/FHSST_Computer_Literacy/To_do",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3283307",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=FHSST_Computer_Literacy/To_do&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Contributors",
+            "content_markdown": "# Contributors\n\n## Administration and general background contributions\n\n- Marknewlyn 18:34, 14 May 2005 (UTC)\n- Adele Muzik 18:14, 17 May 2005\n\n## Content Contributions",
+            "word_count": 22,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/FHSST_Computer_Literacy/Contributors",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4194736",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=FHSST_Computer_Literacy/Contributors&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Guidelines",
+            "content_markdown": "# Guidelines\n\n## General\n\n- Please make contributions as a registered, logged in user on wikibooks\n- Please sign up with the FHSST project so we can give you proper credit and you can be involved in activities like fundraising and book distribution in SA.\n- If you don't want to join the project please put your name in the contributors list\n\n## Writing\n\n- Aim for a second language English speaker\n- keep sentences short\n- explain all new concepts as simply as possible\n- don't think you can't use terminology but it must be introduced - the real key is to keep sentences short and introduce things slowly\n- When in doubt about if something fits the syllabus look at To do and check the ~Must include~ list\n- If you think that something important is missing include it, but we must not exclude anything that is in the syllabus",
+            "word_count": 139,
+            "images": [],
+            "warnings": [
+              "nested lists: flattened"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/FHSST_Computer_Literacy/Guidelines",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3283308",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=FHSST_Computer_Literacy/Guidelines&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      },
+      {
+        "title": "Contents",
+        "lessons": [
+          {
+            "title": "Contents",
+            "content_markdown": "# Part 1\n\n- Computers in all walks of life\n- General concepts\n- Hardware\n- Software\n- Networks\n- Types of computer systems\n- Input and output devices\n- Typical components and characteristics of a computer\n- Types of system software and application software\n- Computer ethics, security and viruses\n- Impact of computers on the environment and society\n- Safety and health issues\n- File management and trouble shooting simple end-user computer-related hardware and software problems\n- Utilising your OS.\n\n# Part 2\n\n- Word Processing\n- Inputting Data\n- Formatting Data\n- Producing Printed Documents\n- Design and layout of documents\n- Using Templates\n- Creating Templates\n- Spreadsheets\n- Cells and ranges\n- Formatting cells and worksheets\n- Functions and formulae\n- Creating and editing charts\n\n- Databases\n- Creation of a single-table data source\n- Manipulation of records and fields\n- Generation of forms, queries and reports\n\n- Presentations\n- Creating content\n- Design principles\n- Web Authoring\n- Creating content\n- Design principles\n- Desktop Publishing\n- Creating content\n- Design principles\n- Integrating Applications\n- Working between applications\n- Linking and exchanging (importing/exporting) data with other applications\n\n- Effective communication of information\n- Different types of communication tools|Tools\n- Different modes of communication\n- Use different modes and tools of communication\n- Selection of appropriate communication modes and tools\n\n# Part 3\n\n- Task definition:\n- recognising information needs;\n- defining problems;\n- identifying the type and amount of information needed to solve problems.\n- Information-finding strategies:\n- considering possible information sources (e.g. various types of electronic resources for data gathering\n\nincluding databases, CD-ROM resources, commercial and Internet online resources, electronic reference works, community and government information electronic resources) as well as primary resources including interviews, surveys, experiments and documents that are accessible through electronic means;\n\n- \n- developing a plan/strategy for searching;\n- identifying and applying specific criteria for evaluating resources;\n- identifying and applying specific criteria for constructing meaningful data gathering tools;\n- using a computer to generate modifiable flow charts, timelines, organisational charts and calendars\n\nwhich will help the learner to plan and organise complex or group information problem-solving tasks;\n\n- \n- using a computer or other devices to manage the process (e.g. track contacts and create to-do lists and\n\nschedules).\n\n- Access information:\n- locating information from a variety of resources using appropriate computer resources and available\n\ntechnologies;\n\n- \n- accessing specific information found within individual sources by using organisational systems and\n\ntools specific to electronic information sources that assist in finding specific and general information.\n\n- Use of information:\n- engaging with information to determine its relevance;\n- extracting relevant information through, for example, citations, note taking and summaries;\n- processing and analysing statistical data;\n- saving and backing up data gathered.\n- Synthesis:\n- organising results of information gathering and processing;\n- presenting results by selectively creating or generating printed reports, computer-generated graphics, charts,\n\ntables and graphs, original databases, electronic slide shows, overhead transparencies, Web pages, etc.\n\n- Evaluation of the effectiveness and efficiency of information management\n- content, format and design;\n- spell and grammar checking capabilities;\n- legal principles and ethical conduct related to information technology with special attention to copyright\n\nand plagiarism;\n\n- \n- netiquette when using Internet, e-mail, etc.;\n- information problem-solving process (efficiency).",
+            "word_count": 474,
+            "images": [],
+            "warnings": [
+              "nested lists: flattened"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/FHSST_Computer_Literacy/Contents",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3283312",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=FHSST_Computer_Literacy/Contents&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Computers in all walks of life",
+            "content_markdown": "Computers in all walks of life\n\nSample Text for Computers in Every Day Life\n\nThe Social Origins of Ubiquitous Computing\n\nIn 1991, Scientific American published Mark Weiser's article 'The Computer for the 21st Century' and planted the seed for a new paradigm in computing that is arguably set to dominate the coming decades. In the late 1980s, researchers at Xerox Palo Alto Research Center (PARC) moved away from personal computing - which they understood as forcing computers to the centre of our attention - and towards what they called ubiquitous computing, or Ubicomp, which 'takes into account the natural human environment and allows the computers themselves to vanish into the background' (Weiser, 1991: 1). In other words, they were interested in 'invisible' computers that would allow us to focus on life beyond computational devices. According to Weiser, not only would ubiquitous computing liberate us from the constraints of desktop computing, it would free us from equally isolating immersive and simulated virtual reality environments. From the perspective of design, ubiquitous computing was also novel because Weiser's inspiration came from the social and cultural realms more than from the technological (Weiser, 1993a).\n\nAnne Galloway | Resonances & Everyday Life: Ubiquitous Computing & the City (Draft) – www.purselipsquarejaw.org/...",
+            "word_count": 201,
+            "images": [],
+            "warnings": [
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/FHSST_Computer_Literacy/Contents/Computers_in_all_walks_of_life",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3283311",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=FHSST_Computer_Literacy/Contents/Computers_in_all_walks_of_life&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Digital Technologies"
+    },
+    {
+      "level": "SSS",
+      "subject": "Digital Technologies"
+    }
+  ]
+}

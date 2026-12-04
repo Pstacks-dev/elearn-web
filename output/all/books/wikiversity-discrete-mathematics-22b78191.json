@@ -1,0 +1,61 @@
+{
+  "level": "JSS",
+  "subject": "Mathematics",
+  "course": {
+    "title": "Discrete mathematics",
+    "source_url": "https://en.wikiversity.org/wiki/Discrete_mathematics",
+    "lesson_count": 2,
+    "word_count": 111,
+    "pages_found": 2,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Number theory",
+            "content_markdown": "Considered by many as the most beautiful branch of mathematics, Number Theory is the study of the properties of numbers, especially integers and natural numbers.\n\n## Factorization\n\nDiscovering the prime factors of a number is covered in our resource on factorization.\n\n## See also\n\n- Number Theory\n- Introduction to Math for Computer Programming\n- Introductory Discrete Mathematics for Computer Science\n- Topic:Discrete Mathematics for Computer Science\n- Discrete mathematics/Number theory\n- Topic:Discrete mathematics\n- Topic:Discrete Maths for Olympiads\n- Computer science program\n- Topic:Discrete Mathematics for Computer Science\n- School:Mathematics",
+            "word_count": 85,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Discrete_mathematics/Number_theory",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2424324",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Discrete_mathematics/Number_theory&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Computability",
+            "content_markdown": "## Measuring Computational Complexity\n\n### Counting Steps\n\n### Performance Profiling\n\n### Asymptotic Complexity\n\n#### Big-O Notation\n\n#### Little-O and Other Notations\n\n## Analyzing Asymptotic Complexity\n\n## NP-Completeness and Intractability\n\n## Uncomputable problems\n\n### The Halting Problem",
+            "word_count": 26,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Discrete_mathematics/Computability",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2613719",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Discrete_mathematics/Computability&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Mathematics"
+    }
+  ]
+}

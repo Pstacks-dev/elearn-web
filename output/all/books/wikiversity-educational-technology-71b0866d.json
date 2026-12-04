@@ -1,0 +1,155 @@
+{
+  "level": "JSS",
+  "subject": "Basic Science and Technology",
+  "course": {
+    "title": "Educational Technology",
+    "source_url": "https://en.wikiversity.org/wiki/Educational_Technology",
+    "lesson_count": 8,
+    "word_count": 1798,
+    "pages_found": 8,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Learning Environments",
+            "content_markdown": "Learning environments are web-based education systems that may provide access to classes, class content, tests, homework, grades, assessments, and other external resources such as academic or museum website links. They may also contain social spaces where students and instructors can interact through threaded discussions or chat.\n\n## Pros\n\n- Learning environments provide a web-based solution for course content, discussion, and assessments.\n- Course modules and assessments for different disciplines are available from a variety of publishers.\n\n## Cons\n\n- Faculty may resist using the learning environment, staying with more traditional delivery methods.\n- For-profit learning environments can be very expensive to lease.\n- Open source learning environments are more cost effective, but may require more effort to support.\n\n## Examples\n\n- Blackboard Learning System\n- Desire2Learn\n- Edmodo\n- Moodle\n- Schoology\n\n## See Also\n\n- Wikipedia: Virtual learning environment\n- Wikipedia: Learning management system\n- Wikipedia: List of learning management systems\n\n## References",
+            "word_count": 136,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Learning_Environments",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2144279",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Learning_Environments&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Asynchronous Learning",
+            "content_markdown": "Asynchronous learning is a student-centered teaching method that uses online learning resources to facilitate information sharing outside the constraints of time and place among a network of asynchronous system of learning. It plays a vital role in engaging students learning. Asynchronous method of learning is easily available at online platforms.\n\nExample: NPTEL, SWAYAM platforms which occurs with the pre-recorded sessions of the teacher and learner can listen to it whenever the individual is at leisure time\n\n## Pros\n\n- Discussion boards provide a social presence and opportunity for engagement based on the Community of Inquiry learning model.\n- Public discussion boards may have more current and more relevant information, depending on the topic.\n- Blogs provide one to many communication on a variety of information on topics.\n- Wikis provide collaborative learning opportunities and enhance the communication of learners.\n\n## Cons\n\n- Blog and Wikipedia information is only as accurate as the sources, and may be outdated or abandoned.\n\n## Examples\n\n- Discussion boards\n- Blogs\n- Wikis\n\n## Resources\n\n- Blogger\n- Canva\n- Google Sites\n- Piazza\n- PortfolioGen\n- Remind\n- Striking.ly\n- Weebly\n- WordPress\n- Weblium\n\n## See Also\n\n- Collaborative Learning\n- Wikipedia: Asynchronous learning\n\n## References",
+            "word_count": 178,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Asynchronous_Learning",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2697629",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Asynchronous_Learning&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Synchronous Learning",
+            "content_markdown": "Synchronous learning is a learning environment in which everyone takes part at the same time. Options include shared audio, video, and desktop or application sharing.\n\n## Pros\n\n- Synchronous learning allows students to ask questions and receive feedback in real time.\n- Many synchronous meeting tools are now free for small groups of users.\n\n## Cons\n\n- Synchronous learning requires everyone who participates to be available at the same time.\n- Synchronous meeting may take more time collectively than asynchronous alternatives.\n\n## Examples\n\n- Adobe Connect\n- Blackboard Collaborate\n- Google Hangouts\n- Skype\n- WebEx\n\n## See Also\n\n- Wikipedia: Synchronous learning\n- Wikipedia: Comparison of web conferencing software\n\n## References",
+            "word_count": 96,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Synchronous_Learning",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1737880",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Synchronous_Learning&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Open Educational Resources",
+            "content_markdown": "Open educational resources (OER) are freely accessible, openly licensed documents and media that are useful for teaching, learning, educational, assessment and research purposes.\n\n## Pros\n\n- Open educational resources provide free courses, textbooks, modules, lessons, collections, etc. that are available for commercial and sometimes only non-commercial use.\n\n## Cons\n\n- Relevant content may be difficult to locate.\n- Quality varies depending on the source.\n- Content may or may not be peer reviewed.\n\n## Examples\n\n- MERLOT\n- Wikibooks\n- Wikimedia Commons\n- Wikiversity\n\n## See Also\n\n- Open Educational Resources\n- Wikipedia: Open educational resources\n\n## References",
+            "word_count": 83,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Open_Educational_Resources",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2143352",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Open_Educational_Resources&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Social Networking",
+            "content_markdown": "Social networking services are platforms to build relationships among people who, share interests, activities, backgrounds or real-life connections.\n\n## Pros\n\n- Provides a social presence and opportunity for engagement based on the Community of Inquiry learning model.\n\n## Cons\n\n- According to Pew Research, only Facebook is used by a majority of adult learners. Other social networking services have less than 25% penetration among this audience.\n- Many adult learners are uncomfortable mixing their work, personal, and educational social networks.\n\n## Examples\n\n#### Social Networking\n\n- Blogger\n- Facebook\n- Google+\n- LinkedIn\n- Instagram\n- Pinterest\n- Tumblr\n- Twitter\n\n#### Social Bookmarking\n\n- Delicious\n- Diigo\n\n## See Also\n\n- Wikipedia: Social networking service\n- Wikipedia: Social bookmarking\n\n## References",
+            "word_count": 100,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Social_Networking",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1749557",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Social_Networking&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Learning Tools",
+            "content_markdown": "Social learning tools are those tools used for pedagogical and androgogical purposes that utilize social software and/or social media in order to facilitate learning through interactions between people and systems. Some of those tools can be used in education as collaborative technology such as mobile apps. Mobile apps are a technology application developed on a small wireless computing device, such as mobile phones and tablets, rather than using laptops and computers. Each app provides limited and isolated functionality, whereas acts as individual software units with limited function. This use of software has been popularized by Apple Inc. and its App Store, which sells thousands of applications for the iPhone, iPad and iPod Touch [2].\n\n1.1 The role of mobile apps as collaborative technology\n\nMobile devices enable improved access to existing desktop tools. The most common examples of mobile versions are email access on smartphones, instant messaging (IM) and Web conferencing tools. The tools and capabilities are generally familiar to users, whom quickly will adapt to the new possibilities with little need for explicit direction. This can manifest itself in various ways, but some common areas include using smartphones in an email \"triage\" capacity, deleting unimportant messages and saving important communications for action at the desktop [3].\n\n1.2 How do the apps enhance the academic education.\n\nThe Apps provide myriad ways to help students to learn new concepts and express their creativity. In other word, Apps can be used as a different tool of teaching in order to help students to learn faster within wider range. Actually the Apps of learning have similar features as apps of game, and that’s why children feel very comfortable with electronic gadgets and equipment. It is a fact that children can learn quickly through games and sporting activities[4]. In addition, the apps also help teachers achieving better performance in organizing, managing, and monitoring classroom activities Moreover, the apple’s App Store and Google’s Play Store have lots of Apps that benefit children with learning disabilities such as TapToTalk, Crazy Face Lite. Historically, access for students and in some countries to ICT (information and communication technology) has been limited. This posed a major barrier to the advancement of education. Now however, cellular and smartphone (depending on where you are from) is changing that reality. For example, in the city of Lahore, Pakistan, UNESCO runs a project of using SMS texts to distribute educational content to studs in disadvantaged areas. This project seeks to help students retain and strengthen their new literacy skills, which are usually stunted if there is not constant practice [5].\n\n1.3 Common file formats used in educational technology\n\nCommon file formats used in educational technology include PDF (Portable Document Format), which is ideal for sharing documents with consistent formatting across devices. Another widely used format is MP4, which is suitable for video content and allows for easy streaming and playback on various devices. E-books often use the EPUB format, providing a standardized way to publish digital books that can be read on e-readers, tablets, and computers. For interactive content, the HTML5 format is favored, as it enables the creation of web-based educational applications and multimedia resources. SCORM (Sharable Content Object Reference Model) is a specialized format used for e-learning courses, ensuring interoperability and compatibility with Learning Management Systems (LMS). Educational software often relies on proprietary file formats, such as Microsoft Word's .docx or PowerPoint's .pptx, for creating and sharing instructional materials. Open document formats like ODT (Open Document Text) and ODP (Open Document Presentation) offer alternatives to proprietary formats, promoting interoperability and accessibility. Audio content in educational technology can be stored in formats like MP3 for lectures, podcasts, and audio-based learning materials. File format choices in educational technology impact content accessibility, portability, and adaptability, making it essential for educators and developers to choose and convert formats that best meet their educational goals and the needs of learners[8]\n\n## Pros\n\n- Free or subscription-based dynamic learning tools with content that may be borrowed and adapted for a variety of uses.\n\n2.1 Use of using mobile apps in the classroom\n\nLearning Aid - students who have a smartphone can use various applications that are designed to assist in learning and designed just for students. Many of these smartphones have programs that are similar to what is found in a laptop or desktop computer. Being able to quickly look up facts on the internet is possible on many phones. Memory Aids - most cell phones have a camera these days, so children can use these to take pictures of things in class. This is great for science class, for example, where they may be exposed to certain creatures, plants and other things that they probably won't encounter anywhere else. This is much more effective that simply producing a quick sketch [6].\n\n## Cons\n\n- Free versions may have limited functionality.\n- Content provided by others may have been posted in violation of copyright.\n\n3.1 Others disadvantage of using mobile apps in the classroom:\n\nDistraction - by they’re taking selfies or texting in class, cell phones can be very detrimental to a student’s ability to pay attention in class. Interruptions - not only can cell phones cause distractions for individual students in class, but they can also interrupt the entire class. A ringing, beeping, or buzzing cell phone can disrupt a test, lecture, or study period. Cheating - putting cell phones and test times together can result in student dishonesty. Cell phones make it very easy for students to share answers, take photos of quizzes or tests, or look up answers online during testing. Some students may take photos of their notes or textbooks in order to reference them during testing. Inappropriate Use - many parents have rules about cell phone usage, but it’s harder to enforce those rules when your child is away from home. It’s easier to view inappropriate sites, and send lewd texts or sexual photos while students are in school than it is to do at home because of the lack of individual supervision students receive while at school [7].\n\n## Examples\n\n- Poll Everywhere\n- PowToon\n- Prezi\n- Quizlet\n- Remind101\n\n## See Also\n\n- Wikipedia: Social learning tools\n\n## References\n\n[2]Rouse, M. & Wingmore, I. (2013) – Mobile app [available from: http://whatis.techtarget.com/definition/mobile-app].\n\n[3]Mann, J. (2013) Gartner: Benefits of mobile collaboration [available from: http://www.computerweekly.com/opinion/Gartner-Benefits-of-mobile-collaboration].\n\n[4] Otakhor, EO. (2007) - Facilitating Improved Education Service Delivery in Nigerian Universities: The Relevance of Information and Communication Technology (ICT) Revolution [available from: http://www.academicjournals.org/journal/ERR/article-full-text-pdf/32CE38841525]\n\n[5]Leyden, A. (2015) – Why mobile learning apps are the future of Education [available from: https://www.examtime.com/blog/mobile-learning-apps-future-of-education/ ].\n\n[6]Cirelli, C. (2006) – Pros of cell phones in school [available form: http://cellphones.lovetoknow.com/Pros_of_Cell_Phones_in_School ].\n\n[7] Huckabay, C. (2015) - Disadvantages of allowing cell phones in high school [available from: http://living.alot.com/family/disadvantages-of-allowing-cell-phones-in-high-schools--3325 ].\n\n[8] https://oneconvert.com/pdf-converter",
+            "word_count": 1145,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Learning_Tools",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2601367",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Learning_Tools&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Emerging Technologies",
+            "content_markdown": "Emerging technologies broach new territory in some significant way, with new technological developments.\n\n## Pros\n\n- Keeping abreast of new developments can help institutions and faculty invest time and resources in promising directions.\n\n## Cons\n\n- Emerging technologies change so rapidly that it may be better to wait for wide adoption to avoid investing in a dead-end solution.\n\n## Resources\n\n- NMC Horizon Report 2014\n\n## References",
+            "word_count": 60,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Emerging_Technologies",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1737872",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Emerging_Technologies&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Sidebar",
+            "content_markdown": "",
+            "word_count": 0,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Educational_Technology/Sidebar",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1737882",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Educational_Technology/Sidebar&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Basic Science and Technology"
+    }
+  ]
+}

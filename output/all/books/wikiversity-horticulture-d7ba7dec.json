@@ -1,0 +1,54 @@
+{
+  "level": "JSS",
+  "subject": "Horticulture and Crop Production",
+  "course": {
+    "title": "Horticulture",
+    "source_url": "https://en.wikiversity.org/wiki/Horticulture",
+    "lesson_count": 1,
+    "word_count": 394,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Horticulture",
+            "content_markdown": "Welcome to the learning project on Horticulture!\n\nThe following is a suggested list of headings for a learning project. For more information, please read the directions. Please organise the page as you see fit.\n\n## Learning project summary\n\n- Project code: HRT\n- Suggested Prerequisites:\n- ...\n- ...\n- ...\n- Time investment:\n- Assessment suggestions:\n- Portal: Portal:...(List main portal/s here)\n- School: School:... (List main school/s here)\n- Department: Topic:...\n- Stream:\n- Level:\n\n## Content summary\n\nStudents will develop a broad understanding of the components of horticultural theory and can participate in suggested practical activities to enhance the theoretic knowledge garnered from the materials.\n\n## Goals\n\nThis learning project aims give students the knowledge to:\n\n- Collect and classify plants\n- Acquire specialist knowledge\n- Plan and manage long term weed, pest & disease control\n- Establish and maintain turf\n- Design plant displays\n- Manage plant health\n- Manage a controlled growing environment\n- Assess trees\n\n## Contents\n\nDef. the \"art or science of cultivating gardens\" is called horticulture.\n\nDef. \"the process or action of cultivating of the soil, particularly in\" an \"outdoor area containing one or more types of plants\" is called gardening.\n\n### Learning materials\n\nAdd learning materials here. See also the box below.\n\n### Readings and other resources\n\nEach project/lesson/activity may have a suggested reading selection. For example:\n\n- w: Horticulture\n- b: ...\n- ...\n\n### Lessons\n\n- Lesson 1: How to Identify plants\n- Lesson 2: [[//]]* ...\n\n### Activities\n\n- Activity 1:\n- Activity 2:\n\n### Assignments\n\n### Tests and quizzes\n\n- Quiz 1:\n- Quiz 2:\n- Test 1:\n- ...\n\n## Subpages\n\nSubpages can be created - using the syntax '[[/concepts/]]' (for concepts involved in this learning project & without the quotes).\n\n## Active participants\n\nActive participants in this Learning Group\n\n- --Marshallsumter (discuss • contribs) 05:32, 17 September 2021 (UTC)\n\n## Inactive participants\n\n- HortMan 12:28, 6 April 2008 (UTC)\n\nLearning materials Learning materials and learning projects are located in the main Wikiversity namespace (i.e. without any prefix such as 'Topic:' or 'School:'). Simply make a link to the name of the learning resource, lesson, or learning project (these are independent pages in the main namespace, and sometimes subpages when appropriate) and start writing! You should also read about the Wikiversity:Learning model. Lessons should center on learning activities for Wikiversity participants. Learning materials and learning projects can be used by multiple projects - and you are encouraged to cooperate with other departments that use the same learning resource.\n\n## See also\n\n- Agronomy\n- Alcohols\n- Aquaculture\n- Forestry\n- Fruit and its importance\n- Glandular system\n- Horticulture\n- Medicine\n- Minerals\n- Oils\n- Plants\n- Pomology\n- Waxes\n\n## References\n\n## External links",
+            "word_count": 394,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/SF_Japanese_Garden.JPG/250px-SF_Japanese_Garden.JPG?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Horticulture",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2832380",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Horticulture&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Horticulture and Crop Production"
+    },
+    {
+      "level": "SSS",
+      "subject": "Horticulture and Crop Production"
+    }
+  ]
+}

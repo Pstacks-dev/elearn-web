@@ -1,0 +1,45 @@
+{
+  "level": "JSS",
+  "subject": "Livestock Farming",
+  "course": {
+    "title": "Animal Husbandry",
+    "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry",
+    "lesson_count": 1,
+    "word_count": 627,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Animal Husbandry",
+            "content_markdown": "Animal science is the agricultural practice of breeding and raising livestock. As such, it is a vital skill for farmers and, in some countries, a form of art. Other countries have strict laws on the qualifications needed to treat animals and ensure that scientific methods are used to care for them.\n\nThe science of animal husbandry, called animal science, is taught in many universities and colleges around the world. Students of animal science may pursue degrees in veterinary medicine following graduation, or go on to pursue master's degrees or doctorates in disciplines such as nutrition, genetics, and breeding, or reproductive physiology. Graduates of these programs may be found working in the veterinary and human pharmaceutical industries, the livestock and pet supply and feed industries, or in academia.\n\nThe specialisations in animal husbandry include the following\n\nA. Genetics and Biodiversity.\n\nThis specialisation focuses on the genetic improvement of various animal species in relation to their environment, by integrating quantitative, biological and molecular approaches.\n\nB. Nutrition and Metabolism.\n\nThis specialisation aims to understand the relation between nutritional demands, diet formulation, digestion and metabolism in animals, and their responses in terms of growth, production and waste.\n\nC. Global and Sustainable Production.\n\nThis specialisation combines knowledge from different disciplines (such as animal sciences, economics and social sciences) to study the development of sustainable animal systems across the world.\n\nD. Adaptation, Health and Behaviour.\n\nThis specialisation studies the effects of the direct environment on physiological responses of individual animals and groups of animals, and what these responses mean for animal health and welfare.\n\nE. Molecule, Cell and Organ Functioning.\n\nThis is a fundamental specialisation looking into mechanisms and processes at all levels of physiology: from molecules to organs to whole animals.\n\nRole of Animal Husbandry in Human Welfare.\n\nAnimal husbandry is beneficial to human beings in the following ways:\n\n### Dairy Products\n\nAnimals such as cows, goats, sheep, etc. are the major source of milk and milk products such as yoghurt, cheese, butter, etc.\n\n### Meat\n\nAnimals such as cows, buffaloes, pigs, and goats are reared for their meat. Their meat is a rich source of dietary protein.\n\n### Land Management\n\nThe livestock is sometimes grazed to control the growth of weeds on agricultural land. The dry shrubs in the areas that are prone to wildfire are eaten by goat and sheep, which reduces the risk of fire.\n\n### Manure\n\nThe excreta, blood and bones of animals are used as manure. The manure is spread on the fields to increase the crop yields and crop production. It is also used as fuel for fires and as plaster for walls and floor.\n\n### Labour\n\nAnimals are a source of non-human labour. They are used for ploughing fields, transporting goods and military functions. For ag., horses, yaks and donkeys are used for such purposes.\n\nAnimals such as cows, goats, sheep, etc. are the major source of milk and milk products such as yoghurt, cheese, butter, etc.\n\n### Meat\n\nAnimals such as cows, buffaloes, pigs, and goats are reared for their meat. Their meat is a rich source of dietary protein.\n\nAdvantage of Animal Husbandry.\n\n1. Animal husbandry helps us in providing proper feed, proper shelter and protection against diseases to the domestic animals. Thus, animal husbandry helps in proper management of the domestic animals.\n\n2. Animal husbandry helps us in developing high yielding breeds of various domestic animals through cross breeding. Thus, animal husbandry increases the availability of various food products such as milk, eggs and meat, which are obtained from domestic animals.\n\n3. Animal husbandry helps in raising the living standard of farmers. As a result of higher production of animal products, the income of farmers increases.\n\n## Readings\n\n- Wikipedia: Husbandry\n- Wikipedia: Poultry farming\n\n## External links\n\n- Tattooing Goats 2\n- August 2008 Trees Kill Odors And Other Emissions From Poultry Farms",
+            "word_count": 627,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2233816",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Animal_Husbandry&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Livestock Farming"
+    },
+    {
+      "level": "SSS",
+      "subject": "Livestock Farming"
+    }
+  ]
+}

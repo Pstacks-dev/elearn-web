@@ -1,0 +1,345 @@
+{
+  "level": "JSS",
+  "subject": "Nigerian Languages",
+  "course": {
+    "title": "Yoruba",
+    "source_url": "https://en.wikibooks.org/wiki/Yoruba",
+    "lesson_count": 18,
+    "word_count": 2662,
+    "pages_found": 18,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Lesson 1",
+            "content_markdown": "## Salutation\n\nDepending on the time of the day, different salutations may be used.\n\n- Ẹ káàárọ. - good morning\n- Ẹ káàsán. - good afternoon\n- Ẹ Káalẹ́.. - good evening\n- Ó dàárọ̀. - good night\n\nIf you are talking to someone who is the same age or younger than you, you greet differently.\n\n- Káàárọ.\n- Káàsán.\n- Káalẹ́.\n\nTo present yourself, you can use the following expression:\n\n- Orúkọ mi ni ... - My name is...\n\nTo ask how the person is:\n\n- Ṣe dáadáa nì? - How are you?\n\n- Gbogbo ẹbí ńkọ́? -How is your family?\n- Níbo lo wà ?-Where are you?\n\nYorùbá has salutation for every occasion and situation. Examples:\n\nẸ kú ìjókòó (sitting) Ẹ kú ìdúró (standing) Ẹ kú iṣẹ́. (Working) Ẹ kú ìgbádùn (enjoyment) Ẹ kú ojú oorun (sleeping)",
+            "word_count": 120,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Lesson_1",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4671206",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Lesson_1&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Pronunciation",
+            "content_markdown": "The Yoruba alphabet is simple as the Famous English alphabet. The Yoruba alphabet is below;\n\nÀà Bb Dd Ee Ẹẹ Ff Gg GBgb Hh Ii Jj Kk Ll Mm Nn Oo Òó Pp Rr Ss Ṣṣ Tt Uu Ww Yy\n\nThe structure of Yoruba syllables is slightly different from English. There are three kinds of syllables that may be formed:\n\n- Consonant + vowel\n- Vowel alone\n- Syllabic nasal\n\n## Consonants\n\nLetter | IPA | Pronunciation of the letter (English approximation)\nB b | b | Like in English\nCh ch | t͡ʃ | Used in only some dialects, like \"cheese\" in English\nD d | d | Like in English\nF f | f | Like in English\nG g | g | Like in goal\nGb gb | ɡ͡b | G and b pronounced simultaneously\nH h | h | Like in English\nJ j | d͡ʒ | Somewhere between English j and y\nK k | k | Slightly aspirated like in English\nL l | l | Hard like in British English\nM m | m | Like in English\nP p | k͡p | K and p pronounced simultaneously\nR r | r~ɹ | Either trilled or like in English\nS s | s | Like in sit\nṢ ṣ | ʃ | Like in English sh\nT t | t | Slightly aspirated like in English\nV v | ʋ | Somewhere between v and w\nY y | j | Like in yes\n\nIn Benin, Ṣ/ṣ and V/v are represented, respectively, as Sh/sh and W/w.\n\n## Vowels\n\nLetter | IPA | Pronunciation of the letter (English approximation)\nA a | a | Like a in father\nE e | e | Almost like in say, but a single release\nẸ ẹ | ɛ | Like in \"well\"\nI i | i | Like in see\nI i | ɪ | Used only in some dialects, like bit\nO o | o | Like in low, but a single release\nỌ ọ | ɔ | Like in \"mom\"\nU u | u | Like in you\nU u | ʊ | Used in only some dialects, like hook\n\nIn Benin, Ẹ/ẹ and Ọ/ọ are represented, respectively, as Ɛ/ɛ and Ɔ/ɔ.\n\n## \"N\"\n\nThe letter n, in Yoruba, does not exist as a phoneme, but it may have three uses, depending on the context:\n\n- Syllabic nasal\n- Nasal vowel\n- Allophone of \"l\"\n- The letter \"m\"\n\n### Syllabic nasal\n\nWhen a syllable is formed only by an n, it is called a syllabic nasal. It may have different pronunciations, depending on the following consonants.\n\nWhen it precedes a vowel it is a velar nasal /ŋ/, like in sing. In other cases its place of articulation is homorganic with the following consonant, using the same place of articulation.\n\n### Nasal vowel\n\nWhen n follows a vowel by the end of the syllable, it causes the preceding vowel to be nasalised. The vowel may either be ẹ, i, ọ or u, that get a nasal vibration during their respective realisations. Sometimes, nasal ọ sounds pretty much like nasal a. However, vowels e and o cannot be nasalised.\n\nSometimes, nasal vowels are not represented not by a preceding, but by a succeeding n (see below.)\n\nIn IPA, nasalisation is represented by a tilde (~) over the vowel.\n\n### Allophone of l\n\nThe letter l can never precede a nasal vowel. If it appears in such environment, the nasal vowel is written as oral (that is, without the succeeding n) and the l is written as n, pronounced /n/, like in English.\n\n### The letter \"m\"\n\nThe letter m is also a nasal vowel. However, it is only used for the letters b and p. An example would be the word \"jambà\" which means crash.\n\n## Tone\n\nYoruba is a tonal language with three level tones: high, low, and mid (or \"the default tone\".)\n\nEvery syllable must have at least one tone, a syllable containing a long vowel can have two tones. Contour tones (i.e. rising or falling tone melodies) are usually analysed as separate tones occurring on adjacent tone bearing units (morae) and thus have no phonemic status.\n\nTones are marked by use of the acute accent for high tone (⟨á⟩, ⟨ń⟩), the grave accent for low tone (⟨à⟩, ⟨ǹ⟩). Mid is unmarked, except on syllabic nasals where it is indicated using a macron (⟨a⟩, ⟨n̄⟩).\n\nColloquial writing and even some literary texts may ignore diacritics, usually these representing tone, but also the dot used under e, o and s, seen as completely different letters.",
+            "word_count": 709,
+            "images": [],
+            "warnings": [
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Pronunciation",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4417712",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Pronunciation&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Word order in Yoruba",
+            "content_markdown": "Yoruba word order (also known as linear order) is the order of the syntactic constituents of a language. The normal word order in Yoruba is Subject-Verb-Object, here are some examples,\n\n1. Bàbá ra bátá ‘Father buy shoes.’ Adjectives usually follow nouns.\n2. Ajá funfun ‘Dog white’. ‘Adverbials usually follow verbs.",
+            "word_count": 50,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Word_order_in_Yoruba",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4397711",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Word_order_in_Yoruba&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Verbs",
+            "content_markdown": "Verbs in Yoruba is called ̀̀̀̀ọ̀rọ̀ ise .\n\nNumber | English Verb | Yoruba Verb |  | Examples and Meaning | Notes\n1 | Eat | Jẹ |  | Jẹ ewà :Eat Beans | Jẹun: Eating.Jẹun is used when a person or animal is eating at the moment.\n2 | Drink | Mu |  | Mu omi:Drink water | Mumi can be used instead of Mu omi also Muti or Mu ọti(Drink Alcohol)\n3 | Call | Pè |  | Pè àwọn omo: Call the children | It could also mean pronounce. E.g Pè Orúkọ mi(Call my name or pronounce my name)\n5 | Walk | Rin |  | Ade n rin lo kilassi: Ade is walking to class | Rin: Walking or to walk. Rin is used when a person is moving from one place to another\n4 | Sleep | Sùn |  | Mo tí sùn lana(I have slept yesterday{literal translation}) | Orun also means sleep but it is used as a noun.E.g Oún Sùn Orun (He is Sleeping)\n5 | Accept | Gba |  | Mole gba ye | Gba is used when someone accept or is given or offer something\n6 | Added | Dapo |  | Oun lodapo mo | Dapo is used when one thing is mixed with another. It could also mean a name of a person\n7 | Admit | Gba |  | e gba be | When someone admit. This deferent from the Gba in accept. The pronunciation is the major defference\n8 | Adviced | Imoran |  | Won fun ni imoran | Imoran is used when you advice someone\n9 | Agree | Fara mo |  | Mo le fara mo iyen | In English this means; I can agree with that\n10 | Allow | Gba |  | Oun logba | In English this means; she allows it\n11 | I Spoke | Mo Soro |  | Mo n soro | In English this means; i am speaking\n12 | I wrote | Mo kowe |  | Mo n kowe | In English this means; i am writing\n13 | I drove | Mo wa moto |  | Mo n wa moto | In English this means; i am driving",
+            "word_count": 306,
+            "images": [],
+            "warnings": [
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Verbs",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4418320",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Verbs&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Nouns",
+            "content_markdown": "Noun in Yoruba is called ̀̀̀̀Eka Oro Oruko.\n\nNumber | English Noun | Yoruba Noun\n1 | Dog | Aja\n2 | Car | Oko\n3 | Arm | Apa\n4 | Teeth | Eyin\n5 | Eye | Oju\n6 | Ear | Eti\n7 | Tongue | Ahon\n8 | Toe | Omo Ese\n9 | Thumb | Omo Ika\n10 | Throat | Ofun\n11 | Stomach | Ikun\n12 | Shoulder | Ejika\n13 | Nose | Imu\n14 | Mouth | Enu\n15 | Neck | Orun\n16 | Hair | Irun\n17 | Knee | Orikun\n18 | Cheeks | Ereke/eeke",
+            "word_count": 70,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Nouns",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4298076",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Nouns&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Food and Fruits",
+            "content_markdown": "English Name | Yoruba Name | Notes\nOrange | Ọsàn òrom̀bó | Fruit\nPaw-paw | Ìbẹ́pẹ | Fruit\nBanana | Ọ̀gẹ̀dẹ̀ | Fruit\nLime | Ọsàn wẹ́wẹ́ | Fruit\nCorn | Àgbàdo | Fruit\nCherry | Àgbálùmọ́ | Fruit\nBeans | Ẹ̀wà | Food\nRice | Ìrẹsì | Food\nBread | Búrẹ́dì | Food\nPottage | Àsáró | Food\nBeans Cake | Àkàrà | Food\nGarden Egg | Ikàn | Fruit\nCassava | Ẹ̀gẹ́ | Food\nBean pudding | Mọ́í-mọ́í | Food\nPlaintain | Ọ̀gẹ̀dẹ̀ | Fruit\nPap | Ògì | Food\nYam | Iṣu | Food\nPounded yam | Iyán | Food\nSugarcane | Rèké | Fruit\nCoconut | Àgbọn | Fruit\nPineapple | Ọ̀pẹ òyìnbó | Fruit\nMango | Máńgòrò | Fruit\nPotato | Ànàmọ́/Kúkúǹdùnkún | Food\nCocoyam/Taro | Iṣu Kóókò | Food",
+            "word_count": 100,
+            "images": [],
+            "warnings": [
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Food_and_Fruits",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4461172",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Food_and_Fruits&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Adjectives",
+            "content_markdown": "Yoruba Adjectives are words that describe or modify another person or thing in the sentence. Here are some examples:\n\nNumber | English Adjectives | Yoruba Adjectives\n1 | Black | Dudu\n2 | Red | Alawo eje\n3 | A green tree | Igi Alawo ewe\n4 | A tall building | Ile giga\n5 | A very good friend | Ore todara pupo\n6 | A very old man | Arugbo Okunrin\n7 | Deep | Jin\n8 | Tall | Ga\n9 | Long | Gun\n10 | Deep | Jin\n11 | White | Alawo efun\n12 | Big | Nla\n13 | Narrow | Tinrin\n14 | Small | Kekere\n15 | Thick | Nipon\n16 | Wide | Gboro\n17 | Straight | Tooro\n18 | Salty | Iyo ja\n19 | Difficult | Ole\n20 | Easy | Irorun\n21 | Sweet | Dun",
+            "word_count": 106,
+            "images": [],
+            "warnings": [
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Adjectives",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4300890",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Adjectives&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Pronouns",
+            "content_markdown": "Yoruba pronouns are words that are used instead of a noun. Here are some examples:\n\nNumber | English Pronoun | Yoruba Pronoun\n1 | I | Emi\n2 | You | Iwo\n3 | He | Oun\n4 | We | Awa\n5 | They | Awon\n6 | Me | Emi\n7 | My | Temi\n8 | His | Toun\n9 | Theirs | Tawon\n10 | Mine | Temi\n11 | Our | Tiwa",
+            "word_count": 53,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Pronouns",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4301734",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Pronouns&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Prepositions",
+            "content_markdown": "Yoruba Prepositions are Position and direction that are expressed by the prepositions in combination with spatial relational nouns, Here are some examples:\n\nNumber | English Prepositions | Yoruba Prepositions\n1 | top | ori\n2 | down | ilẹ̀\n3 | inside | inú\n4 | Edge | etí",
+            "word_count": 39,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Prepositions",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4341638",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Prepositions&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Conjunctions",
+            "content_markdown": "Yoruba conjunction are words that are used to connect words, phrases, and clauses. Here are some examples:\n\nNumber | English Conjunctions | Yoruba Conjunctions\n1 | After | lẹ́yìn\n2 | Although | bí ó tilẹ̀ jẹ́ pé\n3 | As much as | níwọ̀n ìgbà tí\n4 | But | ṣùgbọ́n\n5 | Because | nítorí (pé)\n6 | And | àti\n7 | Or | tàbí\n8 | With | pẹ̀lú\n9 | So | nítorí náà\n10 | until | títí tí\n11 | Yet | síbẹ̀síbẹ̀ (náà)\n12 | Unless | àyàfi\n13 | For | torí\n14 | Either...or | Yálà...tàbí\n15 | If | tí",
+            "word_count": 86,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Conjunctions",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4461181",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Conjunctions&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Adverbs",
+            "content_markdown": "Yoruba adverbs are part of speech. Generally they're words that modify any part of language other than a noun. Adverbs can modify verbs, adjectives (including numbers), clauses, sentences and other adverbs. Here are some examples:\n\nNumber | English Adverbs | Yoruba Adverbs\n1 | Tomorrow | Ola\n2 | Soon | Laipe yi\n3 | later | Tobaya",
+            "word_count": 50,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Adverbs",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4341633",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Adverbs&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Numbers",
+            "content_markdown": "1- Oókan 2- Eéjì 3 - Ẹẹ́ta 4 - Ẹẹ́rin 5- Aárùn-ún 6- Ẹẹ́fà 7- Eéje 8 - Ẹẹ́jọ 9 - Ẹẹ́sàán 10- Ẹẹ́wàá 11 - Ọọ́kànlá 12- Eéjìlá 13- Ẹẹ́tàlá 14 - Ẹ́rìnlá 15 - Márùndínlógún/Mẹ́ẹ̀ẹ́dógún 16 - Ẹ́rìndínlógún 17 - Ẹ́tàdínlógún 18 - Éjìdínlógún 19 - Ọ́kàndínlógún 20 - Ogún 21 - Ọ́kànlélógún 22 - Méjìlélógún 23 - Mẹ́tàlélógún 24 - Mẹ́rìnlélógún 25 - Márùndínlọ́gbọ̀n 26 - Mẹ́rìndínlọ́gbọ̀n 27 - Mẹ́tàdínlọ́gbọ̀n 28 - Méjìdínlọ́gbọ̀n 29 - Ọ̀kándínlọ́gbọ̀n 30 - Ọgbọ̀n 40 - Ogójì 50 - Àádọ́ta 60 - Ọgọ́ta 70 - Àádọ́rin 80 - Ọgọ́rin 90 - Àádọ́rùn-ún 100 - Ọgọ́rùn-ún 101 - Ọ́kàn lé lọ́gọ́rùn-ún 102 - Méjì lé lọ́gọ́rùn-ún 103 - Mẹ́tà lé lọ́gọ́rùn-ún 104 - Mẹ́rìn lé lọ́gọ́rùn-ún 105 - Márùn dín láàádọ́fà 110 - Àádọ́fà 120 - Ọgọ́fà 130 - Àádọ́je 140 - Ọgọ́je 150 - Àádọ́jọ 160 - Ọgọ́jọ 170 - Àádọ́sàn-án 180 - Ọgọ́sàn-án 190 - Àádọ́wàá 200 - Igba 300 - Ọ̀ọ́dúnrún 400 - Irinwó 500 - Ẹ̀ẹ́dẹ́gbẹ̀ta 600 - Ẹgbẹ̀ta 700 - Ẹ̀ẹ́dẹ́gbẹ̀rin 800 - Ẹgbẹ̀rin 900 - Ẹ̀ẹ́dẹ́gbẹ̀rún 1,000 - Ẹgbẹ̀rún 2,000 - Ẹgbẹ̀wá/Ẹgbàá 2,500 - Ẹ̀ẹ́dẹ́gbẹ̀tàlá 3,000 - Ẹgbẹ̀ẹ̀ẹ́dógún 4,000 - Ẹgbààjì 5,000 - Ẹ̀ẹ́dẹ́gbàta 6,000 - Ẹgbàáta 7,000 - Ẹ̀ẹ́dẹ́gbàrin 8,000 - Ẹgbàárin 9,000 - Ẹ̀ẹ́dẹ́gbàrún 10,000 - Ẹgbààrún 20,000 - Ọ̀kẹ́ 50,000 - Ọ̀kẹ́ méjì (àti) ààbọ̀ 100,000 - Ọ̀kẹ́ márùn-ún 1,000,000 - Àádọ́ta ọ̀kẹ́ / egberun egberun / egbelegbe\n\n10,000,000 - egbelegbe mewaa\n\n100,000,000 - egbelegbe ogorun\n\n1,000,000,000 - egbelegbéji\n\n10,000,000,000 - egbelegbéta 100,000,000,000 - egbelegbérin\n\n1,000,000,000,000 - egbelegbarun\n\n10,000,000,000,000 - egbelegbéfà\n\n100,000,000,000,000 - egbelegbèje\n\n1,000,000,000,000,000 - egbelegbéjo",
+            "word_count": 332,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Numbers",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4681306",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Numbers&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Phrases in Yoruba",
+            "content_markdown": "Yoruba phrases called expression in some contexts is a group of words or singular word acting as a grammatical unit This page will include greetings, questions, emergency and survival expressions, asking for direction, language practice, introducing yourself, holiday wishes, and finally some travel phrases. Here are examples of travel phrases,\n\nNumbers | phrases in Yoruba | English meaning\n1. | mo gba aye sile | I have a reservation (hotel)\n2. | elo ni fun ale kan | What is the charge per night?\n3. | se won ti gba ijoko yi | Is this seat taken?\n4. | aduro-tini nile ounje | Waiter",
+            "word_count": 94,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Phrases_in_Yoruba",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4341635",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Phrases_in_Yoruba&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Idioms in Yoruba",
+            "content_markdown": "Idiomatic expression in Yoruba is an expression whose meanings cannot be inferred from the meanings of the words that make it up.\n\nNumber | English meaning | Yoruba meaning\n1 | In trouble | Fori jale agbon\n2 | Stingy | Je Ori ahun\n3 | The secret has been leaked | Akara tu si epo\n4 | Make unnecessary enquiry | Tun ifun oro\n5 | Spend without saving | Fi owo mewa jeun",
+            "word_count": 63,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Idioms_in_Yoruba",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4341639",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Idioms_in_Yoruba&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Proverbs in Yoruba",
+            "content_markdown": "Yoruba proverb is a simple and insightful, traditional saying that expresses a perceived truth based on common sense or experience. Proverbs are often metaphorical and use formulaic language.\n\nNumber | English Proverb meanings | Yoruba Proverbs meanings\n1 | Both the tortoise that taunts a hungry snake are edible meat (preys) to a hungry hunter. | Ebi npa ejo, ahun nyan, ati ahun ati ejo, eran jije ni fun olode.\n2 | Do not falter if you are being chased as one is getting tired so is the one chasing you | Eniti eegun nlepa ko roju , bi o ti n re eniyan beni o n re araorun\n3 | Passers-by are the first to bring the news that the corn is ripe | Ero ona ni royin oka to gbo\n4 | A protruded tooth is a problem to the mouth | Eyin to ta yo,wahala enu ni\n5 | When a king's palace burns down, the re-built palace is more beautiful. | Ile oba t'o jo, ewa lo busi\n6 | All lizards lie flat on their stomach and it is difficult to determine which has a stomach ache | Gbogbo alangba lo d'anu dele, a ko mo eyi t'inu nrun\n7 | Charity begins at Home | Ile la ti n ko eso re ode\n8 | The person that eat late, will not eat spoiled food | A pę ko to jęun, ki ję ibaję\n9 | There is danger at Longę's farm (Longę is a name of a Yoruba Legend), Longę himself is danger | Eewu bę loko Longę, Longę fun ara rę eewu ni\n10 | If a big masquerade claims it doesn't see the smaller masquerade, the small masquerade will also claim it doesn't see the big masquerade | Bi Ēēgun nla ba ni ohùn o ri gontò, gontò na a ni ohùn o ri Ēēgun nla",
+            "word_count": 293,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4395524",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Proverbs_in_Yoruba&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Vocabulary",
+            "content_markdown": "### Roots\n\nMost verbal roots are monosyllabic of the phonological shape CV(N), for example: dá (to create), dán (to polish), pọ́n (to be red). Verbal roots that do not seem to follow this pattern are mostly former compounds in which a syllable has been elided. For example: nlá (to be large), originally a compound of ní (to have) + lá (to be big) and súfèé (to whistle), originally a compound of sú (to eject wind) + òfé or ìfé (a blowing). Vowels serve as nominalizing prefixes that turn a verb into a noun form.\n\nNominal roots are mostly disyllabic, for example: abà (crib, barn), ara (body), ibà (fever). Monosyllabic and even trisyllabic roots do occur but they are less common.",
+            "word_count": 119,
+            "images": [],
+            "warnings": [
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Vocabulary",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4417492",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/Vocabulary&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "common words and phrases",
+            "content_markdown": "words and phrase in Yoruba | Meaning\nBa wo ni. | Hello\nO da bo. | Good bye\nE jo. | Please\nO se. | Thank You",
+            "word_count": 22,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/common_words_and_phrases",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4417688",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/common_words_and_phrases&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "loan Words",
+            "content_markdown": "word | Borrowed language | meaning\nMuraina | Arabic | A Male given name\nàlùmọ̀kọ́rọ́yí | Arabic | Craftiness,Cunningness\nsàdáńkátà | Arabic | commendation\nẹ̀sín | Arabic | Disgrace\nàlééfà | Arabic | throne\nFaran̄sé or Faransé | French | French or France\nBẹ̀nẹ̀ | French | Benin\nìrẹsì | English | Rice\nbáńdéèjì | English | Bandage\nbọ́ọ̀lù | English | Ball",
+            "word_count": 50,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/loan_Words",
+            "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4417449",
+            "history_url": "https://en.wikibooks.org/w/index.php?title=Yoruba/loan_Words&action=history",
+            "attribution": "Contributors to Wikibooks",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Nigerian Languages"
+    },
+    {
+      "level": "SSS",
+      "subject": "Nigerian Languages"
+    }
+  ]
+}

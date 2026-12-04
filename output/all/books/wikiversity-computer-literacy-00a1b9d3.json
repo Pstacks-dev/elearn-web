@@ -1,0 +1,118 @@
+{
+  "level": "JSS",
+  "subject": "Basic Science and Technology",
+  "course": {
+    "title": "Computer literacy",
+    "source_url": "https://en.wikiversity.org/wiki/Computer_literacy",
+    "lesson_count": 1,
+    "word_count": 2092,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Computer literacy",
+            "content_markdown": " | Subject classification: this is an information technology resource.\n\n | Completion status: this resource is just getting off the ground. Please feel welcome to help!\n\nIf anyone would like to get involved in creating a computer literacy course, please visit the discussion page.\n\n## Basic Computer Literacy Task List\n\n1. Turn on the computer and log in.\n2. Open a word processing application (e.g. MS Word or OpenOffice Writer), write a brief letter and print it.\n3. Make a folder in My Documents and save the letter inside it.\n4. Send an email with the letter created in part 2 as an attachment.\n5. Look up information on Wikipedia and copy and paste it into a Word or OpenOffice document.\n6. Create a chart in Excel or OpenOffice Calc.\n7. Make a short slideshow presentation using a suitable application (e.g. MS Powerpoint or OpenOffice Impress).\n8. Look up directions in Google Maps.\n9. Look up public transport timetables.\n10. Fill out online forms.\n\n1. Scan a document or photograph.\n2. Spam and malware awareness.\n\n## Open Microsoft Word/OpenOffice Writer, write a brief letter, and print it\n\n### Beginners word processing 1\n\n- Demonstrate: 'How to open a word processor' ;\n\n1. Go to the Start Menu and click on programs.\n\n2. Look for the word processor and click on it.\n\n3. When it opens, click on \"File\" toward the left top corner.\n\n4. Scroll down to \"New\", when the new window appears,click on \"Blank Document\".\n\nNOTE:(Complete these steps only if you're not already on a new blank document.) Before typing, make sure you have the proper margin.\n\n5. Write ‘Hello , my name is [type your name] and I am from [type your country].’\n\n- Demonstrate: Show how to highlight text\n\n'Hello, my name is [type your name] and I am from [type your country].\n\n1. To highlight the text you just typed above, place the cursor at the beginning of your sentence. Click and hold the left mouse button and slide the mouse to the right until the entire text is highlighted.\n\n- Demonstrate: Change font size, Color, Underline and Make letters bold.\n\nChanging font size:\n\nNOTE: Before you begin your text must be highlighted. Refer to the directions above on highlighting text.\n\n1. Go to the top of your menu bar and Click the \"Format\" menu.\n\n2. Scroll down and click \"Font\"\n\n3. Under \"size\" scroll down to 14. The size of the text should change.\n\nChanging font color:\n\nNOTE: Before you begin your text must be highlighted. Refer to the directions above on highlighting text.\n\n1. Go to the top of your menu bar and Click the \"Format\" menu.\n\n2. Scroll down and click \"Font\"\n\n3. Pull down the box \"Font Color\" and change the font color to any color of your choice.\n\nUnderlining Text:\n\nNOTE: Before you begin your text must be highlighted. Refer to the directions above on highlighting text.\n\n1. Go to the top of your menu bar and Click the \"Format\" menu.\n\n2. Scroll down and click \"Font\"\n\n3. Pull down the box \"Underline\" and choose the first single black line.\n\nPractice Exercise: The student writes the following sentence below, underline every second word, and change each word to a different colorand size.\n\n“I now live in America.\"\n\n### Beginners word processing 2\n\n- Demonstrate: How to save a document in 'My Documents'\n\n1. The student should open a new document in Word and write a couple of sentences. For example: ‘Hello , I would like to apply for a job in your company. I am available to work from Monday to Saturday. I hope you can interview me for this job.’\n\n- Demonstrate: Save Document:\n\n1. Click the 'File' tab in the left corner of the menu bar.\n\n2. Scroll down and click 'Save As' (Verify that the 'Save in' box at the top says 'My Documents' )\n\n3. In the box 'File Name', type 'My First Document'.\n\n4. Press the 'Save' button to the right of that box. The file will be saved to the 'My Documents' folder.\n\n5. After the document has been saved, close down Microsoft Word by clicking the red X at the top right of the page.\n\n- Demonstrate: Open your saved document:\n\n1. Open Microsoft Word\n\n2. To the top left corner of the menu bar, click 'File'.\n\n3. Scroll down and click 'Open'.\n\n4. Make sure the 'Look In' box to the top says, 'My Documents'.\n\n5. In the 'My Documents' window, look for your document 'My First Document'. Double click it. A new window will open your saved document.\n\nExercise:\n\n1. Have the student edit their document by adding:\n\nYours Faithfully, [Type your name]\n\n2. After the text has been edited, save the new changes.\n\n3. Close word.\n\n4. Open ‘My Documents’ and open the saved document.\n\n### Beginners word processing 3\n\n- Demonstrate: Further editing and printing.\n\nExercise:\n\nThe student opens their 'My First Document' and practices formatting the text.\n\nPrinting the document:\n\n1. Check to ensure that the printer has paper and is turned on.\n\n2. Click on the 'File' tab, and scroll down to print.\n\n3. Verify the printer name that you will be printing to and make sure its name is located in the box 'Name' If not, click the box, and scroll down until you have located the printer.\n\n4. Once the printer is chosen and you are ready to print, click 'OK'. The paper should be printed to the designated printer.\n\nClose word/writer , remove paper from printer and turn it off.\n\nExercise:\n\nThe student opens and prints their letter\n\n## Make a folder in 'my doc' and save the letter inside it.\n\n- Scatter a lot of papers around the student desk to demonstrate how hard it is to work disorganized , get a couple of folders and put the papers inside a folder , then put a folder inside a folder.\n\n- Make a folder on the desktop by right clicking , give the folder a name and drag and drop a document on the desktop into the folder.\n\nExercise:\n\n1. Have the student make a folder on the desktop with their name and drag and drop a document into their folder.\n\n2. Show the student how to make a folder in 'my documents'.Open word and write a sentence then save as into the new folder in 'my documents'.\n\n3. Close 'my documents' and delete the students folder from the desktop.\n\nExercise:\n\n1. Have the student make a folder in 'my documents'. Then they open word , write a sentence and save as to their new folder.\n\n## Look up information on Wikipedia and copy and paste to a word/openoffice document.\n\n- Show the student how to go to wikipedia.\n- Click on Start-Run-type www.wikipedia.org\n- Show the student the range of infomation available, look up the country thet are from, look up a famous person, look up math, look up the heart.\n- Close wikipedia.\n\nExercise The student opens wikipedia and looks up information relevent to them eg their country or state , their profession, their favorite subject in school.\n\n- Demonstrate how wiki hyperlinks work.\n\nExcercise Give the student a list of 10 questions which they have to find the answers to using Wikipedia. If you have more than one student make a competition of it to see who finishes first.\n\n- media:Wiki Quiz.pdf\n- media:Wiki Quiz answers.pdf\n\n1. \n2. \n3. When did Albert Einstein die?\n4. What is the capital of Sweden?\n5. When did WW2 end?\n6. What is the population of the Republic of Ireland?\n7. What is the melting point of lead?\n8. What is 24 deg celcius in Farenheit?\n9. How many teeth does an adult person have?\n10. What is the chemical symbol for copper?\n11. In what country is the city of Lyon?\n12. Who wrote the book 1984?\n\n- Open word and demonstrate how to cut and paste from wikipedia to word.(use an article from one of the previous questions)\n\nExcercise The student open a wikipedia article and copys and pastes into a word document which they then save into their folder in 'my documents'.\n\n## 4: Send an email with the letter created in part 1 as an attachment.\n\n- Go to gmail or yahoo mail and help the student make a new account , even if they already have email it is good practice in filling out online forms.\n- Show the student how to attach a document to an email.\n\nExercise Have the student send you an email with their letter from part 1 as an attachment.\n\n- Login to you email account and show the student their mail in you inbox and open the attachment.\n- \n- This section will be expanded***\n\n## 5: Draw a chart ic excel/calc\n\n- Show the student how to open Calc/Excel and show him a cell, a column and a row.\n- Click in a number of cells and have the student name that cell eg A5,F4 ect.\n- Show the student how to enter data into a cell.\n\nExercise Have the student enter the data from 'Calc data entry exercise' into an excel or calc spreadsheet.\n\nExercise Have the student make a table of data , one column called NAME , with a list of their families names and another column called AGE with a list of their family members ages.\n\n- Demonstrate to the student how to select the data and use the chart wizard to draw a chart.\n- Delete the chart\n\nExercise Have the student use chart wizard on their data table.\n\nExercise\n\n- The students main Excel/Calc project is to create a budget for the year and draw charts using different subsets of data.Also the student will learn to perform calculations with excel.\n- The first step is to create the following table.\n\n- Then the student fills in the data , if possible the student should use their own data but they can also just copy.\n\n- This is a good place to show the student how to format the table by adding colour and changing cell size.\n\n- Next show the student how to autosum the columns and Auto average the rows.You can show them how to do one of each and let them do the rest.\n\n- Next the student can draw charts using data from different rows and columns.\n- Here they can use all the different types of charts until they are very confident with the chart wizard.\n\n- Some cells will have been left empty because they are in the future , this is a good place to show the student how data can be added in the future and the charts will automatically be updated.\n\n## 6: Lookup directions in Google maps.\n\n- Show the student how to start Google Maps. The student will also learn how to navigate.\n- Go to http://www.google.com/maps\n- Type in the address of where you are (i.e. #### Street Name, City, State, Zip Code #####)\n- North, South, East, West\n- Zoom In and Out\n- Map View\n- Satellite View\n- Click and Drag\n- Exit Google Maps.\n\nExercise\n\nStart google maps and enter their address and look around their neighborhood.\n\n- Show the student how to get directions . Type in the address of where you are and Get direction to here from the student address.\n- Close Google Maps.\n\nExercise\n\nOpen google maps and gets direction to their place of work/study for a car and for public transit.\n\n## 7: Make a short slideshow presentation using a suitable application eg MS powerpoint or Open Office Impress.\n\n- Objective: There are going to be two presentations . The first one is an easier one where there will be Text and Photographs.The second one is more advance and will include charts and spread sheets using files from the previous lessons.\n- At the end of this lesson the student will be able to make a short slide show presentation.They will be able to use images downloaded from wikimedia/commons.\n- For this lesson our presentation will be on African animals.\n- Sample Images\n\n- Zebra\n- Hyena\n- Giraffe\n- Lion\n- Warthog\n- Ostrich\n\n- Show the student how to download one of the above images.\n\nExercise The student makes a folder on their computer and downloads all of the above images.\n\n- Show the student how to launch the slideshow program and make a title page.\n\n- Close The program without saving.\n\nExercise The student opens the program and makes the title page.\n\n- Show the student how to make the first slide.\n\nExercise The student make the rest of the slides.\n\n- slide 2\n\n## See Also\n\n- Computer Skills\n- Internet and Computing Core Certification (IC3)\n\n## External Links\n\n- Microsoft: Digital Literacy Curriculum\n- ITdesk.info - project of computer e-education with open access; international e-volunteering project; free and openly available learning materials and certification.",
+            "word_count": 2092,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gnome-fs-client.svg/40px-Gnome-fs-client.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tulliana_launch.png/40px-Tulliana_launch.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Puzzle_stub.svg/40px-Puzzle_stub.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Stub"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/CalcBingo.png/250px-CalcBingo.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Calc0.png/250px-Calc0.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Calc1_-_2.png/250px-Calc1_-_2.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Calc2_-_2.png/250px-Calc2_-_2.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Calc3_-_2.png/250px-Calc3_-_2.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Calc4_-_2.png/250px-Calc4_-_2.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tanzanian_Animals.jpg/120px-Tanzanian_Animals.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Zebra"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Parahyaena_brunnea_3.jpg/120px-Parahyaena_brunnea_3.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Hyena"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Namibie_Etosha_Girafe_04.jpg/120px-Namibie_Etosha_Girafe_04.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Giraffe"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/P_l_Bleyenberghi.jpg/120px-P_l_Bleyenberghi.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Lion"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Namibie_Etosha_Phacochere_01.JPG/120px-Namibie_Etosha_Phacochere_01.JPG?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Warthog"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Strauss_m_Tanzania.jpg/120px-Strauss_m_Tanzania.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": "Ostrich"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Presentation-TitlePage.gif/250px-Presentation-TitlePage.gif?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lion2.jpeg/250px-Lion2.jpeg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Computer_literacy",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2721961",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Computer_literacy&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Digital Technologies"
+    },
+    {
+      "level": "SSS",
+      "subject": "Digital Technologies"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "level": "JSS",
+  "subject": "Cultural and Creative Arts",
+  "course": {
+    "title": "Music theory",
+    "source_url": "https://en.wikiversity.org/wiki/Music_theory",
+    "lesson_count": 1,
+    "word_count": 1583,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Introduction",
+            "content_markdown": "Music theory is the study of music, based on harmony, melody, rhythm, etc. Scales are used for harmony and melody.\n\n## Prerequisites\n\nRational numbers\n\n## Intervals\n\nAn interval is the ratio of two frequencies. Simple ratios form perfect harmony (consonance), whereas more complex ones (if they're too distant from a simple ratio) form dissonance. This is for two reasons:\n\n1. Notes close together in frequency, when played together, will beat at the rate of the difference of frequencies. Activity: Play two consecutive notes on musical instrument simultaneously. You may notice a beating effect.\n2. If one plucks a string (or blows into a tube), a frequency will be made, but so will overtones.\n\nThis therefore means that if you play two notes sufficiently far from simplicity in ratios, the overtones will rapidly beat, causing dissonance.\n\nThe most consonant interval (apart from unison) is the octave, a 2/1 ratio. In fact, octaves sound so pleasing, that notes an octave apart sound like different versions of each other. Next comes the 3/1 ratio, the perfect twelfth.\n\n## Scales\n\n### Constructing a scale\n\nWith the two aforementioned notes, a scale can be formed (by octave reduction):\n\nInterval from root | 1/1 | 3/2\nNext note | 3/2 | 2/1\nDistance to next note | 3/2 | 4/3\n\nAs it turns out, the frequency gaps are too large. Let's add more notes:\n\nInterval from root | 1/1 | 3/2 | 9/8 | 27/16 | 81/64\nNext note | 9/8 | 27/16 | 81/64 | 2/1 | 3/2\nDistance to next note | 9/8 | 9/8 | 9/8 | 32/27 | 32/27\n\nThis is the pentatonic scale, though 32/27 sounds fairly large. Let's keep going:\n\nInterval from root | 1/1 | 3/2 | 9/8 | 27/16 | 81/64 | 243/128 | 729/512\nNext note | 9/8 | 27/16 | 81/64 | 243/128 | 729/512 | 2/1 | 3/2\nDistance to next note | 9/8 | 9/8 | 9/8 | 9/8 | 9/8 | 256/243 | 256/243\n\nThis is the Lydian scale. We can build more modes from this by starting at different notes:\n\n | Root | Second | Third | Fourth | Fifth | Sixth | Seventh\nLydian | 1/1 | 9/8 | 81/64 | 729/512 | 3/2 | 27/16 | 243/128\nIonian (major) | 1/1 | 9/8 | 81/64 | 4/3 | 3/2 | 27/16 | 243/128\n | 1/1 | 9/8 | 81/64 | 4/3 | 3/2 | 27/16 | 16/9\n | 1/1 | 9/8 | 32/27 | 4/3 | 3/2 | 27/16 | 16/9\n(minor) | 1/1 | 9/8 | 32/27 | 4/3 | 3/2 | 128/81 | 16/9\n | 1/1 | 256/243 | 32/27 | 4/3 | 3/2 | 128/81 | 16/9\n | 1/1 | 256/243 | 32/27 | 4/3 | 1024/729 | 128/81 | 16/9\n\nThe table above goes from Lydian, the brightest mode, to Locrian, the darkest mode. Each row can be formed by starting at the fifth of the previous.\n\nThis notion of going up fifths is called the circle of fifths.\n\n### Relative and Parallel Keys\n\n#### Parallel Keys\n\nParallel keys are...\n\n## Note Names\n\nNotes are named in the following way:\n\nLet's start from D. A perfect twelfth above it is assigned the letter 4 letters higher, and a perfect twelfth below it is assigned the letter 4 letters lower (with wrapping around from G to A). This gives the following note names:\n\nName | F | C | G | D | A | E | B\nFrequency (after octave reduction) | x32/27 | x16/9 | x4/3 | x1 | x3/2 | x9/8 | x27/16\n\nThen, we run into a problem:\n\nName | B | F | C | G | D | A | E | B | F\nFrequency | 128/81 | x32/27 | x16/9 | x4/3 | x1 | x3/2 | x9/8 | x27/16 | x81/64\n\nThere is a solution though- add a flat to the new B (as it's pitched lower than the old B), and a sharp to the new F (as it's pitched higher than the old F).\n\n## Tuning problems\n\nHowever, it's not all sunshine and rainbows. These are the two problems with this system:\n\n### Impossibility of a perfect system\n\na) The system is infinite; scaling by three repeatedly will never be the same as scaling by 2 repeatedly (one side always scales by an even number; the other side always scales by an odd number). 12 gets close though:\n\nF | F# | G | G# | A | A# | B | C | C# | D | D# | E\n1/1 | 2187/2048 | 9/8 | 19683/16384 | 81/64 | 177147/131071 | 729/512 | 3/2 | 6561/4096 | 27/16 | 59049/32768 | 243/128\n\nA more common approach was to start at D and go symmetrically up and down (the ratios become cleaner- but don't be fooled; the relationships are still the same- a scale from F in the former is the same as one from Eb/Ab in the latter)\n\nD | Eb | E | F | F# | G | ? | A | Bb | B | C | C#\n1/1 | 256/243 | 9/8 | 32/27 | 81/64 | 4/3 | ? | 3/2 | 128/81 | 27/16 | 16/9 | 243/128\n\nMaybe a perfect system can be formed with different scaling factors? This idea can be shot down fairly easily in all 'nice sounding' cases:\n\nInterval 1 | Interval 2 | Reason of Incompatibility\n2 | 7/4 | Scaling by the former always gives an integer, whilst scaling by the latter always gives the ratio of an odd and even number\n2 | 3/2 | Scaling by the former results in an integer, whilst the latter gives the ratio of an even and odd number\n2 | 4/3 | Scaling by the former results in an integer, whilst the latter gives the ratio of an even and odd number\n2 | 5/4 | Scaling by the former results in an integer, whilst the latter gives the ratio of an odd and even number\n2 | 6/5 | Scaling by the former results in an integer, whilst the latter gives the ratio of an even and odd number\n7/4 | 3/2 | Scaling by the former results in a denominator divisible by 7, whereas the latter doesn't\n7/4 | 4/3 | Scaling by the former results in an odd numerator, whilst the latter gives an even numerator\n7/4 | 5/4 | Scaling by the former results in numerator divisible by 7, whereas the latter doesn't\n7/4 | 6/5 | Scaling by the former results in an odd numerator, whilst the latter gives an even numerator\n3/2 | 4/3 | Scaling by the former results in an odd numerator, whilst the latter gives an even numerator\n3/2 | 5/4 | Scaling by the former results in a numerator divisible by 3, whereas the latter doesn't\n3/2 | 6/5 | Scaling by the former results in an odd numerator, whilst the latter gives an even numerator\n4/3 | 5/4 | Scaling by the former results in an even numerator, whilst the latter gives an odd numerator\n4/3 | 6/5 | Scaling by the former results in a denominator divisible by 3, whereas the latter doesn't\n5/4 | 6/5 | Scaling by the former results in an odd numerator, whilst the latter gives an even numerator\n\nAssign determining the reasons as an activity\n\n### Partial solution\n\nTo solve this problem of the fifths not lining up with the octaves, we can cheat. Apon noticing that 12 perfect fifths is just over 7 octaves, we can simply flatten the fifth to $$ , to make 12 fifths equal 7 octaves. This may make you concerned; however, this is fine- the beating is difficult to perceive. This is called 12-tone equal temperament, and is the current global standard\n\n#### Enharmonic equivalence\n\nAn interesting effect of this is enharmonic equivalence.\n\nNote that this is unique to equal tempered scales, which is why it's important that notes are 'spelled correctly' (e.g., a major second below F is Eb, not D#)\n\n### Dissonance of the scales\n\nb) A lot of the notes sound dissonant. The scales would sound nicer like this instead:\n\n | Root | Second | Third | Fourth | Fifth | Sixth | Seventh\nLydian | 1/1 | 9/8 | 5/4 | 7/5 | 3/2 | 5/3 | 15/8\nIonian (major) | 1/1 | 9/8 | 5/4 | 4/3 | 3/2 | 5/3 | 15/8\n | 1/1 | 9/8 | 5/4 | 4/3 | 3/2 | 5/3 | 9/5\n | 1/1 | 9/8 | 6/5 | 4/3 | 3/2 | 5/3 | 9/5\n(minor) | 1/1 | 9/8 | 6/5 | 4/3 | 3/2 | 8/5 | 9/5\n | 1/1 | 16/15 | 6/5 | 4/3 | 3/2 | 8/5 | 9/5\n | 1/1 | 16/15 | 6/5 | 4/3 | 7/5 | 8/5 | 9/5\n\nThis gives us the names of intervals:\n\nInterval name | Ratio\nUnison | 1/1\nMinor second | 16/15\nMajor second | 9/8\nMinor third | 6/5\nMajor third | 5/4\nPerfect fourth | 4/3\nTritone | 7/5\nPerfect fifth | 3/2\nMinor sixth | 8/5\nMajor sixth | 5/3\nMinor seventh | 9/5\nMajor seventh | 15/8\n\nHowever, the system falls apart completely, as you'd need to retune your instrument every time you wanted to change keys, even to a parallel one where all the notes should be the same! For instance, if your instrument is tuned to C major and you try to play in A minor, the fourth is the dissonant 27/20, rather than the consonant 4/3 that's supposed to be there!\n\n## Chords\n\nChords are a fundamental part of harmony. There are formed by playing multiple notes simultaneously. There are two 'simple' types of chords, major and minor.\n\n## Rhythm\n\nRhythm is another aspect of sound...\n\n## Other resources\n\nList of English interval names: [1]",
+            "word_count": 1583,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Battements_interferentiels.png/250px-Battements_interferentiels.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Moodswingerscale.svg/250px-Moodswingerscale.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Circle_of_fifths_deluxe_4.svg/250px-Circle_of_fifths_deluxe_4.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "equations: check rendering",
+              "images: not in text; check each licence",
+              "tables: check layout",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Music_theory/Introduction",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2597492",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Music_theory/Introduction&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Cultural and Creative Arts"
+    },
+    {
+      "level": "SSS",
+      "subject": "Music"
+    }
+  ]
+}

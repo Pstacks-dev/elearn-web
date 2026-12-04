@@ -1,0 +1,77 @@
+{
+  "level": "JSS",
+  "subject": "Cultural and Creative Arts",
+  "course": {
+    "title": "Performance Art",
+    "source_url": "https://en.wikiversity.org/wiki/Performance_Art",
+    "lesson_count": 2,
+    "word_count": 48,
+    "pages_found": 2,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "2014",
+            "content_markdown": "Authors\nA B C D E F G H I J K L M NO P Q R S T U V W X Y Z & | \n\n- User:KYPark/Literature/2014/Crazinist Artist [^]",
+            "word_count": 32,
+            "images": [],
+            "warnings": [
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Performance_Art/2014",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1472366",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Performance_Art/2014&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Martin Zet",
+            "content_markdown": "Image | Title | Practice | Time | Place\n | Indiscriminate Censorship | performance art intervantion | 2015 | London\n | Alytus Biennial | 2015 | Alytus",
+            "word_count": 16,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Martin_Zet_in_London.jpg/250px-Martin_Zet_in_London.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Indiscriminate_Censorship_table.jpg/250px-Indiscriminate_Censorship_table.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/ALYTAUS_6-OJI_PSICHO-MENO-STREIKO_BIENALE_V.jpg/250px-ALYTAUS_6-OJI_PSICHO-MENO-STREIKO_BIENALE_V.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout",
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Performance_Art/Martin_Zet",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2110143",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Performance_Art/Martin_Zet&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Cultural and Creative Arts"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "level": "JSS",
+  "subject": "Solar Photovoltaic Installation and Maintenance",
+  "course": {
+    "title": "Renewable energy",
+    "source_url": "https://en.wikiversity.org/wiki/Renewable_energy",
+    "lesson_count": 14,
+    "word_count": 3492,
+    "pages_found": 14,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Solar thermal",
+            "content_markdown": "## About solar collector\n\nA solar thermal collector is a solar collector designed to collect heat by absorbing sunlight. The term is applied to solar hot water panels, but may also be used to denote more complex installations such as solar parabolic, solar trough and solar towers or simpler installations such as solar air heat. The more complex collectors are generally used in solar power plants where solar heat is used to generate electricity by heating water to produce steam which drives a turbine connected to an electrical generator. The simpler collectors are typically used for supplemental space heating in residential and commercial buildings. A collector is a device for converting the energy in solar radiation into a more usable or storable form. The energy in sunlight is in the form of electromagnetic radiation from the infrared (long) to the ultraviolet (short) wavelengths. The solar energy striking the Earth's surface depends on weather conditions, as well as location and orientation of the surface, but overall, it averages about 1,000 watts per square meter under clear skies with the surface directly perpendicular to the sun's rays.\n\n## Flat plate collectors\n\nFlat plate collectors, developed by Hottel and Whillier in the 1950s, are the most common type. They consist of (1) a dark flat-plate absorber of solar energy, (2) a transparent cover that allows solar energy to pass through but reduces heat losses, (3) a heat-transport fluid (air, antifreeze or water) to remove heat from the absorber, and (4) a heat insulating backing. The absorber consists of a thin absorber sheet (of thermally stable polymers, aluminum, steel or copper, to which a matt black or selective coating is applied) often backed by a grid or coil of fluid tubing placed in an insulated casing with a glass or polycarbonate cover. In water heat panels, fluid is usually circulated through tubing to transfer heat from the absorber to an insulated water tank. This may be achieved directly or through a heat exchanger. Most air heat fabricates and some water heat manufacturers have a completely flooded absorber consisting of two sheets of metal which the fluid passes between. Because the heat exchange area is greater they may be marginally more efficient than traditional absorbers.[1]\n\nThere are a number of absorber piping configurations:\n\n```\n   * harp - traditional design with bottom pipe risers and top collection pipe, used in low pressure thermosyphon and pumped systems\n   * serpentine - one continuous S that maximizes temperature but not total energy yield in variable flow systems, used in compact solar domestic hot water only systems (no space heating role)\n   * completely flooded absorber consisting of two sheets of metal stamped to produce a circulation zone. Because the heat exchange area is greater they may be marginally more efficient than traditional absorbers.\n```\n\nAs an alternative to metal collectors, new polymer flat plate collectors are now being produced in Europe. These may be wholly polymer, or they may include metal plates in front of freeze-tolerant water channels made of silicone rubber. Polymers, being flexible and therefore freeze-tolerant, are able to contain plain water instead of antifreeze, so that they may be plumbed directly into existing water tanks instead of needing to use heat exchangers which lower efficiency. By dispensing with a heat exchanger in these flat plate panels, temperatures need not be quite so high for the circulation system to be switched on, so such direct circulation panels, whether polymer or otherwise, can be more efficient, particularly at low light levels.\n\nSome early selectively coated polymer collectors suffered from overheating when insulated, as stagnation temperatures can exceed the melting point of the polymer.[1] [2] For example, the melting point of polypropylene is 160°C, while the stagnation temperature of insulated thermal collectors can exceed 180°C if control strategies are not used. For this reason polypropylene is not often used in glazed selectively coated solar collectors. Increasingly polymers such as high temperate silicones (which melt at over 250C) are being used. Some non polypropylene polymer based glazed solar collectors are matt black coated rather than selectively coated to reduce the stagnation temperature to 150C or less.\n\nIn areas where freezing is a possibility, freeze-tolerance (the capability to freeze repeatedly without cracking) can be delivered by the use of flexible polymers. Silicone rubber pipes have been used for this purpose in UK since 1999. Conventional metal collectors are vulnerable to damage from freezing, so if they are water filled they must be carefully plumbed so they completely drain down using gravity before freezing is expected, so that they do not crack. Many metal collectors are installed as part of a sealed heat exchanger system. Rather than having the potable water flow directly through the collectors, a mixture of water and antifreeze such as propylene glycol (which is used in the food industry) is used as a heat exchange fluid to protect against freeze damage down to a locally determined risk temperature that depends on the proportion of propylene glycol in the mixture. The use of glycol lowers the water's heat carrying capacity marginally, while the addition of an extra heat exchanger may lower system performance at low light levels.\n\nA pool or unglazed collector is a simple form of flat-plate collector without a transparent cover. Typically polypropylene or EPDM rubber or silicone rubber is used as an absorber. Used for pool heating it can work quite well when the desired output temperature is near the ambient temperature (that is, when it is warm outside). As the ambient temperature gets cooler, these collectors become less effective.\n\nMost flat plate collectors have a life expectancy of over 25 years.\n\n## Evacuated tube collectors\n\nMost (if not all) vacuum tube collectors use heat pipes for their core instead of passing liquid directly through them. Evacuated heat pipe tubes (EHPT's) are composed of multiple evacuated glass tubes each containing an absorber plate fused to a heat pipe.[2] The heat from the hot end of the heat pipes is transferred to the transfer fluid (water or an antifreeze mix—typically propylene glycol) of a domestic hot water or hydronic space heating system in a heat exchanger called a \"manifold\". The manifold is wrapped in insulation and covered by a sheet metal or plastic case to protect it from the elements.\n\nThe vacuum that surrounds the outside of the tube greatly reduces convection and conduction heat loss to the outside, therefore achieving greater efficiency than flat-plate collectors, especially in colder conditions. This advantage is largely lost in warmer climates, except in those cases where very hot water is desirable, for example commercial process water. The high temperatures that can occur may require special system design to avoid or mitigate overheating conditions. Glass-glass evacuated tube\n\nSome evacuated tubes (glass-metal) are made with one layer of glass that fuses to the heat pipe at the upper end and encloses the heat pipe and absorber in the vacuum. Others (glass-glass) are made with a double layer of glass fused together at one or both ends with a vacuum between the layers (like a vacuum bottle or flask) with the absorber and heat pipe contained at normal atmospheric pressure. Glass-glass tubes have a highly reliable vacuum seal but the two layers of glass reduce the light that reaches the absorber and there is some possibility that moisture will enter the non-evacuated area of the tube and cause absorber corrosion. Glass-metal tubes allow more light to reach the absorber and protect the absorber and heat pipe (contained in the vacuum) from corrosion even if they are made from dissimilar materials (see galvanic corrosion).\n\nThe gaps between the tubes may allow for snow to fall through the collector, minimizing the loss of production in some snowy conditions, though the lack of radiated heat from the tubes can also prevent effective shedding of accumulated snow.\n\n## See also\n\nSolar energy",
+            "word_count": 1300,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Solar_thermal",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2759319",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Solar_thermal&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Photovoltaics",
+            "content_markdown": "Photovoltaic (PV) systems convert light into electricity. Photovoltaics is the science of “solar cells” and they provide renewable energy. The simplest photovoltaic systems are found in the small calculators we use every day. More complicated solar power systems will provide larger portions of our electricity in the near future. PV represents one of the most promising means of maintaining an energy intensive standard of living with appropriate and technically viable efficiency without contributing to global warming and pollution.\n\n## Photovoltaic components\n\nPhotovoltaic power is produced via a system of electronic components.\n\nCell Most often a round or square glass sandwich containing a film of semiconducting material which generates small amounts of electricity when exposed to light\n\nPanel Grouping of cells fixed together to combine electricity output and allow easy construction and movement of cells\n\nArray Grouping of panels wired together to combine power output, often too large to move easily\n\nCharge Controller Regulates battery voltage and controls the charging rate to suit the batteries\n\nDeep-Cycle Battery Efficient type of battery for fast discharge of stored electricity\n\nInverter Changes direct current (DC) to alternating current (AC) as \"plug in\" electrical devices use an alternating current\n\nFor a more detailed introduction to the practical aspects of the technology see Appropedia:Category:Photovoltaics.\n\nThis subdivision is in the Topic:Renewable Energy\n\n## Photovoltaic Presentations\n\nThis is a series of five fully annotated Power Point presentations created for the solar energy community to assist in the dissemination of information about solar photovoltaic (PV) cells by User:J.M.Pearce.\n\n- The first PV presentation, which is the most technical, covers the science behind PV.\n- The second PV presentation is about the basic engineering of photovoltaic systems.\n- The third PV presentation is meant to underscore the flexibility of solar photovoltaic modules to provide clean renewable energy for a number of applications.\n- The fourth PV presentation discusses the economic impacts of solar photovoltaic cells – from the cost to install a system to their effects on energy related employment and the national economy.\n- The fifth PV presentation covers the environmental impacts of solar photovoltaic cells and compares them to some of the impacts from conventional fossil-fuel derived energy.\n\nNote to Educators:\n\nPlease feel free to use all or parts of this presentation for your own classes. College and University professors can use the presentations as they stand or expand on the introductory material covered here. Those teaching high school or grade school can borrow the slides that fit your curriculum and remove those that are too advanced for your students. Please share any corrections, modifications or additions that you make with the solar community as well.\n\n## Further readings\n\n### Wikipedia\n\n- Agrivoltaics\n- Thermophotovoltaic",
+            "word_count": 441,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Photovoltaics",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2432722",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Photovoltaics&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Wind energy",
+            "content_markdown": "North America, Europe and Asia are the major contributors to 36% growth of total installed wind capacity.\n\nLearn and discuss:\n\n- How do turbines operate?\n\nWind is a form of solar energy. Winds are caused by the uneven heating of the atmosphere by the sun, the irregularities of the earth's surface, and rotation of the earth. Wind flow patterns are modified by the earth's terrain, bodies of water, and vegetation. Humans use this wind flow, or motion energy, for many purposes: sailing, flying a kite, and even generating electricity.\n\nThe terms wind energy or wind power describe the process by which the wind is used to generate mechanical power or electricity. Wind turbines convert the kinetic energy in the wind into mechanical power. This mechanical power can be used for specific tasks (such as grinding grain or pumping water) or a generator can convert this mechanical power into electricity.\n\nSo how do wind turbines make electricity? Simply stated, a wind turbine works the opposite of a fan. Instead of using electricity to make wind, like a fan, wind turbines use wind to make electricity. The wind turns the blades, which spin a shaft, which connects to a generator and makes electricity. Take a look inside a wind turbine to see the various parts. View the wind turbine animation to see how a wind turbine works.\n\nThis aerial view of a wind power plant shows how a group of wind turbines can make electricity for the utility grid. The electricity is sent through transmission and distribution lines to homes, businesses, schools, and so on.\n\n- Who manufactures turbines?\n\nLM Glasfiber is the worlds leading supplier of blades for wind turbines, and the only supplier that operates on a global basis. We have achieved this strong position in a business distinctive for international growth via a consistent focus on research, product development, quality and excellent customer service.\n\n- Which are the country front runners for wind energy?\n\nNetherlands are the leading front runners for wind energy.\n\n- Finally, where's the catch?\n\nThere are many dis-advantages for this such as the noise, it ruining the view and even killing birds. The main one has to be the change of environment that will damage many habitats.\n\nCheck out a presentation of an overview of wind energy >> http://www.regainparadise.org [1]",
+            "word_count": 383,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Breitenlee-VESTAS-V-52_wind_turbine_looped.gif/330px-Breitenlee-VESTAS-V-52_wind_turbine_looped.gif?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Wind_energy",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2339946",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Wind_energy&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Hydroelectric",
+            "content_markdown": "Hydroelectricity is the term referring to electricity generated by hydropower; the production of electrical power through the use of the gravitational force of falling or flowing water.\n\n## See Also\n\n- Wikipedia: Hydroelectricity\n\n## References",
+            "word_count": 32,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Hydroelectric",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597773",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Hydroelectric&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Windstalk",
+            "content_markdown": "Windstalks are a proposed alternative to wind turbines for electric generation. Vertical wind columns are pressed against by air. This tension puts pressure on piezoelectric materials that generate electricity. This column is static, and it is meant to be relatively safe for birds and bats, unlike wind turbines.\n\nThere is a proposal to install 180 ft tall windstalks at Masdar city. The stalks are to be made of a carbon fiber exterior connected to a concrete base, and LEDs display when the windstalk is producing power. Two electricity carrying cables are connected to alternating piezo discs that are inside each hollow windstalk.\n\n## Tidal\n\nCould this technology be adapted to generate electricity from tidal currents?\n\n## See also\n\n- Energy\n- Physics\n- Energy economics\n\n## References\n\nPage Views",
+            "word_count": 123,
+            "images": [],
+            "warnings": [],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Windstalk",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2544733",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Windstalk&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "The energy challenge",
+            "content_markdown": "## The solar resource\n\nMost of the renewable energy technologies use solar energy.\n\n- The incoming solar radiation to the earth is 5.4x1024 J/year.\n- 30% of this is reflected back into space.\n- This leaves 3.8x1024 J/year remaining.\n\nQuestion. How long does it take to deliver the annual global energy demand? Answer ( 3.8x1024 ÷ (365 x 24 x 60 x 60) ) ÷ 15x1012 ≈ 8 hours | Answer | ( 3.8x1024 ÷ (365 x 24 x 60 x 60) ) ÷ 15x1012 ≈ 8 hours\nAnswer\n( 3.8x1024 ÷ (365 x 24 x 60 x 60) ) ÷ 15x1012 ≈ 8 hours\n\nThe graph below shows the wavelengths of solar radiation in different parts of the atmosphere.\n\nQuestion 1. What is the photon energy in eV at maximum irradiance? Question 2. Why does the atmosphere attenuate visible light? Answers Question 1. Using the equation E=hc÷λ, where h is Planck's constant (6.6x10-34 Js), c is the speed of light (3x108 m/s) and λ is the wavelength at maximum irradiance as read from the graph (≈ 550 nm). Photon energy ≈ 2.5 eV. Question 2. Due to light scattering by water droplets and particles (e.g. dust). | Answers | Question 1. Using the equation E=hc÷λ, where h is Planck's constant (6.6x10-34 Js), c is the speed of light (3x108 m/s) and λ is the wavelength at maximum irradiance as read from the graph (≈ 550 nm). Photon energy ≈ 2.5 eV. Question 2. Due to light scattering by water droplets and particles (e.g. dust).\nAnswers\nQuestion 1. Using the equation E=hc÷λ, where h is Planck's constant (6.6x10-34 Js), c is the speed of light (3x108 m/s) and λ is the wavelength at maximum irradiance as read from the graph (≈ 550 nm). Photon energy ≈ 2.5 eV. Question 2. Due to light scattering by water droplets and particles (e.g. dust).\n\n## The need for renewable energy\n\n### 1. Climate change\n\nThere are two important observations to be seen from this graph:\n\n1. The earth's surface temperature has increased 0.6 ± 0.2 °C over the last century.\n\n2. The earth's surface temperature is increasing at the highest rate ever since 1970.\n\nNote that the actual increase depends on the model used and its assumptions made about global emissions. Warming over the last century has been linked to large scale changes in the large scale hydrological cycle:\n\n1. Increasing atmospheric water vapour content\n2. This has resulted in:\n3. Precipitation has increased over land in high northern latitudes, while decreases in precipitation have dominated from 10°S to 30°N since the 1970s.\n4. The frequency of heavy precipitation events has increased in most areas.\n5. Globally, the area of land classified as very dry has more than doubled since the 1970s.\n6. Widespread melting of ice\n7. Significant decreases in water storage in mountain glaciers and Northern Hemisphere snow cover.\n8. Rising sea levels (0.9 cm/year) pose a serious risk to people living in coastal cities, including London, New York, Mumbai, Shanghai, and a few low lying countries.\n9. This is due to the emission of soot (particulates) which increases the rate of melting, as soot on the ice surface absorbs sunlight.\n10. Increased acidification of the oceans\n11. Caused by the uptake of CO2 from the atmosphere (CO2 + H2O → H2CO3)\n\n#### Why warming?\n\n- The earth absorbs sunlight\n- Then it re-emits infrared (IR) radiation (heat)\n- This is because the IR radiation causes vibrational excitation of carbon dioxide (and other greenhouse gases) molecules.\n- The molecule emits heat isotropically.\n\n#### Significance of carbon dioxide\n\n- Radiative forcing is the difference in heat capture 'now' versus 'then'. In other words, it describes how the balance between incoming and outgoing energy has been changed.\n- Positive forcing warms the earth's surface.\n- Carbon dioxide is the most important radiative forcing component because it has a 100 year lifetime in the atmosphere.\n- Methane has a shorter lifetime at 8.4 years, but is much more potent than carbon dioxide.\n- This is why carbon dioxide and methane are classified as 'long-lived anthropogenic greenhouse gases'.\n\n#### Energy consumption\n\nThe world is slowly reducing its dependence on the 'dirtiest' form of energy, coal.\n\nBut why are carbon dioxide levels set to rise so dramatically?\n\nDemand for energy is driven by a huge increase in the population of developing nations.\n\nWe need to become less reliant on fossil fuels quickly! History tells us that changes in industrial infrastructure take time: it took 100 years for electricity to become common place.\n\n- Governments must intervene (called market externalities'):\n- Japan and Germany have government backed incentives to use renewable energy\n- India are using solar water heaters\n- The UK have set a target to reduce greenhouse gas emissions by 80% by 2050\n- Populations must be pro-active in behavioural change\n\n### 2. Depletion of conventional fossil fuel sources\n\nDemand for fossil fuels will increase dramatically if alternatives are not forthcoming, accelerating the depletion of these resources.\n\nFor example, India and China have a combined population of 2.4 billion, and currently account for 12% of world oil consumption.\n\nPersonal car ownership in India and China is around 10 per 1000 eligible drivers. Personal car ownership in the USA is 1024 per 1000 eligible drivers. As the former figure increases, they need to use an extra 100 million barrels of oil per day! Current consumption of oil is 83 million barrels per day.\n\n### 3. Security of supply\n\nThere is an uneven distribution of conventional energy sources around the globe. In other words, things like oil, gas, uranium are not equally distributed across continents and nations.\n\nA heavy dependence on just a few countries for these resources poses energy security risks'.\n\nAlong with this, price and volatility of supply presents economic risks.\n\nThese concerns encourage countries to:\n\n- harvest their own domestic resources (e.g. coal in Poland)\n- specialize (e.g. Brazil use sugarcane for ethanol as a fuel)\n\n## Addressing the energy challenge\n\n- Reduce demand\n- Efficiency improvement\n- Behavioral change\n- Innovations\n- Increase proportion of energy generated by sustainable sources\n- Implementation of existing technologies (e.g. wind turbines)\n- Development of new ones",
+            "word_count": 1003,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Solar_Spectrum.png/330px-Solar_Spectrum.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Earth%27s_greenhouse_effect_%28US_EPA%2C_2012%29.png/500px-Earth%27s_greenhouse_effect_%28US_EPA%2C_2012%29.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Solar_radiative_forcing.jpg/500px-Solar_radiative_forcing.jpg?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/World_energy_consumption_outlook.png/330px-World_energy_consumption_outlook.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "nested lists: flattened",
+              "tables: check layout"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/The_energy_challenge",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2032824",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/The_energy_challenge&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Active participants",
+            "content_markdown": "- CQ (talk • email • contribs • stats • logs • global account)\n- IanVG (talk • email • contribs • stats • logs • global account)\n- ...you...",
+            "word_count": 17,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Active_participants",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2810673",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Active_participants&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Intro",
+            "content_markdown": "Renewable energy (wiktionary | wikipedia | wikibooks) ...\n\nRenewable energy flows involve natural phenomena such as sunlight, wind, tides and geothermal heat. Each of these sources has unique characteristics which influence how and where they are used.\n\nThe majority of renewable energy technologies are directly or indirectly powered by the Sun. The Earth-Atmosphere system is in equilibrium such that heat radiation into space is equal to incoming solar radiation, the resulting level of energy within the Earth-Atmosphere system can roughly be described as the Earth's \"climate.\" The hydrosphere (water) absorbs a major fraction of the incoming radiation. Most radiation is absorbed at low latitudes around the equator, but this energy is dissipated around the globe in the form of winds and ocean currents.",
+            "word_count": 120,
+            "images": [],
+            "warnings": [
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Intro",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597774",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Intro&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Learning projects",
+            "content_markdown": "Renewable energy systems | Green building | MIT Energy Initiative | edit me!",
+            "word_count": 10,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Learning_projects",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597775",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Learning_projects&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Research projects",
+            "content_markdown": "- Turkey Herding Deer EcoFarm\n- DIY_home_electricity_system\n- Simplified DIY Rooftop Wind Turbine",
+            "word_count": 10,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Research_projects",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597776",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Research_projects&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "Things you can do",
+            "content_markdown": "Find or create learning and research projects for Category:Renewable energy. Search the net for News about renewable energy and add a summary and link here.",
+            "word_count": 26,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Things_you_can_do",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597778",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Things_you_can_do&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      },
+      {
+        "title": "2007",
+        "lessons": [
+          {
+            "title": "W24 / 1",
+            "content_markdown": "11 June 2007 - Testing 1..2..3",
+            "word_count": 7,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/2007/W24/1",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597769",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/2007/W24/1&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      },
+      {
+        "title": "Department news",
+        "lessons": [
+          {
+            "title": "Department news",
+            "content_markdown": "Topic:Renewable energy/Department news/2007/W22/5\n\n- 11 June 2007 - Testing 1..2..3\n- ...",
+            "word_count": 15,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Department_news",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597771",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Department_news&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          },
+          {
+            "title": "2007 / W22 / 5",
+            "content_markdown": "01 Jun 2007: - Department founded!",
+            "word_count": 5,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Renewable_energy/Department_news/2007/W22/5",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=1597772",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Renewable_energy/Department_news/2007/W22/5&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Solar Photovoltaic Installation and Maintenance"
+    },
+    {
+      "level": "SSS",
+      "subject": "Solar Photovoltaic Installation and Maintenance"
+    }
+  ]
+}

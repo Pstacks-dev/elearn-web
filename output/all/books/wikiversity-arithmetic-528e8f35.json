@@ -1,0 +1,50 @@
+{
+  "level": "JSS",
+  "subject": "Mathematics",
+  "course": {
+    "title": "Arithmetic",
+    "source_url": "https://en.wikiversity.org/wiki/Arithmetic",
+    "lesson_count": 1,
+    "word_count": 34,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Arithmetic",
+            "content_markdown": " | Subject classification: this is a mathematics resource.\n\nArithmetic is the field of elementary mathematics concerning numbers, operations, and computation.\n\nNumbers\n\nOperations\n\nAddition\n\nSubtraction\n\nMultiplication\n\nDivision\n\nFractions, Ratios, Rates, Percentages, and Proportions\n\nExponentation\n\nRoots\n\nComputation",
+            "word_count": 34,
+            "images": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Nuvola_apps_edu_mathematics-p.svg/40px-Nuvola_apps_edu_mathematics-p.svg.png?utm_source=en.wikiversity.org&utm_campaign=parser&utm_content=thumbnail",
+                "alt": ""
+              }
+            ],
+            "warnings": [
+              "images: not in text; check each licence",
+              "tables: check layout",
+              "short page: under 100 words"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/Arithmetic",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2742491",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=Arithmetic&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Mathematics"
+    }
+  ]
+}

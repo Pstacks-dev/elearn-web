@@ -1,0 +1,48 @@
+{
+  "level": "JSS",
+  "subject": "National Values Education",
+  "course": {
+    "title": "United States Civics",
+    "source_url": "https://en.wikiversity.org/wiki/United_States_Civics",
+    "lesson_count": 1,
+    "word_count": 36,
+    "pages_found": 1,
+    "truncated": false,
+    "failed_pages": [],
+    "chapters": [
+      {
+        "title": "General",
+        "lessons": [
+          {
+            "title": "Assignments",
+            "content_markdown": "Pre-Course Work\n\n- Watch video, here\n\nLesson One\n\n- Read, w:President of the United States sections One and Two\n- Post Questions on my User Page on this subject, Difference between Articles of Confederation executive and Constitution executive",
+            "word_count": 36,
+            "images": [],
+            "warnings": [
+              "short page: under 100 words",
+              "order unknown: not linked from main page"
+            ],
+            "reviewed": false,
+            "source_url": "https://en.wikiversity.org/wiki/United_States_Civics/Assignments",
+            "revision_url": "https://en.wikiversity.org/w/index.php?oldid=2695275",
+            "history_url": "https://en.wikiversity.org/w/index.php?title=United_States_Civics/Assignments&action=history",
+            "attribution": "Contributors to Wikiversity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Converted from HTML to Markdown; navigation, references and images removed from text."
+          }
+        ]
+      }
+    ]
+  },
+  "used_by": [
+    {
+      "level": "JSS",
+      "subject": "Social and Citizenship Studies"
+    },
+    {
+      "level": "SSS",
+      "subject": "Citizenship and Heritage Studies"
+    }
+  ]
+}
