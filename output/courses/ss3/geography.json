@@ -132,7 +132,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as a higher mean air temperature in urban areas than rural areas?",
+            "options": [
+              "Urban heat island",
+              "A bedding plane",
+              "Dip",
+              "A site factor"
+            ],
+            "answer": "Urban heat island",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M7/Heat_Island_Effect"
+          },
+          {
+            "question": "Which of the following best describes A bedding plane?",
+            "options": [
+              "angle at which the bedding plane meets with the horizontal plane",
+              "surface at which two strata meet",
+              "money, financial assets like bonds, inventory, etc",
+              "locational factor that is about the manufacturing site itself"
+            ],
+            "answer": "surface at which two strata meet",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/E1/Sedimentary_Rocks"
+          },
+          {
+            "question": "What is Dip?",
+            "options": [
+              "machinery, tools, equipment, etc",
+              "money, financial assets like bonds, inventory, etc",
+              "a higher mean air temperature in urban areas than rural areas",
+              "angle at which the bedding plane meets with the horizontal plane"
+            ],
+            "answer": "angle at which the bedding plane meets with the horizontal plane",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/E1/Sedimentary_Rocks"
+          },
+          {
+            "question": "Which term is best described as line at which the bedding plane intersects with the horizontal plane?",
+            "options": [
+              "Dip",
+              "Urban heat island",
+              "A bedding plane",
+              "Strike"
+            ],
+            "answer": "Strike",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/E1/Sedimentary_Rocks"
+          },
+          {
+            "question": "Which of the following best describes Gypsum?",
+            "options": [
+              "2008 one, with the Cafeteria Old Beach landslide",
+              "chemical precipitation of calcium sulphate In an arid area, water may evaporate from salt water bodies like enclosed seas",
+              "surface at which two strata meet",
+              "a higher mean air temperature in urban areas than rural areas"
+            ],
+            "answer": "chemical precipitation of calcium sulphate In an arid area, water may evaporate from salt water bodies like enclosed seas",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/E1/Sedimentary_Rocks"
+          }
+        ]
       }
     },
     {
@@ -259,7 +315,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 2008 one, with the Cafeteria Old Beach landslide?",
+            "options": [
+              "A site factor",
+              "The highest index recorded",
+              "Working capital",
+              "Strike"
+            ],
+            "answer": "The highest index recorded",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/E1/Causes_of_Landslides"
+          }
+        ]
       }
     },
     {
@@ -380,7 +448,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as money, financial assets like bonds, inventory, etc?",
+            "options": [
+              "The highest index recorded",
+              "Working capital",
+              "Gypsum",
+              "A situation factor"
+            ],
+            "answer": "Working capital",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M3/Classification_of_Manufacturing"
+          },
+          {
+            "question": "Which of the following best describes Fixed capital?",
+            "options": [
+              "machinery, tools, equipment, etc",
+              "surface at which two strata meet",
+              "chemical precipitation of calcium sulphate In an arid area, water may evaporate from salt water bodies like enclosed seas",
+              "money, financial assets like bonds, inventory, etc"
+            ],
+            "answer": "machinery, tools, equipment, etc",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M3/Classification_of_Manufacturing"
+          },
+          {
+            "question": "What is A site factor?",
+            "options": [
+              "surface at which two strata meet",
+              "locational factor that is about the manufacturing site itself",
+              "locational factor that is about the distance between the manufacturing site and other sites",
+              "machinery, tools, equipment, etc"
+            ],
+            "answer": "locational factor that is about the manufacturing site itself",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M3/Site_Factors"
+          },
+          {
+            "question": "Which term is best described as locational factor that is about the distance between the manufacturing site and other sites?",
+            "options": [
+              "The highest index recorded",
+              "A situation factor",
+              "Dip",
+              "A bedding plane"
+            ],
+            "answer": "A situation factor",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M3/Site_Factors"
+          }
+        ]
       }
     }
   ],

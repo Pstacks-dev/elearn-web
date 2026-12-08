@@ -124,7 +124,250 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as universal way of communicating complex mechanical concepts?",
+            "options": [
+              "AutoCAD",
+              "Solar distillation",
+              "Technical drawings",
+              "The second type"
+            ],
+            "answer": "Technical drawings",
+            "source_url": "https://simple.wikipedia.org/wiki/Technical_drawing"
+          },
+          {
+            "question": "Which of the following best describes Drawing?",
+            "options": [
+              "basic type of drawing paper sold in pads",
+              "visual art that uses an instrument to mark paper or another two-dimensional surface, or a digital representation of such",
+              "piece of black plastic pipe, filled with water, and laid in the sun for the water to heat up",
+              "mouse-like device that can detect its absolute position and rotation"
+            ],
+            "answer": "visual art that uses an instrument to mark paper or another two-dimensional surface, or a digital representation of such",
+            "source_url": "https://en.wikipedia.org/wiki/Drawing"
+          },
+          {
+            "question": "What is Cartridge paper?",
+            "options": [
+              "distributed collector system",
+              "basic type of drawing paper sold in pads",
+              "original source files that you would use to make modifications to the hardware’s design",
+              "construction of third-angle projections of the same object as above"
+            ],
+            "answer": "basic type of drawing paper sold in pads",
+            "source_url": "https://en.wikipedia.org/wiki/Drawing"
+          },
+          {
+            "question": "Which term is best described as drawing board or table, pencil sharpener and eraser, and for ink drawing, blotting paper?",
+            "options": [
+              "If the wood",
+              "The OSH Enterprise",
+              "The basic tools",
+              "The Plastic Bank system"
+            ],
+            "answer": "The basic tools",
+            "source_url": "https://en.wikipedia.org/wiki/Drawing"
+          },
+          {
+            "question": "Which of the following best describes Drawing the underlying construction?",
+            "options": [
+              "computer program used to draw plans for buildings, machines, and other things",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "fundamental skill for representational art, and is taught in many books and schools",
+              "solid truncated cone, with the small end pointing toward the viewer"
+            ],
+            "answer": "fundamental skill for representational art, and is taught in many books and schools",
+            "source_url": "https://en.wikipedia.org/wiki/Drawing"
+          },
+          {
+            "question": "What is Appropriate Technology Sourcebook?",
+            "options": [
+              "most common orthographic projection for conveying the appearance of a building from the exterior",
+              "book published by Village Earth that reviews over 1,150 of the best books on Appropriate technology",
+              "dreamer, is a poet, he is a speaker, is someone provided with sensibility sufficient or necessary to make us see things through their eyes",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects"
+            ],
+            "answer": "book published by Village Earth that reviews over 1,150 of the best books on Appropriate technology",
+            "source_url": "https://www.appropedia.org/Appropriate_Technology_Sourcebook"
+          },
+          {
+            "question": "Which term is best described as input device for computers?",
+            "options": [
+              "A graphics tablet",
+              "Elevations",
+              "The individual views",
+              "Architectural legend often"
+            ],
+            "answer": "A graphics tablet",
+            "source_url": "https://simple.wikipedia.org/wiki/Graphics_tablet"
+          },
+          {
+            "question": "Which of the following best describes A puck?",
+            "options": [
+              "mouse-like device that can detect its absolute position and rotation",
+              "fundamental skill for representational art, and is taught in many books and schools",
+              "no heavy work at all, since more bricks can be made and placed whenever the builder has a few extra hours or days",
+              "choice between brackish ground water or polluted surface water, it will usually be cheaper to use a slow sand filter or other treatment device"
+            ],
+            "answer": "mouse-like device that can detect its absolute position and rotation",
+            "source_url": "https://simple.wikipedia.org/wiki/Graphics_tablet"
+          },
+          {
+            "question": "What is A scale ruler?",
+            "options": [
+              "original source files that you would use to make modifications to the hardware’s design",
+              "visual art that uses an instrument to mark paper or another two-dimensional surface, or a digital representation of such",
+              "scaled, three-edged ruler which has six different scales marked to its sides",
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane"
+            ],
+            "answer": "scaled, three-edged ruler which has six different scales marked to its sides",
+            "source_url": "https://en.wikipedia.org/wiki/Technical_drawing_tool"
+          },
+          {
+            "question": "Which term is best described as piece of clear plastic with cut-out shapes and/or curves for use mainly by primary and secondary school students?",
+            "options": [
+              "Aerial perspective",
+              "A puck",
+              "The Plastic Bank",
+              "A geometry template"
+            ],
+            "answer": "A geometry template",
+            "source_url": "https://en.wikipedia.org/wiki/Technical_drawing_tool"
+          },
+          {
+            "question": "Which of the following best describes Open source hardware?",
+            "options": [
+              "ISO standard and is primarily used in Europe",
+              "requirement is typically specified",
+              "input device for computers",
+              "physical technologies designed and offered in the same manner as free and open source software"
+            ],
+            "answer": "physical technologies designed and offered in the same manner as free and open source software",
+            "source_url": "https://www.appropedia.org/Michigan_Tech_Open_Source_Hardware_Enterprise"
+          },
+          {
+            "question": "What is The OSH Enterprise?",
+            "options": [
+              "student-organized and student-led program",
+              "thick sheet of compressed fibreboard with sheets of Formica laminated to all its surfaces",
+              "plastic cover, a bowl or bucket, and a pebble",
+              "mouse-like device that can detect its absolute position and rotation"
+            ],
+            "answer": "student-organized and student-led program",
+            "source_url": "https://www.appropedia.org/Michigan_Tech_Open_Source_Hardware_Enterprise"
+          },
+          {
+            "question": "Which term is best described as original source files that you would use to make modifications to the hardware’s design?",
+            "options": [
+              "Original Design Files These",
+              "Typically the drafting-board surface",
+              "A graphics tablet",
+              "The OSH Enterprise"
+            ],
+            "answer": "Original Design Files These",
+            "source_url": "https://www.appropedia.org/Michigan_Tech_Open_Source_Hardware_Enterprise"
+          },
+          {
+            "question": "Which of the following best describes While this?",
+            "options": [
+              "common method of depicting the internal arrangement of a 3-dimensional object in two dimensions",
+              "little crooked, the pumice-concrete panels can be made to conform, and any residual openings can be sealed off with pumice mortar",
+              "great start, it makes it difficult for others to follow your progress or to contribute improvements",
+              "use of solar energy to evaporate water and collect its condensate within the same closed system"
+            ],
+            "answer": "great start, it makes it difficult for others to follow your progress or to contribute improvements",
+            "source_url": "https://www.appropedia.org/Michigan_Tech_Open_Source_Hardware_Enterprise"
+          },
+          {
+            "question": "What is AutoCAD?",
+            "options": [
+              "little crooked, the pumice-concrete panels can be made to conform, and any residual openings can be sealed off with pumice mortar",
+              "most common orthographic projection for conveying the appearance of a building from the exterior",
+              "great start, it makes it difficult for others to follow your progress or to contribute improvements",
+              "computer program used to draw plans for buildings, machines, and other things"
+            ],
+            "answer": "computer program used to draw plans for buildings, machines, and other things",
+            "source_url": "https://simple.wikipedia.org/wiki/AutoCAD"
+          },
+          {
+            "question": "Which term is best described as type of technical drawing?",
+            "options": [
+              "Drawing the underlying construction",
+              "An elevation",
+              "An engineering drawing",
+              "Elevations"
+            ],
+            "answer": "An engineering drawing",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which of the following best describes Only the information that?",
+            "options": [
+              "thick sheet of compressed fibreboard with sheets of Formica laminated to all its surfaces",
+              "type of technical drawing",
+              "requirement is typically specified",
+              "no heavy work at all, since more bricks can be made and placed whenever the builder has a few extra hours or days"
+            ],
+            "answer": "requirement is typically specified",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "What is Producing drawings usually?",
+            "options": [
+              "thick sheet of compressed fibreboard with sheets of Formica laminated to all its surfaces",
+              "erecting one plank after another, beginning at a corner of the house and propping each plank with wooden stays",
+              "original source files that you would use to make modifications to the hardware’s design",
+              "creating an original that is then reproduced, generating multiple copies to be distributed to the shop floor, vendors, company archives, and so on"
+            ],
+            "answer": "creating an original that is then reproduced, generating multiple copies to be distributed to the shop floor, vendors, company archives, and so on",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which term is best described as defining all points, lines, planes, and profiles in terms of Cartesian coordinates, with a common origin?",
+            "options": [
+              "Architectural legend often",
+              "The OSH Enterprise",
+              "Coordinate dimensioning",
+              "Cartridge paper"
+            ],
+            "answer": "Coordinate dimensioning",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which of the following best describes First-angle projection?",
+            "options": [
+              "drawing board or table, pencil sharpener and eraser, and for ink drawing, blotting paper",
+              "ISO standard and is primarily used in Europe",
+              "erecting one plank after another, beginning at a corner of the house and propping each plank with wooden stays",
+              "no heavy work at all, since more bricks can be made and placed whenever the builder has a few extra hours or days"
+            ],
+            "answer": "ISO standard and is primarily used in Europe",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "What is Isometric projection?",
+            "options": [
+              "type of axonometric projection",
+              "requirement is typically specified",
+              "designs made on the back of an envelope or on a napkin",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects"
+            ],
+            "answer": "type of axonometric projection",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which term is best described as nuanced subject in the use of engineering drawings?",
+            "options": [
+              "An elevation",
+              "Only the information that",
+              "Elevations",
+              "Scale"
+            ],
+            "answer": "Scale",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          }
+        ]
       }
     },
     {
@@ -245,7 +488,228 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as organization designed to remove plastic waste from the world's oceans, beaches and waterways while empowering people living in poverty to raise their standard of living?",
+            "options": [
+              "This type of construction",
+              "Appropriate Technology Sourcebook",
+              "The Plastic Bank",
+              "A puck"
+            ],
+            "answer": "The Plastic Bank",
+            "source_url": "https://www.appropedia.org/Plastic_Bank_Extruder_v1.0"
+          },
+          {
+            "question": "Which of the following best describes The Plastic Bank system?",
+            "options": [
+              "the evaporative heat transfer rate from Eqn",
+              "'Power Tower' design which uses thousands of sun-tracking reflectors or heliostats to direct and concentrate solar radiation onto a boiler located atop a tower",
+              "common method of depicting the internal arrangement of a 3-dimensional object in two dimensions",
+              "industrial waste plastic/ocean plastic extruder and have provided all of the plans as open hardware"
+            ],
+            "answer": "industrial waste plastic/ocean plastic extruder and have provided all of the plans as open hardware",
+            "source_url": "https://www.appropedia.org/Plastic_Bank_Extruder_v1.0"
+          },
+          {
+            "question": "What is An elevation?",
+            "options": [
+              "common method of depicting the external configuration and detailing of a 3-dimensional object in two dimensions",
+              "person exercising the arts and produce artistic works",
+              "piece of black plastic pipe, filled with water, and laid in the sun for the water to heat up",
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane"
+            ],
+            "answer": "common method of depicting the external configuration and detailing of a 3-dimensional object in two dimensions",
+            "source_url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection"
+          },
+          {
+            "question": "Which term is best described as most common orthographic projection for conveying the appearance of a building from the exterior?",
+            "options": [
+              "A graphics tablet",
+              "Placing",
+              "Elevations",
+              "The simplest"
+            ],
+            "answer": "Elevations",
+            "source_url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection"
+          },
+          {
+            "question": "Which of the following best describes A section?",
+            "options": [
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+              "common method of depicting the internal arrangement of a 3-dimensional object in two dimensions",
+              "physical technologies designed and offered in the same manner as free and open source software",
+              "nuanced subject in the use of engineering drawings"
+            ],
+            "answer": "common method of depicting the internal arrangement of a 3-dimensional object in two dimensions",
+            "source_url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection"
+          },
+          {
+            "question": "What is The terminology of quadrant?",
+            "options": [
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "ISO standard and is primarily used in Europe",
+              "mild anachronism, as a modern orthographic projection with three views corresponds more precisely to an octant of 3D space",
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane"
+            ],
+            "answer": "mild anachronism, as a modern orthographic projection with three views corresponds more precisely to an octant of 3D space",
+            "source_url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection"
+          },
+          {
+            "question": "Which term is best described as construction of third-angle projections of the same object as above?",
+            "options": [
+              "Solar distillation",
+              "The following list",
+              "Equation 2",
+              "Below"
+            ],
+            "answer": "Below",
+            "source_url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection"
+          },
+          {
+            "question": "Which of the following best describes The individual views?",
+            "options": [
+              "type of axonometric projection",
+              "common method of depicting the external configuration and detailing of a 3-dimensional object in two dimensions",
+              "piece of clear plastic with cut-out shapes and/or curves for use mainly by primary and secondary school students",
+              "same, just arranged differently"
+            ],
+            "answer": "same, just arranged differently",
+            "source_url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection"
+          },
+          {
+            "question": "What is The 3D interpretation?",
+            "options": [
+              "common method of depicting the external configuration and detailing of a 3-dimensional object in two dimensions",
+              "thick sheet of compressed fibreboard with sheets of Formica laminated to all its surfaces",
+              "solid truncated cone, with the small end pointing toward the viewer",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects"
+            ],
+            "answer": "solid truncated cone, with the small end pointing toward the viewer",
+            "source_url": "https://en.wikipedia.org/wiki/Multiview_orthographic_projection"
+          },
+          {
+            "question": "Which term is best described as lattice steel or wooden beams?",
+            "options": [
+              "This type of construction",
+              "The roof substructure",
+              "AutoCAD",
+              "A sectional elevation"
+            ],
+            "answer": "The roof substructure",
+            "source_url": "https://www.appropedia.org/Building_with_Pumice/Instructions_for_Building_Pumice-Concrete_Houses"
+          },
+          {
+            "question": "Which of the following best describes The following list?",
+            "options": [
+              "distributed collector system",
+              "rough bill of quantities for the subject type of house",
+              "designs made on the back of an envelope or on a napkin",
+              "the evaporative heat transfer rate from Eqn"
+            ],
+            "answer": "rough bill of quantities for the subject type of house",
+            "source_url": "https://www.appropedia.org/Building_with_Pumice/Instructions_for_Building_Pumice-Concrete_Houses"
+          },
+          {
+            "question": "What is This type of construction?",
+            "options": [
+              "organization designed to remove plastic waste from the world's oceans, beaches and waterways while empowering people living in poverty to raise their standard of living",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "no heavy work at all, since more bricks can be made and placed whenever the builder has a few extra hours or days",
+              "construction of third-angle projections of the same object as above"
+            ],
+            "answer": "no heavy work at all, since more bricks can be made and placed whenever the builder has a few extra hours or days",
+            "source_url": "https://www.appropedia.org/Building_with_Pumice/Instructions_for_Building_Pumice-Concrete_Houses"
+          },
+          {
+            "question": "Which term is best described as little crooked, the pumice-concrete panels can be made to conform, and any residual openings can be sealed off with pumice mortar?",
+            "options": [
+              "A graphics tablet",
+              "Drawing",
+              "If the wood",
+              "Below"
+            ],
+            "answer": "If the wood",
+            "source_url": "https://www.appropedia.org/Building_with_Pumice/Instructions_for_Building_Pumice-Concrete_Houses"
+          },
+          {
+            "question": "Which of the following best describes Placing?",
+            "options": [
+              "original source files that you would use to make modifications to the hardware’s design",
+              "solid truncated cone, with the small end pointing toward the viewer",
+              "fundamental skill for representational art, and is taught in many books and schools",
+              "erecting one plank after another, beginning at a corner of the house and propping each plank with wooden stays"
+            ],
+            "answer": "erecting one plank after another, beginning at a corner of the house and propping each plank with wooden stays",
+            "source_url": "https://www.appropedia.org/Building_with_Pumice/Instructions_for_Building_Pumice-Concrete_Houses"
+          },
+          {
+            "question": "What is An artist?",
+            "options": [
+              "fundamental skill for representational art, and is taught in many books and schools",
+              "no heavy work at all, since more bricks can be made and placed whenever the builder has a few extra hours or days",
+              "person exercising the arts and produce artistic works",
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane"
+            ],
+            "answer": "person exercising the arts and produce artistic works",
+            "source_url": "https://simple.wikipedia.org/wiki/Artist"
+          },
+          {
+            "question": "Which term is best described as dreamer, is a poet, he is a speaker, is someone provided with sensibility sufficient or necessary to make us see things through their eyes?",
+            "options": [
+              "Technical drawings",
+              "Only the information that",
+              "This type of construction",
+              "An artist"
+            ],
+            "answer": "An artist",
+            "source_url": "https://simple.wikipedia.org/wiki/Artist"
+          },
+          {
+            "question": "Which of the following best describes A sectional elevation?",
+            "options": [
+              "requirement is typically specified",
+              "most common orthographic projection for conveying the appearance of a building from the exterior",
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+              "art of adding surface textures and shadows to show the visual qualities of a building more realistically"
+            ],
+            "answer": "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          },
+          {
+            "question": "What is Aerial perspective?",
+            "options": [
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "computer program used to draw plans for buildings, machines, and other things",
+              "fundamental skill for representational art, and is taught in many books and schools",
+              "same, just arranged differently"
+            ],
+            "answer": "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          },
+          {
+            "question": "Which term is best described as designs made on the back of an envelope or on a napkin?",
+            "options": [
+              "The individual views",
+              "This type of construction",
+              "The roof substructure",
+              "Architectural legend often"
+            ],
+            "answer": "Architectural legend often",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          },
+          {
+            "question": "Which of the following best describes Rendering?",
+            "options": [
+              "the evaporative heat transfer rate from Eqn",
+              "original source files that you would use to make modifications to the hardware’s design",
+              "art of adding surface textures and shadows to show the visual qualities of a building more realistically",
+              "nuanced subject in the use of engineering drawings"
+            ],
+            "answer": "art of adding surface textures and shadows to show the visual qualities of a building more realistically",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          }
+        ]
       }
     },
     {
@@ -366,7 +830,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as use of solar energy to evaporate water and collect its condensate within the same closed system?",
+            "options": [
+              "While this",
+              "Rainwater harvesting",
+              "Solar distillation",
+              "Drawing the underlying construction"
+            ],
+            "answer": "Solar distillation",
+            "source_url": "https://www.appropedia.org/Solar_distillation"
+          },
+          {
+            "question": "Which of the following best describes The end result?",
+            "options": [
+              "ISO standard and is primarily used in Europe",
+              "supply of fresh, clean water",
+              "drawing board or table, pencil sharpener and eraser, and for ink drawing, blotting paper",
+              "input device for computers"
+            ],
+            "answer": "supply of fresh, clean water",
+            "source_url": "https://www.appropedia.org/Solar_distillation"
+          },
+          {
+            "question": "What is All that is required?",
+            "options": [
+              "plastic cover, a bowl or bucket, and a pebble",
+              "solid truncated cone, with the small end pointing toward the viewer",
+              "no heavy work at all, since more bricks can be made and placed whenever the builder has a few extra hours or days",
+              "rough bill of quantities for the subject type of house"
+            ],
+            "answer": "plastic cover, a bowl or bucket, and a pebble",
+            "source_url": "https://www.appropedia.org/Solar_distillation"
+          },
+          {
+            "question": "Which term is best described as choice between brackish ground water or polluted surface water, it will usually be cheaper to use a slow sand filter or other treatment device?",
+            "options": [
+              "Coordinate dimensioning",
+              "A puck",
+              "The second type",
+              "If there"
+            ],
+            "answer": "If there",
+            "source_url": "https://www.appropedia.org/Solar_distillation"
+          },
+          {
+            "question": "Which of the following best describes Rainwater harvesting?",
+            "options": [
+              "even simpler technique than solar distillation in areas where rain is not scarce, but requires a greater area and usually a larger storage tank",
+              "erecting one plank after another, beginning at a corner of the house and propping each plank with wooden stays",
+              "organization designed to remove plastic waste from the world's oceans, beaches and waterways while empowering people living in poverty to raise their standard of living",
+              "construction of third-angle projections of the same object as above"
+            ],
+            "answer": "even simpler technique than solar distillation in areas where rain is not scarce, but requires a greater area and usually a larger storage tank",
+            "source_url": "https://www.appropedia.org/Solar_distillation"
+          },
+          {
+            "question": "What is Equation 2?",
+            "options": [
+              "drawing board or table, pencil sharpener and eraser, and for ink drawing, blotting paper",
+              "type of axonometric projection",
+              "the evaporative heat transfer rate from Eqn",
+              "input device for computers"
+            ],
+            "answer": "the evaporative heat transfer rate from Eqn",
+            "source_url": "https://www.appropedia.org/Solar_distillation"
+          },
+          {
+            "question": "Which term is best described as equation for determining the monthly output of distillate?",
+            "options": [
+              "The following list",
+              "Equation 3",
+              "The Plastic Bank system",
+              "All that is required"
+            ],
+            "answer": "Equation 3",
+            "source_url": "https://www.appropedia.org/Solar_distillation"
+          },
+          {
+            "question": "Which of the following best describes Isometric projection?",
+            "options": [
+              "type of axonometric projection",
+              "thick sheet of compressed fibreboard with sheets of Formica laminated to all its surfaces",
+              "method for visually representing three-dimensional objects in two dimensions in technical and engineering drawings",
+              "solid truncated cone, with the small end pointing toward the viewer"
+            ],
+            "answer": "method for visually representing three-dimensional objects in two dimensions in technical and engineering drawings",
+            "source_url": "https://en.wikipedia.org/wiki/Isometric_projection"
+          },
+          {
+            "question": "What is Typically the drafting-board surface?",
+            "options": [
+              "thick sheet of compressed fibreboard with sheets of Formica laminated to all its surfaces",
+              "lattice steel or wooden beams",
+              "type of technical drawing",
+              "'Power Tower' design which uses thousands of sun-tracking reflectors or heliostats to direct and concentrate solar radiation onto a boiler located atop a tower"
+            ],
+            "answer": "thick sheet of compressed fibreboard with sheets of Formica laminated to all its surfaces",
+            "source_url": "https://en.wikipedia.org/wiki/Drawing_board"
+          },
+          {
+            "question": "Which term is best described as piece of black plastic pipe, filled with water, and laid in the sun for the water to heat up?",
+            "options": [
+              "Appropriate Technology Sourcebook",
+              "The simplest",
+              "Drawing",
+              "Original Design Files These"
+            ],
+            "answer": "The simplest",
+            "source_url": "https://www.appropedia.org/Practical_Action/Solar_thermal_energy"
+          },
+          {
+            "question": "Which of the following best describes The first?",
+            "options": [
+              "piece of clear plastic with cut-out shapes and/or curves for use mainly by primary and secondary school students",
+              "'Power Tower' design which uses thousands of sun-tracking reflectors or heliostats to direct and concentrate solar radiation onto a boiler located atop a tower",
+              "defining all points, lines, planes, and profiles in terms of Cartesian coordinates, with a common origin",
+              "industrial waste plastic/ocean plastic extruder and have provided all of the plans as open hardware"
+            ],
+            "answer": "'Power Tower' design which uses thousands of sun-tracking reflectors or heliostats to direct and concentrate solar radiation onto a boiler located atop a tower",
+            "source_url": "https://www.appropedia.org/Practical_Action/Solar_thermal_energy"
+          },
+          {
+            "question": "What is The second type?",
+            "options": [
+              "distributed collector system",
+              "lattice steel or wooden beams",
+              "most common orthographic projection for conveying the appearance of a building from the exterior",
+              "solid truncated cone, with the small end pointing toward the viewer"
+            ],
+            "answer": "distributed collector system",
+            "source_url": "https://www.appropedia.org/Practical_Action/Solar_thermal_energy"
+          }
+        ]
       }
     }
   ],

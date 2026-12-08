@@ -1,0 +1,1622 @@
+[
+  {
+    "code": "ENG-JSS1",
+    "id": "jss1-english-studies",
+    "class": "JSS1",
+    "subject": "English Studies",
+    "subject_code": "ENG",
+    "group": "General",
+    "file": "jss1/english-studies.json"
+  },
+  {
+    "code": "ENG-JSS2",
+    "id": "jss2-english-studies",
+    "class": "JSS2",
+    "subject": "English Studies",
+    "subject_code": "ENG",
+    "group": "General",
+    "file": "jss2/english-studies.json"
+  },
+  {
+    "code": "ENG-JSS3",
+    "id": "jss3-english-studies",
+    "class": "JSS3",
+    "subject": "English Studies",
+    "subject_code": "ENG",
+    "group": "General",
+    "file": "jss3/english-studies.json"
+  },
+  {
+    "code": "ENG-SS1",
+    "id": "ss1-english-language",
+    "class": "SS1",
+    "subject": "English Language",
+    "subject_code": "ENG",
+    "group": "Core",
+    "file": "ss1/english-language.json"
+  },
+  {
+    "code": "ENG-SS2",
+    "id": "ss2-english-language",
+    "class": "SS2",
+    "subject": "English Language",
+    "subject_code": "ENG",
+    "group": "Core",
+    "file": "ss2/english-language.json"
+  },
+  {
+    "code": "ENG-SS3",
+    "id": "ss3-english-language",
+    "class": "SS3",
+    "subject": "English Language",
+    "subject_code": "ENG",
+    "group": "Core",
+    "file": "ss3/english-language.json"
+  },
+  {
+    "code": "MTH-JSS1",
+    "id": "jss1-mathematics",
+    "class": "JSS1",
+    "subject": "Mathematics",
+    "subject_code": "MTH",
+    "group": "General",
+    "file": "jss1/mathematics.json"
+  },
+  {
+    "code": "MTH-JSS2",
+    "id": "jss2-mathematics",
+    "class": "JSS2",
+    "subject": "Mathematics",
+    "subject_code": "MTH",
+    "group": "General",
+    "file": "jss2/mathematics.json"
+  },
+  {
+    "code": "MTH-JSS3",
+    "id": "jss3-mathematics",
+    "class": "JSS3",
+    "subject": "Mathematics",
+    "subject_code": "MTH",
+    "group": "General",
+    "file": "jss3/mathematics.json"
+  },
+  {
+    "code": "MTH-SS1",
+    "id": "ss1-general-mathematics",
+    "class": "SS1",
+    "subject": "General Mathematics",
+    "subject_code": "MTH",
+    "group": "Core",
+    "file": "ss1/general-mathematics.json"
+  },
+  {
+    "code": "MTH-SS2",
+    "id": "ss2-general-mathematics",
+    "class": "SS2",
+    "subject": "General Mathematics",
+    "subject_code": "MTH",
+    "group": "Core",
+    "file": "ss2/general-mathematics.json"
+  },
+  {
+    "code": "MTH-SS3",
+    "id": "ss3-general-mathematics",
+    "class": "SS3",
+    "subject": "General Mathematics",
+    "subject_code": "MTH",
+    "group": "Core",
+    "file": "ss3/general-mathematics.json"
+  },
+  {
+    "code": "ISC-JSS1",
+    "id": "jss1-intermediate-science",
+    "class": "JSS1",
+    "subject": "Intermediate Science",
+    "subject_code": "ISC",
+    "group": "General",
+    "file": "jss1/intermediate-science.json"
+  },
+  {
+    "code": "ISC-JSS2",
+    "id": "jss2-intermediate-science",
+    "class": "JSS2",
+    "subject": "Intermediate Science",
+    "subject_code": "ISC",
+    "group": "General",
+    "file": "jss2/intermediate-science.json"
+  },
+  {
+    "code": "ISC-JSS3",
+    "id": "jss3-intermediate-science",
+    "class": "JSS3",
+    "subject": "Intermediate Science",
+    "subject_code": "ISC",
+    "group": "General",
+    "file": "jss3/intermediate-science.json"
+  },
+  {
+    "code": "DGT-JSS1",
+    "id": "jss1-digital-technologies",
+    "class": "JSS1",
+    "subject": "Digital Technologies",
+    "subject_code": "DGT",
+    "group": "General",
+    "file": "jss1/digital-technologies.json"
+  },
+  {
+    "code": "DGT-JSS2",
+    "id": "jss2-digital-technologies",
+    "class": "JSS2",
+    "subject": "Digital Technologies",
+    "subject_code": "DGT",
+    "group": "General",
+    "file": "jss2/digital-technologies.json"
+  },
+  {
+    "code": "DGT-JSS3",
+    "id": "jss3-digital-technologies",
+    "class": "JSS3",
+    "subject": "Digital Technologies",
+    "subject_code": "DGT",
+    "group": "General",
+    "file": "jss3/digital-technologies.json"
+  },
+  {
+    "code": "DGT-SS1",
+    "id": "ss1-digital-technologies",
+    "class": "SS1",
+    "subject": "Digital Technologies",
+    "subject_code": "DGT",
+    "group": "Core",
+    "file": "ss1/digital-technologies.json"
+  },
+  {
+    "code": "DGT-SS2",
+    "id": "ss2-digital-technologies",
+    "class": "SS2",
+    "subject": "Digital Technologies",
+    "subject_code": "DGT",
+    "group": "Core",
+    "file": "ss2/digital-technologies.json"
+  },
+  {
+    "code": "DGT-SS3",
+    "id": "ss3-digital-technologies",
+    "class": "SS3",
+    "subject": "Digital Technologies",
+    "subject_code": "DGT",
+    "group": "Core",
+    "file": "ss3/digital-technologies.json"
+  },
+  {
+    "code": "PHE-JSS1",
+    "id": "jss1-physical-and-health-education",
+    "class": "JSS1",
+    "subject": "Physical and Health Education",
+    "subject_code": "PHE",
+    "group": "General",
+    "file": "jss1/physical-and-health-education.json"
+  },
+  {
+    "code": "PHE-JSS2",
+    "id": "jss2-physical-and-health-education",
+    "class": "JSS2",
+    "subject": "Physical and Health Education",
+    "subject_code": "PHE",
+    "group": "General",
+    "file": "jss2/physical-and-health-education.json"
+  },
+  {
+    "code": "PHE-JSS3",
+    "id": "jss3-physical-and-health-education",
+    "class": "JSS3",
+    "subject": "Physical and Health Education",
+    "subject_code": "PHE",
+    "group": "General",
+    "file": "jss3/physical-and-health-education.json"
+  },
+  {
+    "code": "HIS-JSS1",
+    "id": "jss1-nigerian-history",
+    "class": "JSS1",
+    "subject": "Nigerian History",
+    "subject_code": "HIS",
+    "group": "General",
+    "file": "jss1/nigerian-history.json"
+  },
+  {
+    "code": "HIS-JSS2",
+    "id": "jss2-nigerian-history",
+    "class": "JSS2",
+    "subject": "Nigerian History",
+    "subject_code": "HIS",
+    "group": "General",
+    "file": "jss2/nigerian-history.json"
+  },
+  {
+    "code": "HIS-JSS3",
+    "id": "jss3-nigerian-history",
+    "class": "JSS3",
+    "subject": "Nigerian History",
+    "subject_code": "HIS",
+    "group": "General",
+    "file": "jss3/nigerian-history.json"
+  },
+  {
+    "code": "HIS-SS1",
+    "id": "ss1-nigerian-history",
+    "class": "SS1",
+    "subject": "Nigerian History",
+    "subject_code": "HIS",
+    "group": "Art",
+    "file": "ss1/nigerian-history.json"
+  },
+  {
+    "code": "HIS-SS2",
+    "id": "ss2-nigerian-history",
+    "class": "SS2",
+    "subject": "Nigerian History",
+    "subject_code": "HIS",
+    "group": "Art",
+    "file": "ss2/nigerian-history.json"
+  },
+  {
+    "code": "HIS-SS3",
+    "id": "ss3-nigerian-history",
+    "class": "SS3",
+    "subject": "Nigerian History",
+    "subject_code": "HIS",
+    "group": "Art",
+    "file": "ss3/nigerian-history.json"
+  },
+  {
+    "code": "SCS-JSS1",
+    "id": "jss1-social-and-citizenship-studies",
+    "class": "JSS1",
+    "subject": "Social and Citizenship Studies",
+    "subject_code": "SCS",
+    "group": "General",
+    "file": "jss1/social-and-citizenship-studies.json"
+  },
+  {
+    "code": "SCS-JSS2",
+    "id": "jss2-social-and-citizenship-studies",
+    "class": "JSS2",
+    "subject": "Social and Citizenship Studies",
+    "subject_code": "SCS",
+    "group": "General",
+    "file": "jss2/social-and-citizenship-studies.json"
+  },
+  {
+    "code": "SCS-JSS3",
+    "id": "jss3-social-and-citizenship-studies",
+    "class": "JSS3",
+    "subject": "Social and Citizenship Studies",
+    "subject_code": "SCS",
+    "group": "General",
+    "file": "jss3/social-and-citizenship-studies.json"
+  },
+  {
+    "code": "CHS-SS1",
+    "id": "ss1-citizenship-and-heritage-studies",
+    "class": "SS1",
+    "subject": "Citizenship and Heritage Studies",
+    "subject_code": "CHS",
+    "group": "Core",
+    "file": "ss1/citizenship-and-heritage-studies.json"
+  },
+  {
+    "code": "CHS-SS2",
+    "id": "ss2-citizenship-and-heritage-studies",
+    "class": "SS2",
+    "subject": "Citizenship and Heritage Studies",
+    "subject_code": "CHS",
+    "group": "Core",
+    "file": "ss2/citizenship-and-heritage-studies.json"
+  },
+  {
+    "code": "CHS-SS3",
+    "id": "ss3-citizenship-and-heritage-studies",
+    "class": "SS3",
+    "subject": "Citizenship and Heritage Studies",
+    "subject_code": "CHS",
+    "group": "Core",
+    "file": "ss3/citizenship-and-heritage-studies.json"
+  },
+  {
+    "code": "CCA-JSS1",
+    "id": "jss1-cultural-and-creative-arts",
+    "class": "JSS1",
+    "subject": "Cultural and Creative Arts",
+    "subject_code": "CCA",
+    "group": "General",
+    "file": "jss1/cultural-and-creative-arts.json"
+  },
+  {
+    "code": "CCA-JSS2",
+    "id": "jss2-cultural-and-creative-arts",
+    "class": "JSS2",
+    "subject": "Cultural and Creative Arts",
+    "subject_code": "CCA",
+    "group": "General",
+    "file": "jss2/cultural-and-creative-arts.json"
+  },
+  {
+    "code": "CCA-JSS3",
+    "id": "jss3-cultural-and-creative-arts",
+    "class": "JSS3",
+    "subject": "Cultural and Creative Arts",
+    "subject_code": "CCA",
+    "group": "General",
+    "file": "jss3/cultural-and-creative-arts.json"
+  },
+  {
+    "code": "BUS-JSS1",
+    "id": "jss1-business-studies",
+    "class": "JSS1",
+    "subject": "Business Studies",
+    "subject_code": "BUS",
+    "group": "General",
+    "file": "jss1/business-studies.json"
+  },
+  {
+    "code": "BUS-JSS2",
+    "id": "jss2-business-studies",
+    "class": "JSS2",
+    "subject": "Business Studies",
+    "subject_code": "BUS",
+    "group": "General",
+    "file": "jss2/business-studies.json"
+  },
+  {
+    "code": "BUS-JSS3",
+    "id": "jss3-business-studies",
+    "class": "JSS3",
+    "subject": "Business Studies",
+    "subject_code": "BUS",
+    "group": "General",
+    "file": "jss3/business-studies.json"
+  },
+  {
+    "code": "CRS-JSS1",
+    "id": "jss1-christian-religious-studies",
+    "class": "JSS1",
+    "subject": "Christian Religious Studies",
+    "subject_code": "CRS",
+    "group": "Religion",
+    "file": "jss1/christian-religious-studies.json"
+  },
+  {
+    "code": "CRS-JSS2",
+    "id": "jss2-christian-religious-studies",
+    "class": "JSS2",
+    "subject": "Christian Religious Studies",
+    "subject_code": "CRS",
+    "group": "Religion",
+    "file": "jss2/christian-religious-studies.json"
+  },
+  {
+    "code": "CRS-JSS3",
+    "id": "jss3-christian-religious-studies",
+    "class": "JSS3",
+    "subject": "Christian Religious Studies",
+    "subject_code": "CRS",
+    "group": "Religion",
+    "file": "jss3/christian-religious-studies.json"
+  },
+  {
+    "code": "CRS-SS1",
+    "id": "ss1-christian-religious-studies",
+    "class": "SS1",
+    "subject": "Christian Religious Studies",
+    "subject_code": "CRS",
+    "group": "Art",
+    "file": "ss1/christian-religious-studies.json"
+  },
+  {
+    "code": "CRS-SS2",
+    "id": "ss2-christian-religious-studies",
+    "class": "SS2",
+    "subject": "Christian Religious Studies",
+    "subject_code": "CRS",
+    "group": "Art",
+    "file": "ss2/christian-religious-studies.json"
+  },
+  {
+    "code": "CRS-SS3",
+    "id": "ss3-christian-religious-studies",
+    "class": "SS3",
+    "subject": "Christian Religious Studies",
+    "subject_code": "CRS",
+    "group": "Art",
+    "file": "ss3/christian-religious-studies.json"
+  },
+  {
+    "code": "ISL-JSS1",
+    "id": "jss1-islamic-studies",
+    "class": "JSS1",
+    "subject": "Islamic Studies",
+    "subject_code": "ISL",
+    "group": "Religion",
+    "file": "jss1/islamic-studies.json"
+  },
+  {
+    "code": "ISL-JSS2",
+    "id": "jss2-islamic-studies",
+    "class": "JSS2",
+    "subject": "Islamic Studies",
+    "subject_code": "ISL",
+    "group": "Religion",
+    "file": "jss2/islamic-studies.json"
+  },
+  {
+    "code": "ISL-JSS3",
+    "id": "jss3-islamic-studies",
+    "class": "JSS3",
+    "subject": "Islamic Studies",
+    "subject_code": "ISL",
+    "group": "Religion",
+    "file": "jss3/islamic-studies.json"
+  },
+  {
+    "code": "ISL-SS1",
+    "id": "ss1-islamic-studies",
+    "class": "SS1",
+    "subject": "Islamic Studies",
+    "subject_code": "ISL",
+    "group": "Art",
+    "file": "ss1/islamic-studies.json"
+  },
+  {
+    "code": "ISL-SS2",
+    "id": "ss2-islamic-studies",
+    "class": "SS2",
+    "subject": "Islamic Studies",
+    "subject_code": "ISL",
+    "group": "Art",
+    "file": "ss2/islamic-studies.json"
+  },
+  {
+    "code": "ISL-SS3",
+    "id": "ss3-islamic-studies",
+    "class": "SS3",
+    "subject": "Islamic Studies",
+    "subject_code": "ISL",
+    "group": "Art",
+    "file": "ss3/islamic-studies.json"
+  },
+  {
+    "code": "HAU-JSS1",
+    "id": "jss1-hausa",
+    "class": "JSS1",
+    "subject": "Hausa",
+    "subject_code": "HAU",
+    "group": "Languages",
+    "file": "jss1/hausa.json"
+  },
+  {
+    "code": "HAU-JSS2",
+    "id": "jss2-hausa",
+    "class": "JSS2",
+    "subject": "Hausa",
+    "subject_code": "HAU",
+    "group": "Languages",
+    "file": "jss2/hausa.json"
+  },
+  {
+    "code": "HAU-JSS3",
+    "id": "jss3-hausa",
+    "class": "JSS3",
+    "subject": "Hausa",
+    "subject_code": "HAU",
+    "group": "Languages",
+    "file": "jss3/hausa.json"
+  },
+  {
+    "code": "HAU-SS1",
+    "id": "ss1-hausa",
+    "class": "SS1",
+    "subject": "Hausa",
+    "subject_code": "HAU",
+    "group": "Art",
+    "file": "ss1/hausa.json"
+  },
+  {
+    "code": "HAU-SS2",
+    "id": "ss2-hausa",
+    "class": "SS2",
+    "subject": "Hausa",
+    "subject_code": "HAU",
+    "group": "Art",
+    "file": "ss2/hausa.json"
+  },
+  {
+    "code": "HAU-SS3",
+    "id": "ss3-hausa",
+    "class": "SS3",
+    "subject": "Hausa",
+    "subject_code": "HAU",
+    "group": "Art",
+    "file": "ss3/hausa.json"
+  },
+  {
+    "code": "IGB-JSS1",
+    "id": "jss1-igbo",
+    "class": "JSS1",
+    "subject": "Igbo",
+    "subject_code": "IGB",
+    "group": "Languages",
+    "file": "jss1/igbo.json"
+  },
+  {
+    "code": "IGB-JSS2",
+    "id": "jss2-igbo",
+    "class": "JSS2",
+    "subject": "Igbo",
+    "subject_code": "IGB",
+    "group": "Languages",
+    "file": "jss2/igbo.json"
+  },
+  {
+    "code": "IGB-JSS3",
+    "id": "jss3-igbo",
+    "class": "JSS3",
+    "subject": "Igbo",
+    "subject_code": "IGB",
+    "group": "Languages",
+    "file": "jss3/igbo.json"
+  },
+  {
+    "code": "IGB-SS1",
+    "id": "ss1-igbo",
+    "class": "SS1",
+    "subject": "Igbo",
+    "subject_code": "IGB",
+    "group": "Art",
+    "file": "ss1/igbo.json"
+  },
+  {
+    "code": "IGB-SS2",
+    "id": "ss2-igbo",
+    "class": "SS2",
+    "subject": "Igbo",
+    "subject_code": "IGB",
+    "group": "Art",
+    "file": "ss2/igbo.json"
+  },
+  {
+    "code": "IGB-SS3",
+    "id": "ss3-igbo",
+    "class": "SS3",
+    "subject": "Igbo",
+    "subject_code": "IGB",
+    "group": "Art",
+    "file": "ss3/igbo.json"
+  },
+  {
+    "code": "YOR-JSS1",
+    "id": "jss1-yoruba",
+    "class": "JSS1",
+    "subject": "Yoruba",
+    "subject_code": "YOR",
+    "group": "Languages",
+    "file": "jss1/yoruba.json"
+  },
+  {
+    "code": "YOR-JSS2",
+    "id": "jss2-yoruba",
+    "class": "JSS2",
+    "subject": "Yoruba",
+    "subject_code": "YOR",
+    "group": "Languages",
+    "file": "jss2/yoruba.json"
+  },
+  {
+    "code": "YOR-JSS3",
+    "id": "jss3-yoruba",
+    "class": "JSS3",
+    "subject": "Yoruba",
+    "subject_code": "YOR",
+    "group": "Languages",
+    "file": "jss3/yoruba.json"
+  },
+  {
+    "code": "YOR-SS1",
+    "id": "ss1-yoruba",
+    "class": "SS1",
+    "subject": "Yoruba",
+    "subject_code": "YOR",
+    "group": "Art",
+    "file": "ss1/yoruba.json"
+  },
+  {
+    "code": "YOR-SS2",
+    "id": "ss2-yoruba",
+    "class": "SS2",
+    "subject": "Yoruba",
+    "subject_code": "YOR",
+    "group": "Art",
+    "file": "ss2/yoruba.json"
+  },
+  {
+    "code": "YOR-SS3",
+    "id": "ss3-yoruba",
+    "class": "SS3",
+    "subject": "Yoruba",
+    "subject_code": "YOR",
+    "group": "Art",
+    "file": "ss3/yoruba.json"
+  },
+  {
+    "code": "FRE-JSS1",
+    "id": "jss1-french",
+    "class": "JSS1",
+    "subject": "French",
+    "subject_code": "FRE",
+    "group": "Languages",
+    "file": "jss1/french.json"
+  },
+  {
+    "code": "FRE-JSS2",
+    "id": "jss2-french",
+    "class": "JSS2",
+    "subject": "French",
+    "subject_code": "FRE",
+    "group": "Languages",
+    "file": "jss2/french.json"
+  },
+  {
+    "code": "FRE-JSS3",
+    "id": "jss3-french",
+    "class": "JSS3",
+    "subject": "French",
+    "subject_code": "FRE",
+    "group": "Languages",
+    "file": "jss3/french.json"
+  },
+  {
+    "code": "FRE-SS1",
+    "id": "ss1-french",
+    "class": "SS1",
+    "subject": "French",
+    "subject_code": "FRE",
+    "group": "Art",
+    "file": "ss1/french.json"
+  },
+  {
+    "code": "FRE-SS2",
+    "id": "ss2-french",
+    "class": "SS2",
+    "subject": "French",
+    "subject_code": "FRE",
+    "group": "Art",
+    "file": "ss2/french.json"
+  },
+  {
+    "code": "FRE-SS3",
+    "id": "ss3-french",
+    "class": "SS3",
+    "subject": "French",
+    "subject_code": "FRE",
+    "group": "Art",
+    "file": "ss3/french.json"
+  },
+  {
+    "code": "ARB-JSS1",
+    "id": "jss1-arabic",
+    "class": "JSS1",
+    "subject": "Arabic",
+    "subject_code": "ARB",
+    "group": "Languages",
+    "file": "jss1/arabic.json"
+  },
+  {
+    "code": "ARB-JSS2",
+    "id": "jss2-arabic",
+    "class": "JSS2",
+    "subject": "Arabic",
+    "subject_code": "ARB",
+    "group": "Languages",
+    "file": "jss2/arabic.json"
+  },
+  {
+    "code": "ARB-JSS3",
+    "id": "jss3-arabic",
+    "class": "JSS3",
+    "subject": "Arabic",
+    "subject_code": "ARB",
+    "group": "Languages",
+    "file": "jss3/arabic.json"
+  },
+  {
+    "code": "ARB-SS1",
+    "id": "ss1-arabic",
+    "class": "SS1",
+    "subject": "Arabic",
+    "subject_code": "ARB",
+    "group": "Art",
+    "file": "ss1/arabic.json"
+  },
+  {
+    "code": "ARB-SS2",
+    "id": "ss2-arabic",
+    "class": "SS2",
+    "subject": "Arabic",
+    "subject_code": "ARB",
+    "group": "Art",
+    "file": "ss2/arabic.json"
+  },
+  {
+    "code": "ARB-SS3",
+    "id": "ss3-arabic",
+    "class": "SS3",
+    "subject": "Arabic",
+    "subject_code": "ARB",
+    "group": "Art",
+    "file": "ss3/arabic.json"
+  },
+  {
+    "code": "SPV-JSS1",
+    "id": "jss1-solar-pv-installation-and-maintenance",
+    "class": "JSS1",
+    "subject": "Solar PV Installation and Maintenance",
+    "subject_code": "SPV",
+    "group": "Trades",
+    "file": "jss1/solar-pv-installation-and-maintenance.json"
+  },
+  {
+    "code": "SPV-JSS2",
+    "id": "jss2-solar-pv-installation-and-maintenance",
+    "class": "JSS2",
+    "subject": "Solar PV Installation and Maintenance",
+    "subject_code": "SPV",
+    "group": "Trades",
+    "file": "jss2/solar-pv-installation-and-maintenance.json"
+  },
+  {
+    "code": "SPV-JSS3",
+    "id": "jss3-solar-pv-installation-and-maintenance",
+    "class": "JSS3",
+    "subject": "Solar PV Installation and Maintenance",
+    "subject_code": "SPV",
+    "group": "Trades",
+    "file": "jss3/solar-pv-installation-and-maintenance.json"
+  },
+  {
+    "code": "SPV-SS1",
+    "id": "ss1-solar-pv-installation-and-maintenance",
+    "class": "SS1",
+    "subject": "Solar PV Installation and Maintenance",
+    "subject_code": "SPV",
+    "group": "Trades",
+    "file": "ss1/solar-pv-installation-and-maintenance.json"
+  },
+  {
+    "code": "SPV-SS2",
+    "id": "ss2-solar-pv-installation-and-maintenance",
+    "class": "SS2",
+    "subject": "Solar PV Installation and Maintenance",
+    "subject_code": "SPV",
+    "group": "Trades",
+    "file": "ss2/solar-pv-installation-and-maintenance.json"
+  },
+  {
+    "code": "SPV-SS3",
+    "id": "ss3-solar-pv-installation-and-maintenance",
+    "class": "SS3",
+    "subject": "Solar PV Installation and Maintenance",
+    "subject_code": "SPV",
+    "group": "Trades",
+    "file": "ss3/solar-pv-installation-and-maintenance.json"
+  },
+  {
+    "code": "FDG-JSS1",
+    "id": "jss1-fashion-design-and-garment-making",
+    "class": "JSS1",
+    "subject": "Fashion Design and Garment Making",
+    "subject_code": "FDG",
+    "group": "Trades",
+    "file": "jss1/fashion-design-and-garment-making.json"
+  },
+  {
+    "code": "FDG-JSS2",
+    "id": "jss2-fashion-design-and-garment-making",
+    "class": "JSS2",
+    "subject": "Fashion Design and Garment Making",
+    "subject_code": "FDG",
+    "group": "Trades",
+    "file": "jss2/fashion-design-and-garment-making.json"
+  },
+  {
+    "code": "FDG-JSS3",
+    "id": "jss3-fashion-design-and-garment-making",
+    "class": "JSS3",
+    "subject": "Fashion Design and Garment Making",
+    "subject_code": "FDG",
+    "group": "Trades",
+    "file": "jss3/fashion-design-and-garment-making.json"
+  },
+  {
+    "code": "FDG-SS1",
+    "id": "ss1-fashion-design-and-garment-making",
+    "class": "SS1",
+    "subject": "Fashion Design and Garment Making",
+    "subject_code": "FDG",
+    "group": "Trades",
+    "file": "ss1/fashion-design-and-garment-making.json"
+  },
+  {
+    "code": "FDG-SS2",
+    "id": "ss2-fashion-design-and-garment-making",
+    "class": "SS2",
+    "subject": "Fashion Design and Garment Making",
+    "subject_code": "FDG",
+    "group": "Trades",
+    "file": "ss2/fashion-design-and-garment-making.json"
+  },
+  {
+    "code": "FDG-SS3",
+    "id": "ss3-fashion-design-and-garment-making",
+    "class": "SS3",
+    "subject": "Fashion Design and Garment Making",
+    "subject_code": "FDG",
+    "group": "Trades",
+    "file": "ss3/fashion-design-and-garment-making.json"
+  },
+  {
+    "code": "LVS-JSS1",
+    "id": "jss1-livestock-farming",
+    "class": "JSS1",
+    "subject": "Livestock Farming",
+    "subject_code": "LVS",
+    "group": "Trades",
+    "file": "jss1/livestock-farming.json"
+  },
+  {
+    "code": "LVS-JSS2",
+    "id": "jss2-livestock-farming",
+    "class": "JSS2",
+    "subject": "Livestock Farming",
+    "subject_code": "LVS",
+    "group": "Trades",
+    "file": "jss2/livestock-farming.json"
+  },
+  {
+    "code": "LVS-JSS3",
+    "id": "jss3-livestock-farming",
+    "class": "JSS3",
+    "subject": "Livestock Farming",
+    "subject_code": "LVS",
+    "group": "Trades",
+    "file": "jss3/livestock-farming.json"
+  },
+  {
+    "code": "LVS-SS1",
+    "id": "ss1-livestock-farming",
+    "class": "SS1",
+    "subject": "Livestock Farming",
+    "subject_code": "LVS",
+    "group": "Trades",
+    "file": "ss1/livestock-farming.json"
+  },
+  {
+    "code": "LVS-SS2",
+    "id": "ss2-livestock-farming",
+    "class": "SS2",
+    "subject": "Livestock Farming",
+    "subject_code": "LVS",
+    "group": "Trades",
+    "file": "ss2/livestock-farming.json"
+  },
+  {
+    "code": "LVS-SS3",
+    "id": "ss3-livestock-farming",
+    "class": "SS3",
+    "subject": "Livestock Farming",
+    "subject_code": "LVS",
+    "group": "Trades",
+    "file": "ss3/livestock-farming.json"
+  },
+  {
+    "code": "BTY-JSS1",
+    "id": "jss1-beauty-and-cosmetology",
+    "class": "JSS1",
+    "subject": "Beauty and Cosmetology",
+    "subject_code": "BTY",
+    "group": "Trades",
+    "file": "jss1/beauty-and-cosmetology.json"
+  },
+  {
+    "code": "BTY-JSS2",
+    "id": "jss2-beauty-and-cosmetology",
+    "class": "JSS2",
+    "subject": "Beauty and Cosmetology",
+    "subject_code": "BTY",
+    "group": "Trades",
+    "file": "jss2/beauty-and-cosmetology.json"
+  },
+  {
+    "code": "BTY-JSS3",
+    "id": "jss3-beauty-and-cosmetology",
+    "class": "JSS3",
+    "subject": "Beauty and Cosmetology",
+    "subject_code": "BTY",
+    "group": "Trades",
+    "file": "jss3/beauty-and-cosmetology.json"
+  },
+  {
+    "code": "BTY-SS1",
+    "id": "ss1-beauty-and-cosmetology",
+    "class": "SS1",
+    "subject": "Beauty and Cosmetology",
+    "subject_code": "BTY",
+    "group": "Trades",
+    "file": "ss1/beauty-and-cosmetology.json"
+  },
+  {
+    "code": "BTY-SS2",
+    "id": "ss2-beauty-and-cosmetology",
+    "class": "SS2",
+    "subject": "Beauty and Cosmetology",
+    "subject_code": "BTY",
+    "group": "Trades",
+    "file": "ss2/beauty-and-cosmetology.json"
+  },
+  {
+    "code": "BTY-SS3",
+    "id": "ss3-beauty-and-cosmetology",
+    "class": "SS3",
+    "subject": "Beauty and Cosmetology",
+    "subject_code": "BTY",
+    "group": "Trades",
+    "file": "ss3/beauty-and-cosmetology.json"
+  },
+  {
+    "code": "CHG-JSS1",
+    "id": "jss1-computer-hardware-and-gsm-repairs",
+    "class": "JSS1",
+    "subject": "Computer Hardware and GSM Repairs",
+    "subject_code": "CHG",
+    "group": "Trades",
+    "file": "jss1/computer-hardware-and-gsm-repairs.json"
+  },
+  {
+    "code": "CHG-JSS2",
+    "id": "jss2-computer-hardware-and-gsm-repairs",
+    "class": "JSS2",
+    "subject": "Computer Hardware and GSM Repairs",
+    "subject_code": "CHG",
+    "group": "Trades",
+    "file": "jss2/computer-hardware-and-gsm-repairs.json"
+  },
+  {
+    "code": "CHG-JSS3",
+    "id": "jss3-computer-hardware-and-gsm-repairs",
+    "class": "JSS3",
+    "subject": "Computer Hardware and GSM Repairs",
+    "subject_code": "CHG",
+    "group": "Trades",
+    "file": "jss3/computer-hardware-and-gsm-repairs.json"
+  },
+  {
+    "code": "CHG-SS1",
+    "id": "ss1-computer-hardware-and-gsm-repairs",
+    "class": "SS1",
+    "subject": "Computer Hardware and GSM Repairs",
+    "subject_code": "CHG",
+    "group": "Trades",
+    "file": "ss1/computer-hardware-and-gsm-repairs.json"
+  },
+  {
+    "code": "CHG-SS2",
+    "id": "ss2-computer-hardware-and-gsm-repairs",
+    "class": "SS2",
+    "subject": "Computer Hardware and GSM Repairs",
+    "subject_code": "CHG",
+    "group": "Trades",
+    "file": "ss2/computer-hardware-and-gsm-repairs.json"
+  },
+  {
+    "code": "CHG-SS3",
+    "id": "ss3-computer-hardware-and-gsm-repairs",
+    "class": "SS3",
+    "subject": "Computer Hardware and GSM Repairs",
+    "subject_code": "CHG",
+    "group": "Trades",
+    "file": "ss3/computer-hardware-and-gsm-repairs.json"
+  },
+  {
+    "code": "HRT-JSS1",
+    "id": "jss1-horticulture-and-crop-production",
+    "class": "JSS1",
+    "subject": "Horticulture and Crop Production",
+    "subject_code": "HRT",
+    "group": "Trades",
+    "file": "jss1/horticulture-and-crop-production.json"
+  },
+  {
+    "code": "HRT-JSS2",
+    "id": "jss2-horticulture-and-crop-production",
+    "class": "JSS2",
+    "subject": "Horticulture and Crop Production",
+    "subject_code": "HRT",
+    "group": "Trades",
+    "file": "jss2/horticulture-and-crop-production.json"
+  },
+  {
+    "code": "HRT-JSS3",
+    "id": "jss3-horticulture-and-crop-production",
+    "class": "JSS3",
+    "subject": "Horticulture and Crop Production",
+    "subject_code": "HRT",
+    "group": "Trades",
+    "file": "jss3/horticulture-and-crop-production.json"
+  },
+  {
+    "code": "HRT-SS1",
+    "id": "ss1-horticulture-and-crop-production",
+    "class": "SS1",
+    "subject": "Horticulture and Crop Production",
+    "subject_code": "HRT",
+    "group": "Trades",
+    "file": "ss1/horticulture-and-crop-production.json"
+  },
+  {
+    "code": "HRT-SS2",
+    "id": "ss2-horticulture-and-crop-production",
+    "class": "SS2",
+    "subject": "Horticulture and Crop Production",
+    "subject_code": "HRT",
+    "group": "Trades",
+    "file": "ss2/horticulture-and-crop-production.json"
+  },
+  {
+    "code": "HRT-SS3",
+    "id": "ss3-horticulture-and-crop-production",
+    "class": "SS3",
+    "subject": "Horticulture and Crop Production",
+    "subject_code": "HRT",
+    "group": "Trades",
+    "file": "ss3/horticulture-and-crop-production.json"
+  },
+  {
+    "code": "BIO-SS1",
+    "id": "ss1-biology",
+    "class": "SS1",
+    "subject": "Biology",
+    "subject_code": "BIO",
+    "group": "Science",
+    "file": "ss1/biology.json"
+  },
+  {
+    "code": "BIO-SS2",
+    "id": "ss2-biology",
+    "class": "SS2",
+    "subject": "Biology",
+    "subject_code": "BIO",
+    "group": "Science",
+    "file": "ss2/biology.json"
+  },
+  {
+    "code": "BIO-SS3",
+    "id": "ss3-biology",
+    "class": "SS3",
+    "subject": "Biology",
+    "subject_code": "BIO",
+    "group": "Science",
+    "file": "ss3/biology.json"
+  },
+  {
+    "code": "CHM-SS1",
+    "id": "ss1-chemistry",
+    "class": "SS1",
+    "subject": "Chemistry",
+    "subject_code": "CHM",
+    "group": "Science",
+    "file": "ss1/chemistry.json"
+  },
+  {
+    "code": "CHM-SS2",
+    "id": "ss2-chemistry",
+    "class": "SS2",
+    "subject": "Chemistry",
+    "subject_code": "CHM",
+    "group": "Science",
+    "file": "ss2/chemistry.json"
+  },
+  {
+    "code": "CHM-SS3",
+    "id": "ss3-chemistry",
+    "class": "SS3",
+    "subject": "Chemistry",
+    "subject_code": "CHM",
+    "group": "Science",
+    "file": "ss3/chemistry.json"
+  },
+  {
+    "code": "PHY-SS1",
+    "id": "ss1-physics",
+    "class": "SS1",
+    "subject": "Physics",
+    "subject_code": "PHY",
+    "group": "Science",
+    "file": "ss1/physics.json"
+  },
+  {
+    "code": "PHY-SS2",
+    "id": "ss2-physics",
+    "class": "SS2",
+    "subject": "Physics",
+    "subject_code": "PHY",
+    "group": "Science",
+    "file": "ss2/physics.json"
+  },
+  {
+    "code": "PHY-SS3",
+    "id": "ss3-physics",
+    "class": "SS3",
+    "subject": "Physics",
+    "subject_code": "PHY",
+    "group": "Science",
+    "file": "ss3/physics.json"
+  },
+  {
+    "code": "AGR-SS1",
+    "id": "ss1-agriculture",
+    "class": "SS1",
+    "subject": "Agriculture",
+    "subject_code": "AGR",
+    "group": "Science",
+    "file": "ss1/agriculture.json"
+  },
+  {
+    "code": "AGR-SS2",
+    "id": "ss2-agriculture",
+    "class": "SS2",
+    "subject": "Agriculture",
+    "subject_code": "AGR",
+    "group": "Science",
+    "file": "ss2/agriculture.json"
+  },
+  {
+    "code": "AGR-SS3",
+    "id": "ss3-agriculture",
+    "class": "SS3",
+    "subject": "Agriculture",
+    "subject_code": "AGR",
+    "group": "Science",
+    "file": "ss3/agriculture.json"
+  },
+  {
+    "code": "FMT-SS1",
+    "id": "ss1-further-mathematics",
+    "class": "SS1",
+    "subject": "Further Mathematics",
+    "subject_code": "FMT",
+    "group": "Science",
+    "file": "ss1/further-mathematics.json"
+  },
+  {
+    "code": "FMT-SS2",
+    "id": "ss2-further-mathematics",
+    "class": "SS2",
+    "subject": "Further Mathematics",
+    "subject_code": "FMT",
+    "group": "Science",
+    "file": "ss2/further-mathematics.json"
+  },
+  {
+    "code": "FMT-SS3",
+    "id": "ss3-further-mathematics",
+    "class": "SS3",
+    "subject": "Further Mathematics",
+    "subject_code": "FMT",
+    "group": "Science",
+    "file": "ss3/further-mathematics.json"
+  },
+  {
+    "code": "PED-SS1",
+    "id": "ss1-physical-education",
+    "class": "SS1",
+    "subject": "Physical Education",
+    "subject_code": "PED",
+    "group": "Science",
+    "file": "ss1/physical-education.json"
+  },
+  {
+    "code": "PED-SS2",
+    "id": "ss2-physical-education",
+    "class": "SS2",
+    "subject": "Physical Education",
+    "subject_code": "PED",
+    "group": "Science",
+    "file": "ss2/physical-education.json"
+  },
+  {
+    "code": "PED-SS3",
+    "id": "ss3-physical-education",
+    "class": "SS3",
+    "subject": "Physical Education",
+    "subject_code": "PED",
+    "group": "Science",
+    "file": "ss3/physical-education.json"
+  },
+  {
+    "code": "HED-SS1",
+    "id": "ss1-health-education",
+    "class": "SS1",
+    "subject": "Health Education",
+    "subject_code": "HED",
+    "group": "Science",
+    "file": "ss1/health-education.json"
+  },
+  {
+    "code": "HED-SS2",
+    "id": "ss2-health-education",
+    "class": "SS2",
+    "subject": "Health Education",
+    "subject_code": "HED",
+    "group": "Science",
+    "file": "ss2/health-education.json"
+  },
+  {
+    "code": "HED-SS3",
+    "id": "ss3-health-education",
+    "class": "SS3",
+    "subject": "Health Education",
+    "subject_code": "HED",
+    "group": "Science",
+    "file": "ss3/health-education.json"
+  },
+  {
+    "code": "FDN-SS1",
+    "id": "ss1-foods-and-nutrition",
+    "class": "SS1",
+    "subject": "Foods and Nutrition",
+    "subject_code": "FDN",
+    "group": "Science",
+    "file": "ss1/foods-and-nutrition.json"
+  },
+  {
+    "code": "FDN-SS2",
+    "id": "ss2-foods-and-nutrition",
+    "class": "SS2",
+    "subject": "Foods and Nutrition",
+    "subject_code": "FDN",
+    "group": "Science",
+    "file": "ss2/foods-and-nutrition.json"
+  },
+  {
+    "code": "FDN-SS3",
+    "id": "ss3-foods-and-nutrition",
+    "class": "SS3",
+    "subject": "Foods and Nutrition",
+    "subject_code": "FDN",
+    "group": "Science",
+    "file": "ss3/foods-and-nutrition.json"
+  },
+  {
+    "code": "GEO-SS1",
+    "id": "ss1-geography",
+    "class": "SS1",
+    "subject": "Geography",
+    "subject_code": "GEO",
+    "group": "Science",
+    "file": "ss1/geography.json"
+  },
+  {
+    "code": "GEO-SS2",
+    "id": "ss2-geography",
+    "class": "SS2",
+    "subject": "Geography",
+    "subject_code": "GEO",
+    "group": "Science",
+    "file": "ss2/geography.json"
+  },
+  {
+    "code": "GEO-SS3",
+    "id": "ss3-geography",
+    "class": "SS3",
+    "subject": "Geography",
+    "subject_code": "GEO",
+    "group": "Science",
+    "file": "ss3/geography.json"
+  },
+  {
+    "code": "TDR-SS1",
+    "id": "ss1-technical-drawing",
+    "class": "SS1",
+    "subject": "Technical Drawing",
+    "subject_code": "TDR",
+    "group": "Science",
+    "file": "ss1/technical-drawing.json"
+  },
+  {
+    "code": "TDR-SS2",
+    "id": "ss2-technical-drawing",
+    "class": "SS2",
+    "subject": "Technical Drawing",
+    "subject_code": "TDR",
+    "group": "Science",
+    "file": "ss2/technical-drawing.json"
+  },
+  {
+    "code": "TDR-SS3",
+    "id": "ss3-technical-drawing",
+    "class": "SS3",
+    "subject": "Technical Drawing",
+    "subject_code": "TDR",
+    "group": "Science",
+    "file": "ss3/technical-drawing.json"
+  },
+  {
+    "code": "LIT-SS1",
+    "id": "ss1-literature-in-english",
+    "class": "SS1",
+    "subject": "Literature in English",
+    "subject_code": "LIT",
+    "group": "Art",
+    "file": "ss1/literature-in-english.json"
+  },
+  {
+    "code": "LIT-SS2",
+    "id": "ss2-literature-in-english",
+    "class": "SS2",
+    "subject": "Literature in English",
+    "subject_code": "LIT",
+    "group": "Art",
+    "file": "ss2/literature-in-english.json"
+  },
+  {
+    "code": "LIT-SS3",
+    "id": "ss3-literature-in-english",
+    "class": "SS3",
+    "subject": "Literature in English",
+    "subject_code": "LIT",
+    "group": "Art",
+    "file": "ss3/literature-in-english.json"
+  },
+  {
+    "code": "GOV-SS1",
+    "id": "ss1-government",
+    "class": "SS1",
+    "subject": "Government",
+    "subject_code": "GOV",
+    "group": "Art",
+    "file": "ss1/government.json"
+  },
+  {
+    "code": "GOV-SS2",
+    "id": "ss2-government",
+    "class": "SS2",
+    "subject": "Government",
+    "subject_code": "GOV",
+    "group": "Art",
+    "file": "ss2/government.json"
+  },
+  {
+    "code": "GOV-SS3",
+    "id": "ss3-government",
+    "class": "SS3",
+    "subject": "Government",
+    "subject_code": "GOV",
+    "group": "Art",
+    "file": "ss3/government.json"
+  },
+  {
+    "code": "VAR-SS1",
+    "id": "ss1-visual-arts",
+    "class": "SS1",
+    "subject": "Visual Arts",
+    "subject_code": "VAR",
+    "group": "Art",
+    "file": "ss1/visual-arts.json"
+  },
+  {
+    "code": "VAR-SS2",
+    "id": "ss2-visual-arts",
+    "class": "SS2",
+    "subject": "Visual Arts",
+    "subject_code": "VAR",
+    "group": "Art",
+    "file": "ss2/visual-arts.json"
+  },
+  {
+    "code": "VAR-SS3",
+    "id": "ss3-visual-arts",
+    "class": "SS3",
+    "subject": "Visual Arts",
+    "subject_code": "VAR",
+    "group": "Art",
+    "file": "ss3/visual-arts.json"
+  },
+  {
+    "code": "MUS-SS1",
+    "id": "ss1-music",
+    "class": "SS1",
+    "subject": "Music",
+    "subject_code": "MUS",
+    "group": "Art",
+    "file": "ss1/music.json"
+  },
+  {
+    "code": "MUS-SS2",
+    "id": "ss2-music",
+    "class": "SS2",
+    "subject": "Music",
+    "subject_code": "MUS",
+    "group": "Art",
+    "file": "ss2/music.json"
+  },
+  {
+    "code": "MUS-SS3",
+    "id": "ss3-music",
+    "class": "SS3",
+    "subject": "Music",
+    "subject_code": "MUS",
+    "group": "Art",
+    "file": "ss3/music.json"
+  },
+  {
+    "code": "HMG-SS1",
+    "id": "ss1-home-management",
+    "class": "SS1",
+    "subject": "Home Management",
+    "subject_code": "HMG",
+    "group": "Art",
+    "file": "ss1/home-management.json"
+  },
+  {
+    "code": "HMG-SS2",
+    "id": "ss2-home-management",
+    "class": "SS2",
+    "subject": "Home Management",
+    "subject_code": "HMG",
+    "group": "Art",
+    "file": "ss2/home-management.json"
+  },
+  {
+    "code": "HMG-SS3",
+    "id": "ss3-home-management",
+    "class": "SS3",
+    "subject": "Home Management",
+    "subject_code": "HMG",
+    "group": "Art",
+    "file": "ss3/home-management.json"
+  },
+  {
+    "code": "CAT-SS1",
+    "id": "ss1-catering-craft",
+    "class": "SS1",
+    "subject": "Catering Craft",
+    "subject_code": "CAT",
+    "group": "Art",
+    "file": "ss1/catering-craft.json"
+  },
+  {
+    "code": "CAT-SS2",
+    "id": "ss2-catering-craft",
+    "class": "SS2",
+    "subject": "Catering Craft",
+    "subject_code": "CAT",
+    "group": "Art",
+    "file": "ss2/catering-craft.json"
+  },
+  {
+    "code": "CAT-SS3",
+    "id": "ss3-catering-craft",
+    "class": "SS3",
+    "subject": "Catering Craft",
+    "subject_code": "CAT",
+    "group": "Art",
+    "file": "ss3/catering-craft.json"
+  },
+  {
+    "code": "ACC-SS1",
+    "id": "ss1-accounting",
+    "class": "SS1",
+    "subject": "Accounting",
+    "subject_code": "ACC",
+    "group": "Commercial",
+    "file": "ss1/accounting.json"
+  },
+  {
+    "code": "ACC-SS2",
+    "id": "ss2-accounting",
+    "class": "SS2",
+    "subject": "Accounting",
+    "subject_code": "ACC",
+    "group": "Commercial",
+    "file": "ss2/accounting.json"
+  },
+  {
+    "code": "ACC-SS3",
+    "id": "ss3-accounting",
+    "class": "SS3",
+    "subject": "Accounting",
+    "subject_code": "ACC",
+    "group": "Commercial",
+    "file": "ss3/accounting.json"
+  },
+  {
+    "code": "COM-SS1",
+    "id": "ss1-commerce",
+    "class": "SS1",
+    "subject": "Commerce",
+    "subject_code": "COM",
+    "group": "Commercial",
+    "file": "ss1/commerce.json"
+  },
+  {
+    "code": "COM-SS2",
+    "id": "ss2-commerce",
+    "class": "SS2",
+    "subject": "Commerce",
+    "subject_code": "COM",
+    "group": "Commercial",
+    "file": "ss2/commerce.json"
+  },
+  {
+    "code": "COM-SS3",
+    "id": "ss3-commerce",
+    "class": "SS3",
+    "subject": "Commerce",
+    "subject_code": "COM",
+    "group": "Commercial",
+    "file": "ss3/commerce.json"
+  },
+  {
+    "code": "MKT-SS1",
+    "id": "ss1-marketing",
+    "class": "SS1",
+    "subject": "Marketing",
+    "subject_code": "MKT",
+    "group": "Commercial",
+    "file": "ss1/marketing.json"
+  },
+  {
+    "code": "MKT-SS2",
+    "id": "ss2-marketing",
+    "class": "SS2",
+    "subject": "Marketing",
+    "subject_code": "MKT",
+    "group": "Commercial",
+    "file": "ss2/marketing.json"
+  },
+  {
+    "code": "MKT-SS3",
+    "id": "ss3-marketing",
+    "class": "SS3",
+    "subject": "Marketing",
+    "subject_code": "MKT",
+    "group": "Commercial",
+    "file": "ss3/marketing.json"
+  },
+  {
+    "code": "ECO-SS1",
+    "id": "ss1-economics",
+    "class": "SS1",
+    "subject": "Economics",
+    "subject_code": "ECO",
+    "group": "Commercial",
+    "file": "ss1/economics.json"
+  },
+  {
+    "code": "ECO-SS2",
+    "id": "ss2-economics",
+    "class": "SS2",
+    "subject": "Economics",
+    "subject_code": "ECO",
+    "group": "Commercial",
+    "file": "ss2/economics.json"
+  },
+  {
+    "code": "ECO-SS3",
+    "id": "ss3-economics",
+    "class": "SS3",
+    "subject": "Economics",
+    "subject_code": "ECO",
+    "group": "Commercial",
+    "file": "ss3/economics.json"
+  }
+]

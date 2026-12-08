@@ -2,48 +2,26 @@ name: E-Learning Web Platform Build
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
-  validate-and-test:
+  validate-and-build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
 
-      - name: Install Dependencies
-        run: npm install
+      - name: Install dependencies
+        run: npm ci
 
-      # Inject BOTH missing modules right here
-      - name: Inject Missing Dependencies
-        run: npm install dotenv @google/genai --no-save
-
-      - name: Build Application
+      - name: Build application
         run: npm run build
-
-      - name: Run Curriculum Seed Script (If Modified)
-        env:
-          DB_HOST: ${{ secrets.DB_HOST }}
-          DB_PORT: ${{ secrets.DB_PORT }}
-          DB_NAME: ${{ secrets.DB_NAME }}
-          DB_USER: ${{ secrets.DB_USER }}
-          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
-        run: |
-          if [ -z "${DB_HOST:-}" ] || [ -z "${DB_NAME:-}" ] || [ -z "${DB_USER:-}" ] || [ -z "${DB_PASSWORD:-}" ]; then
-            echo "⏭️ Database secrets are not configured. Skipping curriculum seeding."
-          elif git diff --name-only HEAD~1 HEAD | grep -q "curriculum.json"; then
-            echo "🚀 curriculum.json change detected. Running seed script..."
-            node scripts/seed-curriculum.mjs
-          else
-            echo "⏭️ No changes to curriculum.json. Skipping seed script."
-          fi

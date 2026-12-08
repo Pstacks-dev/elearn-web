@@ -126,7 +126,239 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as spreading information about an product, service or issue?",
+            "options": [
+              "Marketing mix",
+              "Green marketing",
+              "As it",
+              "Promotion"
+            ],
+            "answer": "Promotion",
+            "source_url": "https://simple.wikipedia.org/wiki/Promotion"
+          },
+          {
+            "question": "Which of the following best describes Promotional activity generally?",
+            "options": [
+              "first stage, while brand preference over its competitors is the desired outcome",
+              "a company spreading knowledge about its brand, products, or service to generate demand, build a following, raise awareness, or build loyalty",
+              "video-sharing website that allows users to upload, view, and share videos",
+              "advertisement strategy in which a company uses surprise and/or unconventional interactions in order to promote a product or service"
+            ],
+            "answer": "a company spreading knowledge about its brand, products, or service to generate demand, build a following, raise awareness, or build loyalty",
+            "source_url": "https://simple.wikipedia.org/wiki/Promotion"
+          },
+          {
+            "question": "What is Green marketing?",
+            "options": [
+              "travel company that allows customers to buy vacations in bulk",
+              "the marketing of products that are considered environmentally safe",
+              "industry that connects with the development, marketing, and monetization of video games",
+              "a company spreading knowledge about its brand, products, or service to generate demand, build a following, raise awareness, or build loyalty"
+            ],
+            "answer": "the marketing of products that are considered environmentally safe",
+            "source_url": "https://en.wikipedia.org/wiki/Green_marketing"
+          },
+          {
+            "question": "Which term is best described as University of New South Wales on Youtube, where it features some of its better lectures?",
+            "options": [
+              "Closer to home",
+              "Clutter",
+              "Green marketing",
+              "Market segmentation"
+            ],
+            "answer": "Closer to home",
+            "source_url": "https://en.wikibooks.org/wiki/Open_Education_Practices:_A_User_Guide_for_Organisations/Marketing"
+          },
+          {
+            "question": "Which of the following best describes Sales?",
+            "options": [
+              "first stage, while brand preference over its competitors is the desired outcome",
+              "list of the four largest settlements reached with pharmaceutical companies from 1991 to 2012, rank ordered by the size of the total settlement",
+              "movie trailer and a behind-the-scenes documentary",
+              "activities involved in selling products or services in return for money or other compensation"
+            ],
+            "answer": "activities involved in selling products or services in return for money or other compensation",
+            "source_url": "https://simple.wikipedia.org/wiki/Sales"
+          },
+          {
+            "question": "What is Diagnostic radiologists?",
+            "options": [
+              "oversupply or glut, prices can even fall to conventional levels",
+              "industry that connects with the development, marketing, and monetization of video games",
+              "the marketing of products that are considered environmentally safe",
+              "most rigid about allowing details – 92.1% won't see reps – followed by pathologists and neuroradiologists, at 92.1% and 91.8%, respectively"
+            ],
+            "answer": "most rigid about allowing details – 92.1% won't see reps – followed by pathologists and neuroradiologists, at 92.1% and 91.8%, respectively",
+            "source_url": "https://en.wikipedia.org/wiki/Pharmaceutical_marketing"
+          },
+          {
+            "question": "Which term is best described as key to pharmaceutical sales?",
+            "options": [
+              "Influencing the physician",
+              "Sundance Vacations",
+              "A main reason",
+              "Sales"
+            ],
+            "answer": "Influencing the physician",
+            "source_url": "https://en.wikipedia.org/wiki/Pharmaceutical_marketing"
+          },
+          {
+            "question": "Which of the following best describes The following?",
+            "options": [
+              "list of the four largest settlements reached with pharmaceutical companies from 1991 to 2012, rank ordered by the size of the total settlement",
+              "least expensive and the behind-the-scenes movie can be very time consuming if not expensive",
+              "development of the message that contains the information the source hopes to convey",
+              "written document that details the necessary actions to achieve one or more marketing objectives"
+            ],
+            "answer": "list of the four largest settlements reached with pharmaceutical companies from 1991 to 2012, rank ordered by the size of the total settlement",
+            "source_url": "https://en.wikipedia.org/wiki/Pharmaceutical_marketing"
+          },
+          {
+            "question": "What is Affordability?",
+            "options": [
+              "key to pharmaceutical sales",
+              "targeting audiences who appreciate the organization's mission and vision, business values, and marketing program",
+              "key issue; it’s the absolute bottom line",
+              "regular activity to visit trade shows, but it is quite a step for a start up company"
+            ],
+            "answer": "key issue; it’s the absolute bottom line",
+            "source_url": "https://en.wikibooks.org/wiki/Getting_Started_as_an_Entrepreneur/Market/Profile:_Marketing_to_the_Poor"
+          },
+          {
+            "question": "Which term is best described as customer service breakdown, we want to address service recovery and the result this has on customer loyalty?",
+            "options": [
+              "Solid marketing strategy",
+              "When there",
+              "Guerrilla marketing",
+              "The result"
+            ],
+            "answer": "When there",
+            "source_url": "https://en.wikiversity.org/wiki/Services_Relationship_Marketing/Module_5"
+          },
+          {
+            "question": "Which of the following best describes Brand awareness?",
+            "options": [
+              "least expensive and the behind-the-scenes movie can be very time consuming if not expensive",
+              "unrelated sensory stimulus that distracts a consumer from the marketing message (for example, people talking nearby making it hard to hear a radio advertisement)",
+              "a company spreading knowledge about its brand, products, or service to generate demand, build a following, raise awareness, or build loyalty",
+              "first stage, while brand preference over its competitors is the desired outcome"
+            ],
+            "answer": "first stage, while brand preference over its competitors is the desired outcome",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "What is Successful branding?",
+            "options": [
+              "activities involved in selling products or services in return for money or other compensation",
+              "semester-long interaction with clients and development of a way to measure, monitor, and improve customer service for an organization",
+              "second step in the communication process",
+              "targeting audiences who appreciate the organization's mission and vision, business values, and marketing program"
+            ],
+            "answer": "targeting audiences who appreciate the organization's mission and vision, business values, and marketing program",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "Which term is best described as unrelated sensory stimulus that distracts a consumer from the marketing message (for example, people talking nearby making it hard to hear a radio advertisement)?",
+            "options": [
+              "YouTube",
+              "Noise",
+              "For African exporters there",
+              "Closer to home"
+            ],
+            "answer": "Noise",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "Which of the following best describes Clutter?",
+            "options": [
+              "a brand is not significantly different from its competition",
+              "high number and concentration of advertisements presented to a consumer at any time",
+              "buyer’s market, there is a lot on offer, products are coming in from many different countries, and buyers can pick and choose",
+              "first stage, while brand preference over its competitors is the desired outcome"
+            ],
+            "answer": "high number and concentration of advertisements presented to a consumer at any time",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "What is Brand parity?",
+            "options": [
+              "perishable product you are at the buyer’s mercy",
+              "key to pharmaceutical sales",
+              "a brand is not significantly different from its competition",
+              "the marketing of products that are considered environmentally safe"
+            ],
+            "answer": "a brand is not significantly different from its competition",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "Which term is best described as most important part of marketing strategy, which is \"the framework to manage marketing and incorporate it within a business context\"?",
+            "options": [
+              "Marketing mix",
+              "Clutter",
+              "The movie trailer",
+              "Trade fairs"
+            ],
+            "answer": "Marketing mix",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "Which of the following best describes Encoding?",
+            "options": [
+              "second step in the communication process",
+              "perishable product you are at the buyer’s mercy",
+              "development of the message that contains the information the source hopes to convey",
+              "currency of Zune, too and the points can be transfered between Xbox Live Marketplace and Zune accounts"
+            ],
+            "answer": "development of the message that contains the information the source hopes to convey",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "What is Encoding the message?",
+            "options": [
+              "development of the message that contains the information the source hopes to convey",
+              "perishable product you are at the buyer’s mercy",
+              "the activities that organisations undertake in order to make their food product available to their consumers",
+              "second step in the communication process"
+            ],
+            "answer": "second step in the communication process",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "Which term is best described as process of interpreting messages and relies on correct encoding and the ability of the receiver to deconstruct transmitted meaning?",
+            "options": [
+              "The movie trailer",
+              "Promotional activity generally",
+              "Market segmentation",
+              "Decoding"
+            ],
+            "answer": "Decoding",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "Which of the following best describes Over this entire?",
+            "options": [
+              "great way to have students think about HOW their opinions are influenced and sometimes changed based on how things are handled when things do go wrong for those \"bad\" examples",
+              "the receiver comprehends and correctly translates what the source is trying to communicate",
+              "video-sharing website that allows users to upload, view, and share videos",
+              "most rigid about allowing details – 92.1% won't see reps – followed by pathologists and neuroradiologists, at 92.1% and 91.8%, respectively"
+            ],
+            "answer": "the receiver comprehends and correctly translates what the source is trying to communicate",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          },
+          {
+            "question": "What is Noise?",
+            "options": [
+              "physical or Psychological fundamentals either from inside or outside of the process of communication",
+              "great way to have students think about HOW their opinions are influenced and sometimes changed based on how things are handled when things do go wrong for those \"bad\" examples",
+              "a part of society that an influencer will impact a target audience in the said sphere",
+              "unrelated sensory stimulus that distracts a consumer from the marketing message (for example, people talking nearby making it hard to hear a radio advertisement)"
+            ],
+            "answer": "physical or Psychological fundamentals either from inside or outside of the process of communication",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_communications"
+          }
+        ]
       }
     },
     {
@@ -251,7 +483,250 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as buyer’s market, there is a lot on offer, products are coming in from many different countries, and buyers can pick and choose?",
+            "options": [
+              "Over this entire",
+              "Nowadays it",
+              "Clutter",
+              "Marketing mix"
+            ],
+            "answer": "Nowadays it",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "Which of the following best describes Nevertheless it?",
+            "options": [
+              "activities involved in selling products or services in return for money or other compensation",
+              "good idea to surf on the internet to get inspiration for developing the content of a marketing plan",
+              "list of the four largest settlements reached with pharmaceutical companies from 1991 to 2012, rank ordered by the size of the total settlement",
+              "good place to let buyers know that you are in the market: to show yourself, to see what others are offering, to compare yourself with the competition"
+            ],
+            "answer": "good idea to surf on the internet to get inspiration for developing the content of a marketing plan",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "What is If you?",
+            "options": [
+              "coffee exporter, it may be fairly easy to determine whether there is a market for your coffee, organic and/or Fair Trade, as most origins are well known to most traders",
+              "type of advertising in which the target audience can choose whether or not to receive the adverts",
+              "customer service breakdown, we want to address service recovery and the result this has on customer loyalty",
+              "costs of an Xbox, a special offer for college students now offers an Xbox 360 to all U.S"
+            ],
+            "answer": "coffee exporter, it may be fairly easy to determine whether there is a market for your coffee, organic and/or Fair Trade, as most origins are well known to most traders",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "Which term is best described as oversupply or glut, prices can even fall to conventional levels?",
+            "options": [
+              "If there",
+              "Food marketing",
+              "Brand parity",
+              "Market segmentation"
+            ],
+            "answer": "If there",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "Which of the following best describes As it?",
+            "options": [
+              "travel company that allows customers to buy vacations in bulk",
+              "industry that connects with the development, marketing, and monetization of video games",
+              "perishable product you are at the buyer’s mercy",
+              "currency of Zune, too and the points can be transfered between Xbox Live Marketplace and Zune accounts"
+            ],
+            "answer": "perishable product you are at the buyer’s mercy",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "What is Trade fairs?",
+            "options": [
+              "a company spreading knowledge about its brand, products, or service to generate demand, build a following, raise awareness, or build loyalty",
+              "University of New South Wales on Youtube, where it features some of its better lectures",
+              "good place to let buyers know that you are in the market: to show yourself, to see what others are offering, to compare yourself with the competition",
+              "activities involved in selling products or services in return for money or other compensation"
+            ],
+            "answer": "good place to let buyers know that you are in the market: to show yourself, to see what others are offering, to compare yourself with the competition",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "Which term is best described as Middle East Natural and Organic Products Expo (MENOPE), which would give you a glimpse of the Middle East market?",
+            "options": [
+              "In Dubai there",
+              "The movie trailer",
+              "Another instance",
+              "When there"
+            ],
+            "answer": "In Dubai there",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "Which of the following best describes For established companies it?",
+            "options": [
+              "regular activity to visit trade shows, but it is quite a step for a start up company",
+              "example of permission marketing, where Internet users request to receive information about a certain product or a service",
+              "system that meets and influences the ever-changing demands of consumers",
+              "activities involved in selling products or services in return for money or other compensation"
+            ],
+            "answer": "regular activity to visit trade shows, but it is quite a step for a start up company",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "What is For African exporters there?",
+            "options": [
+              "best type of segmentation",
+              "least expensive and the behind-the-scenes movie can be very time consuming if not expensive",
+              "powerful marketing tool that business and nonprofit organizations are increasingly leveraging",
+              "Africa Pavilion at the Biofach"
+            ],
+            "answer": "Africa Pavilion at the Biofach",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "Which term is best described as investment that will pay off?",
+            "options": [
+              "YouTube",
+              "Influencing the physician",
+              "Only then it",
+              "A main reason"
+            ],
+            "answer": "Only then it",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Marketing"
+          },
+          {
+            "question": "Which of the following best describes Ninjapromo?",
+            "options": [
+              "travel company that allows customers to buy vacations in bulk",
+              "high number and concentration of advertisements presented to a consumer at any time",
+              "digital marketing company founded in 2017",
+              "development of the message that contains the information the source hopes to convey"
+            ],
+            "answer": "digital marketing company founded in 2017",
+            "source_url": "https://simple.wikipedia.org/wiki/Ninjapromo"
+          },
+          {
+            "question": "What is Each sphere?",
+            "options": [
+              "good place to let buyers know that you are in the market: to show yourself, to see what others are offering, to compare yourself with the competition",
+              "a part of society that an influencer will impact a target audience in the said sphere",
+              "Middle East Natural and Organic Products Expo (MENOPE), which would give you a glimpse of the Middle East market",
+              "oversupply or glut, prices can even fall to conventional levels"
+            ],
+            "answer": "a part of society that an influencer will impact a target audience in the said sphere",
+            "source_url": "https://en.wikipedia.org/wiki/Influencer"
+          },
+          {
+            "question": "Which term is best described as movie trailer and a behind-the-scenes documentary?",
+            "options": [
+              "Trade fairs",
+              "The most common",
+              "Only then it",
+              "A marketing plan"
+            ],
+            "answer": "The most common",
+            "source_url": "https://en.wikibooks.org/wiki/Movie_Making_Manual/Film_Marketing"
+          },
+          {
+            "question": "Which of the following best describes The movie trailer?",
+            "options": [
+              "targeting audiences who appreciate the organization's mission and vision, business values, and marketing program",
+              "activities involved in selling products or services in return for money or other compensation",
+              "least expensive and the behind-the-scenes movie can be very time consuming if not expensive",
+              "digital marketing company founded in 2017"
+            ],
+            "answer": "least expensive and the behind-the-scenes movie can be very time consuming if not expensive",
+            "source_url": "https://en.wikibooks.org/wiki/Movie_Making_Manual/Film_Marketing"
+          },
+          {
+            "question": "What is Food marketing?",
+            "options": [
+              "marketing of food products",
+              "physical or Psychological fundamentals either from inside or outside of the process of communication",
+              "spreading information about an product, service or issue",
+              "best type of segmentation"
+            ],
+            "answer": "marketing of food products",
+            "source_url": "https://en.wikipedia.org/wiki/Food_marketing"
+          },
+          {
+            "question": "Which term is best described as system that meets and influences the ever-changing demands of consumers?",
+            "options": [
+              "Promotion",
+              "Clutter",
+              "The result",
+              "Each sphere"
+            ],
+            "answer": "The result",
+            "source_url": "https://en.wikipedia.org/wiki/Food_marketing"
+          },
+          {
+            "question": "Which of the following best describes Place?",
+            "options": [
+              "the activities that organisations undertake in order to make their food product available to their consumers",
+              "a part of society that an influencer will impact a target audience in the said sphere",
+              "regular activity to visit trade shows, but it is quite a step for a start up company",
+              "best type of segmentation"
+            ],
+            "answer": "the activities that organisations undertake in order to make their food product available to their consumers",
+            "source_url": "https://en.wikipedia.org/wiki/Food_marketing"
+          },
+          {
+            "question": "What is Children?",
+            "options": [
+              "customer service breakdown, we want to address service recovery and the result this has on customer loyalty",
+              "powerful marketing tool that business and nonprofit organizations are increasingly leveraging",
+              "good place to let buyers know that you are in the market: to show yourself, to see what others are offering, to compare yourself with the competition",
+              "fast-expanding market segment, firstly because they yield influence over their parents' buying, but also because they are future consumers themselves"
+            ],
+            "answer": "fast-expanding market segment, firstly because they yield influence over their parents' buying, but also because they are future consumers themselves",
+            "source_url": "https://en.wikipedia.org/wiki/Food_marketing"
+          },
+          {
+            "question": "Which term is best described as currency of Zune, too and the points can be transfered between Xbox Live Marketplace and Zune accounts?",
+            "options": [
+              "Affordability",
+              "The result",
+              "Brand parity",
+              "Microsoft Points"
+            ],
+            "answer": "Microsoft Points",
+            "source_url": "https://en.wikibooks.org/wiki/Game_Creation_with_XNA/Game_Creation/Marketing"
+          },
+          {
+            "question": "Which of the following best describes A main reason?",
+            "options": [
+              "costs of an Xbox, a special offer for college students now offers an Xbox 360 to all U.S",
+              "unrelated sensory stimulus that distracts a consumer from the marketing message (for example, people talking nearby making it hard to hear a radio advertisement)",
+              "physical or Psychological fundamentals either from inside or outside of the process of communication",
+              "Africa Pavilion at the Biofach"
+            ],
+            "answer": "costs of an Xbox, a special offer for college students now offers an Xbox 360 to all U.S",
+            "source_url": "https://en.wikibooks.org/wiki/Game_Creation_with_XNA/Game_Creation/Marketing"
+          },
+          {
+            "question": "What is Leading into service recovery?",
+            "options": [
+              "type of advertising in which the target audience can choose whether or not to receive the adverts",
+              "physical or Psychological fundamentals either from inside or outside of the process of communication",
+              "coffee exporter, it may be fairly easy to determine whether there is a market for your coffee, organic and/or Fair Trade, as most origins are well known to most traders",
+              "great way to have students think about HOW their opinions are influenced and sometimes changed based on how things are handled when things do go wrong for those \"bad\" examples"
+            ],
+            "answer": "great way to have students think about HOW their opinions are influenced and sometimes changed based on how things are handled when things do go wrong for those \"bad\" examples",
+            "source_url": "https://en.wikiversity.org/wiki/Services_Relationship_Marketing/Module_2"
+          },
+          {
+            "question": "Which term is best described as semester-long interaction with clients and development of a way to measure, monitor, and improve customer service for an organization?",
+            "options": [
+              "Encoding the message",
+              "The project",
+              "Food marketing",
+              "Solid marketing strategy"
+            ],
+            "answer": "The project",
+            "source_url": "https://en.wikiversity.org/wiki/Services_Relationship_Marketing/Module_2"
+          }
+        ]
       }
     },
     {
@@ -378,7 +853,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as advertisement strategy in which a company uses surprise and/or unconventional interactions in order to promote a product or service?",
+            "options": [
+              "A main reason",
+              "Decoding",
+              "Guerrilla marketing",
+              "Opt-in email"
+            ],
+            "answer": "Guerrilla marketing",
+            "source_url": "https://en.wikipedia.org/wiki/Guerrilla_marketing"
+          },
+          {
+            "question": "Which of the following best describes Another instance?",
+            "options": [
+              "Spanish company Clickair (an extension of Iberia Airlines), that developed a campaign in which a group of five people had to walk through Barcelona streets dressed as Euros",
+              "process of interpreting messages and relies on correct encoding and the ability of the receiver to deconstruct transmitted meaning",
+              "high number and concentration of advertisements presented to a consumer at any time",
+              "buyer’s market, there is a lot on offer, products are coming in from many different countries, and buyers can pick and choose"
+            ],
+            "answer": "Spanish company Clickair (an extension of Iberia Airlines), that developed a campaign in which a group of five people had to walk through Barcelona streets dressed as Euros",
+            "source_url": "https://en.wikipedia.org/wiki/Guerrilla_marketing"
+          },
+          {
+            "question": "What is A marketing plan?",
+            "options": [
+              "industry that connects with the development, marketing, and monetization of video games",
+              "process of dividing consumers, into sub-groups of customers (known as segments) based on shared qualities to get better sales in marketing",
+              "Middle East Natural and Organic Products Expo (MENOPE), which would give you a glimpse of the Middle East market",
+              "written document that details the necessary actions to achieve one or more marketing objectives"
+            ],
+            "answer": "written document that details the necessary actions to achieve one or more marketing objectives",
+            "source_url": "https://en.wikibooks.org/wiki/Business_Strategy/Marketing_Plans_and_Strategies"
+          },
+          {
+            "question": "Which term is best described as foundation of a well-written marketing plan?",
+            "options": [
+              "The most common",
+              "If you",
+              "Solid marketing strategy",
+              "Influencing the physician"
+            ],
+            "answer": "Solid marketing strategy",
+            "source_url": "https://en.wikibooks.org/wiki/Business_Strategy/Marketing_Plans_and_Strategies"
+          },
+          {
+            "question": "Which of the following best describes Market segmentation?",
+            "options": [
+              "the receiver comprehends and correctly translates what the source is trying to communicate",
+              "system that meets and influences the ever-changing demands of consumers",
+              "process of dividing consumers, into sub-groups of customers (known as segments) based on shared qualities to get better sales in marketing",
+              "least expensive and the behind-the-scenes movie can be very time consuming if not expensive"
+            ],
+            "answer": "process of dividing consumers, into sub-groups of customers (known as segments) based on shared qualities to get better sales in marketing",
+            "source_url": "https://simple.wikipedia.org/wiki/Market_segmentation"
+          },
+          {
+            "question": "What is Many marketers believe this?",
+            "options": [
+              "type of advertising in which the target audience can choose whether or not to receive the adverts",
+              "best type of segmentation",
+              "marketing of food products",
+              "perishable product you are at the buyer’s mercy"
+            ],
+            "answer": "best type of segmentation",
+            "source_url": "https://simple.wikipedia.org/wiki/Market_segmentation"
+          },
+          {
+            "question": "Which term is best described as powerful marketing tool that business and nonprofit organizations are increasingly leveraging?",
+            "options": [
+              "Children",
+              "Cause-related marketing",
+              "Guerrilla marketing",
+              "For established companies it"
+            ],
+            "answer": "Cause-related marketing",
+            "source_url": "https://en.wikipedia.org/wiki/Cause_marketing"
+          },
+          {
+            "question": "Which of the following best describes The video game industry?",
+            "options": [
+              "great way to have students think about HOW their opinions are influenced and sometimes changed based on how things are handled when things do go wrong for those \"bad\" examples",
+              "the receiver comprehends and correctly translates what the source is trying to communicate",
+              "industry that connects with the development, marketing, and monetization of video games",
+              "most important part of marketing strategy, which is \"the framework to manage marketing and incorporate it within a business context\""
+            ],
+            "answer": "industry that connects with the development, marketing, and monetization of video games",
+            "source_url": "https://simple.wikipedia.org/wiki/Video_game_industry"
+          },
+          {
+            "question": "What is Permission marketing?",
+            "options": [
+              "the activities that organisations undertake in order to make their food product available to their consumers",
+              "powerful marketing tool that business and nonprofit organizations are increasingly leveraging",
+              "type of advertising in which the target audience can choose whether or not to receive the adverts",
+              "travel company that allows customers to buy vacations in bulk"
+            ],
+            "answer": "type of advertising in which the target audience can choose whether or not to receive the adverts",
+            "source_url": "https://en.wikipedia.org/wiki/Permission_marketing"
+          },
+          {
+            "question": "Which term is best described as example of permission marketing, where Internet users request to receive information about a certain product or a service?",
+            "options": [
+              "Promotional activity generally",
+              "Trade fairs",
+              "Opt-in email",
+              "Promotion"
+            ],
+            "answer": "Opt-in email",
+            "source_url": "https://en.wikipedia.org/wiki/Permission_marketing"
+          },
+          {
+            "question": "Which of the following best describes Huffington Post?",
+            "options": [
+              "American online news aggregator and blog which offers original content in areas including politics, business, entertainment, environment, technology, etc",
+              "targeting audiences who appreciate the organization's mission and vision, business values, and marketing program",
+              "physical or Psychological fundamentals either from inside or outside of the process of communication",
+              "industry that connects with the development, marketing, and monetization of video games"
+            ],
+            "answer": "American online news aggregator and blog which offers original content in areas including politics, business, entertainment, environment, technology, etc",
+            "source_url": "https://en.wikipedia.org/wiki/Permission_marketing"
+          },
+          {
+            "question": "What is YouTube?",
+            "options": [
+              "oversupply or glut, prices can even fall to conventional levels",
+              "a brand is not significantly different from its competition",
+              "University of New South Wales on Youtube, where it features some of its better lectures",
+              "video-sharing website that allows users to upload, view, and share videos"
+            ],
+            "answer": "video-sharing website that allows users to upload, view, and share videos",
+            "source_url": "https://en.wikipedia.org/wiki/Permission_marketing"
+          },
+          {
+            "question": "Which term is best described as travel company that allows customers to buy vacations in bulk?",
+            "options": [
+              "Noise",
+              "Ninjapromo",
+              "Cause-related marketing",
+              "Sundance Vacations"
+            ],
+            "answer": "Sundance Vacations",
+            "source_url": "https://en.wikipedia.org/wiki/Permission_marketing"
+          }
+        ]
       }
     }
   ],

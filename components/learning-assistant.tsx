@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import { Bot, RotateCcw, Send, Sparkles, X } from "lucide-react";
+import { ArrowUp, Bot, RotateCcw, Sparkles, X } from "lucide-react";
 import styles from "./learning-assistant.module.css";
 
 type ChatMessage = {
@@ -93,6 +93,23 @@ function storageKey(courseId: string) {
   return `fieldnote-chat-${courseId}`;
 }
 
+function conversationIdStorageKey(courseId: string) {
+  return `fieldnote-chat-id-${courseId}`;
+}
+
+function restoreConversationId(courseId: string) {
+  try {
+    const key = conversationIdStorageKey(courseId);
+    const saved = localStorage.getItem(key);
+    if (saved && /^[\da-f]{8}-([\da-f]{4}-){3}[\da-f]{12}$/i.test(saved)) return saved;
+    const created = crypto.randomUUID();
+    localStorage.setItem(key, created);
+    return created;
+  } catch {
+    return crypto.randomUUID();
+  }
+}
+
 function restoreMessages(courseId: string): ChatMessage[] {
   try {
     const saved = localStorage.getItem(storageKey(courseId));
@@ -116,6 +133,7 @@ export default function LearningAssistant({
   variant = "floating",
 }: LearningAssistantProps) {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [conversationId, setConversationId] = useState("");
   const [input, setInput] = useState("");
   const [open, setOpen] = useState(variant === "embedded");
   const [pending, setPending] = useState(false);
@@ -127,6 +145,7 @@ export default function LearningAssistant({
   useEffect(() => {
     setRestoredFor("");
     setMessages(restoreMessages(courseId));
+    setConversationId(restoreConversationId(courseId));
     setRestoredFor(courseId);
   }, [courseId]);
 
@@ -146,6 +165,29 @@ export default function LearningAssistant({
     endOfMessages.current?.scrollIntoView({ behavior: "smooth", block: "end" });
   }, [messages, pending, open]);
 
+  useEffect(() => {
+    function startNewConversation() {
+      if (pending) {
+        setNotice("Wait for the current reply before starting a new chat.");
+        return;
+      }
+
+      const nextId = crypto.randomUUID();
+      let saved = true;
+      try {
+        localStorage.setItem(conversationIdStorageKey(courseId), nextId);
+      } catch {
+        saved = false;
+      }
+      setConversationId(nextId);
+      setMessages([]);
+      setNotice(saved ? "" : "This browser could not save the new conversation.");
+    }
+
+    window.addEventListener("school-note:new-chat", startNewConversation);
+    return () => window.removeEventListener("school-note:new-chat", startNewConversation);
+  }, [courseId, pending]);
+
   async function sendMessage(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const content = input.trim();
@@ -164,12 +206,16 @@ export default function LearningAssistant({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          conversationId,
+          courseId,
+          courseTitle,
           messages: history,
         }),
       });
       const result = await response.json() as {
         reply?: string;
         message?: string;
+        historySaved?: boolean;
       };
 
       if (!response.ok || !result.reply) {
@@ -181,6 +227,9 @@ export default function LearningAssistant({
         history.at(-1)!,
         { role: "assistant" as const, content: result.reply! },
       ].slice(-maximumSavedMessages));
+      if (result.historySaved === false) {
+        setNotice("Reply sent, but this conversation could not be saved for admin review.");
+      }
     } catch (error) {
       setInput(content);
       setNotice(error instanceof Error ? error.message : "The assistant could not answer just now.");
@@ -190,8 +239,16 @@ export default function LearningAssistant({
   }
 
   function clearConversation() {
+    const nextId = crypto.randomUUID();
+    let saved = true;
+    try {
+      localStorage.setItem(conversationIdStorageKey(courseId), nextId);
+    } catch {
+      saved = false;
+    }
+    setConversationId(nextId);
     setMessages([]);
-    setNotice("");
+    setNotice(saved ? "" : "This browser could not save the new conversation.");
   }
 
   return (
@@ -302,10 +359,10 @@ export default function LearningAssistant({
               disabled={pending}
             />
             <button type="submit" aria-label="Send message" disabled={!input.trim() || pending}>
-              <Send size={17} />
+              <ArrowUp size={19} />
             </button>
           </form>
-          <p className={styles.privacyNote}>Saved in this browser. Messages are sent to the learning service for replies.</p>
+          <p className={styles.privacyNote}>Messages are sent to the learning service and saved for admin review until deleted.</p>
         </section>
       )}
 

@@ -80,7 +80,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as national university in Islamabad, Pakistan?",
+            "options": [
+              "Conversion to Islam",
+              "The latter",
+              "Allama Iqbal Open University",
+              "Frank Griffel"
+            ],
+            "answer": "Allama Iqbal Open University",
+            "source_url": "https://en.wikipedia.org/wiki/Allama_Iqbal_Open_University"
+          },
+          {
+            "question": "Which of the following best describes The Islamic Research Index?",
+            "options": [
+              "intersex effeminate people who were, according to Islam, created by God in that way and jurists suggest there being no sin on them",
+              "first and largest repository of Arabic and Islamic Studies Research Journals",
+              "German scholar of Islamic studies",
+              "accepting Islam as your religion and not following any other religion or belief"
+            ],
+            "answer": "first and largest repository of Arabic and Islamic Studies Research Journals",
+            "source_url": "https://en.wikipedia.org/wiki/Allama_Iqbal_Open_University"
+          }
+        ]
       }
     },
     {
@@ -157,7 +180,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as accepting Islam as your religion and not following any other religion or belief?",
+            "options": [
+              "Conversion to Islam",
+              "The Islamic Research Index",
+              "Interspersed with these there",
+              "Frank Griffel"
+            ],
+            "answer": "Conversion to Islam",
+            "source_url": "https://simple.wikipedia.org/wiki/Conversion_to_Islam"
+          },
+          {
+            "question": "Which of the following best describes The latter?",
+            "options": [
+              "act of Islam and is strongly recommended",
+              "national university in Islamabad, Pakistan",
+              "a recent expansion of the university's academic offerings beyond its traditional Islamic and Arabic-language fields",
+              "number of stories which are intended to give context and amusement"
+            ],
+            "answer": "a recent expansion of the university's academic offerings beyond its traditional Islamic and Arabic-language fields",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_University_of_Madinah"
+          },
+          {
+            "question": "What is Interspersed with these there?",
+            "options": [
+              "number of stories which are intended to give context and amusement",
+              "accepting Islam as your religion and not following any other religion or belief",
+              "national university in Islamabad, Pakistan",
+              "first and largest repository of Arabic and Islamic Studies Research Journals"
+            ],
+            "answer": "number of stories which are intended to give context and amusement",
+            "source_url": "https://en.wikipedia.org/wiki/Sexuality_in_Islam"
+          },
+          {
+            "question": "Which term is best described as act of Islam and is strongly recommended?",
+            "options": [
+              "Interspersed with these there",
+              "Marriage",
+              "Khunthaa",
+              "Allama Iqbal Open University"
+            ],
+            "answer": "Marriage",
+            "source_url": "https://en.wikipedia.org/wiki/Sexuality_in_Islam"
+          },
+          {
+            "question": "Which of the following best describes Khunthaa?",
+            "options": [
+              "first and largest repository of Arabic and Islamic Studies Research Journals",
+              "a recent expansion of the university's academic offerings beyond its traditional Islamic and Arabic-language fields",
+              "accepting Islam as your religion and not following any other religion or belief",
+              "intersex effeminate people who were, according to Islam, created by God in that way and jurists suggest there being no sin on them"
+            ],
+            "answer": "intersex effeminate people who were, according to Islam, created by God in that way and jurists suggest there being no sin on them",
+            "source_url": "https://en.wikipedia.org/wiki/Sexuality_in_Islam"
+          },
+          {
+            "question": "What is Interdisciplinary research also?",
+            "options": [
+              "using different kinds of methods",
+              "act of Islam and is strongly recommended",
+              "accepting Islam as your religion and not following any other religion or belief",
+              "number of stories which are intended to give context and amusement"
+            ],
+            "answer": "using different kinds of methods",
+            "source_url": "https://simple.wikipedia.org/wiki/Field_of_study"
+          },
+          {
+            "question": "Which term is best described as German scholar of Islamic studies?",
+            "options": [
+              "Khunthaa",
+              "Marriage",
+              "Frank Griffel",
+              "Conversion to Islam"
+            ],
+            "answer": "Frank Griffel",
+            "source_url": "https://en.wikipedia.org/wiki/Frank_Griffel"
+          }
+        ]
       }
     },
     {

@@ -442,7 +442,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Dinitrophenol (DNP) is an \"uncoupler\" that makes the inner mitochondrial membrane \"leaky\" to protons. It was used until 1938 as a weight-loss drug. What effect would you expect DNP to have on the change in pH across the inner mitochondrial membrane? Why do you think this might be an effective weight-loss drug?",
+            "answer": "After DNP poisoning, the electron transport chain can no longer form a proton gradient, and ATP synthase can no longer make ATP. DNP is an effective diet drug because it uncouples ATP synthesis; in other words, after taking it, a person obtains less energy out of the food they eat. Interestingly, one of the worst side effects of this drug is hyperthermia, or overheating of the body. Since ATP cannot be formed, the energy from electron transport is lost as heat.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66468/index.cnxml"
+          },
+          {
+            "question": "Cyanide inhibits cytochrome c oxidase, a component of the electron transport chain. If cyanide poisoning occurs, would you expect the pH of the intermembrane space to increase or decrease? What effect would cyanide have on ATP synthesis?",
+            "answer": "After cyanide poisoning, the electron transport chain can no longer pump electrons into the intermembrane space. The pH of the intermembrane space would increase, the pH gradient would decrease, and ATP synthesis would stop.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66468/index.cnxml"
+          },
+          {
+            "question": "What compound receives electrons from NADH? FMN ubiquinone cytochrome c1 oxygen",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66468/index.cnxml"
+          },
+          {
+            "question": "Chemiosmosis involves ________. the movement of electrons across the cell membrane the movement of hydrogen atoms across a mitochondrial membrane the movement of hydrogen ions across a mitochondrial membrane the movement of glucose through the cell membrane",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66468/index.cnxml"
+          },
+          {
+            "question": "How do the roles of ubiquinone and cytochrome c differ from the roles of the other components of the electron transport chain?",
+            "answer": "Q and cytochrome c are transport molecules. Their function does not result directly in ATP synthesis in that they are not pumps. Moreover, Q is the only component of the electron transport chain that is not a protein. Ubiquinone and cytochrome c are small, mobile electron carriers, whereas the other components of the electron transport chain are large complexes anchored in the inner mitochondrial membrane.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66468/index.cnxml"
+          },
+          {
+            "question": "What accounts for the different number of ATP molecules that are formed through cellular respiration?",
+            "answer": "Few tissues except muscle produce the maximum possible amount of ATP from nutrients. The intermediates are used to produce needed amino acids, fatty acids, cholesterol, and sugars for nucleic acids. When NADH is transported from the cytoplasm to the mitochondria, an active transport mechanism is used, which decreases the amount of ATP that can be made. The electron transport chain differs in composition between species, so different organisms will make different amounts of ATP using their electron transport chains.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66468/index.cnxml"
+          },
+          {
+            "question": "Tremetol, a metabolic poison found in the white snake root plant, prevents the metabolism of lactate. When cows eat this plant, tremetol is concentrated in the milk they produce. Humans who consume the milk can become seriously ill. Symptoms of this disease, which include vomiting, abdominal pain, and tremors, become worse after exercise. Why do you think this is the case?",
+            "answer": "The illness is caused by lactate accumulation. Lactate levels rise after exercise, making the symptoms worse. Milk sickness is rare today but was common in the midwestern United States in the early 1800s.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66469/index.cnxml"
+          },
+          {
+            "question": "Which of the following fermentation methods can occur in animal skeletal muscles? lactic acid fermentation alcohol fermentation mixed acid fermentation propionic fermentation",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66469/index.cnxml"
+          },
+          {
+            "question": "What is the primary difference between fermentation and anaerobic respiration?",
+            "answer": "Fermentation uses glycolysis only. Anaerobic respiration uses all three parts of cellular respiration, including the parts in the mitochondria like the citric acid cycle and electron transport; it also uses a different final electron acceptor instead of oxygen gas.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66469/index.cnxml"
+          },
+          {
+            "question": "A major connection for sugars in glycolysis is ________. glucose-6-phosphate fructose-1,6-bisphosphate dihydroxyacetone phosphate phosphoenolpyruvate",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66470/index.cnxml"
+          },
+          {
+            "question": "Beta-oxidation is ________. the breakdown of sugars the assembly of sugars the breakdown of fatty acids the removal of amino groups from amino acids",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66470/index.cnxml"
+          },
+          {
+            "question": "Would you describe metabolic pathways as inherently wasteful or inherently economical? Why?",
+            "answer": "They are very economical. The substrates, intermediates, and products move between pathways and do so in response to finely tuned feedback inhibition loops that keep metabolism balanced overall. Intermediates in one pathway may occur in another, and they can move from one pathway to another fluidly in response to the needs of the cell.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66470/index.cnxml"
+          },
+          {
+            "question": "The effect of high levels of ADP is to ________ in cellular respiration. increase the activity of specific enzymes decrease the activity of specific enzymes have no effect on the activity of specific enzymes slow down the pathway",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66471/index.cnxml"
+          },
+          {
+            "question": "The control of which enzyme exerts the most control on glycolysis? hexokinase phosphofructokinase glucose-6-phosphatase aldolase",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66471/index.cnxml"
+          },
+          {
+            "question": "How does citrate from the citric acid cycle affect glycolysis?",
+            "answer": "Citrate can inhibit phosphofructokinase by feedback regulation.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66471/index.cnxml"
+          },
+          {
+            "question": "Why might negative feedback mechanisms be more common than positive feedback mechanisms in living cells?",
+            "answer": "Negative feedback mechanisms actually control a process; it can turn it off, whereas positive feedback accelerates the process, allowing the cell no control over it. Negative feedback naturally maintains homeostasis, whereas positive feedback drives the system away from equilibrium.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66471/index.cnxml"
+          },
+          {
+            "question": "On a hot, dry day, the guard cells of plants close their stomata to conserve water. What impact will this have on photosynthesis?",
+            "answer": "Levels of carbon dioxide (a necessary photosynthetic substrate) will immediately fall. As a result, the rate of photosynthesis will be inhibited.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "Which of the following components is not used by both plants and cyanobacteria to carry out photosynthesis? chloroplasts chlorophyll carbon dioxide water",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "What two main products result from photosynthesis? oxygen and carbon dioxide chlorophyll and oxygen sugars/carbohydrates and oxygen sugars/carbohydrates and carbon dioxide",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "In which compartment of the plant cell do the light-independent reactions of photosynthesis take place? thylakoid stroma outer membrane mesophyll",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "Which statement about thylakoids in eukaryotes is not correct? Thylakoids are assembled into stacks. Thylakoids exist as a maze of folded membranes. The space surrounding thylakoids is called stroma. Thylakoids contain chlorophyll.",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "Predict the end result if a chloroplast’s light-independent enzymes developed a mutation that prevented them from activating in response to light. G3P accumulation ATP and NADPH accumulation Water accumulation Carbon dioxide depletion",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "How are the NADPH and G3P molecules made during photosynthesis similar? They are both end products of photosynthesis. They are both substrates for photosynthesis. They are both produced from carbon dioxide. They both store energy in chemical bonds.",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "What is the overall outcome of the light reactions in photosynthesis?",
+            "answer": "The outcome of light reactions in photosynthesis is the conversion of solar energy into chemical energy that the chloroplasts can use to do work (mostly anabolic production of carbohydrates from carbon dioxide).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          },
+          {
+            "question": "Why are carnivores, such as lions, dependent on photosynthesis to survive?",
+            "answer": "Because lions eat animals that eat plants.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -993,7 +1144,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which of the following statements about quorum sensing is false? Autoinducer must bind to receptor to turn on transcription of genes responsible for the production of more autoinducer. The receptor stays in the bacterial cell, but the autoinducer diffuses out. Autoinducer can only act on a different cell: it cannot act on the cell in which it is made. Autoinducer turns on genes that enable the bacteria to form a biofilm.",
+            "answer": "C.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "What advantage might biofilm production confer on the S. aureus inside the catheter?",
+            "answer": "S. aureus produces a biofilm because the higher cell density in the biofilm permits the formation of a dense surface that helps protect the bacteria from antibiotics.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "Which type of molecule acts as a signaling molecule in yeasts? steroid autoinducer mating factor second messenger",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "Quorum sensing is triggered to begin when ___________. treatment with antibiotics occurs bacteria release growth hormones bacterial protein expression is switched on a sufficient number of bacteria are present",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "A doctor is researching new ways to treat biofilms on artificial joints. Which approach would best help prevent bacterial colonization of the medical implants? Increase antibiotic dosing Create implants with rougher surfaces Vaccinate patients against all pathogenic bacteria Inhibit quorum sensing",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "What characteristics make yeasts a good model for learning about signaling in humans?",
+            "answer": "Yeasts are eukaryotes and have many of the same systems that humans do; however, they are single-celled, so they are easy to grow, grow rapidly, have a short generation time, and are much simpler than humans.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "Why is signaling in multicellular organisms more complicated than signaling in single-celled organisms?",
+            "answer": "Multicellular organisms must coordinate many different events in different cell types that may be very distant from each other. Single-celled organisms are only concerned with their immediate environment and the presence of other cells in the area.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "Pseudomonas infections are very common in hospital settings. Why would it be important for doctors to determine the bacterial load before treating an infected patient?",
+            "answer": "Doctors would need to determine if the patient is simply infected with free bacteria, or has developed a biofilm. Biofilms of Pseudomonas aeruginosa have a different pattern of gene expression than free bacteria, leading to increased virulence and resistance to many antibiotics.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66383/index.cnxml"
+          },
+          {
+            "question": "A diploid cell has_______ the number of chromosomes as a haploid cell. one-fourth half twice four times",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66477/index.cnxml"
+          },
+          {
+            "question": "An organism’s traits are determined by the specific combination of inherited _____. cells. genes. proteins. chromatids.",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66477/index.cnxml"
+          },
+          {
+            "question": "The first level of DNA organization in a eukaryotic cell is maintained by which molecule? cohesin condensin chromatin histone",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66477/index.cnxml"
+          },
+          {
+            "question": "Identical copies of chromatin held together by cohesin at the centromere are called _____. histones. nucleosomes. chromatin. sister chromatids.",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66477/index.cnxml"
+          },
+          {
+            "question": "Compare and contrast a human somatic cell to a human gamete.",
+            "answer": "Human somatic cells have 46 chromosomes: 22 pairs and 2 sex chromosomes that may or may not form a pair. This is the 2n or diploid condition. Human gametes have 23 chromosomes, one each of 23 unique chromosomes, one of which is a sex chromosome. This is the n or haploid condition.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66477/index.cnxml"
+          },
+          {
+            "question": "What is the relationship between a genome, chromosomes, and genes?",
+            "answer": "The genome consists of the sum total of an organism’s chromosomes. Each chromosome contains hundreds and sometimes thousands of genes, segments of DNA that code for a polypeptide or RNA, and a large amount of DNA with no known function.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66477/index.cnxml"
+          },
+          {
+            "question": "Eukaryotic chromosomes are thousands of times longer than a typical cell. Explain how chromosomes can fit inside a eukaryotic nucleus.",
+            "answer": "The DNA double helix is wrapped around histone proteins to form structures called nucleosomes. Nucleosomes and the linker DNA in between them are coiled into a 30-nm fiber. During cell division, chromatin is further condensed by packing proteins.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66477/index.cnxml"
+          },
+          {
+            "question": "Chromosomes are duplicated during what stage of the cell cycle? G1 phase S phase prophase prometaphase",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "Which of the following events does not occur during some stages of interphase? DNA duplication organelle duplication increase in cell size separation of sister chromatids",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "The mitotic spindles arise from which cell structure? centromere centrosome kinetochore cleavage furrow",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "Attachment of the mitotic spindle fibers to the kinetochores is a characteristic of which stage of mitosis? prophase prometaphase metaphase anaphase",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "Unpacking of chromosomes and the formation of a new nuclear envelope is a characteristic of which stage of mitosis? prometaphase metaphase anaphase telophase",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "Separation of the sister chromatids is a characteristic of which stage of mitosis? prometaphase metaphase anaphase telophase",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "The chromosomes become visible under a light microscope during which stage of mitosis? prophase prometaphase metaphase anaphase",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "The fusing of Golgi vesicles at the metaphase plate of dividing plant cells forms what structure? cell plate actin ring cleavage furrow mitotic spindle",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "Which of the following is the correct order of events in mitosis? Sister chromatids line up at the metaphase plate. The kinetochore becomes attached to the mitotic spindle. The nucleus reforms and the cell divides. Cohesin proteins break down and the sister chromatids separate. The kinetochore becomes attached to the mitotic spindle. Cohesin proteins break down and the sister chromatids separate. Sister chromatids line up at the metaphase plate. The nucleus reforms and the cell divides. The kinetochore becomes attached to the cohesin proteins. Sister chromatids line up at the metaphase plate. The kinetochore breaks down and the sister chromatids separate. The nucleus reforms and the cell divides. The kinetochore becomes attached to the mitotic spindle. Sister chromatids line up at the metaphase plate. Cohesin proteins break down and the sister chromatids separate. The nucleus reforms and the cell divides.",
+            "answer": "D. The kinetochore becomes attached to the mitotic spindle. Sister chromatids line up at the metaphase plate. Cohesin proteins break down and the sister chromatids separate. The nucleus reforms and the cell divides.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          },
+          {
+            "question": "Briefly describe the events that occur in each phase of interphase.",
+            "answer": "During G1, the cell increases in size, the genomic DNA is assessed for damage, and the cell stockpiles energy reserves and the components to synthesize DNA. During the S phase, the chromosomes, the centrosomes, and the centrioles (animal cells) duplicate. During the G2 phase, the cell recovers from the S phase, continues to grow, duplicates some organelles, and dismantles other organelles.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1400,12 +1702,464 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "In pea plants, round seed shape (R) is dominant to wrinkled seed shape (r) and yellow peas (Y) are dominant to green peas (y). What are the possible genotypes and phenotypes for a cross between RrYY and rrYy pea plants? How many squares do you need to do a Punnett square analysis of this cross?",
+            "answer": "The possible genotypes are PpYY, PpYy, ppYY, and ppYy. The former two genotypes would result in plants with purple flowers and yellow peas, while the latter two genotypes would result in plants with white flowers with yellow peas, for a 1:1 ratio of each phenotype. You only need a 2 × 2 Punnett square (four squares total) to do this analysis because two of the alleles are homozygous.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "Assuming no gene linkage, in a dihybrid cross of AABB x aabb with AaBb F1 heterozygotes, what is the ratio of the F1 gametes (AB, aB, Ab, ab) that will give rise to the F2 offspring? 1:1:1:1 1:3:3:1 1:2:2:1 4:3:2:1",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "The forked line and probability methods make use of what probability rule? test cross product rule monohybrid rule sum rule",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "How many different offspring genotypes are expected in a trihybrid cross between parents heterozygous for all three traits when the traits behave in a dominant and recessive pattern? How many phenotypes? 64 genotypes; 16 phenotypes 16 genotypes; 64 phenotypes 8 genotypes; 27 phenotypes 27 genotypes; 8 phenotypes",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "Labrador retrievers’ fur color is controlled by two alleles, E and B. Any dog with the ee__ genotype develops into a yellow lab, while B_E_ dogs become black labs and bbE_ dogs become chocolate labs. This is an example of _____. epistasis codominance incomplete dominance linkage",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "Which of the following situations does not follow the Law of Independent Assortment? A blond person and a brown-haired person produce three offspring over time, all of who have blond hair. A white cow crossed with a brown bull produces roan cattle. Mating a hog with a sow produces six female piglets. Men are more likely to experience hemophilia than women.",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "Use the probability method to calculate the genotypes and genotypic proportions of a cross between AABBCc and Aabbcc parents.",
+            "answer": "Considering each gene separately, the cross at A will produce offspring of which half are AA and half are Aa; B will produce all Bb; C will produce half Cc and half cc. Proportions then are (1/2) × (1) × (1/2), or 1/4 AABbCc; continuing for the other possibilities yields 1/4 AABbcc, 1/4 AaBbCc, and 1/4 AaBbcc. The proportions therefore are 1:1:1:1.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "Explain epistasis in terms of its Greek-language roots “standing upon.”",
+            "answer": "Epistasis describes an antagonistic interaction between genes wherein one gene masks or interferes with the expression of another. The gene that is interfering is referred to as epistatic, as if it is “standing upon” the other (hypostatic) gene to block its expression.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "In Section 12.3, “Laws of Inheritance,” an example of epistasis was given for the summer squash. Cross white WwYy heterozygotes to prove the phenotypic ratio of 12 white:3 yellow:1 green that was given in the text.",
+            "answer": "The cross can be represented as a 4 × 4 Punnett square, with the following gametes for each parent: WY, Wy, wY, and wy. For all 12 of the offspring that express a dominant W gene, the offspring will be white. The three offspring that are homozygous recessive for w but express a dominant Y gene will be yellow. The remaining wwyy offspring will be green.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "People with trisomy 21 develop Down’s syndrome. What law of Mendelian inheritance is violated in this disease? What is the most likely way this occurs?",
+            "answer": "In any trisomy disorder, a patient inherits 3 copies of a chromosome instead of the normal pair. This violates the Law of Segregation, and usually occurs when the chromosomes fail to separate during the first round of meiosis.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "A heterozygous pea plant produces violet flowers and yellow, round seeds. Describe the expected genotypes of the gametes produced by Mendelian inheritance. If all three genes are found on the same arm of one chromosome should a scientist predict that inheritance patterns will follow Mendelian genetics?",
+            "answer": "Mendelian inheritance would predict that all three genes are inherited independently. There are therefore 8 different gamete genotype possibilities: VYR, VYr, VyR, Vyr, vYR, vYr, vyR, vyr. If all three genes are found on the same chromosome arm, independent assortment is unlikely to occur because the genes are close together (linked).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66488/index.cnxml"
+          },
+          {
+            "question": "In a test cross for two characteristics such as the one shown here, can the predicted frequency of recombinant offspring be 60 percent? Why or why not?",
+            "answer": "No. The predicted frequency of recombinant offspring ranges from 0% (for linked traits) to 50% (for unlinked traits).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66491/index.cnxml"
+          },
+          {
+            "question": "Which of the following statements is true? Recombination of the body color and red/cinnabar eye alleles will occur more frequently than recombination of the alleles for wing length and aristae length. Recombination of the body color and aristae length alleles will occur more frequently than recombination of red/brown eye alleles and the aristae length alleles. Recombination of the gray/black body color and long/short aristae alleles will not occur. Recombination of the red/brown eye and long/short aristae alleles will occur more frequently than recombination of the alleles for wing length and body color.",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66491/index.cnxml"
+          },
+          {
+            "question": "X-linked recessive traits in humans (or in Drosophila) are observed ________. in more males than females in more females than males in males and females equally in different distributions depending on the trait",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66491/index.cnxml"
+          },
+          {
+            "question": "The first suggestion that chromosomes may physically exchange segments came from the microscopic identification of ________. synapsis sister chromatids chiasmata alleles",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66491/index.cnxml"
+          },
+          {
+            "question": "Which recombination frequency corresponds to independent assortment and the absence of linkage? 0 0.25 0.50 0.75",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66491/index.cnxml"
+          },
+          {
+            "question": "Which recombination frequency corresponds to perfect linkage and violates the law of independent assortment? 0 0.25 0.50 0.75",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66491/index.cnxml"
+          },
+          {
+            "question": "Explain how the Chromosomal Theory of Inheritance helped to advance our understanding of genetics.",
+            "answer": "The Chromosomal Theory of Inheritance proposed that genes reside on chromosomes. The understanding that chromosomes are linear arrays of genes explained linkage, and crossing over explained recombination.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66491/index.cnxml"
+          },
+          {
+            "question": "Which of the following statements about nondisjunction is true? Nondisjunction only results in gametes with n+1 or n–1 chromosomes. Nondisjunction occurring during meiosis II results in 50 percent normal gametes. Nondisjunction during meiosis I results in 50 percent normal gametes. Nondisjunction always results in four different kinds of gametes.",
+            "answer": "B.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+          },
+          {
+            "question": "Which of the following codes describes position 12 on the long arm of chromosome 13? 13p12 13q12 12p13 12q13",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+          },
+          {
+            "question": "In agriculture, polyploid crops (like coffee, strawberries, or bananas) tend to produce ________. more uniformity more variety larger yields smaller yields",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+          },
+          {
+            "question": "Assume a pericentric inversion occurred in one of two homologs prior to meiosis. The other homolog remains normal. During meiosis, what structure—if any—would these homologs assume in order to pair accurately along their lengths? V formation cruciform loop pairing would not be possible",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+          },
+          {
+            "question": "The genotype XXY corresponds to Klinefelter syndrome Turner syndrome Triplo-X Jacob syndrome",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+          },
+          {
+            "question": "Abnormalities in the number of X chromosomes tends to have milder phenotypic effects than the same abnormalities in autosomes because of ________. deletions nonhomologous recombination synapsis X inactivation",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+          },
+          {
+            "question": "By definition, a pericentric inversion includes the ________. centromere chiasma telomere synapse",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "Why are energy carriers thought of as either “full” or “empty”?",
+        "answer": "The energy carriers that move from the light-dependent reaction to the light-independent one are “full” because they bring energy. After the energy is released, the “empty” energy carriers return to the light-dependent reaction to obtain more energy. There is not much actual movement involved. Both ATP and NADPH are produced in the stroma where they are also used and reconverted into ADP, Pi, and NADP+.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+      },
+      {
+        "question": "Chemotherapy drugs such as vincristine (derived from Madagascar periwinkle plants) and colchicine (derived from autumn crocus plants) disrupt mitosis by binding to tubulin (the subunit of microtubules) and interfering with microtubule assembly and disassembly. Exactly what mitotic structure is targeted by these drugs and what effect would that have on cell division?",
+        "answer": "The mitotic spindle is formed of microtubules. Microtubules are polymers of the protein tubulin; therefore, it is the mitotic spindle that is disrupted by these drugs. Without a functional mitotic spindle, the chromosomes will not be sorted or separated during mitosis. The cell will arrest in mitosis and die.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+      },
+      {
+        "question": "Using diagrams, illustrate how nondisjunction can result in an aneuploid zygote.",
+        "answer": "Exact diagram style will vary; diagram should look like .",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66494/index.cnxml"
+      },
+      {
+        "question": "Describe how the grey wolf population would be impacted by a volcanic eruption that spewed a dense ash cloud that blocked sunlight in a section of Yellowstone National Park.",
+        "answer": "The grey wolves are apex predators in their food web, meaning they consume smaller prey animals and are not the prey of any other animal. Blocking sunlight would prevent the plants at the bottom of the food web from performing photosynthesis. This would kill many of the plants, reducing the food sources available to smaller animals in Yellowstone. A smaller prey animal population means that fewer wolves can survive in the area, and the population of grey wolves will decrease.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+      },
+      {
+        "question": "Describe the similarities and differences between the cytokinesis mechanisms found in animal cells versus those in plant cells.",
+        "answer": "There are very few similarities between animal cell and plant cell cytokinesis. In animal cells, a ring of actin fibers is formed around the periphery of the cell at the former metaphase plate (cleavage furrow). The actin ring contracts inward, pulling the plasma membrane toward the center of the cell until the cell is pinched in two. In plant cells, a new cell wall must be formed between the daughter cells. Due to the rigid cell walls of the parent cell, contraction of the middle of the cell is not possible. Instead, a phragmoplast first forms. Subsequently, a cell plate is formed in the center of the cell at the former metaphase plate. The cell plate is formed from Golgi vesicles that contain enzymes, proteins, and glucose. The vesicles fuse and the enzymes build a new cell wall from the proteins and glucose. The cell plate grows toward and eventually fuses with the cell wall of the parent cell.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+      },
+      {
+        "question": "If DNA of a particular species was analyzed and it was found that it contains 27 percent A, what would be the percentage of C? 27 percent 30 percent 23 percent 54 percent",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66386/index.cnxml"
+      },
+      {
+        "question": "How does the closing of the stomata limit photosynthesis?",
+        "answer": "The stomata regulate the exchange of gases and water vapor between a leaf and its surrounding environment. When the stomata are closed, the water molecules cannot escape the leaf, but the leaf also cannot acquire new carbon dioxide molecules from the environment. This limits the light-independent reactions to only continuing until the carbon dioxide stores in the leaf are depleted.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66473/index.cnxml"
+      },
+      {
+        "question": "List some reasons why a cell that has just completed cytokinesis might enter the G0 phase instead of the G1 phase.",
+        "answer": "Many cells temporarily enter G0 until they reach maturity. Some cells are only triggered to enter G1 when the organism needs to increase that particular cell type. Some cells only reproduce following an injury to the tissue. Some cells never divide once they reach maturity.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+      },
+      {
+        "question": "The experiments by Hershey and Chase helped confirm that DNA was the hereditary material on the basis of the finding that: radioactive phage were found in the pellet radioactive cells were found in the supernatant radioactive sulfur was found inside the cell radioactive phosphorus was found in the cell",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66386/index.cnxml"
+      },
+      {
+        "question": "What is the initial source of electrons for the chloroplast electron transport chain? Water Oxygen Carbon dioxide NADPH",
+        "answer": "A.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "What cell-cycle events will be affected in a cell that produces mutated (non-functional) cohesin protein?",
+        "answer": "If cohesin is not functional, chromosomes are not packaged after DNA replication in the S phase of interphase. It is likely that the proteins of the centromeric region, such as the kinetochore, would not form. Even if the mitotic spindle fibers could attach to the chromatids without packing, the chromosomes would not be sorted or separated during mitosis.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66478/index.cnxml"
+      },
+      {
+        "question": "Bacterial transformation is a major concern in many medical settings. Why might health care providers be concerned? Pathogenic bacteria could introduce disease-causing genes in non-pathogenic bacteria. Antibiotic resistance genes could be introduced to new bacteria to create “superbugs.” Bacteriophages could spread DNA encoding toxins to new bacteria. All of the above.",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66386/index.cnxml"
+      },
+      {
+        "question": "Which of the following structures is not a component of a photosystem? ATP synthase antenna molecule reaction center primary electron acceptor",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "Rb and other proteins that negatively regulate the cell cycle are sometimes called tumor suppressors. Why do you think the name tumor suppressor might be appropriate for these proteins?",
+        "answer": "Rb and other negative regulatory proteins control cell division and therefore prevent the formation of tumors. Mutations that prevent these proteins from carrying out their function can result in cancer.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "Explain Griffith's transformation experiments. What did he conclude from them?",
+        "answer": "Live R cells acquired genetic information from the heat-killed S cells that “transformed” the R cells into S cells.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66386/index.cnxml"
+      },
+      {
+        "question": "How many photons does it take to fully reduce one molecule of NADP+ to NADPH? 1 2 4 8",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "At which of the cell-cycle checkpoints do external forces have the greatest influence? G1 checkpoint G2 checkpoint M checkpoint G0 checkpoint",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "Why were radioactive sulfur and phosphorous used to label bacteriophage in Hershey and Chase's experiments?",
+        "answer": "Sulfur is an element found in proteins and phosphorus is a component of nucleic acids.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66386/index.cnxml"
+      },
+      {
+        "question": "Which complex is not involved in the establishment of conditions for ATP synthesis? photosystem I ATP synthase photosystem II cytochrome complex",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "What is the main prerequisite for clearance at the G2 checkpoint? cell has reached a sufficient size an adequate stockpile of nucleotides accurate and complete DNA replication proper attachment of mitotic spindle fibers to kinetochores",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "When Chargaff was performing his experiments, the tetranucleotide hypothesis, which stated that DNA was composed of GACT nucleotide repeats, was the most widely accepted view of DNA’s composition. How did Chargaff disprove this hypothesis?",
+        "answer": "If the tetranucleotide hypothesis were true, then DNA would have to contain equal amounts of all four nucleotides (A=T=G=C). However, Chargaff demonstrated that A=T and G=C, but that the four nucleotides are not present in equal amounts.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66386/index.cnxml"
+      },
+      {
+        "question": "From which component of the light-dependent reactions does NADPH form most directly? photosystem II photosystem I cytochrome complex ATP synthase",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "If the M checkpoint is not cleared, what stage of mitosis will be blocked? prophase prometaphase metaphase anaphase",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "In eukaryotic cells, DNA and RNA synthesis occur in a separate compartment from protein synthesis. In prokaryotic cells, both processes occur together. What advantages might there be to separating the processes? What advantages might there be to having them occur together?",
+        "answer": "Compartmentalization enables a eukaryotic cell to divide processes into discrete steps so it can build more complex protein and RNA products. But there is an advantage to having a single compartment as well: RNA and protein synthesis occurs much more quickly in a prokaryotic cell.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66387/index.cnxml"
+      },
+      {
+        "question": "Three of the same species of plant are each grown under a different colored light for the same amount of time. Plant A is grown under blue light, Plant B is grown under green light, and Plant C is grown under orange light. Assuming the plants use only chlorophyll a and chlorophyll b for photosynthesis, what would be the predicted order of the plants from most growth to least growth? A, C, B A, B, C C, A, B B, A, C",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "Which protein is a positive regulator that phosphorylates other proteins when activated? p53 retinoblastoma protein (Rb) cyclin cyclin-dependent kinase (Cdk)",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "DNA double helix does not have which of the following? antiparallel configuration complementary base pairing major and minor grooves uracil",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66387/index.cnxml"
+      },
+      {
+        "question": "Plants containing only chlorophyll b are exposed to radiation with the following wavelengths: 10nm (x-rays), 450nm (blue light), 670nm (red light), and 800nm (infrared light). Which plants harness the most energy for photosynthesis? X-ray irradiated plants Blue light irradiated plants Red light irradiated plants Infrared irradiated plants",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "Many of the negative regulator proteins of the cell cycle were discovered in what type of cells? gametes cells in G0 cancer cells stem cells",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "In eukaryotes, what is the DNA wrapped around? single-stranded binding proteins sliding clamp polymerase histones",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66387/index.cnxml"
+      },
+      {
+        "question": "Describe the pathway of electron transfer from photosystem II to photosystem I in light-dependent reactions.",
+        "answer": "A photon of light hits an antenna molecule in photosystem II, and the energy released by it travels through other antenna molecules to the reaction center. The energy causes an electron to leave a molecule of chlorophyll a to a primary electron acceptor protein. The electron travels through the electron transport chain and is accepted by a pigment molecule in photosystem I.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "Which negative regulatory molecule can trigger cell suicide (apoptosis) if vital cell cycle events do not occur? p53 p21 retinoblastoma protein (Rb) cyclin-dependent kinase (Cdk)",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "Provide a brief summary of the Sanger sequencing method.",
+        "answer": "The template DNA strand is mixed with a DNA polymerase, a primer, the 4 deoxynucleotides, and a limiting concentration of 4 dideoxynucleotides. DNA polymerase synthesizes a strand complementary to the template. Incorporation of ddNTPs at different locations results in DNA fragments that have terminated at every possible base in the template. These fragments are separated by gel electrophoresis and visualized by a laser detector to determine the sequence of bases.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66387/index.cnxml"
+      },
+      {
+        "question": "What are the roles of ATP and NADPH in photosynthesis?",
+        "answer": "Both of these molecules carry energy; in the case of NADPH, it has reducing power that is used to fuel the process of making carbohydrate molecules in light-independent reactions.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "Describe the general conditions that must be met at each of the three main cell-cycle checkpoints.",
+        "answer": "The G1 checkpoint monitors adequate cell growth, the state of the genomic DNA, adequate stores of energy, and materials for S phase. At the G2 checkpoint, DNA is checked to ensure that all chromosomes were duplicated and that there are no mistakes in newly synthesized DNA. Additionally, cell size and energy reserves are evaluated. The M checkpoint confirms the correct attachment of the mitotic spindle fibers to the kinetochores.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "Describe the structure and complementary base pairing of DNA.",
+        "answer": "DNA has two strands in anti-parallel orientation. The sugar-phosphate linkages form a backbone on the outside, and the bases are paired on the inside: A with T, and G with C, like rungs on a spiral ladder.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66387/index.cnxml"
+      },
+      {
+        "question": "How and why would the end products of photosynthesis be changed if a plant had a mutation that eliminated its photosystem II complex?",
+        "answer": "Knocking out photosystem II would eliminate the production of oxygen and ATP during photosynthesis. Photosystem II splits water into oxygen atoms, hydrogen protons that remain in the thylakoid lumen, and hydrogen-derived electrons that move from the reaction center into the electron transport chain. The transfer of an electron through the electron transport chain provides the energy to pump more protons into the thylakoid lumen to maintain a higher concentration of protons there. Moving protons across the thylakoid membrane back to the stroma provides the energy for ATP synthase to produce ATP. Without this proton gradient, ATP will not be synthesized.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66474/index.cnxml"
+      },
+      {
+        "question": "Compare and contrast the roles of the positive cell-cycle regulators negative regulators.",
+        "answer": "Positive cell regulators such as cyclin and Cdk perform tasks that advance the cell cycle to the next stage. Negative regulators such as Rb, p53, and p21 block the progression of the cell cycle until certain events have occurred.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "Prokaryotes have a single circular chromosome while eukaryotes have linear chromosomes. Describe one advantage and one disadvantage to the eukaryotic genome packaging compared to the prokaryotes.",
+        "answer": "Advantage: The linear arrangement of the eukaryotic chromosome allows more DNA to be packed by tightly winding it around histones. More genetic material means that the organism can encode more information into a single cell. This eventually allowed some eukaryotes to develop into multicellular organisms with cell specialization. Disadvantage: Maintaining more genetic material requires more energy, and introduces the possibility for more errors (more complexity).",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66387/index.cnxml"
+      },
+      {
+        "question": "Which of the following statements is true? In photosynthesis, oxygen, carbon dioxide, ATP, and NADPH are reactants. G3P and water are products. In photosynthesis, chlorophyll, water, and carbon dioxide are reactants. G3P and oxygen are products. In photosynthesis, water, carbon dioxide, ATP, and NADPH are reactants. RuBP and oxygen are products. In photosynthesis, water and carbon dioxide are reactants. G3P and oxygen are products.",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66475/index.cnxml"
+      },
+      {
+        "question": "What steps are necessary for Cdk to become fully active?",
+        "answer": "Cdk must bind to a cyclin, and it must be phosphorylated in the correct position to become fully active.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "Meselson and Stahl's experiments proved that DNA replicates by which mode? conservative semi-conservative dispersive none of the above",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66389/index.cnxml"
+      },
+      {
+        "question": "Which molecule must enter the Calvin cycle continually for the light-independent reactions to take place? RuBisCO RuBP 3-PGA CO2",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66475/index.cnxml"
+      },
+      {
+        "question": "Rb is a negative regulator that blocks the cell cycle at the G1 checkpoint until the cell achieves a requisite size. What molecular mechanism does Rb employ to halt the cell cycle?",
+        "answer": "Rb is active when it is dephosphorylated. In this state, Rb binds to E2F, which is a transcription factor required for the transcription and eventual translation of molecules required for the G1/S transition. E2F cannot transcribe certain genes when it is bound to Rb. As the cell increases in size, Rb becomes phosphorylated, inactivated, and releases E2F. E2F can then promote the transcription of the genes it controls, and the transition proteins will be produced.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66479/index.cnxml"
+      },
+      {
+        "question": "If the sequence of the 5'-3' strand is AATGCTAC, then the complementary sequence has the following sequence: 3'-AATGCTAC-5' 3'-CATCGTAA-5' 3'-TTACGATG-5' 3'-GTAGCATT-5'",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66389/index.cnxml"
+      },
+      {
+        "question": "Which order of molecular conversions is correct for the Calvin cycle? RuBP + G3P → 3-PGA → sugar RuBisCO → CO 2 → RuBP → G3P RuBP + CO 2 → [ RuBisCO ] 3-PGA → G3P CO 2 → 3-PGA → RuBP → G3P",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66475/index.cnxml"
+      },
+      {
+        "question": "Human papillomavirus can cause cervical cancer. The virus encodes E6, a protein that binds p53. Based on this fact and what you know about p53, what effect do you think E6 binding has on p53 activity? E6 activates p53 E6 inactivates p53 E6 mutates p53 E6 binding marks p53 for degradation",
+        "answer": "D. E6 binding marks p53 for degradation.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66480/index.cnxml"
+      },
+      {
+        "question": "How did Meselson and Stahl support Watson and Crick’s double-helix model? They demonstrated that each strand serves as a template for synthesizing a new strand of DNA. They showed that the DNA strands break and recombine without losing genetic material. They proved that DNA maintains a double-helix structure while undergoing semi-conservative replication. They demonstrated that conservative replication maintains the complementary base pairing of each DNA helix.",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66389/index.cnxml"
+      },
+      {
+        "question": "Where in eukaryotic cells does the Calvin cycle take place? thylakoid membrane thylakoid lumen chloroplast stroma granum",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66475/index.cnxml"
+      },
+      {
+        "question": "___________ are changes to the order of nucleotides in a segment of DNA that codes for a protein. Proto-oncogenes Tumor suppressor genes Gene mutations Negative regulators",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66480/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Biology (SS2)"

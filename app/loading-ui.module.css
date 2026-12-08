@@ -5,7 +5,9 @@
   background: #f5f7f5;
 }
 
-.page i { display: block; background: #e2e9e3; }
+.page i { position: relative; display: block; overflow: hidden; background: #e2e9e3; }
+.page i::after { position: absolute; inset: 0; background: linear-gradient(100deg, transparent 20%, rgb(255 255 255 / 75%) 48%, transparent 76%); content: ""; transform: translateX(-100%); animation: loading-ui-shimmer 1.3s ease-in-out infinite; }
+@keyframes loading-ui-shimmer { to { transform: translateX(100%); } }
 .heading { display: grid; gap: 12px; max-width: 600px; margin: 0 auto 27px; }
 .eyebrow { width: 120px; height: 10px; }
 .title { width: min(420px, 80%); height: 37px; }
@@ -58,4 +60,8 @@
 @media (max-width: 440px) {
   .courseGrid { grid-template-columns: minmax(0, 1fr); }
   .courseCard { min-height: 175px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page i::after { animation: none; }
 }

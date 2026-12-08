@@ -129,7 +129,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as series of twelve science fiction novels and various short stories (1957–1999) by the Northern Irish author James White?",
+            "options": [
+              "The Daily Mail",
+              "Research scientists",
+              "Sector General",
+              "Applied science"
+            ],
+            "answer": "Sector General",
+            "source_url": "https://en.wikipedia.org/wiki/Sector_General"
+          },
+          {
+            "question": "Which of the following best describes Naydrad?",
+            "options": [
+              "large, well-known newspaper",
+              "use of scientific processes and knowledge as the means to achieve a particularly practical or useful result",
+              "specialist in rescuing victims of space accidents",
+              "Diagnostician in Charge of Pathology, and it carries ten Educator tapes"
+            ],
+            "answer": "specialist in rescuing victims of space accidents",
+            "source_url": "https://en.wikipedia.org/wiki/Sector_General"
+          },
+          {
+            "question": "What is Thornnastor?",
+            "options": [
+              "applied science applying both biological and statistical methods",
+              "Diagnostician in Charge of Pathology, and it carries ten Educator tapes",
+              "specialist in rescuing victims of space accidents",
+              "large, well-known newspaper"
+            ],
+            "answer": "Diagnostician in Charge of Pathology, and it carries ten Educator tapes",
+            "source_url": "https://en.wikipedia.org/wiki/Sector_General"
+          },
+          {
+            "question": "Which term is best described as use of scientific processes and knowledge as the means to achieve a particularly practical or useful result?",
+            "options": [
+              "Threads",
+              "Research scientists",
+              "Many anime conventions",
+              "Applied science"
+            ],
+            "answer": "Applied science",
+            "source_url": "https://en.wikipedia.org/wiki/Branches_of_science"
+          },
+          {
+            "question": "Which of the following best describes Genetic epidemiology?",
+            "options": [
+              "specialist in rescuing victims of space accidents",
+              "use of scientific processes and knowledge as the means to achieve a particularly practical or useful result",
+              "series of twelve science fiction novels and various short stories (1957–1999) by the Northern Irish author James White",
+              "applied science applying both biological and statistical methods"
+            ],
+            "answer": "applied science applying both biological and statistical methods",
+            "source_url": "https://en.wikipedia.org/wiki/Branches_of_science"
+          }
+        ]
       }
     },
     {
@@ -250,7 +306,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as SETI Institute's worldwide membership and support organization?",
+            "options": [
+              "Research scientists",
+              "The Daily Mail",
+              "Many anime conventions",
+              "TeamSETI"
+            ],
+            "answer": "TeamSETI",
+            "source_url": "https://en.wikipedia.org/wiki/SETI_Institute"
+          },
+          {
+            "question": "Which of the following best describes Appropedia?",
+            "options": [
+              "way for a program to split itself into two or more simultaneously (or pseudo-simultaneously) running tasks",
+              "example of open source appropriate technology",
+              "primary audience for the journal, but ordinary people read it as well",
+              "large, well-known newspaper"
+            ],
+            "answer": "example of open source appropriate technology",
+            "source_url": "https://www.appropedia.org/Open_Source_Appropriate_Technology"
+          },
+          {
+            "question": "What is Threads?",
+            "options": [
+              "SETI Institute's worldwide membership and support organization",
+              "way for a program to split itself into two or more simultaneously (or pseudo-simultaneously) running tasks",
+              "applied science applying both biological and statistical methods",
+              "example of open source appropriate technology"
+            ],
+            "answer": "way for a program to split itself into two or more simultaneously (or pseudo-simultaneously) running tasks",
+            "source_url": "https://simple.wikipedia.org/wiki/Thread_(computer_science)"
+          }
+        ]
       }
     },
     {
@@ -371,7 +461,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as primary audience for the journal, but ordinary people read it as well?",
+            "options": [
+              "Research scientists",
+              "Genetic epidemiology",
+              "Appropedia",
+              "Threads"
+            ],
+            "answer": "Research scientists",
+            "source_url": "https://simple.wikipedia.org/wiki/Nature_(journal)"
+          },
+          {
+            "question": "Which of the following best describes The Daily Mail?",
+            "options": [
+              "applied science applying both biological and statistical methods",
+              "use of scientific processes and knowledge as the means to achieve a particularly practical or useful result",
+              "large, well-known newspaper",
+              "SETI Institute's worldwide membership and support organization"
+            ],
+            "answer": "large, well-known newspaper",
+            "source_url": "https://simple.wikipedia.org/wiki/Daily_Mail"
+          },
+          {
+            "question": "What is Many anime conventions?",
+            "options": [
+              "series of twelve science fiction novels and various short stories (1957–1999) by the Northern Irish author James White",
+              "use of scientific processes and knowledge as the means to achieve a particularly practical or useful result",
+              "hybrid between non-profit and commercial events, with volunteer organizers handling large revenue streams and dealing with commercial suppliers and professional marketing campaigns",
+              "way for a program to split itself into two or more simultaneously (or pseudo-simultaneously) running tasks"
+            ],
+            "answer": "hybrid between non-profit and commercial events, with volunteer organizers handling large revenue streams and dealing with commercial suppliers and professional marketing campaigns",
+            "source_url": "https://en.wikipedia.org/wiki/Science_fiction_on_television"
+          }
+        ]
       }
     }
   ],

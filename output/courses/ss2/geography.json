@@ -132,7 +132,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as condition in which the water in a river overflows?",
+            "options": [
+              "The coast",
+              "Conduction",
+              "Flooding",
+              "The drip irrigation system"
+            ],
+            "answer": "Flooding",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/Hydrographs_and_Flooding"
+          },
+          {
+            "question": "Which of the following best describes The coast?",
+            "options": [
+              "area that has similar climatic characteristics and thus gives rise to similar vegetation",
+              "range of days between the last frost of spring and the first frost of autumn",
+              "method to reduce these problems and will be discussed later",
+              "dynamic zone where the interaction of the sea and land processes takes place"
+            ],
+            "answer": "dynamic zone where the interaction of the sea and land processes takes place",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2b"
+          },
+          {
+            "question": "What is Fetch?",
+            "options": [
+              "response to these negative impacts",
+              "the distance of open water over which a wave has travelled (i.e",
+              "condition in which a person's food intake is insufficient to support a productive life",
+              "heat is transferred from a hotter object to a colder object"
+            ],
+            "answer": "the distance of open water over which a wave has travelled (i.e",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2b/Factors_Affecting_Coastal_Processes"
+          },
+          {
+            "question": "Which term is best described as condition in which a person's food intake is insufficient to support a productive life?",
+            "options": [
+              "Silty soils",
+              "Flooding",
+              "Undernourishment Hunger",
+              "The Nile"
+            ],
+            "answer": "Undernourishment Hunger",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Introduction_to_Famines"
+          }
+        ]
       }
     },
     {
@@ -267,7 +312,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as range of days between the last frost of spring and the first frost of autumn?",
+            "options": [
+              "Terracing",
+              "Undernourishment Hunger",
+              "The Nile",
+              "The frost-free period"
+            ],
+            "answer": "The frost-free period",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Physical_Factors_in_Agriculture"
+          },
+          {
+            "question": "Which of the following best describes Terracing?",
+            "options": [
+              "method to reduce these problems and will be discussed later",
+              "heat is transferred from a hotter object to a colder object",
+              "important example, and served as the cradle of the Ancient Egyptian civilisation",
+              "condition in which a person's food intake is insufficient to support a productive life"
+            ],
+            "answer": "method to reduce these problems and will be discussed later",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Physical_Factors_in_Agriculture"
+          },
+          {
+            "question": "What is Silty soils?",
+            "options": [
+              "middle ground between clayey and sandy soils, and most plants can thrive in it",
+              "important example, and served as the cradle of the Ancient Egyptian civilisation",
+              "heat is transferred from a hotter object to a colder object",
+              "the distance of open water over which a wave has travelled (i.e"
+            ],
+            "answer": "middle ground between clayey and sandy soils, and most plants can thrive in it",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Physical_Factors_in_Agriculture"
+          },
+          {
+            "question": "Which term is best described as important example, and served as the cradle of the Ancient Egyptian civilisation?",
+            "options": [
+              "A biome",
+              "Flooding",
+              "Conduction",
+              "The Nile"
+            ],
+            "answer": "The Nile",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Physical_Factors_in_Agriculture"
+          },
+          {
+            "question": "Which of the following best describes The drip irrigation system?",
+            "options": [
+              "heat is transferred from a hotter object to a colder object",
+              "dynamic zone where the interaction of the sea and land processes takes place",
+              "response to these negative impacts",
+              "range of days between the last frost of spring and the first frost of autumn"
+            ],
+            "answer": "response to these negative impacts",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Characteristics_of_Irrigation_Farming_in_Southern_California"
+          },
+          {
+            "question": "What is A biome?",
+            "options": [
+              "method to reduce these problems and will be discussed later",
+              "area that has similar climatic characteristics and thus gives rise to similar vegetation",
+              "condition in which a person's food intake is insufficient to support a productive life",
+              "response to these negative impacts"
+            ],
+            "answer": "area that has similar climatic characteristics and thus gives rise to similar vegetation",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M6/Tropical_Rainforests"
+          }
+        ]
       }
     },
     {
@@ -388,7 +500,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as heat is transferred from a hotter object to a colder object?",
+            "options": [
+              "The frost-free period",
+              "A biome",
+              "Conduction",
+              "The Nile"
+            ],
+            "answer": "Conduction",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M7/Heat_Transfer"
+          }
+        ]
       }
     }
   ],

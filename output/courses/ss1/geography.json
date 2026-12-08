@@ -136,7 +136,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as tectonic plate or simply plate?",
+            "options": [
+              "On the one side",
+              "Discharge",
+              "Each piece",
+              "Volume and discharge Volume"
+            ],
+            "answer": "Each piece",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M1/Plates"
+          },
+          {
+            "question": "Which of the following best describes On the one side?",
+            "options": [
+              "Vosges of France; on the other, the Black Forest of Germany",
+              "wearing down of the load",
+              "amount of water in the river",
+              "important system within the hydrosphere of the earth"
+            ],
+            "answer": "Vosges of France; on the other, the Black Forest of Germany",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M1/Faulting"
+          },
+          {
+            "question": "What is Intrusive rocks?",
+            "options": [
+              "subset of igneous rocks, which include rocks formed from intrusive and extrusive vulcanicity",
+              "amount of water in the river",
+              "type of precipitation in the form of liquid water droplets called raindrops",
+              "natural event that brings about great casualties and economic loss to an area"
+            ],
+            "answer": "subset of igneous rocks, which include rocks formed from intrusive and extrusive vulcanicity",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M1/Intrusive_Vulcanicity"
+          }
+        ]
       }
     },
     {
@@ -257,7 +291,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as natural event that brings about great casualties and economic loss to an area?",
+            "options": [
+              "Discharge",
+              "Abrasion",
+              "Volume and discharge Volume",
+              "A hazard"
+            ],
+            "answer": "A hazard",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M1/Tectonic_Hazards"
+          }
+        ]
       }
     },
     {
@@ -387,7 +433,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as important system within the hydrosphere of the earth?",
+            "options": [
+              "The water cycle",
+              "Surface run-off Surface run-off",
+              "Intrusive rocks",
+              "Rainfall Rainfall"
+            ],
+            "answer": "The water cycle",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/Water_Cycle"
+          },
+          {
+            "question": "Which of the following best describes Rainfall Rainfall?",
+            "options": [
+              "subset of igneous rocks, which include rocks formed from intrusive and extrusive vulcanicity",
+              "wearing down of the load",
+              "type of precipitation in the form of liquid water droplets called raindrops",
+              "natural event that brings about great casualties and economic loss to an area"
+            ],
+            "answer": "type of precipitation in the form of liquid water droplets called raindrops",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/Water_Cycle"
+          },
+          {
+            "question": "What is Surface run-off Surface run-off?",
+            "options": [
+              "type of overland flow, which includes both run-off and channel flow",
+              "natural event that brings about great casualties and economic loss to an area",
+              "amount of water in the river",
+              "wearing down of the load"
+            ],
+            "answer": "type of overland flow, which includes both run-off and channel flow",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/Water_Cycle"
+          },
+          {
+            "question": "Which term is best described as amount of water in the river?",
+            "options": [
+              "Surface run-off Surface run-off",
+              "Volume and discharge Volume",
+              "A hazard",
+              "Abrasion"
+            ],
+            "answer": "Volume and discharge Volume",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/River_Channels_and_Flow"
+          },
+          {
+            "question": "Which of the following best describes Discharge?",
+            "options": [
+              "natural event that brings about great casualties and economic loss to an area",
+              "amount of water passing through a certain point of a river in a second",
+              "tectonic plate or simply plate",
+              "type of precipitation in the form of liquid water droplets called raindrops"
+            ],
+            "answer": "amount of water passing through a certain point of a river in a second",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/River_Channels_and_Flow"
+          },
+          {
+            "question": "What is Abrasion Attrition?",
+            "options": [
+              "type of overland flow, which includes both run-off and channel flow",
+              "wearing down of the load",
+              "Vosges of France; on the other, the Black Forest of Germany",
+              "important system within the hydrosphere of the earth"
+            ],
+            "answer": "wearing down of the load",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/Fluvial_Processes"
+          },
+          {
+            "question": "Which term is best described as wearing down of the bed or bank?",
+            "options": [
+              "Volume and discharge Volume",
+              "Discharge",
+              "Surface run-off Surface run-off",
+              "Abrasion"
+            ],
+            "answer": "Abrasion",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M2a/Fluvial_Processes"
+          }
+        ]
       }
     }
   ],

@@ -133,7 +133,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as process by which financial information about a business is recorded, classified, summarized, interpreted, and communicated?",
+            "options": [
+              "Tax accounting",
+              "His work",
+              "Accounting",
+              "Profit"
+            ],
+            "answer": "Accounting",
+            "source_url": "https://en.wikibooks.org/wiki/Accountancy"
+          },
+          {
+            "question": "Which of the following best describes Managerial accounting?",
+            "options": [
+              "natural season for farming and herding, it is easy to count and determine if a surplus had been gained after the crops had been harvested or the young animals weaned",
+              "job of sharing financial information about a business to managers and shareholders or owners",
+              "comparison of the actual expenses compared to the original budget created at the beginning of the fiscal year for the Government's General Fund and all major Special Revenue Funds",
+              "branch of accounting for internal use, to which end an organization provides information only accessible to its insiders in order to assist decision-makers"
+            ],
+            "answer": "branch of accounting for internal use, to which end an organization provides information only accessible to its insiders in order to assist decision-makers",
+            "source_url": "https://en.wikibooks.org/wiki/Accountancy"
+          },
+          {
+            "question": "What is Accounting or accountancy?",
+            "options": [
+              "job of sharing financial information about a business to managers and shareholders or owners",
+              "financial statement that lists the assets, liabilities, and the ownership equity of a business entity as of a specific date",
+              "name given to a huge collection of papyrus documents, mostly letters, but also including a fair number of accounts, which come from Roman Egypt in the 3rd century AD",
+              "the first known printed treatise on bookkeeping; and it is widely believed to be the forerunner of modern bookkeeping practice"
+            ],
+            "answer": "job of sharing financial information about a business to managers and shareholders or owners",
+            "source_url": "https://simple.wikipedia.org/wiki/Accounting"
+          },
+          {
+            "question": "Which term is best described as natural season for farming and herding, it is easy to count and determine if a surplus had been gained after the crops had been harvested or the young animals weaned?",
+            "options": [
+              "Because there",
+              "Tax accounting",
+              "Education typically",
+              "Cost accounting"
+            ],
+            "answer": "Because there",
+            "source_url": "https://simple.wikipedia.org/wiki/Accounting"
+          },
+          {
+            "question": "Which of the following best describes The Heroninos Archive?",
+            "options": [
+              "name given to a huge collection of papyrus documents, mostly letters, but also including a fair number of accounts, which come from Roman Egypt in the 3rd century AD",
+              "name given to a huge collection of papyrus documents, mostly letters, but also including a fair number of accounts, which come from Roman Egypt in 3rd century CE",
+              "financial statement that lists the assets, liabilities, and the ownership equity of a business entity as of a specific date",
+              "job of sharing financial information about a business to managers and shareholders or owners"
+            ],
+            "answer": "name given to a huge collection of papyrus documents, mostly letters, but also including a fair number of accounts, which come from Roman Egypt in 3rd century CE",
+            "source_url": "https://simple.wikipedia.org/wiki/Accounting"
+          },
+          {
+            "question": "What is Open-book accounting?",
+            "options": [
+              "system used to measure, analyze and report the energy consumption of different activities on a regular basis",
+              "job of sharing financial information about a business to managers and shareholders or owners",
+              "accounting principle",
+              "obligation he owes to the bank"
+            ],
+            "answer": "accounting principle",
+            "source_url": "https://simple.wikipedia.org/wiki/Accounting"
+          },
+          {
+            "question": "Which term is best described as type of accounting that makes sure tax laws are followed?",
+            "options": [
+              "Tax accounting",
+              "Accounting",
+              "A company",
+              "Managerial accounting"
+            ],
+            "answer": "Tax accounting",
+            "source_url": "https://simple.wikipedia.org/wiki/Accounting"
+          },
+          {
+            "question": "Which of the following best describes Accounting software?",
+            "options": [
+              "financial statement that lists the assets, liabilities, and the ownership equity of a business entity as of a specific date",
+              "obligation he owes to the bank",
+              "program that can run on a computer to track the total value of a company",
+              "summary of the temporary income and expenses accounts, and states a profit"
+            ],
+            "answer": "program that can run on a computer to track the total value of a company",
+            "source_url": "https://simple.wikipedia.org/wiki/Accounting_software"
+          },
+          {
+            "question": "What is Government accounting?",
+            "options": [
+              "type of accounting that makes sure tax laws are followed",
+              "the process of recording and the management of all financial transactions incurred by the government which includes its income and expenditures",
+              "natural season for farming and herding, it is easy to count and determine if a surplus had been gained after the crops had been harvested or the young animals weaned",
+              "summary of the temporary income and expenses accounts, and states a profit"
+            ],
+            "answer": "the process of recording and the management of all financial transactions incurred by the government which includes its income and expenditures",
+            "source_url": "https://en.wikipedia.org/wiki/Governmental_accounting"
+          },
+          {
+            "question": "Which term is best described as comparison of the actual expenses compared to the original budget created at the beginning of the fiscal year for the Government's General Fund and all major Special Revenue Funds?",
+            "options": [
+              "His work",
+              "Accounting software",
+              "The Balance Sheet",
+              "The RSI"
+            ],
+            "answer": "The RSI",
+            "source_url": "https://en.wikipedia.org/wiki/Governmental_accounting"
+          },
+          {
+            "question": "Which of the following best describes A company?",
+            "options": [
+              "important internal control in the financial reporting process",
+              "person who uses a computer or network service",
+              "separate entity from its owners",
+              "three components: a lecture, class discussion and problem solving"
+            ],
+            "answer": "separate entity from its owners",
+            "source_url": "https://en.wikibooks.org/wiki/Accountancy/Principles_of_Accounting"
+          },
+          {
+            "question": "What is The income statement?",
+            "options": [
+              "person who uses a computer or network service",
+              "summary of the temporary income and expenses accounts, and states a profit",
+              "process of identifying the cost of inputs to producing goods and services",
+              "branch of accounting concerned with the summary, analysis and reporting of financial transactions related to a business"
+            ],
+            "answer": "summary of the temporary income and expenses accounts, and states a profit",
+            "source_url": "https://en.wikibooks.org/wiki/Accountancy/Principles_of_Accounting"
+          },
+          {
+            "question": "Which term is best described as three components: a lecture, class discussion and problem solving?",
+            "options": [
+              "This liability",
+              "A user",
+              "Education typically",
+              "The Balance Sheet"
+            ],
+            "answer": "Education typically",
+            "source_url": "https://en.wikiversity.org/wiki/Financial_Accounting"
+          }
+        ]
       }
     },
     {
@@ -254,7 +398,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as important internal control in the financial reporting process?",
+            "options": [
+              "Cost accounting",
+              "Account reconciliation",
+              "This liability",
+              "The Heroninos Archive"
+            ],
+            "answer": "Account reconciliation",
+            "source_url": "https://en.wikipedia.org/wiki/Reconciliation_(accounting)"
+          },
+          {
+            "question": "Which of the following best describes Profit?",
+            "options": [
+              "comparison of the actual expenses compared to the original budget created at the beginning of the fiscal year for the Government's General Fund and all major Special Revenue Funds",
+              "measure of profitability which is the owner's major interest in the income-formation process of market production",
+              "name given to a huge collection of papyrus documents, mostly letters, but also including a fair number of accounts, which come from Roman Egypt in the 3rd century AD",
+              "natural season for farming and herding, it is easy to count and determine if a surplus had been gained after the crops had been harvested or the young animals weaned"
+            ],
+            "answer": "measure of profitability which is the owner's major interest in the income-formation process of market production",
+            "source_url": "https://en.wikipedia.org/wiki/Profit_(accounting)"
+          },
+          {
+            "question": "What is The profit?",
+            "options": [
+              "financial statement that lists the assets, liabilities, and the ownership equity of a business entity as of a specific date",
+              "share of income formation the owner is able to keep to themselves in the income distribution process",
+              "three components: a lecture, class discussion and problem solving",
+              "accounting principle"
+            ],
+            "answer": "share of income formation the owner is able to keep to themselves in the income distribution process",
+            "source_url": "https://en.wikipedia.org/wiki/Profit_(accounting)"
+          },
+          {
+            "question": "Which term is best described as financial statement that lists the assets, liabilities, and the ownership equity of a business entity as of a specific date?",
+            "options": [
+              "A user",
+              "The Balance Sheet",
+              "Government accounting",
+              "His work"
+            ],
+            "answer": "The Balance Sheet",
+            "source_url": "https://en.wikibooks.org/wiki/Accountancy/Balance_Sheet"
+          },
+          {
+            "question": "Which of the following best describes Financial accounting?",
+            "options": [
+              "process of identifying the cost of inputs to producing goods and services",
+              "branch of accounting concerned with the summary, analysis and reporting of financial transactions related to a business",
+              "the first known printed treatise on bookkeeping; and it is widely believed to be the forerunner of modern bookkeeping practice",
+              "important internal control in the financial reporting process"
+            ],
+            "answer": "branch of accounting concerned with the summary, analysis and reporting of financial transactions related to a business",
+            "source_url": "https://en.wikipedia.org/wiki/Financial_accounting"
+          }
+        ]
       }
     },
     {
@@ -375,7 +575,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as obligation he owes to the bank?",
+            "options": [
+              "Managerial accounting",
+              "This liability",
+              "Tax accounting",
+              "Accounting"
+            ],
+            "answer": "This liability",
+            "source_url": "https://en.wikiversity.org/wiki/Financial_Accounting/Session_1"
+          },
+          {
+            "question": "Which of the following best describes Energy accounting?",
+            "options": [
+              "the first known printed treatise on bookkeeping; and it is widely believed to be the forerunner of modern bookkeeping practice",
+              "system used to measure, analyze and report the energy consumption of different activities on a regular basis",
+              "job of sharing financial information about a business to managers and shareholders or owners",
+              "measure of profitability which is the owner's major interest in the income-formation process of market production"
+            ],
+            "answer": "system used to measure, analyze and report the energy consumption of different activities on a regular basis",
+            "source_url": "https://en.wikipedia.org/wiki/Energy_accounting"
+          },
+          {
+            "question": "What is A user?",
+            "options": [
+              "person who uses a computer or network service",
+              "three components: a lecture, class discussion and problem solving",
+              "\"he owes\" and credit in Latin means \"he trusts\"",
+              "summary of the temporary income and expenses accounts, and states a profit"
+            ],
+            "answer": "person who uses a computer or network service",
+            "source_url": "https://simple.wikipedia.org/wiki/User_(computing)"
+          },
+          {
+            "question": "Which term is best described as name given to a huge collection of papyrus documents, mostly letters, but also including a fair number of accounts, which come from Roman Egypt in the 3rd century AD?",
+            "options": [
+              "A user",
+              "The Heroninos Archive",
+              "His work",
+              "Accounting"
+            ],
+            "answer": "The Heroninos Archive",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_accounting"
+          },
+          {
+            "question": "Which of the following best describes Accounting?",
+            "options": [
+              "balancing and restoration of algebra applied to wealth accounting",
+              "job of sharing financial information about a business to managers and shareholders or owners",
+              "program that can run on a computer to track the total value of a company",
+              "summary of the temporary income and expenses accounts, and states a profit"
+            ],
+            "answer": "balancing and restoration of algebra applied to wealth accounting",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_accounting"
+          },
+          {
+            "question": "What is Debit in Latin?",
+            "options": [
+              "financial statement that lists the assets, liabilities, and the ownership equity of a business entity as of a specific date",
+              "branch of accounting concerned with the summary, analysis and reporting of financial transactions related to a business",
+              "obligation he owes to the bank",
+              "\"he owes\" and credit in Latin means \"he trusts\""
+            ],
+            "answer": "\"he owes\" and credit in Latin means \"he trusts\"",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_accounting"
+          },
+          {
+            "question": "Which term is best described as the first known printed treatise on bookkeeping; and it is widely believed to be the forerunner of modern bookkeeping practice?",
+            "options": [
+              "His work",
+              "Account reconciliation",
+              "Education typically",
+              "Debit in Latin"
+            ],
+            "answer": "His work",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_accounting"
+          },
+          {
+            "question": "Which of the following best describes Cost accounting?",
+            "options": [
+              "person who uses a computer or network service",
+              "name given to a huge collection of papyrus documents, mostly letters, but also including a fair number of accounts, which come from Roman Egypt in 3rd century CE",
+              "accounting principle",
+              "process of identifying the cost of inputs to producing goods and services"
+            ],
+            "answer": "process of identifying the cost of inputs to producing goods and services",
+            "source_url": "https://en.wikiversity.org/wiki/Financial_Accounting/What_is_accounting%3F"
+          }
+        ]
       }
     }
   ],

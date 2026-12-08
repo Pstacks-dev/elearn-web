@@ -124,7 +124,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as person whose occupation is to cut or style hair in order to change or maintain a person's image?",
+            "options": [
+              "A hairdresser",
+              "French maid",
+              "Cutting It",
+              "Rotterdam"
+            ],
+            "answer": "A hairdresser",
+            "source_url": "https://en.wikipedia.org/wiki/Hairdresser"
+          },
+          {
+            "question": "Which of the following best describes Variations in observed levels?",
+            "options": [
+              "function of ventilation used in the workplace as well as the levels of formaldehyde, and its derivatives, in the product itself",
+              "standard menu item in Belgian döner restaurants, both in Flanders and Wallonia",
+              "founder and creative director of Hair Lounge, on London's Portobello Road",
+              "Singaporean company that runs hairstyling, weight loss and cosmetology salons in Southeast Asia and China"
+            ],
+            "answer": "function of ventilation used in the workplace as well as the levels of formaldehyde, and its derivatives, in the product itself",
+            "source_url": "https://en.wikipedia.org/wiki/Hairdresser"
+          },
+          {
+            "question": "What is Phthalates Phthalates?",
+            "options": [
+              "class of compounds that are esters of phthalic acid",
+              "opinicus – an English heraldic variation of griffin",
+              "qualified personal trainer and sports nutritionist, and runs in her spare time",
+              "powder used for social and religious markings in India"
+            ],
+            "answer": "class of compounds that are esters of phthalic acid",
+            "source_url": "https://en.wikipedia.org/wiki/Hairdresser"
+          },
+          {
+            "question": "Which term is best described as German knife-maker based in Solingen, North Rhine-Westphalia?",
+            "options": [
+              "Kapsalon",
+              "Henckels AG",
+              "His short stature",
+              "The crest"
+            ],
+            "answer": "Henckels AG",
+            "source_url": "https://en.wikipedia.org/wiki/Zwilling_J._A._Henckels"
+          },
+          {
+            "question": "Which of the following best describes This hardening process?",
+            "options": [
+              "Singaporean company that runs hairstyling, weight loss and cosmetology salons in Southeast Asia and China",
+              "founder and creative director of Hair Lounge, on London's Portobello Road",
+              "Stadtfest, Christopher Street Day, Elbe in Flames, and the Europafest Magdeburg",
+              "cryogenic tempering and involves immersing the finished knife blades in liquid nitrogen"
+            ],
+            "answer": "cryogenic tempering and involves immersing the finished knife blades in liquid nitrogen",
+            "source_url": "https://en.wikipedia.org/wiki/Zwilling_J._A._Henckels"
+          },
+          {
+            "question": "What is Cutting It?",
+            "options": [
+              "cryogenic tempering and involves immersing the finished knife blades in liquid nitrogen",
+              "BBC television drama series set in Manchester, England, focusing on the lives and loves of the team running a hairdressing salon",
+              "first-born child in her family, the oldest of three sisters",
+              "1999 American comedy film starring Craig Ferguson, directed by Kevin Allen, and written by Ferguson and Sacha Gervasi"
+            ],
+            "answer": "BBC television drama series set in Manchester, England, focusing on the lives and loves of the team running a hairdressing salon",
+            "source_url": "https://en.wikipedia.org/wiki/Cutting_It"
+          },
+          {
+            "question": "Which term is best described as first-born child in her family, the oldest of three sisters?",
+            "options": [
+              "Eldest daughter Cheryl Wee",
+              "Henckels AG",
+              "Other events",
+              "Allie"
+            ],
+            "answer": "Allie",
+            "source_url": "https://en.wikipedia.org/wiki/Cutting_It"
+          }
+        ]
       }
     },
     {
@@ -245,7 +323,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as founder and creative director of Hair Lounge, on London's Portobello Road?",
+            "options": [
+              "She",
+              "French maid",
+              "Eldest daughter Cheryl Wee",
+              "This hardening process"
+            ],
+            "answer": "She",
+            "source_url": "https://en.wikipedia.org/wiki/Charlotte_Mensah"
+          },
+          {
+            "question": "Which of the following best describes The Big Tease?",
+            "options": [
+              "function of ventilation used in the workplace as well as the levels of formaldehyde, and its derivatives, in the product itself",
+              "first-born child in her family, the oldest of three sisters",
+              "cryogenic tempering and involves immersing the finished knife blades in liquid nitrogen",
+              "1999 American comedy film starring Craig Ferguson, directed by Kevin Allen, and written by Ferguson and Sacha Gervasi"
+            ],
+            "answer": "1999 American comedy film starring Craig Ferguson, directed by Kevin Allen, and written by Ferguson and Sacha Gervasi",
+            "source_url": "https://en.wikipedia.org/wiki/The_Big_Tease"
+          },
+          {
+            "question": "What is Errol?",
+            "options": [
+              "regular contributor to live shows and seminars including performances in Australia, Britain, Canada, Germany, Italy, Spain, Switzerland and the US",
+              "co-educational, Prep to Year Twelve school located on the corner of May and Carwarp Streets, Macleod, Melbourne, Australia",
+              "product of Dutch multiculturalism, combining elements of dishes from multiple cultures, and quickly found its way on the Dutch fast-food menu",
+              "founder and creative director of Hair Lounge, on London's Portobello Road"
+            ],
+            "answer": "regular contributor to live shows and seminars including performances in Australia, Britain, Canada, Germany, Italy, Spain, Switzerland and the US",
+            "source_url": "https://en.wikipedia.org/wiki/Errol_Douglas"
+          },
+          {
+            "question": "Which term is best described as active member of the Fellowship for British Hairdressing and was awarded with the Fellow with Honours award in the year 2000?",
+            "options": [
+              "The crest",
+              "Douglas",
+              "Other events",
+              "The dish"
+            ],
+            "answer": "Douglas",
+            "source_url": "https://en.wikipedia.org/wiki/Errol_Douglas"
+          },
+          {
+            "question": "Which of the following best describes His short stature?",
+            "options": [
+              "result of multiple epiphyseal dysplasia (MED or Fairbank's disease), a rare genetic disorder that affects bone growth",
+              "company's current ambassador",
+              "1999 American comedy film starring Craig Ferguson, directed by Kevin Allen, and written by Ferguson and Sacha Gervasi",
+              "BBC television drama series set in Manchester, England, focusing on the lives and loves of the team running a hairdressing salon"
+            ],
+            "answer": "result of multiple epiphyseal dysplasia (MED or Fairbank's disease), a rare genetic disorder that affects bone growth",
+            "source_url": "https://en.wikipedia.org/wiki/Danny_DeVito"
+          },
+          {
+            "question": "What is She?",
+            "options": [
+              "Stadtfest, Christopher Street Day, Elbe in Flames, and the Europafest Magdeburg",
+              "regular contributor to live shows and seminars including performances in Australia, Britain, Canada, Germany, Italy, Spain, Switzerland and the US",
+              "founder and creative director of Hair Lounge, on London's Portobello Road",
+              "qualified personal trainer and sports nutritionist, and runs in her spare time"
+            ],
+            "answer": "qualified personal trainer and sports nutritionist, and runs in her spare time",
+            "source_url": "https://en.wikipedia.org/wiki/AJ_Odudu"
+          },
+          {
+            "question": "Which term is best described as co-educational, Prep to Year Twelve school located on the corner of May and Carwarp Streets, Macleod, Melbourne, Australia?",
+            "options": [
+              "Allie",
+              "Other events",
+              "Macleod College",
+              "Variations in observed levels"
+            ],
+            "answer": "Macleod College",
+            "source_url": "https://en.wikipedia.org/wiki/Macleod_College"
+          }
+        ]
       }
     },
     {
@@ -366,7 +522,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as term first applied in the Victorian and early 20th-century periods to a lady's maid of French nationality?",
+            "options": [
+              "French maid",
+              "She",
+              "Eldest daughter Cheryl Wee",
+              "Kapsalon"
+            ],
+            "answer": "French maid",
+            "source_url": "https://en.wikipedia.org/wiki/French_maid"
+          },
+          {
+            "question": "Which of the following best describes The dish?",
+            "options": [
+              "powder used for social and religious markings in India",
+              "product of Dutch multiculturalism, combining elements of dishes from multiple cultures, and quickly found its way on the Dutch fast-food menu",
+              "first-born child in her family, the oldest of three sisters",
+              "active member of the Fellowship for British Hairdressing and was awarded with the Fellow with Honours award in the year 2000"
+            ],
+            "answer": "product of Dutch multiculturalism, combining elements of dishes from multiple cultures, and quickly found its way on the Dutch fast-food menu",
+            "source_url": "https://en.wikipedia.org/wiki/Kapsalon"
+          },
+          {
+            "question": "What is Rotterdam?",
+            "options": [
+              "result of multiple epiphyseal dysplasia (MED or Fairbank's disease), a rare genetic disorder that affects bone growth",
+              "1999 American comedy film starring Craig Ferguson, directed by Kevin Allen, and written by Ferguson and Sacha Gervasi",
+              "fundamentally multicultural city, says Van der Laar, and the kapsalon is a direct product of that blending, the result of different cultures and tastes merging together",
+              "cryogenic tempering and involves immersing the finished knife blades in liquid nitrogen"
+            ],
+            "answer": "fundamentally multicultural city, says Van der Laar, and the kapsalon is a direct product of that blending, the result of different cultures and tastes merging together",
+            "source_url": "https://en.wikipedia.org/wiki/Kapsalon"
+          },
+          {
+            "question": "Which term is best described as standard menu item in Belgian döner restaurants, both in Flanders and Wallonia?",
+            "options": [
+              "His short stature",
+              "Kapsalon",
+              "Macleod College",
+              "Phthalates Phthalates"
+            ],
+            "answer": "Kapsalon",
+            "source_url": "https://en.wikipedia.org/wiki/Kapsalon"
+          },
+          {
+            "question": "Which of the following best describes Other events?",
+            "options": [
+              "regular contributor to live shows and seminars including performances in Australia, Britain, Canada, Germany, Italy, Spain, Switzerland and the US",
+              "1999 American comedy film starring Craig Ferguson, directed by Kevin Allen, and written by Ferguson and Sacha Gervasi",
+              "BBC television drama series set in Manchester, England, focusing on the lives and loves of the team running a hairdressing salon",
+              "Stadtfest, Christopher Street Day, Elbe in Flames, and the Europafest Magdeburg"
+            ],
+            "answer": "Stadtfest, Christopher Street Day, Elbe in Flames, and the Europafest Magdeburg",
+            "source_url": "https://en.wikipedia.org/wiki/Magdeburg"
+          },
+          {
+            "question": "What is Kumkuma?",
+            "options": [
+              "function of ventilation used in the workplace as well as the levels of formaldehyde, and its derivatives, in the product itself",
+              "class of compounds that are esters of phthalic acid",
+              "powder used for social and religious markings in India",
+              "first-born child in her family, the oldest of three sisters"
+            ],
+            "answer": "powder used for social and religious markings in India",
+            "source_url": "https://en.wikipedia.org/wiki/Kumkuma"
+          },
+          {
+            "question": "Which term is best described as university in Birmingham, England?",
+            "options": [
+              "University College Birmingham",
+              "The Jean Yip Group",
+              "Variations in observed levels",
+              "Macleod College"
+            ],
+            "answer": "University College Birmingham",
+            "source_url": "https://en.wikipedia.org/wiki/University_College_Birmingham"
+          },
+          {
+            "question": "Which of the following best describes The crest?",
+            "options": [
+              "Singaporean company that runs hairstyling, weight loss and cosmetology salons in Southeast Asia and China",
+              "opinicus – an English heraldic variation of griffin",
+              "Stadtfest, Christopher Street Day, Elbe in Flames, and the Europafest Magdeburg",
+              "result of multiple epiphyseal dysplasia (MED or Fairbank's disease), a rare genetic disorder that affects bone growth"
+            ],
+            "answer": "opinicus – an English heraldic variation of griffin",
+            "source_url": "https://en.wikipedia.org/wiki/Worshipful_Company_of_Barbers"
+          },
+          {
+            "question": "What is The Jean Yip Group?",
+            "options": [
+              "company's current ambassador",
+              "product of Dutch multiculturalism, combining elements of dishes from multiple cultures, and quickly found its way on the Dutch fast-food menu",
+              "Singaporean company that runs hairstyling, weight loss and cosmetology salons in Southeast Asia and China",
+              "first-born child in her family, the oldest of three sisters"
+            ],
+            "answer": "Singaporean company that runs hairstyling, weight loss and cosmetology salons in Southeast Asia and China",
+            "source_url": "https://en.wikipedia.org/wiki/Jean_Yip_Group"
+          },
+          {
+            "question": "Which term is best described as company's current ambassador?",
+            "options": [
+              "The dish",
+              "Macleod College",
+              "The Big Tease",
+              "Eldest daughter Cheryl Wee"
+            ],
+            "answer": "Eldest daughter Cheryl Wee",
+            "source_url": "https://en.wikipedia.org/wiki/Jean_Yip_Group"
+          }
+        ]
       }
     }
   ],

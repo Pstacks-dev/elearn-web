@@ -69,7 +69,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as third-order stream, 12.76 km long, with a catchment area of 54.92 square kilometers?",
+            "options": [
+              "The Ogunpa River",
+              "The Yoruba Tennis Club",
+              "The next level",
+              "Chapman"
+            ],
+            "answer": "The Ogunpa River",
+            "source_url": "https://simple.wikipedia.org/wiki/Ibadan"
+          }
+        ]
       }
     },
     {
@@ -135,7 +147,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as syllable of its own before a vowel, as in n ò lọ (transl?",
+            "options": [
+              "When n",
+              "The area",
+              "The Ogunpa River",
+              "Chapman"
+            ],
+            "answer": "When n",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_alphabet"
+          },
+          {
+            "question": "Which of the following best describes The Yoruba Tennis Club?",
+            "options": [
+              "tennis club in Onikan, Lagos Island, Lagos, Nigeria",
+              "syllable of its own before a vowel, as in n ò lọ (transl",
+              "drink invented in Yorubaland that is also a common soft drink",
+              "third-order stream, 12.76 km long, with a catchment area of 54.92 square kilometers"
+            ],
+            "answer": "tennis club in Onikan, Lagos Island, Lagos, Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_Tennis_Club"
+          },
+          {
+            "question": "What is The Togolese portions?",
+            "options": [
+              "the numerous and diverse foods of the Yoruba people of Yorubaland (Yoruba native regions of West Africa)",
+              "drink invented in Yorubaland that is also a common soft drink",
+              "Ogou, Anié and Est-Mono prefectures in Plateaux Region, and the Tchamba prefecture in Centrale Region",
+              "center of thriving cocoa, natural rubber, kola nut and oil palm production industry, as well as lucrative logging"
+            ],
+            "answer": "Ogou, Anié and Est-Mono prefectures in Plateaux Region, and the Tchamba prefecture in Centrale Region",
+            "source_url": "https://en.wikipedia.org/wiki/Yorubaland"
+          },
+          {
+            "question": "Which term is best described as center of thriving cocoa, natural rubber, kola nut and oil palm production industry, as well as lucrative logging?",
+            "options": [
+              "The area",
+              "The Yoruba Tennis Club",
+              "The Ogunpa River",
+              "The Togolese portions"
+            ],
+            "answer": "The area",
+            "source_url": "https://en.wikipedia.org/wiki/Yorubaland"
+          },
+          {
+            "question": "Which of the following best describes The next level?",
+            "options": [
+              "center of thriving cocoa, natural rubber, kola nut and oil palm production industry, as well as lucrative logging",
+              "syllable of its own before a vowel, as in n ò lọ (transl",
+              "extended family with its own head, an Olori-Ebi",
+              "tennis club in Onikan, Lagos Island, Lagos, Nigeria"
+            ],
+            "answer": "extended family with its own head, an Olori-Ebi",
+            "source_url": "https://en.wikipedia.org/wiki/Yorubaland"
+          }
+        ]
       }
     },
     {
@@ -201,7 +269,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as the numerous and diverse foods of the Yoruba people of Yorubaland (Yoruba native regions of West Africa)?",
+            "options": [
+              "The Ogunpa River",
+              "The Togolese portions",
+              "Yoruba cuisine",
+              "The area"
+            ],
+            "answer": "Yoruba cuisine",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_cuisine"
+          },
+          {
+            "question": "Which of the following best describes Chapman?",
+            "options": [
+              "drink invented in Yorubaland that is also a common soft drink",
+              "center of thriving cocoa, natural rubber, kola nut and oil palm production industry, as well as lucrative logging",
+              "third-order stream, 12.76 km long, with a catchment area of 54.92 square kilometers",
+              "Ogou, Anié and Est-Mono prefectures in Plateaux Region, and the Tchamba prefecture in Centrale Region"
+            ],
+            "answer": "drink invented in Yorubaland that is also a common soft drink",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_cuisine"
+          }
+        ]
       }
     }
   ],

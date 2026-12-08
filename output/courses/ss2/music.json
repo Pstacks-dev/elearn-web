@@ -126,7 +126,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as consonance insofar as it can be considered an interval at all (many say it cannot)?",
+            "options": [
+              "Along the other rows",
+              "The unison",
+              "Rock",
+              "New Age music"
+            ],
+            "answer": "The unison",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Consonance_and_Dissonance"
+          },
+          {
+            "question": "Which of the following best describes Learning this skill?",
+            "options": [
+              "learning to play, and more importantly, hear the different intervals between notes: unison, minor 2nd, major 2nd, minor 3rd, major 3rd, perfect 4th, and so on",
+              "C7 with an eleventh (or perfect fourth) added as well as the major ninth",
+              "fusion of death metal and hardcore that is much harsher variation and an offshoot of Metalcore, often dealing with typical death metal gore topics",
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner"
+            ],
+            "answer": "learning to play, and more importantly, hear the different intervals between notes: unison, minor 2nd, major 2nd, minor 3rd, major 3rd, perfect 4th, and so on",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Playing_by_Ear"
+          },
+          {
+            "question": "What is Upper case?",
+            "options": [
+              "mix of the genres death metal and power metal with an occasional elements of NWOBHM (New Wave Of British Heavy metal) and even Black Metal",
+              "way of dealing with sorrow, rather than wallowing in it",
+              "stylized poem or from the Greek a paeon, which, traditionally is sung in either in unison or parts, by a group or a congregation, in praise to a God or to a deity",
+              "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished"
+            ],
+            "answer": "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          },
+          {
+            "question": "Which term is best described as C7 with a major ninth (or second) added?",
+            "options": [
+              "The C9",
+              "Upper case",
+              "Reggae",
+              "Dance music"
+            ],
+            "answer": "The C9",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          },
+          {
+            "question": "Which of the following best describes The C11?",
+            "options": [
+              "way of dealing with sorrow, rather than wallowing in it",
+              "C7 with an eleventh (or perfect fourth) added as well as the major ninth",
+              "style of music that corresponds with the New Age movement",
+              "process of changing key center"
+            ],
+            "answer": "C7 with an eleventh (or perfect fourth) added as well as the major ninth",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          },
+          {
+            "question": "What is The C13?",
+            "options": [
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "style of music that corresponds with the New Age movement",
+              "learning to play, and more importantly, hear the different intervals between notes: unison, minor 2nd, major 2nd, minor 3rd, major 3rd, perfect 4th, and so on"
+            ],
+            "answer": "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          },
+          {
+            "question": "Which term is best described as process of changing key center?",
+            "options": [
+              "A tone matrix",
+              "Some other groups",
+              "The C11",
+              "Modulation"
+            ],
+            "answer": "Modulation",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Modulation"
+          }
+        ]
       }
     },
     {
@@ -247,7 +325,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as the use of pitches, chords, and keys not associated with diatonic collections?",
+            "options": [
+              "Modulation",
+              "Chromaticism",
+              "Clean vocalists",
+              "Plainsong"
+            ],
+            "answer": "Chromaticism",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Chromaticism"
+          },
+          {
+            "question": "Which of the following best describes The blues?",
+            "options": [
+              "matter of constant genre debate, such as Slipknot and System of a Down",
+              "way of dealing with sorrow, rather than wallowing in it",
+              "most common within the sub-genre but power metal bands with backup or even lead harsh vocalists are not uncommon",
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added"
+            ],
+            "answer": "way of dealing with sorrow, rather than wallowing in it",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Blues"
+          },
+          {
+            "question": "What is Dance music?",
+            "options": [
+              "form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums",
+              "broad category, generally associated with the club and rave scene"
+            ],
+            "answer": "broad category, generally associated with the club and rave scene",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Dance"
+          },
+          {
+            "question": "Which term is best described as stylized poem or from the Greek a paeon, which, traditionally is sung in either in unison or parts, by a group or a congregation, in praise to a God or to a deity?",
+            "options": [
+              "Along the other rows",
+              "Metal",
+              "The C13",
+              "A Hymn"
+            ],
+            "answer": "A Hymn",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Hymn"
+          },
+          {
+            "question": "Which of the following best describes Jazz?",
+            "options": [
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "C7 with an eleventh (or perfect fourth) added as well as the major ninth",
+              "form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound",
+              "process of changing key center"
+            ],
+            "answer": "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Jazz"
+          },
+          {
+            "question": "What is Metal?",
+            "options": [
+              "process of changing key center",
+              "the use of pitches, chords, and keys not associated with diatonic collections",
+              "C7 with a major ninth (or second) added",
+              "form of music originating in the UK and USA rock and jazz scenes in the very late 1960s"
+            ],
+            "answer": "form of music originating in the UK and USA rock and jazz scenes in the very late 1960s",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which term is best described as matter of constant genre debate, such as Slipknot and System of a Down?",
+            "options": [
+              "A Hymn",
+              "Some other groups",
+              "The C9",
+              "Technical death metal"
+            ],
+            "answer": "Some other groups",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which of the following best describes Technical death metal?",
+            "options": [
+              "complicated brand of the genre",
+              "form of music that originated in Christian churches early in the church's history",
+              "form of music originating in the UK and USA rock and jazz scenes in the very late 1960s",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it"
+            ],
+            "answer": "complicated brand of the genre",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "What is Deathcore?",
+            "options": [
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added",
+              "twelve-by-twelve grid of pitch classes that visually lays out all of the possible transformations of a tone row",
+              "fusion of death metal and hardcore that is much harsher variation and an offshoot of Metalcore, often dealing with typical death metal gore topics",
+              "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums"
+            ],
+            "answer": "fusion of death metal and hardcore that is much harsher variation and an offshoot of Metalcore, often dealing with typical death metal gore topics",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which term is best described as mix of the genres death metal and power metal with an occasional elements of NWOBHM (New Wave Of British Heavy metal) and even Black Metal?",
+            "options": [
+              "Melodic death metal",
+              "Some other groups",
+              "The C9",
+              "Upper case"
+            ],
+            "answer": "Melodic death metal",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which of the following best describes Doom Metal?",
+            "options": [
+              "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums",
+              "the use of pitches, chords, and keys not associated with diatonic collections",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "consonance insofar as it can be considered an interval at all (many say it cannot)"
+            ],
+            "answer": "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "What is Clean vocalists?",
+            "options": [
+              "C7 with a major ninth (or second) added",
+              "most common within the sub-genre but power metal bands with backup or even lead harsh vocalists are not uncommon",
+              "the use of pitches, chords, and keys not associated with diatonic collections",
+              "form of music that originated in Christian churches early in the church's history"
+            ],
+            "answer": "most common within the sub-genre but power metal bands with backup or even lead harsh vocalists are not uncommon",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which term is best described as example of this style?",
+            "options": [
+              "The Finnish band Nightwish",
+              "The C13",
+              "Along the top row",
+              "Reggae"
+            ],
+            "answer": "The Finnish band Nightwish",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which of the following best describes New Age music?",
+            "options": [
+              "style of music that corresponds with the New Age movement",
+              "form of music that originated in Christian churches early in the church's history",
+              "C7 with an eleventh (or perfect fourth) added as well as the major ninth",
+              "complicated brand of the genre"
+            ],
+            "answer": "style of music that corresponds with the New Age movement",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/New_Age"
+          },
+          {
+            "question": "What is Crooning?",
+            "options": [
+              "fusion of death metal and hardcore that is much harsher variation and an offshoot of Metalcore, often dealing with typical death metal gore topics",
+              "style of music which originated in the Caribbean",
+              "example of this style",
+              "type of \"intimate\" or \"personal\" singing made possible because of the microphone"
+            ],
+            "answer": "type of \"intimate\" or \"personal\" singing made possible because of the microphone",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Pop"
+          }
+        ]
       }
     },
     {
@@ -368,7 +612,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as style of music which originated in the Caribbean?",
+            "options": [
+              "Reggae",
+              "Along the other rows",
+              "Jazz",
+              "Along the left-most column"
+            ],
+            "answer": "Reggae",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Reggae"
+          },
+          {
+            "question": "Which of the following best describes Most common reggae keyboards?",
+            "options": [
+              "type of \"intimate\" or \"personal\" singing made possible because of the microphone",
+              "Hammond Organ, Rhodes and Clav",
+              "C7 with an eleventh (or perfect fourth) added as well as the major ninth",
+              "matter of constant genre debate, such as Slipknot and System of a Down"
+            ],
+            "answer": "Hammond Organ, Rhodes and Clav",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Reggae"
+          },
+          {
+            "question": "What is Rock?",
+            "options": [
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "musical style that arose in the U.S",
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added"
+            ],
+            "answer": "musical style that arose in the U.S",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Rock"
+          },
+          {
+            "question": "Which term is best described as form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound?",
+            "options": [
+              "Metal",
+              "The C9",
+              "Technical death metal",
+              "Ska"
+            ],
+            "answer": "Ska",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Ska"
+          },
+          {
+            "question": "Which of the following best describes Plainsong?",
+            "options": [
+              "consonance insofar as it can be considered an interval at all (many say it cannot)",
+              "form of music that originated in Christian churches early in the church's history",
+              "way of dealing with sorrow, rather than wallowing in it",
+              "the use of pitches, chords, and keys not associated with diatonic collections"
+            ],
+            "answer": "form of music that originated in Christian churches early in the church's history",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Plainsong"
+          },
+          {
+            "question": "What is A tone matrix?",
+            "options": [
+              "stylized poem or from the Greek a paeon, which, traditionally is sung in either in unison or parts, by a group or a congregation, in praise to a God or to a deity",
+              "transpositions of the prime rows, starting with the left-most pitch",
+              "Hammond Organ, Rhodes and Clav",
+              "twelve-by-twelve grid of pitch classes that visually lays out all of the possible transformations of a tone row"
+            ],
+            "answer": "twelve-by-twelve grid of pitch classes that visually lays out all of the possible transformations of a tone row",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          },
+          {
+            "question": "Which term is best described as prime form of the row, starting from the top-left corner and ending at the top-right corner?",
+            "options": [
+              "Along the top row",
+              "The C9",
+              "Deathcore",
+              "Upper case"
+            ],
+            "answer": "Along the top row",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          },
+          {
+            "question": "Which of the following best describes Along the left-most column?",
+            "options": [
+              "style of music that corresponds with the New Age movement",
+              "form of music that originated in Christian churches early in the church's history",
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner",
+              "the use of pitches, chords, and keys not associated with diatonic collections"
+            ],
+            "answer": "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          },
+          {
+            "question": "What is Along the other rows?",
+            "options": [
+              "transpositions of the prime rows, starting with the left-most pitch",
+              "musical style that arose in the U.S",
+              "C7 with a major ninth (or second) added",
+              "fusion of death metal and hardcore that is much harsher variation and an offshoot of Metalcore, often dealing with typical death metal gore topics"
+            ],
+            "answer": "transpositions of the prime rows, starting with the left-most pitch",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          }
+        ]
       }
     }
   ],

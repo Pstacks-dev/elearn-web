@@ -713,7 +713,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "When a force of 20 N is applied to a stationary box weighing 40 N, the box does not move. This means the coefficient of static frictionis equal to 0.5. is greater than 0.5. is less than 0.5. cannot be determined.",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "A block is given a short push and then slides with constant friction across a horizontal floor. Which statement best explains the direction of the force that friction applies on the moving block?Friction will be in the same direction as the block's motion because molecular interactions between the block and the floor will deform the block in the direction of motion. Friction will be in the same direction as the block's motion because thermal energy generated at the interface between the block and the floor adds kinetic energy to the block. Friction will be in the opposite direction of the block's motion because molecular interactions between the block and the floor will deform the block in the opposite direction of motion. Friction will be in the opposite direction of the block's motion because thermal energy generated at the interface between the block and the floor converts some of the block's kinetic energy to potential energy.",
+            "answer": "(c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "A physics major is cooking breakfast when he notices that the frictional force between his steel spatula and his Teflon frying pan is only 0.200 N. Knowing the coefficient of kinetic friction between the two materials, he quickly calculates the normal force. What is it?",
+            "answer": "5.00 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "Suppose you have a 120-kg wooden crate resting on a wood floor. (a) What maximum force can you exert horizontally on the crate without moving it? (b) If you continue to exert this force once the crate starts to slip, what will the magnitude of its acceleration then be?",
+            "answer": "(a) 588 N (b) 1.96 m/s2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "A team of eight dogs pulls a sled with waxed wood runners on wet snow (mush!). The dogs have average masses of 19.0 kg, and the loaded sled with its rider has a mass of 210 kg. (a) Calculate the magnitude of the acceleration starting from rest if each dog exerts an average force of 185 N backward on the snow. (b) What is the magnitude of the acceleration once the sled starts to move? (c) For both situations, calculate the magnitude of the force in the coupling between the dogs and the sled.",
+            "answer": "(a) 3.29 m/s2 (b) 3.52 m/s2 (c) 980 N; 945 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "Calculate the deceleration of a snow boarder going up a 5.0º, slope assuming the coefficient of friction for waxed wood on wet snow. The result of may be useful, but be careful to consider the fact that the snow boarder is going uphill. Explicitly show how you follow the steps in Problem-Solving Strategies.",
+            "answer": "1 . 83 m/s 2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "Calculate the maximum acceleration of a car that is heading up a 4º slope (one that makes an angle of 4º with the horizontal) under the following road conditions. Assume that only half the weight of the car is supported by the two drive wheels and that the coefficient of static friction is involved—that is, the tires are not allowed to slip during the acceleration. (Ignore rolling.) (a) On dry concrete. (b) On wet concrete. (c) On ice, assuming that μ s = 0.100 , the same as for shoes on ice.",
+            "answer": "(a) 4.20 m/s2 (b) 2.74 m/s2 (c) –0.195 m/s2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "A freight train consists of two 8.00×105-kg engines and 45 cars with average masses of 5.50×105 kg. (a) What force must each engine exert backward on the track to accelerate the train at a rate of 5.00×10−2m/s2 if the force of friction is 7.50×105N, assuming the engines exert identical forces? This is not a large frictional force for such a massive system. Rolling friction for trains is small, and consequently trains are very energy-efficient transportation systems. (b) What is the magnitude of the force in the coupling between the 37th and 38th cars (this is the force each exerts on the other), assuming all cars have the same mass and that friction is evenly distributed among all of the cars and engines?",
+            "answer": "(a) 1.03×106N(b) 3.48×105N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "A contestant in a winter sporting event pushes a 45.0-kg block of ice across a frozen lake as shown in (a). (a) Calculate the minimum force F he must exert to get the block moving. (b) What is the magnitude of its acceleration once it starts to move, if that force is maintained?",
+            "answer": "(a) 51.0 N(b) 0.720 m/s2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42139/index.cnxml"
+          },
+          {
+            "question": "The terminal velocity of a person falling in air depends upon the weight and the area of the person facing the fluid. Find the terminal velocity (in meters per second and kilometers per hour) of an 80.0-kg skydiver falling in a headfirst position with a cross-section area facing the fluid of 0.140 m2.",
+            "answer": "115 m/s; 414 km/hr",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42080/index.cnxml"
+          },
+          {
+            "question": "A 560-g squirrel with a cross-section area facing the fluid of 144 cm2 falls from a 5.0-m tree to the ground. Estimate its terminal velocity. (Use a drag coefficient for a horizontal skydiver.) What will be the velocity of a 56-kg person hitting the ground, assuming no drag contribution in such a short distance?",
+            "answer": "25.1 m/s; 9.90 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42080/index.cnxml"
+          },
+          {
+            "question": "By what factor does the drag force on a car increase as it goes from 65 to 110 km/h?",
+            "answer": "2 . 9",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42080/index.cnxml"
+          },
+          {
+            "question": "Using Stokes’ law, verify that the units for viscosity are kilograms per meter per second.",
+            "answer": "η = F s r v = kg ⋅ m/s 2 m ⋅ m/s = kg m ⋅ s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42080/index.cnxml"
+          },
+          {
+            "question": "Stokes’ law describes sedimentation of particles in liquids and can be used to measure viscosity. Particles in liquids achieve terminal velocity quickly. One can measure the time it takes for a particle to fall a certain distance and then use Stokes’ law to calculate the viscosity of the liquid. Suppose a steel ball bearing (density 7.8×103 kg/m3, diameter 3.0 mm) is dropped in a container of motor oil. It takes 12 s to fall a distance of 0.60 m. Calculate the viscosity of the oil.",
+            "answer": "0 . 76 kg/m ⋅ s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42080/index.cnxml"
+          },
+          {
+            "question": "During a circus act, one performer swings upside down hanging from a trapeze holding another, also upside-down, performer by the legs. If the upward force on the lower performer is three times her weight, how much do the bones (the femurs) in her upper legs stretch? You may assume each is equivalent to a uniform rod 35.0 cm long and 1.80 cm in radius. Her mass is 60.0 kg.",
+            "answer": "1 . 90 × 10 − 3 cm",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "(a) The “lead” in pencils is a graphite composition with a Young’s modulus of about 1 × 10 9 N / m 2 . Calculate the change in length of the lead in an automatic pencil if you tap it straight into the pencil with a force of 4.0 N. The lead is 0.50 mm in diameter and 60 mm long. (b) Is the answer reasonable? That is, does it seem to be consistent with what you have observed when using pencils?",
+            "answer": "(a)1 mm (b) This does seem reasonable, since the lead does seem to shrink a little when you push on it.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "(a) By how much does a 65.0-kg mountain climber stretch her 0.800-cm diameter nylon rope when they hang 35.0 m below a rock outcropping? (b) Does the answer seem to be consistent with what you have observed for nylon ropes? Would it make sense if the rope were actually a bungee cord?",
+            "answer": "(a)9 cm (b)This seems reasonable for nylon climbing rope, since it is not supposed to stretch that much.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "As an oil well is drilled, each new section of drill pipe supports its own weight and that of the pipe and drill bit beneath it. Calculate the stretch in a new 6.00 m length of steel pipe that supports 3.00 km of pipe having a mass of 20.0 kg/m and a 100-kg drill bit. The pipe is equivalent in stiffness to a solid cylinder 5.00 cm in diameter.",
+            "answer": "8.59 mm",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "A vertebra is subjected to a shearing force of 500 N. Find the shear deformation, taking the vertebra to be a cylinder 3.00 cm high and 4.00 cm in diameter.",
+            "answer": "1 . 49 × 10 − 7 m",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "When using a pencil eraser, you exert a vertical force of 6.00 N at a distance of 2.00 cm from the hardwood-eraser joint. The pencil is 6.00 mm in diameter and is held at an angle of 20.0º to the horizontal. (a) By how much does the wood flex perpendicular to its length? (b) How much is it compressed lengthwise?",
+            "answer": "(a) 3.99×10−7m(b) 9.67×10−8m",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "A farmer making grape juice fills a glass bottle to the brim and caps it tightly. The juice expands more than the glass when it warms up, in such a way that the volume increases by 0.2% (that is, ΔV/V0=2×10−3) relative to the space available. Calculate the magnitude of the normal force exerted by the juice per square centimeter if its bulk modulus is 1.8×109N/m2, assuming the bottle does not break. In view of your answer, do you think the bottle will survive?",
+            "answer": "4×106N/m2. This is about 36 atm, greater than a typical jar can withstand.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "This problem returns to the tightrope walker studied in , who created a tension of 3 . 94 × 10 3 N in a wire making an angle 5.0º below the horizontal with each supporting pole. Calculate how much this tension stretches the steel wire if it was originally 15 m long and 0.50 cm in diameter.",
+            "answer": "1.4 cm",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "Critical Thinking Two spherical beads of the same mass fall at a constant speed due to a drag force. Bead A takes twice as long to fall the same distance as bead B. (a) Which of these beads has the larger radius? (b) Based on experimental data, an equation that fits the data is suggested for radius of a bead, r, which may not be correct: r=Kt−12, where K is a constant with appropriate units and t is the time it takes for a bead to reach a determined distance. Is this equation consistent with your answer from part a? Explain why or why not. Does this equation make sense? Explain why or why not. (c) Beads of different radii are selected and the time it takes to fall a set distance is recorded. Graph the radius of these beads as a function of the time it takes to fall a determined distance.",
+            "answer": "(a) Bead A has the larger radius because both have the same weight and drag force. Since A takes longer to fall, its speed is less and, therefore, it must have larger area or radius. (b) i. This equation is not consistent because it shows that the bead that took longer to fall has a smaller radius. ii. It does not make sense because r is proportional to t. (c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42081/index.cnxml"
+          },
+          {
+            "question": "Semi-trailer trucks have an odometer on one hub of a trailer wheel. The hub is weighted so that it does not rotate, but it contains gears to count the number of wheel revolutions—it then calculates the distance traveled. If the wheel has a 1.15 m diameter and goes through 200,000 rotations, how many kilometers should the odometer read?",
+            "answer": "723 km",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42083/index.cnxml"
+          },
+          {
+            "question": "An automobile with 0.260 m radius tires travels 80,000 km before wearing them out. How many revolutions do the tires make, neglecting any backing up and any change in radius due to wear?",
+            "answer": "5×107rotations",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42083/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1395,7 +1546,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Given about how much force does the rocket engine exert on the 3.0-kg payload? Distance traveled with rocket engine firing (m) Payload final velocity (m/s) 500 310 490 300 1020 450 505 312 150 N 300 N 450 N 600 N",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42146/index.cnxml"
+          },
+          {
+            "question": "Look at (c). You compress a spring by x, and then release it. Next you compress the spring by 2x. How much more work did you do the second time than the first? Half as much The same Twice as much Four times as much",
+            "answer": "(d)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42146/index.cnxml"
+          },
+          {
+            "question": "A crane is lifting construction materials from the ground to an elevation of 60 m. Over the first 10 m, the motor linearly increases the force it exerts from 0 to 10 kN. It exerts that constant force for the next 40 m, and then winds down to 0 N again over the last 10 m, as shown in the figure. What is the total work done on the construction materials? 500 kJ 600 kJ 300 kJ 18 MJ",
+            "answer": "(a)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42146/index.cnxml"
+          },
+          {
+            "question": "How much work does a supermarket checkout attendant do on a can of soup he pushes 0.600 m horizontally with a force of 5.00 N? Express your answer in joules and kilocalories.",
+            "answer": "3 . 00 J = 7 . 17 × 10 − 4 kcal",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42146/index.cnxml"
+          },
+          {
+            "question": "(a) Calculate the work done on a 1500-kg elevator car by its cable to lift it 40.0 m at constant speed, assuming friction averages 100 N. (b) What is the work done on the elevator car by the gravitational force in this process? (c) What is the total work done on the elevator car?",
+            "answer": "(a) 5.92×105J(b) −5.88×105J(c) The net force is zero.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42146/index.cnxml"
+          },
+          {
+            "question": "Calculate the work done by an 85.0-kg man who pushes a crate 4.00 m up along a ramp that makes an angle of 20.0º with the horizontal. (See .) He exerts a force of 500 N on the crate parallel to the ramp and moves at a constant speed. Be certain to include the work he does on the crate and on his body to get up the ramp. A man pushes a crate up a ramp.",
+            "answer": "3 . 14 × 10 3 J",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42146/index.cnxml"
+          },
+          {
+            "question": "A shopper pushes a grocery cart 20.0 m at constant speed on level ground, against a 35.0 N frictional force. He pushes in a direction 25.0º below the horizontal. (a) What is the work done on the cart by friction? (b) What is the work done on the cart by the gravitational force? (c) What is the work done on the cart by the shopper? (d) Find the force the shopper exerts, using energy considerations. (e) What is the total work done on the cart?",
+            "answer": "(a) − 700 J (b) 0 (c) 700 J (d) 38.6 N (e) 0",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42146/index.cnxml"
+          },
+          {
+            "question": "A roller coaster is set up with a track in the form of a perfect cosine. Describe and graph what happens to the kinetic energy of a cart as it goes through the first full period of the track.",
+            "answer": "The kinetic energy should change in the form of –cos, with an initial value of 0 or slightly above, and ending at the same level.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "In what direction relative to the direction of travel can a force act on a car (traveling on level ground), and not change the kinetic energy? Can you give examples of such forces?",
+            "answer": "Any force acting perpendicular will have no effect on kinetic energy. Obvious examples are gravity and the normal force, but others include wind directly from the side and rain or other precipitation falling straight down.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "You are participating in the Iditarod, and your sled dogs are pulling you across a frozen lake with a force of 1200 N while a 300 N wind is blowing at you at 135 degrees from your direction of travel. What is the net force, and will your kinetic energy increase or decrease?",
+            "answer": "Note that the wind is pushing from behind and one side, so your KE will increase. The net force has components of 1400 N in the direction of travel and 212 N perpendicular to the direction of travel. So the net force is 1420 N at 8.5 degrees from the direction of travel.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "You are launching a 0.315-kg potato out of a potato cannon. The cannon is 1.5 m long and is aimed 30.0 degrees above the horizontal. It exerts an average 45 N force on the potato. Ignoring friction, what is the kinetic energy of the potato as it leaves the muzzle of the potato cannon?",
+            "answer": "Gravity has a component perpendicular to the cannon (and to displacement, so it is irrelevant) and has a component parallel to the cannon. The latter is equal to 9.8 N. Thus the net force in the direction of the displacement is 45 N − 9.8 N, and the kinetic energy is 53 J.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "Describe a system in which the main forces acting are parallel or antiparallel to the center of mass, and justify your answer.",
+            "answer": "The potato cannon (and many other projectile launchers) above is an option, with a force launching the projectile, friction, potentially gravity depending on the direction it is pointed, etc. A drag (or other) car accelerating is another possibility.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "A child has two red wagons, with the rear one tied to the front by a (non-stretching) rope. If the child pushes on the rear wagon, what happens to the kinetic energy of each of the wagons, and the two-wagon system?",
+            "answer": "The kinetic energy of the rear wagon increases. The front wagon does not, until the rear wagon collides with it. The total system may be treated by its center of mass, halfway between the wagons, and its energy increases by the same amount as the sum of the two individual wagons.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "Compare the kinetic energy of a 20,000-kg truck moving at 110 km/h with that of an 80.0-kg astronaut in orbit moving at 27,500 km/h.",
+            "answer": "1 / 250",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "Confirm the value given for the kinetic energy of an aircraft carrier in . You will need to look up the definition of a nautical mile (1 knot = 1 nautical mile/h).",
+            "answer": "1 . 1 × 10 10 J",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "A car’s bumper is designed to withstand a 4.0-km/h (1.12-m/s) collision with an immovable object without damage to the body of the car. The bumper cushions the shock by absorbing the force over a distance. Calculate the magnitude of the average force on a bumper that collapses 0.200 m while bringing a 900-kg car to rest from an initial speed of 1.12 m/s.",
+            "answer": "2 . 8 × 10 3 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "Using energy considerations, calculate the average force a 60.0-kg sprinter exerts backward on the track to accelerate from 2.00 to 8.00 m/s in a distance of 25.0 m, if he encounters a headwind that exerts an average force of 30.0 N against him.",
+            "answer": "102 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42147/index.cnxml"
+          },
+          {
+            "question": "A 1.0 kg baseball is flying at 10 m/s. How much kinetic energy does it have? Potential energy? 10 J, 20 J 50 J, 20 J unknown, 50 J 50 J, unknown",
+            "answer": "(d)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42148/index.cnxml"
+          },
+          {
+            "question": "You have a 120-g yo-yo that you are swinging at 0.9 m/s. How much energy does it have? How high can it get above the lowest point of the swing without your doing any additional work, on Earth? How high could it get on the Moon, where gravity is 1/6 Earth’s?",
+            "answer": "0.049 J; 0.041 m, 0.25 m",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42148/index.cnxml"
+          },
+          {
+            "question": "A hydroelectric power facility (see ) converts the gravitational potential energy of water behind a dam to electric energy. (a) What is the gravitational potential energy relative to the generators of a lake of volume 50.0 km3 (mass=5.00×1013kg ), given that the lake has an average height of 40.0 m above the generators? (b) Compare this with the energy stored in a 9-megaton fusion bomb. Hydroelectric facility (credit: Denis Belevich, Wikimedia Commons)",
+            "answer": "(a) 1.96 × 1016 J(b) The ratio of gravitational potential energy in the lake to the energy stored in the bomb is 0.52. That is, the energy stored in the lake is approximately half that in a 9-megaton fusion bomb.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42148/index.cnxml"
+          },
+          {
+            "question": "Suppose a 350-g kookaburra (a large kingfisher bird) picks up a 75-g snake and raises it 2.5 m from the ground to a branch. (a) How much work did the bird do on the snake? (b) How much work did it do to raise its own center of mass to the branch?",
+            "answer": "(a) 1.8 J(b) 8.6 J",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42148/index.cnxml"
+          },
+          {
+            "question": "A 100-g toy car is propelled by a compressed spring that starts it moving. The car follows the curved track in . Show that the final speed of the toy car is 0.687 m/s if its initial speed is 2.00 m/s and it coasts up the frictionless slope, gaining 0.180 m in altitude. A toy car moves up a sloped track. (credit: Leszek Leszczynski, Flickr)",
+            "answer": "v f = 2 gh + v 0 2 = 2 ( 9.80 m /s 2 ) ( − 0 .180 m ) + ( 2 .00 m/s ) 2 = 0 .687 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42148/index.cnxml"
+          },
+          {
+            "question": "A spring with a force constant of 5000 N/m and a rest length of 3.0 m is used in a catapult. When compressed to 1.0 m, it is used to launch a 50 kg rock. However, there is an error in the release mechanism, so the rock gets launched almost straight up. How high does it go, and how fast is it going when it hits the ground?",
+            "answer": "20 m high, 20 m/s.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42149/index.cnxml"
+          },
+          {
+            "question": "You are loading a toy dart gun, which has two settings, the more powerful with the spring compressed twice as far as the lower setting. If it takes 5.0 J of work to compress the dart gun to the lower setting, how much work does it take for the higher setting? 20 J 10 J 2.5 J 40 J",
+            "answer": "(a)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42149/index.cnxml"
+          },
+          {
+            "question": "Old-fashioned pendulum clocks are powered by masses that need to be wound back to the top of the clock about once a week to counteract energy lost due to friction and to the chimes. One particular clock has three masses: 4.0 kg, 4.0 kg, and 6.0 kg. They can drop 1.3 meters. How much energy does the clock use in a week? 51 J 76 J 127 J 178 J",
+            "answer": "(d)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42149/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -2084,12 +2386,464 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "A boy standing on a frictionless ice rink is initially at rest. He throws a snowball in the +x-direction, and it travels on a ballistic trajectory, hitting the ground some distance away. Which of the following is true about the boy while he is in the act of throwing the snowball? He feels an upward force to compensate for the downward trajectory of the snowball. He feels a backward force exerted by the snowball he is throwing. He feels no net force. He feels a forward force, the same force that propels the snowball.",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42156/index.cnxml"
+          },
+          {
+            "question": "(a) Calculate the momentum of a 2000-kg elephant charging a hunter at a speed of 7.50 m/s. (b) Compare the elephant’s momentum with the momentum of a 0.0400-kg tranquilizer dart fired at a speed of 600 m/s. (c) What is the momentum of the 90.0-kg hunter running at 7.40 m/s after missing the elephant?",
+            "answer": "(a) 1.50 × 10 4 kg ⋅ m/s (b) 625 to 1(c) 6 . 66 × 10 2 kg ⋅ m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42156/index.cnxml"
+          },
+          {
+            "question": "(a) At what speed would a 2.00×104-kg airplane have to fly to have a momentum of 1.60×109kg·m/s (the same as the ship’s momentum in the problem above)? (b) What is the plane’s momentum when it is taking off at a speed of 60.0 m/s? (c) If the ship is an aircraft carrier that launches these airplanes with a catapult, discuss the implications of your answer to (b) as it relates to recoil effects of the catapult on the ship.",
+            "answer": "(a) 8.00×104 m/s(b) 1.20×106 kg·m/s(c) Because the momentum of the airplane is 3 orders of magnitude smaller than of the ship, the ship will not recoil very much. The recoil would be −0.0100 m/s, which is probably not noticeable.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42156/index.cnxml"
+          },
+          {
+            "question": "A runaway train car that has a mass of 15,000 kg travels at a speed of 5.4 m/s down a track. Compute the time required for a force of 1500 N to bring the car to rest.",
+            "answer": "54 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42156/index.cnxml"
+          },
+          {
+            "question": "A 1.0-kg ball of putty is released from rest and falls vertically 1.5 m until it strikes a hard floor, where it comes to rest in a 0.045-s time interval. What is the magnitude and direction of the average force exerted on the ball by the floor during the collision? 33 N, up 120 N, up 120 N, down 240 N, down",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "A 2.4-kg ceramic bowl falls to the floor. During the 0.018-s impact, the bowl experiences an average force of 750 N from the floor. The bowl is at rest after the impact. From what initial height did the bowl fall? 1.6 m 2.8 m 3.2 m 5.6 m",
+            "answer": "(a)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "A 2.5-kg block slides across a frictionless table toward a horizontal spring.As the block bounces off the spring, a probe measures the velocity of the block (initially negative, moving away from the probe) over time as follows: Velocity (m/s) Time (s) −12.00 −10.00.10 −6.00.20 00.30 6.00.40 10.00.50 12.00.60 What is the average force exerted on the block by the spring over the entire 0.60-s time interval of the collision? 50 N 60 N 100 N 120 N",
+            "answer": "(c) (based on calculation of F= mΔv Δt )",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "A test car is driving toward a solid crash-test barrier with a speed of 45 mi/h. Two seconds prior to impact, the car begins to brake, but it is still moving when it hits the wall. After the collision with the wall, the car crumples somewhat and comes to a complete stop. In order to estimate the average force exerted by the wall on the car, what information would you need to collect? The (negative) acceleration of the car before it hits the wall and the distance the car travels while braking. The (negative) acceleration of the car before it hits the wall and the velocity of the car just before impact. The velocity of the car just before impact and the duration of the collision with the wall. The duration of the collision with the wall and the distance the car travels while braking.",
+            "answer": "(c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "A 22-g puck hits the wall of an air hockey table perpendicular to the wall with an initial speed of 14 m/s.The puck is in contact with the wall for 0.0055 s, and it rebounds from the wall with a speed of 14 m/s in the opposite direction.What is the magnitude of the average force exerted by the wall on the puck? 0.308 N 0.616 N 56 N 112 N",
+            "answer": "(d)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "This is a graph showing the force exerted by a rigid wall versus time.The graph in represents the force exerted on a particle during a collision. What is the magnitude of the change in momentum of the particle as a result of the collision? 1.2 kg • m/s 2.4 kg • m/s 3.6 kg • m/s 4.8 kg • m/s",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "A bullet is accelerated down the barrel of a gun by hot gases produced in the combustion of gun powder. What is the average force exerted on a 0.0300-kg bullet to accelerate it to a speed of 600.0 m/s in a time of 2.00 ms (milliseconds)?",
+            "answer": "9 . 00 × 10 3 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "A person slaps her leg with her hand, bringing her hand to rest in 2.50 milliseconds from an initial speed of 4.00 m/s. (a) What is the average force exerted on the leg, taking the effective mass of the hand and forearm to be 1.50 kg? (b) Would the force be any different if the woman clapped her hands together at the same speed and brought them to rest in the same time? Explain why or why not.",
+            "answer": "a) 2.40×103 N toward the legb) The force on each hand would have the same magnitude as that found in part (a) (but in opposite directions by Newton’s third law) because the change in momentum and the time interval are the same.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "Professional Application Suppose a child drives a bumper car head on into the side rail, which exerts a force of 4000 N on the car for 0.200 s. (a) What impulse is imparted by this force? (b) Find the final velocity of the bumper car if its initial velocity was 2.80 m/s and the car plus driver have a mass of 200 kg. You may neglect friction between the car and floor.",
+            "answer": "a) 800 kg⋅m/s away from the wallb) 1.20 m/s away from the wall",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "Professional Application A 75.0-kg person is riding in a car moving at 20.0 m/s when the car runs into a bridge abutment. (a) Calculate the average force on the person if he is stopped by a padded dashboard that compresses an average of 1.00 cm. (b) Calculate the average force on the person if he is stopped by an air bag that compresses an average of 15.0 cm.",
+            "answer": "(a) 1.50×106N away from the dashboard(b) 1.00×105N away from the dashboard",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "A cruise ship with a mass of 1.00×107 kg strikes a pier at a speed of 0.750 m/s. It comes to rest 6.00 m later, damaging the ship, the pier, and the tugboat captain’s finances. Calculate the average force exerted on the pier using the concept of impulse. (Hint: First calculate the time it took to bring the ship to rest.)",
+            "answer": "4 . 69 × 10 5 N in the boat’s original direction of motion",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "Water from a fire hose is directed horizontally against a wall at a rate of 50.0 kg/s and a speed of 42.0 m/s. Calculate the magnitude of the force exerted on the wall, assuming the water’s horizontal momentum is reduced to zero.",
+            "answer": "2 . 10 × 10 3 N away from the wall",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "Starting with the definitions of momentum and kinetic energy, derive an equation for the kinetic energy of a particle expressed as a function of its momentum.",
+            "answer": "p = mv ⇒ p 2 = m 2 v 2 ⇒ p 2 m = mv 2 ⇒ p 2 2m = 1 2 mv 2 = KE KE = p 2 2m",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "When serving a tennis ball, a player hits the ball when its velocity is zero (at the highest point of a vertical toss). The racquet exerts a force of 540 N on the ball for 5.00 ms, giving it a final velocity of 45.0 m/s. Using these data, find the mass of the ball.",
+            "answer": "60.0 g",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42159/index.cnxml"
+          },
+          {
+            "question": "Which of the following is an example of an open system? Two air cars colliding on a track elastically. Two air cars colliding on a track and sticking together. A bullet being fired into a hanging wooden block and becoming embedded in the block, with the system then acting as a ballistic pendulum. A bullet being fired into a hillside and becoming buried in the earth.",
+            "answer": "(d)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42162/index.cnxml"
+          },
+          {
+            "question": "A student sets up an experiment to measure the momentum of a system of two air cars, A and B, of equal mass, moving on a linear, frictionless track. Before the collision, car A has a certain speed, and car B is at rest. Which of the following will be true about the total momentum of the two cars? It will be greater before the collision. It will be equal before and after the collision. It will be greater after the collision. The answer depends on whether the collision is elastic or inelastic.",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42162/index.cnxml"
+          },
+          {
+            "question": "Cart A is moving with an initial velocity +v (in the positive direction) toward cart B, initially at rest. Both carts have equal mass and are on a frictionless surface. Which of the following statements correctly characterizes the velocity of the center of mass of the system before and after the collision? +v2 before, −v2 after +v2 before, 0 after +v2 before, +v2 after 0 before, 0 after",
+            "answer": "(c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42162/index.cnxml"
+          },
+          {
+            "question": "Professional Application Train cars are coupled together by being bumped into one another. Suppose two loaded train cars are moving toward one another, the first having a mass of 150,000 kg and a velocity of 0.300 m/s, and the second having a mass of 110,000 kg and a velocity of −0.120 m/s. (The minus indicates direction of motion.) What is their final velocity?",
+            "answer": "0.122 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42162/index.cnxml"
+          },
+          {
+            "question": "Professional Application Consider the following question: A car moving at 10 m/s crashes into a tree and stops in 0.26 s. Calculate the force the seatbelt exerts on a passenger in the car to bring him to a halt. The mass of the passenger is 70 kg. Would the answer to this question be different if the car with the 70-kg passenger had collided with a car that has a mass equal to and is traveling in the opposite direction and at the same speed? Explain your answer.",
+            "answer": "In a collision with an identical car, momentum is conserved. Afterwards vf=0 for both cars. The change in momentum will be the same as in the crash with the tree. However, the force on the body is not determined since the time is not known. A padded stop will reduce injurious force on body.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42162/index.cnxml"
+          },
+          {
+            "question": "A 1.80-kg falcon catches a 0.650-kg dove from behind in midair. What is their velocity after impact if the falcon’s velocity is initially 28.0 m/s and the dove’s velocity is 7.00 m/s in the same direction?",
+            "answer": "22.4 m/s in the same direction as the original motion",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42162/index.cnxml"
+          },
+          {
+            "question": "Two cars (A and B) of mass 1.5 kg collide. Car A is initially moving at 12 m/s, and car B is initially moving in the same direction with a speed of 6 m/s. The two cars are moving along a straight line before and after the collision. What will be the change in momentum of this system after the collision? −27 kg • m/s zero +27 kg • m/s It depends on whether the collision is elastic or inelastic.",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "A baseball pitcher brings his arm forward during a pitch, rotating the forearm about the elbow. If the velocity of the ball in the pitcher’s hand is 35.0 m/s and the ball is 0.300 m from the elbow joint, what is the angular velocity of the forearm?",
+        "answer": "117 rad/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42083/index.cnxml"
+      },
+      {
+        "question": "Old-fashioned pocket watches needed to be wound daily so they wouldn’t run down and lose time, due to the friction in the internal components. This required a large number of turns of the winding key, but not much force per turn, and it was possible to overwind and break the watch. How was the energy stored? A small mass raised a long distance A large mass raised a short distance A weak spring deformed a long way A strong spring deformed a short way",
+        "answer": "(c)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42149/index.cnxml"
+      },
+      {
+        "question": "Puck A (200 g) slides across a frictionless surface to collide with puck B (800 g), initially at rest. The velocity of each puck is measured during the experiment as follows: TimeVelocity AVelocity B 0+8.0 m/s0 1.0 s+8.0 m/s0 2.0 s−2.0 m/s+2.5 m/s 3.0 s−2.0 m/s+2.5 m/s What is the change in momentum of the center of mass of the system as a result of the collision? +1.6 kg•m/s +0.8 kg•m/s 0 −1.6 kg•m/s",
+        "answer": "(c)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "A truck with 0.420-m-radius tires travels at 32.0 m/s. What is the angular velocity of the rotating tires in radians per second? What is this in rev/min?",
+        "answer": "76.2 rad/s 728 rpm",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42083/index.cnxml"
+      },
+      {
+        "question": "A 5.00×105-kg subway train is brought to a stop from a speed of 0.500 m/s in 0.400 m by a large spring bumper at the end of its track. What is the force constant k of the spring?",
+        "answer": "7.81 × 10 5 N/m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42149/index.cnxml"
+      },
+      {
+        "question": "Two cars (A and B) of equal mass have an elastic collision. Prior to the collision, car A is moving at 15 m/s in the +x-direction, and car B is moving at 10 m/s in the –x-direction. Assuming that both cars continue moving along the x-axis after the collision, what will be the velocity of car A after the collision? same as the original 15 m/s speed, opposite direction equal to car B’s velocity prior to the collision equal to the average of the two velocities, in its original direction equal to the average of the two velocities, in the opposite direction",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "Integrated Concepts When kicking a football, the kicker rotates his leg about the hip joint. (a) If the velocity of the tip of the kicker’s shoe is 35.0 m/s and the hip joint is 1.05 m from the tip of the shoe, what is the shoe tip’s angular velocity? (b) The shoe is in contact with the initially stationary 0.500 kg football for 20.0 ms. What average force is exerted on the football to give it a velocity of 20.0 m/s? (c) Find the maximum range of the football, neglecting air resistance.",
+        "answer": "(a) 33.3 rad/s (b) 500 N (c) 40.8 m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42083/index.cnxml"
+      },
+      {
+        "question": "You are in a room in a basement with a smooth concrete floor (friction force equals 40 N) and a nice rug (friction force equals 55 N) that is 3 m by 4 m. However, you have to push a very heavy box from one corner of the rug to the opposite corner of the rug. Will you do more work against friction going around the floor or across the rug, and how much extra? Across the rug is 275 J extra Around the floor is 5 J extra Across the rug is 5 J extra Around the floor is 280 J extra",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42150/index.cnxml"
+      },
+      {
+        "question": "A rubber ball is dropped from rest at a fixed height. It bounces off a hard floor and rebounds upward, but it only reaches 90% of its original fixed height. What is the best way to explain the loss of kinetic energy of the ball during the collision? Energy was required to deform the ball’s shape during the collision with the floor. Energy was lost due to work done by the ball pushing on the floor during the collision. Energy was lost due to friction between the ball and the floor. Energy was lost due to the work done by gravity during the motion.",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "A fairground ride spins its occupants inside a flying saucer-shaped container. If the horizontal circular path the riders follow has an 8.00 m radius, at how many revolutions per minute will the riders be subjected to a centripetal acceleration whose magnitude is 1.50 times that due to gravity?",
+        "answer": "12.9 rev/min",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "A 60.0-kg skier with an initial speed of 12.0 m/s coasts up a 2.50-m-high rise as shown in . Find her final speed at the top, given that the coefficient of friction between her skis and the snow is 0.0800. (Hint: Find the distance traveled up the incline assuming a straight-line path as shown in the figure.) The skier’s initial kinetic energy is partially used in coasting to the top of a rise.",
+        "answer": "9.46 m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42150/index.cnxml"
+      },
+      {
+        "question": "Two objects, A and B, have equal mass. Prior to the collision, mass A is moving 10 m/s in the +x-direction, and mass B is moving 4 m/s in the +x-direction. Which of the following results represents an inelastic collision between A and B? After the collision, mass A is at rest, and mass B moves 14 m/s in the +x-direction. After the collision, mass A moves 4 m/s in the –x-direction, and mass B moves 18 m/s in the +x-direction. After the collision, the two masses stick together and move 7 m/s in the +x-direction. After the collision, mass A moves 4 m/s in the +x-direction, and mass B moves 10 m/s in the +x-direction.",
+        "answer": "(c)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "Taking the age of Earth to be about 4×109 years and assuming its orbital radius of 1.5 × 10 11 m has not changed and is circular, calculate the approximate total distance Earth has traveled since its birth (in a frame of reference stationary with respect to the Sun).",
+        "answer": "4×1021m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "You do 30 J of work to load a toy dart gun. However, the dart is 10 cm long and feels a frictional force of 10 N while going through the dart gun’s barrel. What is the kinetic energy of the fired dart? 30 J 29 J 28 J 27 J",
+        "answer": "(c)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "Two objects (A and B) of equal mass collide elastically. Mass A is initially moving 5.0 m/s in the +x-direction prior to the collision. Mass B is initially moving 3.0 m/s in the –x-direction prior to the collision. After the collision, mass A will be moving with a velocity of 3.0 m/s in the –x-direction. What will be the velocity of mass B after the collision? 3.0 m/s in the +x-direction 5.0 m/s in the +x-direction 3.0 m/s in the –x-direction 5.0 m/s in the –x-direction",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "An ordinary workshop grindstone has a radius of 7.50 cm and rotates at 6500 rev/min. (a) Calculate the magnitude of the centripetal acceleration at its edge in meters per second squared and convert it to multiples of g . (b) What is the linear speed of a point on its edge?",
+        "answer": "a) 3.47×104m/s2, 3.55×103gb) 51.1m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "A child has two red wagons, with the rear one tied to the front by a stretchy rope (a spring). If the child pulls on the front wagon, the ____ increases. kinetic energy of the wagons potential energy stored in the spring both A and B not enough information",
+        "answer": "(c)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "Two objects of equal mass collide. Object A is initially moving in the +x-direction with a speed of 12 m/s, and object B is initially at rest. After the collision, object A is at rest, and object B is moving away with some unknown velocity. There are no external forces acting on the system of two masses. What statement can we make about this collision? Both momentum and kinetic energy are conserved. Momentum is conserved, but kinetic energy is not conserved. Neither momentum nor kinetic energy is conserved. More information is needed in order to determine which is conserved.",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "Olympic ice skaters are able to spin at about 5 rev/s. (a) What is their angular velocity in radians per second? (b) What is the centripetal acceleration of the skater’s nose if it is 0.120 m from the axis of rotation? (c) An exceptional skater named Dick Button was able to spin much faster in the 1950s than anyone since—at about 9 rev/s. What was the centripetal acceleration of the tip of his nose, assuming it is at 0.120 m radius? (d) Comment on the magnitudes of the accelerations found. It is reputed that Button ruptured small blood vessels during his spins.",
+        "answer": "a) 31.4 rad/s b) 118 m/s c) 384 m/s d)The centripetal acceleration felt by Olympic skaters is 12 times larger than the acceleration due to gravity. That’s quite a lot of acceleration in itself. The centripetal acceleration felt by Button’s nose was 39.2 times larger than the acceleration due to gravity. It is no wonder that he ruptured small blood vessels in his spins.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "Which of the following are closed systems? Earth a car a frictionless pendulum a mass on a spring in a vacuum",
+        "answer": "(c), (d)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "Which of the following statements is true about an inelastic collision? Momentum is conserved, and kinetic energy is conserved. Momentum is conserved, and kinetic energy is not conserved. Momentum is not conserved, and kinetic energy is conserved. Momentum is not conserved, and kinetic energy is not conserved.",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "Verify that the linear speed of an ultracentrifuge is about 0.50 km/s, and Earth in its orbit is about 30 km/s by calculating: (a) The linear speed of a point on an ultracentrifuge 0.100 m from its center, rotating at 50,000 rev/min. (b) The linear speed of Earth in its orbit about the Sun (use data from the text on the radius of Earth’s orbit and approximate it as being circular).",
+        "answer": "a) 0.524 km/s b) 29.7 km/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "A 5.0-kg rock falls off of a 10 m cliff. If air resistance exerts an average force of 10 N, what is the kinetic energy when the rock hits the ground? 400 J 12.6 m/s 100 J 500 J",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "This figure shows the positions of two colliding objects measured before, during, and after a collision. Mass A is 1.0 kg. Mass B is 3.0 kg. Which of the following statements is true? This is an elastic collision, with a total momentum of 0 kg • m/s. This is an elastic collision, with a total momentum of 1.67 kg • m/s. This is an inelastic collision, with a total momentum of 0 kg • m/s. This is an inelastic collision, with a total momentum of 1.67 kg • m/s.",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "At takeoff, a commercial jet has a 60.0 m/s speed. Its tires have a diameter of 0.850 m. (a) At how many rev/min are the tires rotating? (b) What is the centripetal acceleration at the edge of the tire? (c) With what force must a determined 1.00×10−15kg bacterium cling to the rim?(d) Take the ratio of this force to the bacterium’s weight.",
+        "answer": "(a) 1.35 × 10 3 rpm (b) 8.47 × 10 3 m/s 2 (c) 8.47 × 10 –12 N (d) 865",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "Before railroads were invented, goods often traveled along canals, with mules pulling barges from the bank. If a mule is exerting a 1200 N force for 10 km, and the rope connecting the mule to the barge is at a 20 degree angle from the direction of travel, how much work did the mule do on the barge? 12 MJ 11 MJ 4.1 MJ 6 MJ",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "Mass A (1.0 kg) slides across a frictionless surface with a velocity of 8 m/s in the positive direction. Mass B (3.0 kg) is initially at rest. The two objects collide and stick together. What will be the change in the center-of-mass velocity of the system as a result of the collision? There will be no change in the center-of-mass velocity. The center-of-mass velocity will decrease by 2 m/s. The center-of-mass velocity will decrease by 6 m/s. The center-of-mass velocity will decrease by 8 m/s.",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "Integrated Concepts Riders in an amusement park ride shaped like a Viking ship hung from a large pivot are rotated back and forth like a rigid pendulum. Sometime near the middle of the ride, the ship is momentarily motionless at the top of its circular arc. The ship then swings down under the influence of gravity. The speed at the bottom of the arc is 23.4 m/s. The radius of the arc is 14.0 m.(a) What is the centripetal acceleration at the bottom of the arc?(b) Draw a free body diagram of the forces acting on a rider at the bottom of the arc.(c) Find the force exerted by the ride on a 60.0 kg rider and compare it to her weight.(d) Discuss whether the answer seems reasonable.",
+        "answer": "(a) 39.2 m/s (b) (c) 2.93 × 10 3 N or 5.00 w , that is, the normal force (upward) is five times her weight.(d) This answer seems reasonable, since she feels like she’s being forced into the chair MUCH stronger than just by gravity.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "Using values from , how many DNA molecules could be broken by the energy carried by a single electron in the beam of an old-fashioned TV tube? (These electrons were not dangerous in themselves, but they did create dangerous x rays. Later model tube TVs had shielding that absorbed x rays before they escaped and exposed viewers.)",
+        "answer": "4 × 10 4 molecules",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "Professional Application Two piloted satellites approach one another at a relative speed of 0.250 m/s, intending to dock. The first has a mass of 4.00×103 kg, and the second a mass of 7.50×103 kg. If the two satellites collide elastically rather than dock, what is their final relative velocity?",
+        "answer": "0.250 m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42163/index.cnxml"
+      },
+      {
+        "question": "Unreasonable Results A mother pushes her child on a swing so that his speed is 9.00 m/s at the lowest point of his path. The swing is suspended 2.00 m above the child’s center of mass. (a) What is the magnitude of the centripetal acceleration of the child at the low point?(b) What is the magnitude of the force the child exerts on the seat if his mass is 18.0 kg?(c) What is unreasonable about these results? (d) Which premises are unreasonable or inconsistent?",
+        "answer": "a) 40 . 5 m / s 2 b) 905 N c) The force in part (b) is very large. The acceleration in part (a) is too much, about 4 g.d) The speed of the swing is too large. At the given velocity at the bottom of the swing, there is enough kinetic energy to send the child all the way over the top, ignoring friction.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42084/index.cnxml"
+      },
+      {
+        "question": "Using energy considerations and assuming negligible air resistance, show that a rock thrown from a bridge 20.0 m above water with an initial speed of 15.0 m/s strikes the water with a speed of 24.8 m/s independent of the direction thrown.",
+        "answer": "Equating ΔPEg and ΔKE, we obtain v=2gh + v02=2(9.80 m/s2)(20.0 m)+(15.0 m/s)2=24.8 m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "Mass A (2.0 kg) has an initial velocity of 4 m/s in the +x-direction. Mass B (2.0 kg) has an initial velocity of 5 m/s in the –x-direction. If the two masses have an elastic collision, what will be the final velocities of the masses after the collision? Both will move 0.5 m/s in the –x-direction. Mass A will stop; mass B will move 9 m/s in the +x-direction. Mass B will stop; mass A will move 9 m/s in the –x-direction. Mass A will move 5 m/s in the –x-direction; mass B will move 4 m/s in the +x-direction.",
+        "answer": "(d)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42164/index.cnxml"
+      },
+      {
+        "question": "(a) A 22.0 kg child is riding a playground merry-go-round that is rotating at 40.0 rev/min. What centripetal force must she exert to stay on if she is 1.25 m from its center? (b) What centripetal force does she need to stay on an amusement park merry-go-round that rotates at 3.00 rev/min if she is 8.00 m from its center? (c) Compare each force with her weight.",
+        "answer": "a) 483 Nb) 17.4 Nc) 2.24 times her weight, 0.0807 times her weight",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42086/index.cnxml"
+      },
+      {
+        "question": "(a) Use of hydrogen fusion to supply energy is a dream that may be realized in the next century. Fusion would be a relatively clean and almost limitless supply of energy, as can be seen from . To illustrate this, calculate how many years the present energy needs of the world could be supplied by one millionth of the oceans’ hydrogen fusion energy. (b) How does this time compare with historically significant events, such as the duration of stable economic systems?",
+        "answer": "(a) 25×106years(b) This is much, much longer than human time scales.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42151/index.cnxml"
+      },
+      {
+        "question": "Mass A (2.0 kg) is moving with an initial velocity of 15 m/s in the +x-direction, and it collides with mass B (5.0 kg), initially at rest. After the collision, the two objects stick together and move as one. What is the change in kinetic energy of the system as a result of the collision? no change decrease by 225 J decrease by 161 J decrease by 64 J",
+        "answer": "(c). Because of conservation of momentum, the final velocity of the combined mass must be 4.286 m/s. The initial kinetic energy is (0.5)(2.0) (15) 2 =225 J . The final kinetic energy is (0.5)(7.0) (4.286) 2 =64 J , so the difference is −161 J.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42164/index.cnxml"
+      },
+      {
+        "question": "What is the ideal banking angle for a gentle turn of 1.20 km radius on a highway with a 105 km/h speed limit (about 65 mi/h), assuming everyone travels at the limit?",
+        "answer": "4.14º",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42086/index.cnxml"
+      },
+      {
+        "question": "The Crab Nebula (see ) pulsar is the remnant of a supernova that occurred in A.D. 1054. Using data from , calculate the approximate factor by which the power output of this astronomical object has declined since its explosion. Crab Nebula (credit: ESO, via Wikimedia Commons)",
+        "answer": "2×10−10",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42152/index.cnxml"
+      },
+      {
+        "question": "Mass A slides across a rough table with an initial velocity of 12 m/s in the +x-direction. By the time mass A collides with mass B (a stationary object with equal mass), mass A has slowed to 10 m/s. After the collision, the two objects stick together and move as one. Immediately after the collision, the velocity of the system is measured to be 5 m/s in the +x-direction, and the system eventually slides to a stop. Which of the following statements is true about this motion? Momentum is conserved during the collision, but it is not conserved during the motion before and after the collision. Momentum is not conserved at any time during this analysis. Momentum is conserved at all times during this analysis. Momentum is not conserved during the collision, but it is conserved during the motion before and after the collision.",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42164/index.cnxml"
+      },
+      {
+        "question": "(a) What is the radius of a bobsled turn banked at 75.0° and taken at 30.0 m/s, assuming it is ideally banked? (b) Calculate the centripetal acceleration. (c) Does this acceleration seem large to you?",
+        "answer": "a) 24.6 m b) 36.6 m/s2c) ac=3.73g. This does not seem too large, but it is clear that bobsledders feel a lot of force on them going through sharply banked turns.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42086/index.cnxml"
+      },
+      {
+        "question": "A person in good physical condition can put out 100 W of useful power for several hours at a stretch, perhaps by pedaling a mechanism that drives an electric generator. Neglecting any problems of generator efficiency and practical considerations such as resting time: (a) How many people would it take to run a 4.00-kW electric clothes dryer? (b) How many people would it take to replace a large electric power plant that generates 800 MW?",
+        "answer": "(a) 40 (b) 8 million",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42152/index.cnxml"
+      },
+      {
+        "question": "Mass A is initially moving with a velocity of 24 m/s in the +x-direction. Mass B is twice as massive as mass A and is initially at rest. The two objects experience a totally inelastic collision. What is the final speed of both objects after the collision? A is not moving; B is moving 24 m/s in the +x-direction. Neither A nor B is moving. A is moving 24 m/s in the –x-direction. B is not moving. Both A and B are moving together 8 m/s in the +x-direction.",
+        "answer": "(d)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42164/index.cnxml"
+      },
+      {
+        "question": "A large centrifuge, like the one shown in (a), is used to expose aspiring astronauts to accelerations similar to those experienced in rocket launches and atmospheric reentries.(a) At what angular velocity is the centripetal acceleration 10 g if the rider is 15.0 m from the center of rotation?(b) The rider’s cage hangs on a pivot at the end of the arm, allowing it to swing outward during rotation as shown in (b). At what angle θ below the horizontal will the cage hang when the centripetal acceleration is 10 g ? (Hint: The arm supplies centripetal force and supports the weight of the cage. Draw a free body diagram of the forces to see what the angle θ should be.) (a) NASA centrifuge used to subject trainees to accelerations similar to those experienced in rocket launches and reentries. (credit: NASA) (b) Rider in cage showing how the cage pivots outward during rotation. This allows the total force exerted on the rider by the cage to be along its axis at all times.",
+        "answer": "a) 2.56 rad/s b) 5.71º",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42086/index.cnxml"
+      },
+      {
+        "question": "A large household air conditioner may consume 15.0 kW of power. What is the cost of operating this air conditioner 3.00 h per day for 30.0 d if the cost of electricity is $0.110 per kW⋅h?",
+        "answer": "$149",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42152/index.cnxml"
+      },
+      {
+        "question": "Mass A is initially moving with a velocity of 2 m/s in the +x-direction. Mass B is initially moving with a velocity of 6 m/s in the –x-direction. The two objects have equal masses. After they collide, mass A moves with a speed of 4 m/s in the –x-direction. What is the final velocity of mass B after the collision? 6 m/s in the +x-direction 4 m/s in the +x-direction zero 4 m/s in the –x-direction",
+        "answer": "(c)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42164/index.cnxml"
+      },
+      {
+        "question": "Integrated Concepts If a car takes a banked curve at less than the ideal speed, friction is needed to keep it from sliding toward the inside of the curve (a real problem on icy mountain roads). (a) Calculate the ideal speed to take a 100 m radius curve banked at 15.0º. (b) What is the minimum coefficient of friction needed for a frightened driver to take the same curve at 20.0 km/h?",
+        "answer": "a) 16.2 m/s b) 0.234",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42086/index.cnxml"
+      },
+      {
+        "question": "(a) What is the average useful power output of a person who does 6.00×106J of useful work in 8.00 h? (b) Working at this rate, how long will it take this person to lift 2000 kg of bricks 1.50 m to a platform? (Work done to lift his body can be omitted because it is not considered useful output here.)",
+        "answer": "(a) 208 W(b) 141 s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42152/index.cnxml"
+      },
+      {
+        "question": "A 0.240-kg billiard ball that is moving at 3.00 m/s strikes the bumper of a pool table and bounces straight back at 2.40 m/s (80% of its original speed). The collision lasts 0.0150 s. (a) Calculate the average force exerted on the ball by the bumper. (b) How much kinetic energy in joules is lost during the collision? (c) What percent of the original energy is left?",
+        "answer": "(a) 86.4 N perpendicularly away from the bumper(b) 0.389 J(c) 64.0%",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42164/index.cnxml"
+      },
+      {
+        "question": "Unreasonable Results (a) Calculate the minimum coefficient of friction needed for a car to negotiate an unbanked 50.0 m radius curve at 30.0 m/s. (b) What is unreasonable about the result? (c) Which premises are unreasonable or inconsistent?",
+        "answer": "a) 1.84 b) A coefficient of friction this much greater than 1 is unreasonable . c) The assumed speed is too great for the tight curve.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42086/index.cnxml"
+      },
+      {
+        "question": "(a) How long will it take an 850-kg car with a useful power output of 40.0 hp (1 hp = 746 W) to reach a speed of 15.0 m/s, neglecting friction? (b) How long will this acceleration take if the car also climbs a 3.00-m-high hill in the process?",
+        "answer": "(a) 3.20 s (b) 4.04 s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42152/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Physics (SS2)"

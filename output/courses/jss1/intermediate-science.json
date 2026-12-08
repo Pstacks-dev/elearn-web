@@ -139,7 +139,206 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as more typical bacteria found in everyday life?",
+            "options": [
+              "Eubacteria",
+              "SF societies",
+              "The corona",
+              "This phylum"
+            ],
+            "answer": "Eubacteria",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life"
+          },
+          {
+            "question": "Which of the following best describes Cladistics?",
+            "options": [
+              "classification system which is based on phylogeny",
+              "part of philosophy that studies sciences",
+              "viable candidate for this position, for we are reminded each day of our fragility and subordination to time",
+              "Dorsai novels of Gordon Dickson"
+            ],
+            "answer": "classification system which is based on phylogeny",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life"
+          },
+          {
+            "question": "What is What can be observed?",
+            "options": [
+              "specific target to decide how to use military mean with attack or defense",
+              "journal of the AAAS, membership in the AAAS is not required to publish in Science",
+              "space that spans at least 93 billion light years",
+              "study of the Earth's atmosphere and its various inner-working physical processes"
+            ],
+            "answer": "space that spans at least 93 billion light years",
+            "source_url": "https://en.wikiversity.org/wiki/English-Chinese/Universe"
+          },
+          {
+            "question": "Which term is best described as group of stories that uses similar ideas or styles of story-telling?",
+            "options": [
+              "Each subgenre",
+              "Military aim",
+              "Philosophy of science",
+              "Cladistics"
+            ],
+            "answer": "Each subgenre",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "Which of the following best describes Another?",
+            "options": [
+              "Dorsai novels of Gordon Dickson",
+              "bridge between the literature written for scientists, and the realms of popular writing which ordinary people use",
+              "earthworms, leeches, and various marine worms given many different names (e.g., sand worms, tube worms)",
+              "part of philosophy that studies sciences"
+            ],
+            "answer": "Dorsai novels of Gordon Dickson",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "What is One?",
+            "options": [
+              "study of atmospheric conditions over timescales longer than those of weather, focusing on average climate conditions and their variability over time",
+              "study of the upper layers of the atmosphere, where dissociation and ionization are important",
+              "earthworms, leeches, and various marine worms given many different names (e.g., sand worms, tube worms)",
+              "feeling of loneliness and separation that these superhuman people feel"
+            ],
+            "answer": "feeling of loneliness and separation that these superhuman people feel",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "Which term is best described as name for any vehicle that can take a rider to another time?",
+            "options": [
+              "Elements of General Science",
+              "Aeronomy",
+              "Now it",
+              "Science"
+            ],
+            "answer": "Now it",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "Which of the following best describes Time travel?",
+            "options": [
+              "popular subject in modern science fiction, in print, movies, and television",
+              "monophyletic taxon, then animals should be able to be defined by synapomorphies, (shared, derived characteristics)",
+              "journal of the AAAS, membership in the AAAS is not required to publish in Science",
+              "editor and it has won several Hugo awards"
+            ],
+            "answer": "popular subject in modern science fiction, in print, movies, and television",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "What is Steampunk?",
+            "options": [
+              "idea of future technology in the past",
+              "space that spans at least 93 billion light years",
+              "spiders, ticks, mites, insects, lobsters, crabs, and shrimp, and is the largest of all the phyla",
+              "book written by Otis W"
+            ],
+            "answer": "idea of future technology in the past",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "Which term is best described as year-round base of activities for science fiction fans?",
+            "options": [
+              "The demarcation problem",
+              "SF societies",
+              "Human science",
+              "Aeronomy"
+            ],
+            "answer": "SF societies",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "Which of the following best describes David Langford?",
+            "options": [
+              "editor and it has won several Hugo awards",
+              "year-round base of activities for science fiction fans",
+              "the distinction between science and non-science like pseudoscience",
+              "study of the upper layers of the atmosphere, where dissociation and ionization are important"
+            ],
+            "answer": "editor and it has won several Hugo awards",
+            "source_url": "https://simple.wikipedia.org/wiki/Science_fiction"
+          },
+          {
+            "question": "What is Reproduction?",
+            "options": [
+              "space that spans at least 93 billion light years",
+              "monophyletic taxon, then animals should be able to be defined by synapomorphies, (shared, derived characteristics)",
+              "snails, slugs, bivalves, chitons, squids, octopus, and many others",
+              "viable candidate for this position, for we are reminded each day of our fragility and subordination to time"
+            ],
+            "answer": "viable candidate for this position, for we are reminded each day of our fragility and subordination to time",
+            "source_url": "https://en.wikiversity.org/wiki/Do_living_things_on_Earth_have_a_purpose%3F"
+          },
+          {
+            "question": "Which term is best described as co-developing the same area of land for both solar photovoltaic power and agricultural production?",
+            "options": [
+              "Human science",
+              "Each subgenre",
+              "Steampunk",
+              "Agrivoltaics or agrophotovoltaics"
+            ],
+            "answer": "Agrivoltaics or agrophotovoltaics",
+            "source_url": "https://www.appropedia.org/Agrivoltaics"
+          },
+          {
+            "question": "Which of the following best describes Philosophy of science?",
+            "options": [
+              "part of philosophy that studies sciences",
+              "tunicates, lancelets, and the vertebrates",
+              "co-developing the same area of land for both solar photovoltaic power and agricultural production",
+              "book written by Otis W"
+            ],
+            "answer": "part of philosophy that studies sciences",
+            "source_url": "https://simple.wikipedia.org/wiki/Philosophy_of_science"
+          },
+          {
+            "question": "What is The demarcation problem?",
+            "options": [
+              "sac with a gastrovascular cavity, or a central digestive system",
+              "journal of the AAAS, membership in the AAAS is not required to publish in Science",
+              "study of the upper layers of the atmosphere, where dissociation and ionization are important",
+              "the distinction between science and non-science like pseudoscience"
+            ],
+            "answer": "the distinction between science and non-science like pseudoscience",
+            "source_url": "https://simple.wikipedia.org/wiki/Philosophy_of_science"
+          },
+          {
+            "question": "Which term is best described as standard by which the other can be judged?",
+            "options": [
+              "Neither",
+              "Aeronomy",
+              "Each subgenre",
+              "Sponges"
+            ],
+            "answer": "Neither",
+            "source_url": "https://simple.wikipedia.org/wiki/Philosophy_of_science"
+          },
+          {
+            "question": "Which of the following best describes Science?",
+            "options": [
+              "peer-reviewed academic journal of the American Association for the Advancement of Science (AAAS) and one of the world's top academic journals",
+              "year-round base of activities for science fiction fans",
+              "layer of soil where rain water has removed some metals (called \"leaching\")",
+              "ancient group, with fossils from the early Cambrian (ca"
+            ],
+            "answer": "peer-reviewed academic journal of the American Association for the Advancement of Science (AAAS) and one of the world's top academic journals",
+            "source_url": "https://en.wikipedia.org/wiki/Science_(journal)"
+          },
+          {
+            "question": "What is Although it?",
+            "options": [
+              "classification system which is based on phylogeny",
+              "idea of future technology in the past",
+              "study of atmospheric conditions over timescales longer than those of weather, focusing on average climate conditions and their variability over time",
+              "journal of the AAAS, membership in the AAAS is not required to publish in Science"
+            ],
+            "answer": "journal of the AAAS, membership in the AAAS is not required to publish in Science",
+            "source_url": "https://en.wikipedia.org/wiki/Science_(journal)"
+          }
+        ]
       }
     },
     {
@@ -265,7 +464,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as science of humans: what makes them different from animals, and their limits, which tend to be the same as those of other animals?",
+            "options": [
+              "The demarcation problem",
+              "If animals",
+              "Here",
+              "Human science"
+            ],
+            "answer": "Human science",
+            "source_url": "https://simple.wikipedia.org/wiki/Human_science"
+          },
+          {
+            "question": "Which of the following best describes Popular science?",
+            "options": [
+              "the distinction between science and non-science like pseudoscience",
+              "science of humans: what makes them different from animals, and their limits, which tend to be the same as those of other animals",
+              "bridge between the literature written for scientists, and the realms of popular writing which ordinary people use",
+              "standard by which the other can be judged"
+            ],
+            "answer": "bridge between the literature written for scientists, and the realms of popular writing which ordinary people use",
+            "source_url": "https://simple.wikipedia.org/wiki/Popular_science"
+          },
+          {
+            "question": "What is Elements of General Science?",
+            "options": [
+              "book written by Otis W",
+              "more typical bacteria found in everyday life",
+              "study of the upper layers of the atmosphere, where dissociation and ionization are important",
+              "sac with a gastrovascular cavity, or a central digestive system"
+            ],
+            "answer": "book written by Otis W",
+            "source_url": "https://en.wikipedia.org/wiki/Elements_of_General_Science"
+          },
+          {
+            "question": "Which term is best described as monophyletic taxon, then animals should be able to be defined by synapomorphies, (shared, derived characteristics)?",
+            "options": [
+              "If animals",
+              "The name",
+              "What can be observed",
+              "Aeronomy"
+            ],
+            "answer": "If animals",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "\"wheel bearing,\" a reference to the corona, a feeding structure (see below)",
+              "few perspectives from some other texts",
+              "editor and it has won several Hugo awards",
+              "specific target to decide how to use military mean with attack or defense"
+            ],
+            "answer": "few perspectives from some other texts",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals"
+          }
+        ]
       }
     },
     {
@@ -388,7 +643,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as country’s head of state, he resides primarily in the United Kingdom due to his responsibilities as monarch of multiple Commonwealth realms?",
+            "options": [
+              "The name",
+              "Now it",
+              "While the King",
+              "Sponges"
+            ],
+            "answer": "While the King",
+            "source_url": "https://simple.wikipedia.org/wiki/Governor_General_of_Canada"
+          },
+          {
+            "question": "Which of the following best describes Atmospheric science?",
+            "options": [
+              "book written by Otis W",
+              "tunicates, lancelets, and the vertebrates",
+              "study of the Earth's atmosphere and its various inner-working physical processes",
+              "sac with a gastrovascular cavity, or a central digestive system"
+            ],
+            "answer": "study of the Earth's atmosphere and its various inner-working physical processes",
+            "source_url": "https://en.wikipedia.org/wiki/Atmospheric_science"
+          },
+          {
+            "question": "What is Climatology?",
+            "options": [
+              "study of atmospheric conditions over timescales longer than those of weather, focusing on average climate conditions and their variability over time",
+              "spiders, ticks, mites, insects, lobsters, crabs, and shrimp, and is the largest of all the phyla",
+              "layer of soil where rain water has removed some metals (called \"leaching\")",
+              "specific target to decide how to use military mean with attack or defense"
+            ],
+            "answer": "study of atmospheric conditions over timescales longer than those of weather, focusing on average climate conditions and their variability over time",
+            "source_url": "https://en.wikipedia.org/wiki/Atmospheric_science"
+          },
+          {
+            "question": "Which term is best described as study of the upper layers of the atmosphere, where dissociation and ionization are important?",
+            "options": [
+              "Popular science",
+              "Human science",
+              "Aeronomy",
+              "Philosophy of science"
+            ],
+            "answer": "Aeronomy",
+            "source_url": "https://en.wikipedia.org/wiki/Atmospheric_science"
+          },
+          {
+            "question": "Which of the following best describes Sponges?",
+            "options": [
+              "part of philosophy that studies sciences",
+              "ancient group, with fossils from the early Cambrian (ca",
+              "spiders, ticks, mites, insects, lobsters, crabs, and shrimp, and is the largest of all the phyla",
+              "bridge between the literature written for scientists, and the realms of popular writing which ordinary people use"
+            ],
+            "answer": "ancient group, with fossils from the early Cambrian (ca",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals/Phyla"
+          },
+          {
+            "question": "What is Their basic body plan?",
+            "options": [
+              "editor and it has won several Hugo awards",
+              "sac with a gastrovascular cavity, or a central digestive system",
+              "name for any vehicle that can take a rider to another time",
+              "feeding structure that surrounds the animal's jaws"
+            ],
+            "answer": "sac with a gastrovascular cavity, or a central digestive system",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals/Phyla"
+          },
+          {
+            "question": "Which term is best described as \"wheel bearing,\" a reference to the corona, a feeding structure (see below)?",
+            "options": [
+              "Agrivoltaics or agrophotovoltaics",
+              "Reproduction",
+              "Science",
+              "The name"
+            ],
+            "answer": "The name",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals/Phyla"
+          },
+          {
+            "question": "Which of the following best describes The corona?",
+            "options": [
+              "viable candidate for this position, for we are reminded each day of our fragility and subordination to time",
+              "specific target to decide how to use military mean with attack or defense",
+              "feeding structure that surrounds the animal's jaws",
+              "\"wheel bearing,\" a reference to the corona, a feeding structure (see below)"
+            ],
+            "answer": "feeding structure that surrounds the animal's jaws",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals/Phyla"
+          },
+          {
+            "question": "What is This phylum?",
+            "options": [
+              "space that spans at least 93 billion light years",
+              "year-round base of activities for science fiction fans",
+              "earthworms, leeches, and various marine worms given many different names (e.g., sand worms, tube worms)",
+              "spiders, ticks, mites, insects, lobsters, crabs, and shrimp, and is the largest of all the phyla"
+            ],
+            "answer": "earthworms, leeches, and various marine worms given many different names (e.g., sand worms, tube worms)",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals/Phyla"
+          },
+          {
+            "question": "Which term is best described as spiders, ticks, mites, insects, lobsters, crabs, and shrimp, and is the largest of all the phyla?",
+            "options": [
+              "While the King",
+              "Elements of General Science",
+              "This phylum",
+              "Here"
+            ],
+            "answer": "This phylum",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals/Phyla"
+          },
+          {
+            "question": "Which of the following best describes This phylum?",
+            "options": [
+              "monophyletic taxon, then animals should be able to be defined by synapomorphies, (shared, derived characteristics)",
+              "ancient group, with fossils from the early Cambrian (ca",
+              "snails, slugs, bivalves, chitons, squids, octopus, and many others",
+              "book written by Otis W"
+            ],
+            "answer": "snails, slugs, bivalves, chitons, squids, octopus, and many others",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Animals/Phyla"
+          },
+          {
+            "question": "Which term is best described as specific target to decide how to use military mean with attack or defense?",
+            "options": [
+              "The corona",
+              "Steampunk",
+              "Eubacteria",
+              "Military aim"
+            ],
+            "answer": "Military aim",
+            "source_url": "https://simple.wikipedia.org/wiki/Military_science"
+          },
+          {
+            "question": "Which of the following best describes Then there?",
+            "options": [
+              "the distinction between science and non-science like pseudoscience",
+              "more typical bacteria found in everyday life",
+              "co-developing the same area of land for both solar photovoltaic power and agricultural production",
+              "layer of soil where rain water has removed some metals (called \"leaching\")"
+            ],
+            "answer": "layer of soil where rain water has removed some metals (called \"leaching\")",
+            "source_url": "https://simple.wikipedia.org/wiki/Soil_science"
+          }
+        ]
       }
     }
   ],

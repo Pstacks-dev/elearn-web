@@ -124,7 +124,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as form of commerce raiding conducted by independent operators?",
+            "options": [
+              "The university",
+              "Lightspeed Commerce",
+              "Privateering",
+              "Mobile security"
+            ],
+            "answer": "Privateering",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce_raiding"
+          },
+          {
+            "question": "Which of the following best describes Website design?",
+            "options": [
+              "weekly news broadcast produced by the students of radio and television",
+              "open-source e-commerce plugin for WordPress",
+              "work of determining how a website will look and feel and how it will flow",
+              "point-of-sale and e-commerce software provider based in Montreal, Quebec, Canada"
+            ],
+            "answer": "work of determining how a website will look and feel and how it will flow",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Web_Site_Design"
+          },
+          {
+            "question": "What is JPEG This format?",
+            "options": [
+              "city located in southeast Los Angeles County, California, United States",
+              "industry norm and is referred to as standard pricing",
+              "open-source e-commerce plugin for WordPress",
+              "standard for Web page photographs"
+            ],
+            "answer": "standard for Web page photographs",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Web_Site_Design"
+          },
+          {
+            "question": "Which term is best described as city located in southeast Los Angeles County, California, United States?",
+            "options": [
+              "E-tailer Sites E-tailing",
+              "Commerce",
+              "JPEG This format",
+              "Privateering"
+            ],
+            "answer": "Commerce",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce,_California"
+          },
+          {
+            "question": "Which of the following best describes Square?",
+            "options": [
+              "credit card service that allows businesses to accept credit cards and are charged on a per transaction basis",
+              "open-source e-commerce plugin for WordPress",
+              "point-of-sale and e-commerce software provider based in Montreal, Quebec, Canada",
+              "pool, two basketball courts, and two sand-volleyball courts"
+            ],
+            "answer": "credit card service that allows businesses to accept credit cards and are charged on a per transaction basis",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/M-commerce"
+          },
+          {
+            "question": "What is Mobile commerce?",
+            "options": [
+              "industry norm and is referred to as standard pricing",
+              "Mississippi River village in Scott County, Missouri, United States",
+              "credit card service that allows businesses to accept credit cards and are charged on a per transaction basis",
+              "sort of e-commerce conducted through cellular phones, PDAs (Personal Digital Assistants) and other devices with a wireless connection"
+            ],
+            "answer": "sort of e-commerce conducted through cellular phones, PDAs (Personal Digital Assistants) and other devices with a wireless connection",
+            "source_url": "https://en.wikibooks.org/wiki/Work_and_Life_in_the_Mobile_Society/Business/Commerce"
+          },
+          {
+            "question": "Which term is best described as issue that is needed to be paid attention right now?",
+            "options": [
+              "Privateering",
+              "Another form of C2B",
+              "Mobile security",
+              "Website design"
+            ],
+            "answer": "Mobile security",
+            "source_url": "https://en.wikibooks.org/wiki/Work_and_Life_in_the_Mobile_Society/Business/Commerce"
+          }
+        ]
       }
     },
     {
@@ -245,7 +323,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as industry norm and is referred to as standard pricing?",
+            "options": [
+              "This strategy",
+              "Commerce",
+              "Another form of C2B",
+              "Website design"
+            ],
+            "answer": "This strategy",
+            "source_url": "https://en.wikipedia.org/wiki/Mobile_commerce"
+          },
+          {
+            "question": "Which of the following best describes Profitability?",
+            "options": [
+              "selling of retail goods on the Internet",
+              "pool, two basketball courts, and two sand-volleyball courts",
+              "function of trading volume",
+              "most widely recognized form of e-business, B2B is the exchange of information products or services"
+            ],
+            "answer": "function of trading volume",
+            "source_url": "https://en.wikipedia.org/wiki/Mobile_commerce"
+          },
+          {
+            "question": "What is Business to Consumer?",
+            "options": [
+              "most widely recognized form of e-business, B2B is the exchange of information products or services",
+              "weekly news broadcast produced by the students of radio and television",
+              "standard for Web page photographs",
+              "issue that is needed to be paid attention right now"
+            ],
+            "answer": "most widely recognized form of e-business, B2B is the exchange of information products or services",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/B2C"
+          },
+          {
+            "question": "Which term is best described as point-of-sale and e-commerce software provider based in Montreal, Quebec, Canada?",
+            "options": [
+              "Commerce",
+              "Lightspeed Commerce",
+              "Profitability",
+              "WooCommerce"
+            ],
+            "answer": "Lightspeed Commerce",
+            "source_url": "https://en.wikipedia.org/wiki/Lightspeed_Commerce"
+          },
+          {
+            "question": "Which of the following best describes Another form of C2B?",
+            "options": [
+              "sort of e-commerce conducted through cellular phones, PDAs (Personal Digital Assistants) and other devices with a wireless connection",
+              "most widely recognized form of e-business, B2B is the exchange of information products or services",
+              "open-source e-commerce plugin for WordPress",
+              "electronic commerce business model, in which consumers can offer products and services to companies and the companies pay them"
+            ],
+            "answer": "electronic commerce business model, in which consumers can offer products and services to companies and the companies pay them",
+            "source_url": "https://en.wikibooks.org/wiki/Strategy_for_Information_Markets/e-commerce"
+          },
+          {
+            "question": "What is This business model?",
+            "options": [
+              "weekly news broadcast produced by the students of radio and television",
+              "complete reversal of traditional business model where companies offer goods and services to consumers (business-to-consumer = B2C)",
+              "sort of e-commerce conducted through cellular phones, PDAs (Personal Digital Assistants) and other devices with a wireless connection",
+              "pool, two basketball courts, and two sand-volleyball courts"
+            ],
+            "answer": "complete reversal of traditional business model where companies offer goods and services to consumers (business-to-consumer = B2C)",
+            "source_url": "https://en.wikibooks.org/wiki/Strategy_for_Information_Markets/e-commerce"
+          }
+        ]
       }
     },
     {
@@ -366,7 +511,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as pool, two basketball courts, and two sand-volleyball courts?",
+            "options": [
+              "Lightspeed Commerce",
+              "Mobile commerce",
+              "Outside the center",
+              "JPEG This format"
+            ],
+            "answer": "Outside the center",
+            "source_url": "https://en.wikipedia.org/wiki/East_Texas_A%26M_University"
+          },
+          {
+            "question": "Which of the following best describes Newscenter 3?",
+            "options": [
+              "city located in southeast Los Angeles County, California, United States",
+              "form of commerce raiding conducted by independent operators",
+              "weekly news broadcast produced by the students of radio and television",
+              "industry norm and is referred to as standard pricing"
+            ],
+            "answer": "weekly news broadcast produced by the students of radio and television",
+            "source_url": "https://en.wikipedia.org/wiki/East_Texas_A%26M_University"
+          },
+          {
+            "question": "What is The university?",
+            "options": [
+              "industry norm and is referred to as standard pricing",
+              "member of the Division I level of the National Collegiate Athletic Association (NCAA), primarily competing in the Southland Conference",
+              "credit card service that allows businesses to accept credit cards and are charged on a per transaction basis",
+              "electronic commerce business model, in which consumers can offer products and services to companies and the companies pay them"
+            ],
+            "answer": "member of the Division I level of the National Collegiate Athletic Association (NCAA), primarily competing in the Southland Conference",
+            "source_url": "https://en.wikipedia.org/wiki/East_Texas_A%26M_University"
+          },
+          {
+            "question": "Which term is best described as Mississippi River village in Scott County, Missouri, United States?",
+            "options": [
+              "Privateering",
+              "The university",
+              "Commerce",
+              "This strategy"
+            ],
+            "answer": "Commerce",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce,_Missouri"
+          },
+          {
+            "question": "Which of the following best describes WooCommerce?",
+            "options": [
+              "standard for Web page photographs",
+              "point-of-sale and e-commerce software provider based in Montreal, Quebec, Canada",
+              "open-source e-commerce plugin for WordPress",
+              "work of determining how a website will look and feel and how it will flow"
+            ],
+            "answer": "open-source e-commerce plugin for WordPress",
+            "source_url": "https://en.wikipedia.org/wiki/WooCommerce"
+          },
+          {
+            "question": "What is E-tailer Sites E-tailing?",
+            "options": [
+              "selling of retail goods on the Internet",
+              "credit card service that allows businesses to accept credit cards and are charged on a per transaction basis",
+              "issue that is needed to be paid attention right now",
+              "electronic commerce business model, in which consumers can offer products and services to companies and the companies pay them"
+            ],
+            "answer": "selling of retail goods on the Internet",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Types_of_E-Commerce_Web_Sites"
+          }
+        ]
       }
     }
   ],

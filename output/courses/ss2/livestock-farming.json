@@ -124,7 +124,283 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as process of keeping various types of birds for meat, egg, feather, or sale?",
+            "options": [
+              "Poultry farming in Bangladesh",
+              "Wealth often",
+              "Sustainable agriculture",
+              "Gentleness"
+            ],
+            "answer": "Poultry farming in Bangladesh",
+            "source_url": "https://en.wikipedia.org/wiki/Poultry_farming_in_Bangladesh"
+          },
+          {
+            "question": "Which of the following best describes Although the trapping technology?",
+            "options": [
+              "one described in this brief, other technology options of trypanosomosis and tsetse fly control are available",
+              "state park and is home of the Independence Mine",
+              "good indicator of the success of the project",
+              "crucial factor in the use of bee equipment, and honey bees cannot be managed efficiently using equipment of inappropriate size"
+            ],
+            "answer": "one described in this brief, other technology options of trypanosomosis and tsetse fly control are available",
+            "source_url": "https://www.appropedia.org/Practical_Action/Tsetse_fly_management"
+          },
+          {
+            "question": "What is Any?",
+            "options": [
+              "physical or mental abnormality present at the time of birth",
+              "largest exporter of beef in the world: 3.01 million tonnes in 2023",
+              "critically important aspect of international development",
+              "of involving people in maintaining or running the control can help"
+            ],
+            "answer": "of involving people in maintaining or running the control can help",
+            "source_url": "https://www.appropedia.org/Practical_Action/Tsetse_fly_management"
+          },
+          {
+            "question": "Which term is best described as very demanding task and trap monitors and supervisors may require some form of remuneration?",
+            "options": [
+              "Trap maintenance",
+              "The west",
+              "The hive",
+              "If this"
+            ],
+            "answer": "Trap maintenance",
+            "source_url": "https://www.appropedia.org/Practical_Action/Tsetse_fly_management"
+          },
+          {
+            "question": "Which of the following best describes Trap catches?",
+            "options": [
+              "good indicator of the success of the project",
+              "type of property that includes land, houses, buildings and infrastructure in land",
+              "raising of domesticated birds such as chickens, turkeys, ducks, and geese, producing meat and eggs",
+              "most common method used for semen collection"
+            ],
+            "answer": "good indicator of the success of the project",
+            "source_url": "https://www.appropedia.org/Practical_Action/Tsetse_fly_management"
+          },
+          {
+            "question": "What is Palmer?",
+            "options": [
+              "physical or mental abnormality present at the time of birth",
+              "city in Alaska, located in the Matanuska Valley, It is surrounded by the Talkeetna and Chugach mountains",
+              "type of agriculture that makes extensive use of intercropping",
+              "state park and is home of the Independence Mine"
+            ],
+            "answer": "city in Alaska, located in the Matanuska Valley, It is surrounded by the Talkeetna and Chugach mountains",
+            "source_url": "https://simple.wikipedia.org/wiki/Palmer,_Alaska"
+          },
+          {
+            "question": "Which term is best described as state park and is home of the Independence Mine?",
+            "options": [
+              "The pass",
+              "Any",
+              "Australian Kelpie",
+              "Stillbirth"
+            ],
+            "answer": "The pass",
+            "source_url": "https://simple.wikipedia.org/wiki/Palmer,_Alaska"
+          },
+          {
+            "question": "Which of the following best describes Poultry farming in Kenya?",
+            "options": [
+              "case, pay close attention to all official warnings and instructions on how to proceed",
+              "respected and traditional activity in most areas of the world",
+              "belief that a person is born again after their death based on the karma of their previous births",
+              "widespread occupation"
+            ],
+            "answer": "widespread occupation",
+            "source_url": "https://en.wikipedia.org/wiki/Poultry_farming_in_Kenya"
+          },
+          {
+            "question": "What is Poultry farming?",
+            "options": [
+              "type of agriculture that makes extensive use of intercropping",
+              "raising of domesticated birds such as chickens, turkeys, ducks, and geese, producing meat and eggs",
+              "one described in this brief, other technology options of trypanosomosis and tsetse fly control are available",
+              "top global exporter of buffalo meat, and is also the fourth largest exporter of soybean meal, an important ingredient in commercial feed for farmed animals"
+            ],
+            "answer": "raising of domesticated birds such as chickens, turkeys, ducks, and geese, producing meat and eggs",
+            "source_url": "https://en.wikipedia.org/wiki/Poultry_farming_in_Kenya"
+          },
+          {
+            "question": "Which term is best described as essential element of resilience?",
+            "options": [
+              "Birth defect",
+              "Food security",
+              "The west",
+              "Organic farming"
+            ],
+            "answer": "Food security",
+            "source_url": "https://www.appropedia.org/Food_security"
+          },
+          {
+            "question": "Which of the following best describes Food security?",
+            "options": [
+              "sod harvester and turf equipment manufacturer based in Keswick, Ontario",
+              "critically important aspect of international development",
+              "type of agriculture that makes extensive use of intercropping",
+              "a fuel box containing smouldering fuel (for example dried cow dung, hessian, or cardboard) with a bellows attached"
+            ],
+            "answer": "critically important aspect of international development",
+            "source_url": "https://www.appropedia.org/Food_security"
+          },
+          {
+            "question": "What is Less planting?",
+            "options": [
+              "key to successful colony manipulation, so learn to carry out this process swiftly but calmly to avoid upsetting your bees",
+              "less food, and food at higher prices",
+              "pioneer field of domestication, has had a setback with this disease",
+              "type of agriculture that makes extensive use of intercropping"
+            ],
+            "answer": "less food, and food at higher prices",
+            "source_url": "https://www.appropedia.org/Food_security"
+          },
+          {
+            "question": "Which term is best described as contributor to these global climate changes?",
+            "options": [
+              "Less planting",
+              "Industrial agriculture",
+              "Trap catches",
+              "Poultry farming"
+            ],
+            "answer": "Industrial agriculture",
+            "source_url": "https://www.appropedia.org/Food_security"
+          },
+          {
+            "question": "Which of the following best describes Supporting local agriculture now?",
+            "options": [
+              "that we will have the farms and local food system infrastructure needed for our future",
+              "crucial factor in the use of bee equipment, and honey bees cannot be managed efficiently using equipment of inappropriate size",
+              "distance between the centres of adjoining combs, and this spacing will depend upon the species and race of honey bees which are being used",
+              "highly reactive ion that bonds with sulfates, nitrates and phosphates to form ammonium salts that improve the nutrient value of litter when land applied as fertilizer"
+            ],
+            "answer": "that we will have the farms and local food system infrastructure needed for our future",
+            "source_url": "https://www.appropedia.org/Food_security"
+          },
+          {
+            "question": "What is Natural childbirth?",
+            "options": [
+              "technique of minimizing medical intervention, particularly anaesthetics, during childbirth",
+              "growing of a crop on a different section of the land each year",
+              "breed of herding dog originally developed in Australia to herd cattle",
+              "highly intelligent herding breed that can work with little or no guidance"
+            ],
+            "answer": "technique of minimizing medical intervention, particularly anaesthetics, during childbirth",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "Which term is best described as birth of two (twins), three (triplets), four (quadruplets), etc., babies resulting from a single pregnancy?",
+            "options": [
+              "Trap maintenance",
+              "Birth pangs",
+              "Multiple birth",
+              "Supporting local agriculture now"
+            ],
+            "answer": "Multiple birth",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "Which of the following best describes Birth pangs?",
+            "options": [
+              "pains felt by the mother during labor Caesarean section or C-section is surgical birth through the wall of the abdomen",
+              "practice of farming using principles of ecology",
+              "small French herding dog that is highly intelligent and lightning-fast",
+              "day to celebrate that the person has lived a certain number of years"
+            ],
+            "answer": "pains felt by the mother during labor Caesarean section or C-section is surgical birth through the wall of the abdomen",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "What is Afterbirth?",
+            "options": [
+              "most common method used for semen collection",
+              "that we will have the farms and local food system infrastructure needed for our future",
+              "Christian doctrine that asserts that Jesus Christ was born to a virgin, and thus that his conception was carried out without an earthly father",
+              "birth of the placenta following the birth of the baby"
+            ],
+            "answer": "birth of the placenta following the birth of the baby",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "Which term is best described as term used for the vagina during birth Birth control is the prevention of pregnancy?",
+            "options": [
+              "Australian Kelpie",
+              "Birth canal",
+              "The bee-space",
+              "Biotechnology"
+            ],
+            "answer": "Birth canal",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "Which of the following best describes Birth defect?",
+            "options": [
+              "act of bringing individual animals together into a group (herd)",
+              "key to successful colony manipulation, so learn to carry out this process swiftly but calmly to avoid upsetting your bees",
+              "term used for the vagina during birth Birth control is the prevention of pregnancy",
+              "physical or mental abnormality present at the time of birth"
+            ],
+            "answer": "physical or mental abnormality present at the time of birth",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "What is Premature birth?",
+            "options": [
+              "birth of an infant before the full term of pregnancy",
+              "largest producer of ice wine, producing more ice wine than all other countries combined",
+              "one described in this brief, other technology options of trypanosomosis and tsetse fly control are available",
+              "birth of the placenta following the birth of the baby"
+            ],
+            "answer": "birth of an infant before the full term of pregnancy",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "Which term is best described as birth of a dead fetus or infant?",
+            "options": [
+              "Poultry farming in Bangladesh",
+              "Organic farming",
+              "HUSBANDRY Keeping bees",
+              "Stillbirth"
+            ],
+            "answer": "Stillbirth",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "Which of the following best describes Birthday?",
+            "options": [
+              "pains felt by the mother during labor Caesarean section or C-section is surgical birth through the wall of the abdomen",
+              "day to celebrate that the person has lived a certain number of years",
+              "that we will have the farms and local food system infrastructure needed for our future",
+              "practice of farming using principles of ecology"
+            ],
+            "answer": "day to celebrate that the person has lived a certain number of years",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "What is Rebirth?",
+            "options": [
+              "type of property that includes land, houses, buildings and infrastructure in land",
+              "birth of an infant before the full term of pregnancy",
+              "crucial factor in the use of bee equipment, and honey bees cannot be managed efficiently using equipment of inappropriate size",
+              "belief that a person is born again after their death based on the karma of their previous births"
+            ],
+            "answer": "belief that a person is born again after their death based on the karma of their previous births",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          },
+          {
+            "question": "Which term is best described as Christian doctrine that asserts that Jesus Christ was born to a virgin, and thus that his conception was carried out without an earthly father?",
+            "options": [
+              "The smoker",
+              "The west",
+              "Virgin birth of Jesus",
+              "Multiple birth"
+            ],
+            "answer": "Virgin birth of Jesus",
+            "source_url": "https://simple.wikipedia.org/wiki/Birth"
+          }
+        ]
       }
     },
     {
@@ -245,7 +521,261 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as case, pay close attention to all official warnings and instructions on how to proceed?",
+            "options": [
+              "If this",
+              "Less planting",
+              "Palmer",
+              "Food security"
+            ],
+            "answer": "If this",
+            "source_url": "https://www.appropedia.org/Are_You_Ready%3F/Biological_threats"
+          },
+          {
+            "question": "Which of the following best describes Potatoes?",
+            "options": [
+              "birth of an infant before the full term of pregnancy",
+              "one described in this brief, other technology options of trypanosomosis and tsetse fly control are available",
+              "abundant harvest of the Maritime provinces",
+              "center of new research and regulations affecting agriculture this century"
+            ],
+            "answer": "abundant harvest of the Maritime provinces",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_Canada"
+          },
+          {
+            "question": "What is Canada?",
+            "options": [
+              "largest producer of ice wine, producing more ice wine than all other countries combined",
+              "growing of a crop on a different section of the land each year",
+              "act of bringing individual animals together into a group (herd)",
+              "very demanding task and trap monitors and supervisors may require some form of remuneration"
+            ],
+            "answer": "largest producer of ice wine, producing more ice wine than all other countries combined",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_Canada"
+          },
+          {
+            "question": "Which term is best described as sod harvester and turf equipment manufacturer based in Keswick, Ontario?",
+            "options": [
+              "Sustainable agriculture",
+              "Virgin birth of Jesus",
+              "The country",
+              "Brouwer Kesmac"
+            ],
+            "answer": "Brouwer Kesmac",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_Canada"
+          },
+          {
+            "question": "Which of the following best describes Cannabis?",
+            "options": [
+              "birth of a dead fetus or infant",
+              "belief that a person is born again after their death based on the karma of their previous births",
+              "important crop in some areas, making up 5% of British Columbia's GDP",
+              "most common method used for semen collection"
+            ],
+            "answer": "important crop in some areas, making up 5% of British Columbia's GDP",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_Canada"
+          },
+          {
+            "question": "What is Elk and deer raising?",
+            "options": [
+              "birth of a dead fetus or infant",
+              "pioneer field of domestication, has had a setback with this disease",
+              "largest exporter of beef in the world: 3.01 million tonnes in 2023",
+              "a series of parallel beeswax combs"
+            ],
+            "answer": "pioneer field of domestication, has had a setback with this disease",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_Canada"
+          },
+          {
+            "question": "Which term is best described as center of new research and regulations affecting agriculture this century?",
+            "options": [
+              "Industrial agriculture",
+              "The North Region",
+              "The hive",
+              "Biotechnology"
+            ],
+            "answer": "Biotechnology",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_Canada"
+          },
+          {
+            "question": "Which of the following best describes Drones?",
+            "options": [
+              "that we will have the farms and local food system infrastructure needed for our future",
+              "only male bees in the hive, and their main function is to mate with a virgin queen outside the hive",
+              "birth of the placenta following the birth of the baby",
+              "technique of minimizing medical intervention, particularly anaesthetics, during childbirth"
+            ],
+            "answer": "only male bees in the hive, and their main function is to mate with a virgin queen outside the hive",
+            "source_url": "https://www.appropedia.org/Practical_Action/Beekeeping"
+          },
+          {
+            "question": "What is A honey bee nest?",
+            "options": [
+              "managing a colony so that it produces surplus honey or wax",
+              "less food, and food at higher prices",
+              "one described in this brief, other technology options of trypanosomosis and tsetse fly control are available",
+              "a series of parallel beeswax combs"
+            ],
+            "answer": "a series of parallel beeswax combs",
+            "source_url": "https://www.appropedia.org/Practical_Action/Beekeeping"
+          },
+          {
+            "question": "Which term is best described as crucial factor in the use of bee equipment, and honey bees cannot be managed efficiently using equipment of inappropriate size?",
+            "options": [
+              "Crop rotation",
+              "Herding",
+              "The bee-space",
+              "The pass"
+            ],
+            "answer": "The bee-space",
+            "source_url": "https://www.appropedia.org/Practical_Action/Beekeeping"
+          },
+          {
+            "question": "Which of the following best describes The smoker?",
+            "options": [
+              "largest producer in Brazil, with 19.7% of the Brazilian total",
+              "city in and the county seat of Custer County, Montana, United States",
+              "a fuel box containing smouldering fuel (for example dried cow dung, hessian, or cardboard) with a bellows attached",
+              "practice of farming using principles of ecology"
+            ],
+            "answer": "a fuel box containing smouldering fuel (for example dried cow dung, hessian, or cardboard) with a bellows attached",
+            "source_url": "https://www.appropedia.org/Practical_Action/Beekeeping"
+          },
+          {
+            "question": "What is The hive?",
+            "options": [
+              "physical or mental abnormality present at the time of birth",
+              "a container with a series of 'top bars', on which the bees are encouraged to build their combs",
+              "low-acid food which contains all of the nutrients required for bacteria to grow",
+              "widespread occupation"
+            ],
+            "answer": "a container with a series of 'top bars', on which the bees are encouraged to build their combs",
+            "source_url": "https://www.appropedia.org/Practical_Action/Beekeeping"
+          },
+          {
+            "question": "Which term is best described as distance between the centres of adjoining combs, and this spacing will depend upon the species and race of honey bees which are being used?",
+            "options": [
+              "The natural comb spacing",
+              "Supporting local agriculture now",
+              "Minas Gerais",
+              "Sustainable agriculture"
+            ],
+            "answer": "The natural comb spacing",
+            "source_url": "https://www.appropedia.org/Practical_Action/Beekeeping"
+          },
+          {
+            "question": "Which of the following best describes Gentleness?",
+            "options": [
+              "key to successful colony manipulation, so learn to carry out this process swiftly but calmly to avoid upsetting your bees",
+              "main milk producing state in Brazil, with the largest number of milked cows, responsible for 26.6% of production and 20.0% of total milking animals",
+              "process of keeping various types of birds for meat, egg, feather, or sale",
+              "city in and the county seat of Custer County, Montana, United States"
+            ],
+            "answer": "key to successful colony manipulation, so learn to carry out this process swiftly but calmly to avoid upsetting your bees",
+            "source_url": "https://www.appropedia.org/Practical_Action/Beekeeping"
+          },
+          {
+            "question": "What is Miles City?",
+            "options": [
+              "contributor to these global climate changes",
+              "city in and the county seat of Custer County, Montana, United States",
+              "pioneer field of domestication, has had a setback with this disease",
+              "sod harvester and turf equipment manufacturer based in Keswick, Ontario"
+            ],
+            "answer": "city in and the county seat of Custer County, Montana, United States",
+            "source_url": "https://simple.wikipedia.org/wiki/Miles_City,_Montana"
+          },
+          {
+            "question": "Which term is best described as largest exporter of beef in the world: 3.01 million tonnes in 2023?",
+            "options": [
+              "A goatherd or goatherder",
+              "The country",
+              "Supporting local agriculture now",
+              "Organic farming"
+            ],
+            "answer": "The country",
+            "source_url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_Brazil"
+          },
+          {
+            "question": "Which of the following best describes Minas Gerais?",
+            "options": [
+              "distance between the centres of adjoining combs, and this spacing will depend upon the species and race of honey bees which are being used",
+              "main milk producing state in Brazil, with the largest number of milked cows, responsible for 26.6% of production and 20.0% of total milking animals",
+              "low-acid food which contains all of the nutrients required for bacteria to grow",
+              "pungent gas that irritates the eyes and respiratory system and can reduce resistance to infection in poultry"
+            ],
+            "answer": "main milk producing state in Brazil, with the largest number of milked cows, responsible for 26.6% of production and 20.0% of total milking animals",
+            "source_url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_Brazil"
+          },
+          {
+            "question": "What is Santa Catarina?",
+            "options": [
+              "technique of minimizing medical intervention, particularly anaesthetics, during childbirth",
+              "practice of farming using principles of ecology",
+              "largest producer in Brazil, with 19.7% of the Brazilian total",
+              "city in Alaska, located in the Matanuska Valley, It is surrounded by the Talkeetna and Chugach mountains"
+            ],
+            "answer": "largest producer in Brazil, with 19.7% of the Brazilian total",
+            "source_url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_Brazil"
+          },
+          {
+            "question": "Which term is best described as 69% of all production in Paraná, the largest national producer, with 112 thousand tons?",
+            "options": [
+              "Birth pangs",
+              "Canada",
+              "The west",
+              "Drones"
+            ],
+            "answer": "The west",
+            "source_url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_Brazil"
+          },
+          {
+            "question": "Which of the following best describes The North Region?",
+            "options": [
+              "distributor of housing equipment and feeding systems for poultry and pig farming based in Vechta-Calveslage, Germany",
+              "of involving people in maintaining or running the control can help",
+              "a container with a series of 'top bars', on which the bees are encouraged to build their combs",
+              "largest producer of tambaqui"
+            ],
+            "answer": "largest producer of tambaqui",
+            "source_url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_Brazil"
+          },
+          {
+            "question": "What is Milk?",
+            "options": [
+              "highly reactive ion that bonds with sulfates, nitrates and phosphates to form ammonium salts that improve the nutrient value of litter when land applied as fertilizer",
+              "belief that a person is born again after their death based on the karma of their previous births",
+              "a fuel box containing smouldering fuel (for example dried cow dung, hessian, or cardboard) with a bellows attached",
+              "low-acid food which contains all of the nutrients required for bacteria to grow"
+            ],
+            "answer": "low-acid food which contains all of the nutrients required for bacteria to grow",
+            "source_url": "https://www.appropedia.org/Practical_Action/Dairy_processing"
+          },
+          {
+            "question": "Which term is best described as type of property that includes land, houses, buildings and infrastructure in land?",
+            "options": [
+              "Miles City",
+              "Real property",
+              "Palmer",
+              "Food security"
+            ],
+            "answer": "Real property",
+            "source_url": "https://simple.wikipedia.org/wiki/Real_property"
+          },
+          {
+            "question": "Which of the following best describes A feeder?",
+            "options": [
+              "city in and the county seat of Custer County, Montana, United States",
+              "contributor to these global climate changes",
+              "a container with a series of 'top bars', on which the bees are encouraged to build their combs",
+              "device that supplies the feed to the poultry"
+            ],
+            "answer": "device that supplies the feed to the poultry",
+            "source_url": "https://en.wikipedia.org/wiki/Poultry_feed"
+          }
+        ]
       }
     },
     {
@@ -366,12 +896,223 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as act of bringing individual animals together into a group (herd)?",
+            "options": [
+              "Herding",
+              "Any",
+              "Birth canal",
+              "A honey bee nest"
+            ],
+            "answer": "Herding",
+            "source_url": "https://simple.wikipedia.org/wiki/Herding"
+          },
+          {
+            "question": "Which of the following best describes Australian Kelpie?",
+            "options": [
+              "a container with a series of 'top bars', on which the bees are encouraged to build their combs",
+              "managing a colony so that it produces surplus honey or wax",
+              "respected and traditional activity in most areas of the world",
+              "highly intelligent herding breed that can work with little or no guidance"
+            ],
+            "answer": "highly intelligent herding breed that can work with little or no guidance",
+            "source_url": "https://simple.wikipedia.org/wiki/Herding"
+          },
+          {
+            "question": "What is Australian Cattle Dog?",
+            "options": [
+              "growing of a crop on a different section of the land each year",
+              "managing a colony so that it produces surplus honey or wax",
+              "sod harvester and turf equipment manufacturer based in Keswick, Ontario",
+              "breed of herding dog originally developed in Australia to herd cattle"
+            ],
+            "answer": "breed of herding dog originally developed in Australia to herd cattle",
+            "source_url": "https://simple.wikipedia.org/wiki/Herding"
+          },
+          {
+            "question": "Which term is best described as small French herding dog that is highly intelligent and lightning-fast?",
+            "options": [
+              "Wealth often",
+              "Pyrenean Shepherd",
+              "A goatherd or goatherder",
+              "Seasonal crop growing"
+            ],
+            "answer": "Pyrenean Shepherd",
+            "source_url": "https://simple.wikipedia.org/wiki/Herding"
+          },
+          {
+            "question": "Which of the following best describes A goatherd or goatherder?",
+            "options": [
+              "a series of parallel beeswax combs",
+              "person who herds goats",
+              "widespread occupation",
+              "Langstroth hive - the type most common in temperate zones.* These yield the most honey"
+            ],
+            "answer": "person who herds goats",
+            "source_url": "https://simple.wikipedia.org/wiki/Herding"
+          },
+          {
+            "question": "What is Big Dutchman AG?",
+            "options": [
+              "distance between the centres of adjoining combs, and this spacing will depend upon the species and race of honey bees which are being used",
+              "birth of an infant before the full term of pregnancy",
+              "largest producer in Brazil, with 19.7% of the Brazilian total",
+              "distributor of housing equipment and feeding systems for poultry and pig farming based in Vechta-Calveslage, Germany"
+            ],
+            "answer": "distributor of housing equipment and feeding systems for poultry and pig farming based in Vechta-Calveslage, Germany",
+            "source_url": "https://en.wikipedia.org/wiki/Big_Dutchman"
+          },
+          {
+            "question": "Which term is best described as most common method used for semen collection?",
+            "options": [
+              "The most elaborate",
+              "The hive",
+              "Virgin birth of Jesus",
+              "Abdominal massage"
+            ],
+            "answer": "Abdominal massage",
+            "source_url": "https://en.wikipedia.org/wiki/Broiler"
+          },
+          {
+            "question": "Which of the following best describes Ammonia?",
+            "options": [
+              "pungent gas that irritates the eyes and respiratory system and can reduce resistance to infection in poultry",
+              "abundant harvest of the Maritime provinces",
+              "birth of a dead fetus or infant",
+              "69% of all production in Paraná, the largest national producer, with 112 thousand tons"
+            ],
+            "answer": "pungent gas that irritates the eyes and respiratory system and can reduce resistance to infection in poultry",
+            "source_url": "https://en.wikipedia.org/wiki/Poultry_litter"
+          },
+          {
+            "question": "What is Ammonium?",
+            "options": [
+              "highly reactive ion that bonds with sulfates, nitrates and phosphates to form ammonium salts that improve the nutrient value of litter when land applied as fertilizer",
+              "top global exporter of buffalo meat, and is also the fourth largest exporter of soybean meal, an important ingredient in commercial feed for farmed animals",
+              "largest producer of ice wine, producing more ice wine than all other countries combined",
+              "distance between the centres of adjoining combs, and this spacing will depend upon the species and race of honey bees which are being used"
+            ],
+            "answer": "highly reactive ion that bonds with sulfates, nitrates and phosphates to form ammonium salts that improve the nutrient value of litter when land applied as fertilizer",
+            "source_url": "https://en.wikipedia.org/wiki/Poultry_litter"
+          },
+          {
+            "question": "Which term is best described as managing a colony so that it produces surplus honey or wax?",
+            "options": [
+              "Crop rotation",
+              "India",
+              "Poultry farming in Bangladesh",
+              "HUSBANDRY Keeping bees"
+            ],
+            "answer": "HUSBANDRY Keeping bees",
+            "source_url": "https://www.appropedia.org/Micro-livestock/Part_7:_Others"
+          },
+          {
+            "question": "Which of the following best describes Beekeeping?",
+            "options": [
+              "respected and traditional activity in most areas of the world",
+              "birth of two (twins), three (triplets), four (quadruplets), etc., babies resulting from a single pregnancy",
+              "widespread occupation",
+              "birth of an infant before the full term of pregnancy"
+            ],
+            "answer": "respected and traditional activity in most areas of the world",
+            "source_url": "https://www.appropedia.org/Micro-livestock/Part_7:_Others"
+          },
+          {
+            "question": "What is The most elaborate?",
+            "options": [
+              "Langstroth hive - the type most common in temperate zones.* These yield the most honey",
+              "highly intelligent herding breed that can work with little or no guidance",
+              "belief that a person is born again after their death based on the karma of their previous births",
+              "low-acid food which contains all of the nutrients required for bacteria to grow"
+            ],
+            "answer": "Langstroth hive - the type most common in temperate zones.* These yield the most honey",
+            "source_url": "https://www.appropedia.org/Micro-livestock/Part_7:_Others"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "Which of the following best describes India?",
+        "options": [
+          "top global exporter of buffalo meat, and is also the fourth largest exporter of soybean meal, an important ingredient in commercial feed for farmed animals",
+          "highly intelligent herding breed that can work with little or no guidance",
+          "69% of all production in Paraná, the largest national producer, with 112 thousand tons",
+          "distance between the centres of adjoining combs, and this spacing will depend upon the species and race of honey bees which are being used"
+        ],
+        "answer": "top global exporter of buffalo meat, and is also the fourth largest exporter of soybean meal, an important ingredient in commercial feed for farmed animals",
+        "source_url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_India"
+      },
+      {
+        "question": "What is Organic farming?",
+        "options": [
+          "form of agriculture in which agricultural land is cultivated without the use of artificial fertilisers, or artificial pesticides, growth regulators and livestock feed additives",
+          "very demanding task and trap monitors and supervisors may require some form of remuneration",
+          "a fuel box containing smouldering fuel (for example dried cow dung, hessian, or cardboard) with a bellows attached",
+          "belief that a person is born again after their death based on the karma of their previous births"
+        ],
+        "answer": "form of agriculture in which agricultural land is cultivated without the use of artificial fertilisers, or artificial pesticides, growth regulators and livestock feed additives",
+        "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+      },
+      {
+        "question": "Which term is best described as practice of farming using principles of ecology?",
+        "options": [
+          "Sustainable agriculture",
+          "Rebirth",
+          "Poultry farming",
+          "India"
+        ],
+        "answer": "Sustainable agriculture",
+        "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+      },
+      {
+        "question": "Which of the following best describes Crop rotation?",
+        "options": [
+          "state park and is home of the Independence Mine",
+          "that much money is available",
+          "highly intelligent herding breed that can work with little or no guidance",
+          "growing of a crop on a different section of the land each year"
+        ],
+        "answer": "growing of a crop on a different section of the land each year",
+        "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+      },
+      {
+        "question": "What is Agroforestry?",
+        "options": [
+          "device that supplies the feed to the poultry",
+          "main milk producing state in Brazil, with the largest number of milked cows, responsible for 26.6% of production and 20.0% of total milking animals",
+          "term used for the vagina during birth Birth control is the prevention of pregnancy",
+          "type of agriculture that makes extensive use of intercropping"
+        ],
+        "answer": "type of agriculture that makes extensive use of intercropping",
+        "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+      },
+      {
+        "question": "Which term is best described as the growing of a diverse number of perennial crops in a single field?",
+        "options": [
+          "India",
+          "Santa Catarina",
+          "Wealth often",
+          "Seasonal crop growing"
+        ],
+        "answer": "Seasonal crop growing",
+        "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+      },
+      {
+        "question": "Which of the following best describes Wealth often?",
+        "options": [
+          "birth of an infant before the full term of pregnancy",
+          "one described in this brief, other technology options of trypanosomosis and tsetse fly control are available",
+          "that much money is available",
+          "largest producer of ice wine, producing more ice wine than all other countries combined"
+        ],
+        "answer": "that much money is available",
+        "source_url": "https://simple.wikipedia.org/wiki/Wealth"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Livestock Farming (SS2)"

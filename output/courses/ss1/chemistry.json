@@ -126,7 +126,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as science that studies what everything is made of and how it changes?",
+            "options": [
+              "Chemistry",
+              "The IUPAC nomenclature",
+              "The other",
+              "Bioorganic chemistry"
+            ],
+            "answer": "Chemistry",
+            "source_url": "https://simple.wikipedia.org/wiki/Chemistry"
+          },
+          {
+            "question": "Which of the following best describes Chemistry?",
+            "options": [
+              "scientific discipline that combines organic chemistry and biochemistry",
+              "process of Identifying compounds found in nature to determine their properties",
+              "chemistry of the natural environment and of pollutant chemicals in nature",
+              "type of physical science, which means it focuses on understanding matter and how it changes using careful measurements and natural laws"
+            ],
+            "answer": "type of physical science, which means it focuses on understanding matter and how it changes using careful measurements and natural laws",
+            "source_url": "https://simple.wikipedia.org/wiki/Chemistry"
+          },
+          {
+            "question": "What is The atomic mass?",
+            "options": [
+              "study of the teaching and learning of chemistry",
+              "very important part of chemistry and has many applications throughout",
+              "type of chemistry that uses computer science to help solve chemical problems",
+              "element or compound that can gain an electron (undergo reduction)"
+            ],
+            "answer": "very important part of chemistry and has many applications throughout",
+            "source_url": "https://en.wikiversity.org/wiki/Fundamentals_of_chemistry"
+          },
+          {
+            "question": "Which term is best described as how many electrons are attached to the elements and correlate to how many valence electrons are present?",
+            "options": [
+              "Bioorganic chemistry",
+              "An alkane",
+              "Gasoline",
+              "Each one"
+            ],
+            "answer": "Each one",
+            "source_url": "https://en.wikiversity.org/wiki/Fundamentals_of_chemistry"
+          },
+          {
+            "question": "Which of the following best describes The chemical equation?",
+            "options": [
+              "chemistry of the natural environment and of pollutant chemicals in nature",
+              "symbolic representation of a chemical reaction",
+              "study of the teaching and learning of chemistry",
+              "element or compound that can lose an electron (undergo oxidation)"
+            ],
+            "answer": "symbolic representation of a chemical reaction",
+            "source_url": "https://en.wikiversity.org/wiki/Fundamentals_of_chemistry"
+          },
+          {
+            "question": "What is Environmental chemistry?",
+            "options": [
+              "enzyme capable of biologically synthesizing the carbon–fluorine bond",
+              "scientific discipline that combines organic chemistry and biochemistry",
+              "chemistry of the natural environment and of pollutant chemicals in nature",
+              "type of chemistry that uses computer science to help solve chemical problems"
+            ],
+            "answer": "chemistry of the natural environment and of pollutant chemicals in nature",
+            "source_url": "https://simple.wikipedia.org/wiki/Green_chemistry"
+          },
+          {
+            "question": "Which term is best described as that the components of the mixture are of different phase?",
+            "options": [
+              "Thermodynamics",
+              "Bioorganic chemistry",
+              "Heterogeneous",
+              "Acid - base titration"
+            ],
+            "answer": "Heterogeneous",
+            "source_url": "https://en.wikipedia.org/wiki/Solution_(chemistry)"
+          },
+          {
+            "question": "Which of the following best describes Such behaviour?",
+            "options": [
+              "substance that when dissolved in water increases the concentration of the hydroxide ion, OH-",
+              "combination of elements with oxygen",
+              "result of an exothermic enthalpy of solution",
+              "that the components of the mixture are of different phase"
+            ],
+            "answer": "result of an exothermic enthalpy of solution",
+            "source_url": "https://en.wikipedia.org/wiki/Solution_(chemistry)"
+          },
+          {
+            "question": "What is Reduction?",
+            "options": [
+              "element or compound that can gain an electron (undergo reduction)",
+              "substance that when dissolved in water increases the concentration of the hydroxide ion, OH-",
+              "the solution is acidic while a low pOH means the solution is basic",
+              "loss of oxygen atom from a molecule or the gaining of one or more electrons"
+            ],
+            "answer": "loss of oxygen atom from a molecule or the gaining of one or more electrons",
+            "source_url": "https://en.wikiversity.org/wiki/Chemistry/Reduction_and_oxidation_reactions"
+          },
+          {
+            "question": "Which term is best described as combination of elements with oxygen?",
+            "options": [
+              "Computational chemistry",
+              "Redox and electrochemistry Oxidation",
+              "A base",
+              "Understanding chemistry"
+            ],
+            "answer": "Redox and electrochemistry Oxidation",
+            "source_url": "https://en.wikiversity.org/wiki/Chemistry/Reduction_and_oxidation_reactions"
+          },
+          {
+            "question": "Which of the following best describes The reducing agent?",
+            "options": [
+              "loss of oxygen atom from a molecule or the gaining of one or more electrons",
+              "balance that reactions seek to achieve",
+              "element or compound that can lose an electron (undergo oxidation)",
+              "process of Identifying compounds found in nature to determine their properties"
+            ],
+            "answer": "element or compound that can lose an electron (undergo oxidation)",
+            "source_url": "https://en.wikiversity.org/wiki/Chemistry/Reduction_and_oxidation_reactions"
+          },
+          {
+            "question": "What is The oxidizing agent?",
+            "options": [
+              "species that accepts protons, while an acid is a species that donates protons",
+              "element or compound that can gain an electron (undergo reduction)",
+              "gas tetrafluoromethane (CF4)",
+              "balance that reactions seek to achieve"
+            ],
+            "answer": "element or compound that can gain an electron (undergo reduction)",
+            "source_url": "https://en.wikiversity.org/wiki/Chemistry/Reduction_and_oxidation_reactions"
+          }
+        ]
       }
     },
     {
@@ -252,7 +385,195 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as study of chemicals found in living things (such as DNA and proteins)?",
+            "options": [
+              "Natural product chemistry",
+              "An alkane",
+              "A high pOH",
+              "Biochemistry"
+            ],
+            "answer": "Biochemistry",
+            "source_url": "https://en.wikibooks.org/wiki/General_Chemistry/Introduction"
+          },
+          {
+            "question": "Which of the following best describes Physical chemistry?",
+            "options": [
+              "study of chemicals found in living things (such as DNA and proteins)",
+              "equilibrium constant for water (unitless) is the molar concentration of hydrogen is the molar concentration of hydroxide Ka x Kb = Kw = 1.00x10-14 === Hydrogen ion concentration",
+              "study of the physical properties of chemicals, which are characteristics that can be measured without changing the composition of the substance",
+              "that the components of the mixture are of different phase"
+            ],
+            "answer": "study of the physical properties of chemicals, which are characteristics that can be measured without changing the composition of the substance",
+            "source_url": "https://en.wikibooks.org/wiki/General_Chemistry/Introduction"
+          },
+          {
+            "question": "What is Because it?",
+            "options": [
+              "element or compound that can gain an electron (undergo reduction)",
+              "type of physical science, which means it focuses on understanding matter and how it changes using careful measurements and natural laws",
+              "enzyme capable of biologically synthesizing the carbon–fluorine bond",
+              "measurement-based science, math plays an important role in its study and usage"
+            ],
+            "answer": "measurement-based science, math plays an important role in its study and usage",
+            "source_url": "https://en.wikibooks.org/wiki/General_Chemistry/Introduction"
+          },
+          {
+            "question": "Which term is best described as key to understanding the world as we know it?",
+            "options": [
+              "Reduction",
+              "Organic chemistry largely",
+              "A base",
+              "Understanding chemistry"
+            ],
+            "answer": "Understanding chemistry",
+            "source_url": "https://en.wikibooks.org/wiki/General_Chemistry/Introduction"
+          },
+          {
+            "question": "Which of the following best describes Equilibrium?",
+            "options": [
+              "macroscopic description, where a relatively few thermodynamic variables (i.e",
+              "second simplest hydrocarbon molecule",
+              "balance that reactions seek to achieve",
+              "symbolic representation of a chemical reaction"
+            ],
+            "answer": "balance that reactions seek to achieve",
+            "source_url": "https://en.wikibooks.org/wiki/General_Chemistry/Introduction"
+          },
+          {
+            "question": "What is An electrolyte?",
+            "options": [
+              "anion in Fremy's salt (Potassium nitrosodisulfonate, (KSO3)2NO)",
+              "substance, that forms solutions capable to carry electric current",
+              "study of chemical compounds that contain carbon",
+              "mixed ether whose common name is Ethyl Methyl ether and the IUPAC name is Methoxy Ethane"
+            ],
+            "answer": "substance, that forms solutions capable to carry electric current",
+            "source_url": "https://en.wikiversity.org/wiki/Acid%E2%80%93base_chemistry"
+          },
+          {
+            "question": "Which term is best described as substance that when dissolved in water increases the concentration of the hydroxide ion, OH-?",
+            "options": [
+              "Such behaviour",
+              "This inertness",
+              "The chemical equation",
+              "A base"
+            ],
+            "answer": "A base",
+            "source_url": "https://en.wikiversity.org/wiki/Acid%E2%80%93base_chemistry"
+          },
+          {
+            "question": "Which of the following best describes A base?",
+            "options": [
+              "anion in Fremy's salt (Potassium nitrosodisulfonate, (KSO3)2NO)",
+              "substance, that forms solutions capable to carry electric current",
+              "species that accepts protons, while an acid is a species that donates protons",
+              "type of chemistry that uses computer science to help solve chemical problems"
+            ],
+            "answer": "species that accepts protons, while an acid is a species that donates protons",
+            "source_url": "https://en.wikiversity.org/wiki/Acid%E2%80%93base_chemistry"
+          },
+          {
+            "question": "What is Acid - base titration?",
+            "options": [
+              "symbolic representation of a chemical reaction",
+              "process of adding known molarity of acid or base to unknown molarity, until the neutralization will occur",
+              "science that studies what everything is made of and how it changes",
+              "how many electrons are attached to the elements and correlate to how many valence electrons are present"
+            ],
+            "answer": "process of adding known molarity of acid or base to unknown molarity, until the neutralization will occur",
+            "source_url": "https://en.wikiversity.org/wiki/Acid%E2%80%93base_chemistry"
+          },
+          {
+            "question": "Which term is best described as equilibrium constant for water (unitless) is the molar concentration of hydrogen is the molar concentration of hydroxide Ka x Kb = Kw = 1.00x10-14 === Hydrogen ion concentration?",
+            "options": [
+              "Computational chemistry",
+              "An alkane",
+              "Where Kw",
+              "Understanding chemistry"
+            ],
+            "answer": "Where Kw",
+            "source_url": "https://en.wikiversity.org/wiki/Acid%E2%80%93base_chemistry"
+          },
+          {
+            "question": "Which of the following best describes A high pOH?",
+            "options": [
+              "study of the physical properties of chemicals, which are characteristics that can be measured without changing the composition of the substance",
+              "element or compound that can lose an electron (undergo oxidation)",
+              "study of chemical compounds that contain carbon",
+              "the solution is acidic while a low pOH means the solution is basic"
+            ],
+            "answer": "the solution is acidic while a low pOH means the solution is basic",
+            "source_url": "https://en.wikiversity.org/wiki/Acid%E2%80%93base_chemistry"
+          },
+          {
+            "question": "What is An alkane?",
+            "options": [
+              "compound containing solely hydrogen and carbon, held together only by single bonds",
+              "macroscopic description, where a relatively few thermodynamic variables (i.e",
+              "loss of oxygen atom from a molecule or the gaining of one or more electrons",
+              "scientific discipline that combines organic chemistry and biochemistry"
+            ],
+            "answer": "compound containing solely hydrogen and carbon, held together only by single bonds",
+            "source_url": "https://en.wikiversity.org/wiki/Organic_chemistry/Naming"
+          },
+          {
+            "question": "Which term is best described as mixed ether whose common name is Ethyl Methyl ether and the IUPAC name is Methoxy Ethane?",
+            "options": [
+              "The chemical equation",
+              "The atomic mass",
+              "Biochemistry",
+              "C2H5OCH3"
+            ],
+            "answer": "C2H5OCH3",
+            "source_url": "https://en.wikiversity.org/wiki/Organic_chemistry/Naming"
+          },
+          {
+            "question": "Which of the following best describes Organic chemistry?",
+            "options": [
+              "study of energy, energy transformation and their interactions with matter",
+              "scientific discipline that combines organic chemistry and biochemistry",
+              "study of chemical compounds that contain carbon",
+              "symbolic representation of a chemical reaction"
+            ],
+            "answer": "study of chemical compounds that contain carbon",
+            "source_url": "https://simple.wikipedia.org/wiki/Organic_chemistry"
+          },
+          {
+            "question": "What is Organic chemistry largely?",
+            "options": [
+              "the synthesis, or formation, of organic products by chemical reaction using different reactants and reagents, the substances used up during a reaction",
+              "science that studies what everything is made of and how it changes",
+              "use of fluoroalkyl-substituted tin hydrides for reductions, the products being easily separated from the spent tin reagent by extraction using fluorinated solvents",
+              "enzyme capable of biologically synthesizing the carbon–fluorine bond"
+            ],
+            "answer": "the synthesis, or formation, of organic products by chemical reaction using different reactants and reagents, the substances used up during a reaction",
+            "source_url": "https://simple.wikipedia.org/wiki/Organic_chemistry"
+          },
+          {
+            "question": "Which term is best described as scientific discipline that combines organic chemistry and biochemistry?",
+            "options": [
+              "Bioorganic chemistry",
+              "Acid - base titration",
+              "The simplest fluorocarbon",
+              "Natural product chemistry"
+            ],
+            "answer": "Bioorganic chemistry",
+            "source_url": "https://en.wikipedia.org/wiki/Bioorganic_chemistry"
+          },
+          {
+            "question": "Which of the following best describes Natural product chemistry?",
+            "options": [
+              "process of Identifying compounds found in nature to determine their properties",
+              "scientific discipline that combines organic chemistry and biochemistry",
+              "type of chemistry that uses computer science to help solve chemical problems",
+              "process of adding known molarity of acid or base to unknown molarity, until the neutralization will occur"
+            ],
+            "answer": "process of Identifying compounds found in nature to determine their properties",
+            "source_url": "https://en.wikipedia.org/wiki/Bioorganic_chemistry"
+          }
+        ]
       }
     },
     {
@@ -375,7 +696,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as study of energy, energy transformation and their interactions with matter?",
+            "options": [
+              "Computational chemistry",
+              "Thermodynamics",
+              "Organic chemistry",
+              "Such behaviour"
+            ],
+            "answer": "Thermodynamics",
+            "source_url": "https://en.wikiversity.org/wiki/Thermodynamics"
+          },
+          {
+            "question": "Which of the following best describes The other?",
+            "options": [
+              "macroscopic description, where a relatively few thermodynamic variables (i.e",
+              "process of adding known molarity of acid or base to unknown molarity, until the neutralization will occur",
+              "combination of elements with oxygen",
+              "very important part of chemistry and has many applications throughout"
+            ],
+            "answer": "macroscopic description, where a relatively few thermodynamic variables (i.e",
+            "source_url": "https://en.wikiversity.org/wiki/Thermodynamics"
+          },
+          {
+            "question": "What is Here dQ?",
+            "options": [
+              "mixture of the alkanes and unlike many chemicals, can be stored for long periods and transported without problem",
+              "macroscopic description, where a relatively few thermodynamic variables (i.e",
+              "change of heat,T is the temperature in Kelvin and dS is the entropic change",
+              "measurement-based science, math plays an important role in its study and usage"
+            ],
+            "answer": "change of heat,T is the temperature in Kelvin and dS is the entropic change",
+            "source_url": "https://en.wikiversity.org/wiki/Thermodynamics"
+          },
+          {
+            "question": "Which term is best described as study of the teaching and learning of chemistry?",
+            "options": [
+              "Organic chemistry",
+              "The other",
+              "Redox and electrochemistry Oxidation",
+              "Chemistry education"
+            ],
+            "answer": "Chemistry education",
+            "source_url": "https://simple.wikipedia.org/wiki/Chemistry_education"
+          },
+          {
+            "question": "Which of the following best describes Another example?",
+            "options": [
+              "anion in Fremy's salt (Potassium nitrosodisulfonate, (KSO3)2NO)",
+              "that the components of the mixture are of different phase",
+              "process of adding known molarity of acid or base to unknown molarity, until the neutralization will occur",
+              "loss of oxygen atom from a molecule or the gaining of one or more electrons"
+            ],
+            "answer": "anion in Fremy's salt (Potassium nitrosodisulfonate, (KSO3)2NO)",
+            "source_url": "https://en.wikipedia.org/wiki/Radical_(chemistry)"
+          },
+          {
+            "question": "What is Ethane?",
+            "options": [
+              "system on which most organic chemists have agreed to provide guidelines to allow them to learn from each others' works",
+              "element or compound that can lose an electron (undergo oxidation)",
+              "balance that reactions seek to achieve",
+              "second simplest hydrocarbon molecule"
+            ],
+            "answer": "second simplest hydrocarbon molecule",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Chemistry/Alkanes"
+          },
+          {
+            "question": "Which term is best described as mixture of the alkanes and unlike many chemicals, can be stored for long periods and transported without problem?",
+            "options": [
+              "Gasoline",
+              "Physical chemistry",
+              "The simplest fluorocarbon",
+              "Bioorganic chemistry"
+            ],
+            "answer": "Gasoline",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Chemistry/Alkanes"
+          },
+          {
+            "question": "Which of the following best describes Pentane?",
+            "options": [
+              "mixture of the alkanes and unlike many chemicals, can be stored for long periods and transported without problem",
+              "how many electrons are attached to the elements and correlate to how many valence electrons are present",
+              "extremely flammable liquid boiling at 36 °C and boiling points and melting points steadily increase from there; octadecane is the first alkane which is solid at room temperature",
+              "process of adding known molarity of acid or base to unknown molarity, until the neutralization will occur"
+            ],
+            "answer": "extremely flammable liquid boiling at 36 °C and boiling points and melting points steadily increase from there; octadecane is the first alkane which is solid at room temperature",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Chemistry/Alkanes"
+          },
+          {
+            "question": "What is This inertness?",
+            "options": [
+              "balance that reactions seek to achieve",
+              "the synthesis, or formation, of organic products by chemical reaction using different reactants and reagents, the substances used up during a reaction",
+              "source of the term paraffins (Latin para + affinis, with the meaning here of \"lacking affinity\")",
+              "key to understanding the world as we know it"
+            ],
+            "answer": "source of the term paraffins (Latin para + affinis, with the meaning here of \"lacking affinity\")",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Chemistry/Alkanes"
+          },
+          {
+            "question": "Which term is best described as system on which most organic chemists have agreed to provide guidelines to allow them to learn from each others' works?",
+            "options": [
+              "The IUPAC nomenclature",
+              "A high pOH",
+              "The simplest fluorocarbon",
+              "Understanding chemistry"
+            ],
+            "answer": "The IUPAC nomenclature",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Chemistry/Alkanes"
+          },
+          {
+            "question": "Which of the following best describes Computational chemistry?",
+            "options": [
+              "combination of elements with oxygen",
+              "substance, that forms solutions capable to carry electric current",
+              "type of chemistry that uses computer science to help solve chemical problems",
+              "macroscopic description, where a relatively few thermodynamic variables (i.e"
+            ],
+            "answer": "type of chemistry that uses computer science to help solve chemical problems",
+            "source_url": "https://simple.wikipedia.org/wiki/Computational_chemistry"
+          },
+          {
+            "question": "What is The simplest fluorocarbon?",
+            "options": [
+              "loss of oxygen atom from a molecule or the gaining of one or more electrons",
+              "gas tetrafluoromethane (CF4)",
+              "enzyme capable of biologically synthesizing the carbon–fluorine bond",
+              "that the components of the mixture are of different phase"
+            ],
+            "answer": "gas tetrafluoromethane (CF4)",
+            "source_url": "https://en.wikipedia.org/wiki/Organofluorine_chemistry"
+          },
+          {
+            "question": "Which term is best described as use of fluoroalkyl-substituted tin hydrides for reductions, the products being easily separated from the spent tin reagent by extraction using fluorinated solvents?",
+            "options": [
+              "Equilibrium",
+              "The other",
+              "The reducing agent",
+              "Illustrative of fluorous technology"
+            ],
+            "answer": "Illustrative of fluorous technology",
+            "source_url": "https://en.wikipedia.org/wiki/Organofluorine_chemistry"
+          },
+          {
+            "question": "Which of the following best describes Adenosyl-fluoride synthase?",
+            "options": [
+              "element or compound that can lose an electron (undergo oxidation)",
+              "measurement-based science, math plays an important role in its study and usage",
+              "enzyme capable of biologically synthesizing the carbon–fluorine bond",
+              "study of energy, energy transformation and their interactions with matter"
+            ],
+            "answer": "enzyme capable of biologically synthesizing the carbon–fluorine bond",
+            "source_url": "https://en.wikipedia.org/wiki/Organofluorine_chemistry"
+          }
+        ]
       }
     }
   ],

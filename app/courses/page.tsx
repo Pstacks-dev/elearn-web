@@ -1,5 +1,7 @@
-import CourseCatalog from "../course-catalog";
+import { getAllCourseCardSummaries } from "@/lib/course-index";
+import NerdcCourseCatalog from "../nerdc-course-catalog";
 
-export default function CoursesPage() {
-  return <CourseCatalog />;
+export default async function CoursesPage() {
+  const courses = await getAllCourseCardSummaries();
+  return <NerdcCourseCatalog courses={courses} />;
 }

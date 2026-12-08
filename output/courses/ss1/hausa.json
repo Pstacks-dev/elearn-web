@@ -58,7 +58,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 6-3-3-4 system, which is practiced throughout the country (as well as by many other members of the Economic Community of West African States)?",
+            "options": [
+              "Muhammad Ibn Muhammad Al-Fulani Al-Kishwani",
+              "Daura",
+              "A common form",
+              "The education system"
+            ],
+            "answer": "The education system",
+            "source_url": "https://en.wikipedia.org/wiki/Daura"
+          },
+          {
+            "question": "Which of the following best describes Google Translate?",
+            "options": [
+              "machine translation website from Google that can translate text between different languages",
+              "6-3-3-4 system, which is practiced throughout the country (as well as by many other members of the Economic Community of West African States)",
+              "loose fitting, brightly coloured garment associated with African culture",
+              "town in Nasarawa State, central Nigeria"
+            ],
+            "answer": "machine translation website from Google that can translate text between different languages",
+            "source_url": "https://simple.wikipedia.org/wiki/Google_Translate"
+          },
+          {
+            "question": "What is Mansura Isah?",
+            "options": [
+              "Nigerian film actress and producer working in the Hausa film industry popularly known as Kannywood",
+              "machine translation website from Google that can translate text between different languages",
+              "town in Nasarawa State, central Nigeria",
+              "loose fitting, brightly coloured garment associated with African culture"
+            ],
+            "answer": "Nigerian film actress and producer working in the Hausa film industry popularly known as Kannywood",
+            "source_url": "https://en.wikipedia.org/wiki/Mansura_Isah"
+          }
+        ]
       }
     },
     {
@@ -113,7 +147,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as town in Nasarawa State, central Nigeria?",
+            "options": [
+              "Mararaba",
+              "Sabo Quarter",
+              "Soul eater (folklore)",
+              "A common form"
+            ],
+            "answer": "Mararaba",
+            "source_url": "https://simple.wikipedia.org/wiki/Mararaba"
+          }
+        ]
       }
     },
     {
@@ -168,7 +214,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as loose fitting, brightly coloured garment associated with African culture?",
+            "options": [
+              "Sabo Quarter",
+              "Mararaba",
+              "Dashiki",
+              "A Dashiki"
+            ],
+            "answer": "A Dashiki",
+            "source_url": "https://simple.wikipedia.org/wiki/Dashiki"
+          },
+          {
+            "question": "Which of the following best describes A common form?",
+            "options": [
+              "machine translation website from Google that can translate text between different languages",
+              "Nigerian film actress and producer working in the Hausa film industry popularly known as Kannywood",
+              "6-3-3-4 system, which is practiced throughout the country (as well as by many other members of the Economic Community of West African States)",
+              "loose-fitting pullover garment, with an ornate V-shaped collar"
+            ],
+            "answer": "loose-fitting pullover garment, with an ornate V-shaped collar",
+            "source_url": "https://simple.wikipedia.org/wiki/Dashiki"
+          }
+        ]
       }
     }
   ],

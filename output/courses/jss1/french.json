@@ -80,7 +80,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as minor, very close personally, or a family member, \"tu\" should be used?",
+            "options": [
+              "And here",
+              "When it",
+              "France",
+              "If the other person"
+            ],
+            "answer": "If the other person",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Introducing_Yourself"
+          },
+          {
+            "question": "Which of the following best describes If the other person?",
+            "options": [
+              "unitary semi-presidential republic",
+              "adult, not very well known, or a stranger, \"vous\" should be used",
+              "vowel, we must use the vowel-dependent form which generally contracts vowels off the article",
+              "individual 'performing' the verb"
+            ],
+            "answer": "adult, not very well known, or a stranger, \"vous\" should be used",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Introducing_Yourself"
+          }
+        ]
       }
     },
     {
@@ -157,7 +180,184 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as unitary semi-presidential republic?",
+            "options": [
+              "When it",
+              "The french verb",
+              "French Guiana",
+              "France"
+            ],
+            "answer": "France",
+            "source_url": "https://simple.wikipedia.org/wiki/France"
+          },
+          {
+            "question": "Which of the following best describes The head of state?",
+            "options": [
+              "minor, very close personally, or a family member, \"tu\" should be used",
+              "developed country and has a large economy",
+              "three indefinite articles - un - this is masculine and singular",
+              "President, who is also a politician"
+            ],
+            "answer": "President, who is also a politician",
+            "source_url": "https://simple.wikipedia.org/wiki/France"
+          },
+          {
+            "question": "What is France?",
+            "options": [
+              "minor, very close personally, or a family member, \"tu\" should be used",
+              "largest country in the European Union and the second largest in Europe",
+              "thing that is given to a noun to better describe it, and can be definite (the) or indefinite (a/an)",
+              "commune (there are 36,699 communes)"
+            ],
+            "answer": "largest country in the European Union and the second largest in Europe",
+            "source_url": "https://simple.wikipedia.org/wiki/France"
+          },
+          {
+            "question": "Which term is best described as developed country and has a large economy?",
+            "options": [
+              "The head of state",
+              "France",
+              "A subject",
+              "And here"
+            ],
+            "answer": "France",
+            "source_url": "https://simple.wikipedia.org/wiki/France"
+          },
+          {
+            "question": "Which of the following best describes The smallest subdivision?",
+            "options": [
+              "largest in the French Republic by land area",
+              "leading agricultural producer and exporter in Europe",
+              "complex and frightening entity to new students of french",
+              "commune (there are 36,699 communes)"
+            ],
+            "answer": "commune (there are 36,699 communes)",
+            "source_url": "https://simple.wikipedia.org/wiki/France"
+          },
+          {
+            "question": "Which term is best described as major part of the cuisine, playing different roles regionally and nationally?",
+            "options": [
+              "Whenever the succeeding letter",
+              "Cheese and wine",
+              "If the other person",
+              "When it"
+            ],
+            "answer": "Cheese and wine",
+            "source_url": "https://simple.wikipedia.org/wiki/France"
+          },
+          {
+            "question": "Which of the following best describes France?",
+            "options": [
+              "commune (there are 36,699 communes)",
+              "individual 'performing' the verb",
+              "vowel and a constanant that are clashing, slurring is used to stop the clash and regain the flow of the sentence",
+              "member of the North Atlantic Treaty Organization (NATO)"
+            ],
+            "answer": "member of the North Atlantic Treaty Organization (NATO)",
+            "source_url": "https://simple.wikipedia.org/wiki/France"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "three definite articles in French - le - this is masculine and singular",
+              "President, who is also a politician",
+              "largest in the French Republic by land area",
+              "second-largest region of France, being approximately one-seventh the size of European France, and the largest outermost region within the European Union"
+            ],
+            "answer": "three definite articles in French - le - this is masculine and singular",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_grammar_rules"
+          },
+          {
+            "question": "Which term is best described as three indefinite articles - un - this is masculine and singular?",
+            "options": [
+              "Whenever the succeeding letter",
+              "And here",
+              "This latter constituency",
+              "Cheese and wine"
+            ],
+            "answer": "And here",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_grammar_rules"
+          },
+          {
+            "question": "Which of the following best describes The article?",
+            "options": [
+              "thing that is given to a noun to better describe it, and can be definite (the) or indefinite (a/an)",
+              "removing the first vowel in the clash, for example: Le arbre est vert",
+              "complex and frightening entity to new students of french",
+              "developed country and has a large economy"
+            ],
+            "answer": "thing that is given to a noun to better describe it, and can be definite (the) or indefinite (a/an)",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_grammar_rules"
+          },
+          {
+            "question": "What is Whenever the succeeding letter?",
+            "options": [
+              "largest country in the European Union and the second largest in Europe",
+              "thing that is given to a noun to better describe it, and can be definite (the) or indefinite (a/an)",
+              "complex and frightening entity to new students of french",
+              "vowel, we must use the vowel-dependent form which generally contracts vowels off the article"
+            ],
+            "answer": "vowel, we must use the vowel-dependent form which generally contracts vowels off the article",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_grammar_rules"
+          },
+          {
+            "question": "Which term is best described as vowel and a constanant that are clashing, slurring is used to stop the clash and regain the flow of the sentence?",
+            "options": [
+              "The head of state",
+              "Cheese and wine",
+              "When it",
+              "The french verb"
+            ],
+            "answer": "When it",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_grammar_rules"
+          },
+          {
+            "question": "Which of the following best describes It simply?",
+            "options": [
+              "largest country in the European Union and the second largest in Europe",
+              "thing that is given to a noun to better describe it, and can be definite (the) or indefinite (a/an)",
+              "removing the first vowel in the clash, for example: Le arbre est vert",
+              "commune (there are 36,699 communes)"
+            ],
+            "answer": "removing the first vowel in the clash, for example: Le arbre est vert",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_grammar_rules"
+          },
+          {
+            "question": "What is French Guiana?",
+            "options": [
+              "vowel, we must use the vowel-dependent form which generally contracts vowels off the article",
+              "adult, not very well known, or a stranger, \"vous\" should be used",
+              "only territory on the continental mainland of the Americas that is still under the sovereignty of a European state",
+              "second-largest region of France, being approximately one-seventh the size of European France, and the largest outermost region within the European Union"
+            ],
+            "answer": "second-largest region of France, being approximately one-seventh the size of European France, and the largest outermost region within the European Union",
+            "source_url": "https://en.wikipedia.org/wiki/French_Guiana"
+          },
+          {
+            "question": "Which term is best described as only territory on the continental mainland of the Americas that is still under the sovereignty of a European state?",
+            "options": [
+              "Cheese and wine",
+              "Whenever the succeeding letter",
+              "French Guiana",
+              "The article"
+            ],
+            "answer": "French Guiana",
+            "source_url": "https://en.wikipedia.org/wiki/French_Guiana"
+          },
+          {
+            "question": "Which of the following best describes This latter constituency?",
+            "options": [
+              "largest in the French Republic by land area",
+              "President, who is also a politician",
+              "largest country in the European Union and the second largest in Europe",
+              "commune (there are 36,699 communes)"
+            ],
+            "answer": "largest in the French Republic by land area",
+            "source_url": "https://en.wikipedia.org/wiki/French_Guiana"
+          }
+        ]
       }
     },
     {
@@ -234,7 +434,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as individual 'performing' the verb?",
+            "options": [
+              "If the other person",
+              "Here",
+              "A subject",
+              "When it"
+            ],
+            "answer": "A subject",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_Grammar_Rules"
+          },
+          {
+            "question": "Which of the following best describes The french verb?",
+            "options": [
+              "complex and frightening entity to new students of french",
+              "commune (there are 36,699 communes)",
+              "vowel, we must use the vowel-dependent form which generally contracts vowels off the article",
+              "adult, not very well known, or a stranger, \"vous\" should be used"
+            ],
+            "answer": "complex and frightening entity to new students of french",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Simple_Grammar_Rules"
+          }
+        ]
       }
     }
   ],

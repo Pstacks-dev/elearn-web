@@ -124,7 +124,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as final cause of beauty, and so it is not a means to another end, but is an end in itself?",
+            "options": [
+              "My only critique",
+              "This idea",
+              "One such instance",
+              "Pleasure"
+            ],
+            "answer": "Pleasure",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which of the following best describes Art?",
+            "options": [
+              "first two letters of Jesus’ name the Greek alphabet",
+              "realized expression of an idea, it can take many different forms and serve many different purposes",
+              "great idea, but I am concerned that we still don't have enough pieces yet...hopefully that will change",
+              "\"the light of divine grace\""
+            ],
+            "answer": "realized expression of an idea, it can take many different forms and serve many different purposes",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "What is Aesthetics?",
+            "options": [
+              "\"the light of divine grace\"",
+              "umbrella term but also refers to works of this style produced in France and Belgium",
+              "realized expression of an idea, it can take many different forms and serve many different purposes",
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art"
+            ],
+            "answer": "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which term is best described as cluster of related concepts rather than a single concept?",
+            "options": [
+              "Chi and rho",
+              "Collecting such art",
+              "Pleasure",
+              "Another is that art"
+            ],
+            "answer": "Another is that art",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which of the following best describes Collecting such art?",
+            "options": [
+              "cluster of related concepts rather than a single concept",
+              "realized expression of an idea, it can take many different forms and serve many different purposes",
+              "idea that has been rejected thoroughout history",
+              "preserve of the rich, in one viewpoint"
+            ],
+            "answer": "preserve of the rich, in one viewpoint",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "What is Graffiti?",
+            "options": [
+              "Annie Lebowitz photograph, which I rather enjoyed, of Fmr",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges",
+              "\"the light of divine grace\"",
+              "idea that has been rejected thoroughout history"
+            ],
+            "answer": "kind of graphic art, often painted on buildings, buses, trains and bridges",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which term is best described as substance the artistic work is made out of?",
+            "options": [
+              "My only critique",
+              "Chi and rho",
+              "Wikipedia says that it",
+              "An artistic medium"
+            ],
+            "answer": "An artistic medium",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which of the following best describes The word renaissance?",
+            "options": [
+              "final cause of beauty, and so it is not a means to another end, but is an end in itself",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges",
+              "mortality and immortality within African culture",
+              "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome"
+            ],
+            "answer": "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Renaissance"
+          },
+          {
+            "question": "What is Art Nouveau?",
+            "options": [
+              "umbrella term but also refers to works of this style produced in France and Belgium",
+              "cluster of related concepts rather than a single concept",
+              "mortality and immortality within African culture",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges"
+            ],
+            "answer": "umbrella term but also refers to works of this style produced in France and Belgium",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/20th_Century"
+          }
+        ]
       }
     },
     {
@@ -252,7 +352,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as great idea, but I am concerned that we still don't have enough pieces yet...hopefully that will change?",
+            "options": [
+              "My only critique",
+              "This project",
+              "Art Nouveau",
+              "Art"
+            ],
+            "answer": "This project",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Kristen_and_Elizabeth"
+          },
+          {
+            "question": "Which of the following best describes One such instance?",
+            "options": [
+              "Annie Lebowitz photograph, which I rather enjoyed, of Fmr",
+              "preserve of the rich, in one viewpoint",
+              "mortality and immortality within African culture",
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art"
+            ],
+            "answer": "Annie Lebowitz photograph, which I rather enjoyed, of Fmr",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Emma"
+          }
+        ]
       }
     },
     {
@@ -389,7 +512,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as first two letters of Jesus’ name the Greek alphabet?",
+            "options": [
+              "This project",
+              "Pleasure",
+              "Art Nouveau",
+              "Chi and rho"
+            ],
+            "answer": "Chi and rho",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Anna"
+          },
+          {
+            "question": "Which of the following best describes Wikipedia says that it?",
+            "options": [
+              "realized expression of an idea, it can take many different forms and serve many different purposes",
+              "final cause of beauty, and so it is not a means to another end, but is an end in itself",
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art",
+              "\"the light of divine grace\""
+            ],
+            "answer": "\"the light of divine grace\"",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Anna"
+          },
+          {
+            "question": "What is This idea?",
+            "options": [
+              "idea that has been rejected thoroughout history",
+              "great idea, but I am concerned that we still don't have enough pieces yet...hopefully that will change",
+              "mortality and immortality within African culture",
+              "some students reluctance to fully take ownership of the class and make more suggestions"
+            ],
+            "answer": "idea that has been rejected thoroughout history",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Elizabeth"
+          },
+          {
+            "question": "Which term is best described as mortality and immortality within African culture?",
+            "options": [
+              "I think it",
+              "Chi and rho",
+              "This piece",
+              "My only critique"
+            ],
+            "answer": "This piece",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Elizabeth"
+          },
+          {
+            "question": "Which of the following best describes This piece?",
+            "options": [
+              "Annie Lebowitz photograph, which I rather enjoyed, of Fmr",
+              "mortality because it has a visual image of death in the center (skeleton) and is surrounded by other images of violence/death",
+              "mortality and immortality within African culture",
+              "little odd to have a themed museum, but I guess in makes sense"
+            ],
+            "answer": "mortality because it has a visual image of death in the center (skeleton) and is surrounded by other images of violence/death",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Elizabeth"
+          },
+          {
+            "question": "What is Hopefully these?",
+            "options": [
+              "umbrella term but also refers to works of this style produced in France and Belgium",
+              "little odd to have a themed museum, but I guess in makes sense",
+              "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+              "little more open minded because all I have right now is a very tired open mind"
+            ],
+            "answer": "little more open minded because all I have right now is a very tired open mind",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Elizabeth"
+          },
+          {
+            "question": "Which term is best described as little odd to have a themed museum, but I guess in makes sense?",
+            "options": [
+              "This idea",
+              "An artistic medium",
+              "I think it",
+              "Wikipedia says that it"
+            ],
+            "answer": "I think it",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Rawson"
+          },
+          {
+            "question": "Which of the following best describes My only critique?",
+            "options": [
+              "some students reluctance to fully take ownership of the class and make more suggestions",
+              "great idea, but I am concerned that we still don't have enough pieces yet...hopefully that will change",
+              "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+              "first two letters of Jesus’ name the Greek alphabet"
+            ],
+            "answer": "some students reluctance to fully take ownership of the class and make more suggestions",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Reflections/Mr._Bishop"
+          }
+        ]
       }
     }
   ],

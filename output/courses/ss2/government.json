@@ -129,7 +129,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as capital of the province (Arm.: marz) Shirak, in whichs north-west part the national park of Lake Arpi is located?",
+            "options": [
+              "The NGO",
+              "Democracy",
+              "Gyumri",
+              "A fictional example"
+            ],
+            "answer": "Gyumri",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Field_Trip_to_Lake_Arpi%2C_2012"
+          },
+          {
+            "question": "Which of the following best describes Bavra?",
+            "options": [
+              "Anthony Albanese and other ministers of the Australian Labor Party (ALP), in office since the 2022 federal election",
+              "good model of self help and initiative of a few people, who can achive a lot",
+              "head of the federal government and is a role which exists by constitutional convention, rather than by law",
+              "village of the region of Lake Arpi which is located the north, directly at the Georgian border"
+            ],
+            "answer": "village of the region of Lake Arpi which is located the north, directly at the Georgian border",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Field_Trip_to_Lake_Arpi%2C_2012"
+          },
+          {
+            "question": "What is The NGO?",
+            "options": [
+              "leader of the executive branch of a nation's government",
+              "essential element in understanding how society is organised",
+              "head of the federal government and is a role which exists by constitutional convention, rather than by law",
+              "good model of self help and initiative of a few people, who can achive a lot"
+            ],
+            "answer": "good model of self help and initiative of a few people, who can achive a lot",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Field_Trip_to_Lake_Arpi%2C_2012"
+          },
+          {
+            "question": "Which term is best described as town of about 7,000 inhabitants in Georgia's Kaheti province?",
+            "options": [
+              "The General Government",
+              "Communism",
+              "Lagodekhi",
+              "The executive"
+            ],
+            "answer": "Lagodekhi",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Lagodekhi_Case_Study"
+          }
+        ]
       }
     },
     {
@@ -250,7 +295,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as group of people that have the power to rule in a territory, according to the administrative law?",
+            "options": [
+              "The current executive government",
+              "Democracy",
+              "Bavra",
+              "A government"
+            ],
+            "answer": "A government",
+            "source_url": "https://simple.wikipedia.org/wiki/Government"
+          },
+          {
+            "question": "Which of the following best describes Democracy?",
+            "options": [
+              "good model of self help and initiative of a few people, who can achive a lot",
+              "leader of the executive branch of a nation's government",
+              "capital of the province (Arm.: marz) Shirak, in whichs north-west part the national park of Lake Arpi is located",
+              "government of the people, by the people and for the people"
+            ],
+            "answer": "government of the people, by the people and for the people",
+            "source_url": "https://simple.wikipedia.org/wiki/Government"
+          },
+          {
+            "question": "What is A fictional example?",
+            "options": [
+              "dystopian society of Oceania in the book Nineteen Eighty-Four",
+              "socio-economic system based on the abolition of private property and the holding of the means of production as common property",
+              "Polish reservation, a great Polish labor camp",
+              "government of the people, by the people and for the people"
+            ],
+            "answer": "dystopian society of Oceania in the book Nineteen Eighty-Four",
+            "source_url": "https://simple.wikipedia.org/wiki/Government"
+          },
+          {
+            "question": "Which term is best described as part of the government that executes and enforces law and policy?",
+            "options": [
+              "The executive",
+              "Bavra",
+              "The prime minister",
+              "An executive department"
+            ],
+            "answer": "The executive",
+            "source_url": "https://en.wikipedia.org/wiki/Executive_(government)"
+          },
+          {
+            "question": "Which of the following best describes Analysing these relationships?",
+            "options": [
+              "town of about 7,000 inhabitants in Georgia's Kaheti province",
+              "leader of the executive branch of a nation's government",
+              "government of the people, by the people and for the people",
+              "essential element in understanding how society is organised"
+            ],
+            "answer": "essential element in understanding how society is organised",
+            "source_url": "https://en.wikiversity.org/wiki/Government-Business_Relations"
+          },
+          {
+            "question": "What is The head of government?",
+            "options": [
+              "town of about 7,000 inhabitants in Georgia's Kaheti province",
+              "government of the people, by the people and for the people",
+              "head of the federal government and is a role which exists by constitutional convention, rather than by law",
+              "leader of the executive branch of a nation's government"
+            ],
+            "answer": "leader of the executive branch of a nation's government",
+            "source_url": "https://simple.wikipedia.org/wiki/Head_of_government"
+          },
+          {
+            "question": "Which term is best described as Anthony Albanese and other ministers of the Australian Labor Party (ALP), in office since the 2022 federal election?",
+            "options": [
+              "The current executive government",
+              "The General Government",
+              "Analysing these relationships",
+              "Gyumri"
+            ],
+            "answer": "The current executive government",
+            "source_url": "https://en.wikipedia.org/wiki/Australian_Government"
+          },
+          {
+            "question": "Which of the following best describes The prime minister?",
+            "options": [
+              "dystopian society of Oceania in the book Nineteen Eighty-Four",
+              "head of the federal government and is a role which exists by constitutional convention, rather than by law",
+              "government of the people, by the people and for the people",
+              "body covering a broad topic of law- examples include the Department of Agriculture and the Department of Justice"
+            ],
+            "answer": "head of the federal government and is a role which exists by constitutional convention, rather than by law",
+            "source_url": "https://en.wikipedia.org/wiki/Australian_Government"
+          }
+        ]
       }
     },
     {
@@ -375,7 +509,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as House of Representatives and the other is the Senate?",
+            "options": [
+              "Communism",
+              "A government",
+              "The prime minister",
+              "One house"
+            ],
+            "answer": "One house",
+            "source_url": "https://en.wikibooks.org/wiki/United_States_Government/The_Three_Branches"
+          },
+          {
+            "question": "Which of the following best describes An executive department?",
+            "options": [
+              "essential element in understanding how society is organised",
+              "good model of self help and initiative of a few people, who can achive a lot",
+              "dystopian society of Oceania in the book Nineteen Eighty-Four",
+              "body covering a broad topic of law- examples include the Department of Agriculture and the Department of Justice"
+            ],
+            "answer": "body covering a broad topic of law- examples include the Department of Agriculture and the Department of Justice",
+            "source_url": "https://en.wikibooks.org/wiki/United_States_Government/The_Three_Branches"
+          },
+          {
+            "question": "What is The General Government?",
+            "options": [
+              "Polish reservation, a great Polish labor camp",
+              "good model of self help and initiative of a few people, who can achive a lot",
+              "House of Representatives and the other is the Senate",
+              "dystopian society of Oceania in the book Nineteen Eighty-Four"
+            ],
+            "answer": "Polish reservation, a great Polish labor camp",
+            "source_url": "https://en.wikipedia.org/wiki/General_Government"
+          },
+          {
+            "question": "Which term is best described as socio-economic system based on the abolition of private property and the holding of the means of production as common property?",
+            "options": [
+              "The General Government",
+              "Bavra",
+              "A fictional example",
+              "Communism"
+            ],
+            "answer": "Communism",
+            "source_url": "https://en.wikiversity.org/wiki/Basic_Government_Systems/Communism"
+          }
+        ]
       }
     }
   ],

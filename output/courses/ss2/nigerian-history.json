@@ -80,7 +80,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as majority religion and shapes the city's institutions, though Christianity is widely practised, especially in the cosmopolitan parts of the city?",
+            "options": [
+              "Their name",
+              "Cardinal Francis Arinze",
+              "Islam",
+              "Mr Eazi also"
+            ],
+            "answer": "Islam",
+            "source_url": "https://en.wikipedia.org/wiki/Ilorin"
+          },
+          {
+            "question": "Which of the following best describes Ilorin?",
+            "options": [
+              "centre of cashew processing in Nigeria; Olam International operates a large cashew plant there",
+              "a vertical bicolour green-white-green; the green stands for agriculture and the white stands for unity and peace",
+              "two main religions practiced in Nigeria",
+              "current republican government of Nigeria"
+            ],
+            "answer": "centre of cashew processing in Nigeria; Olam International operates a large cashew plant there",
+            "source_url": "https://en.wikipedia.org/wiki/Ilorin"
+          },
+          {
+            "question": "What is The Fourth Republic?",
+            "options": [
+              "two main religions practiced in Nigeria",
+              "Catholic cardinal from Nigeria",
+              "current republican government of Nigeria",
+              "a vertical bicolour green-white-green; the green stands for agriculture and the white stands for unity and peace"
+            ],
+            "answer": "current republican government of Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Fourth_Nigerian_Republic"
+          },
+          {
+            "question": "Which term is best described as most populous country in Africa and the sixth most populous in the world?",
+            "options": [
+              "Nigeria",
+              "Afrobeat",
+              "Mr Eazi also",
+              "Islam and Christianity"
+            ],
+            "answer": "Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Demographics_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Roman Catholicism?",
+            "options": [
+              "genre that developed in the 1960s and 1970s, taking influences from Fuji music and highlife, mixed in with American jazz and funk",
+              "largest Christian denomination in Igboland, but Anglicanism is also strong, as are Pentecostalism and other Evangelical denominations",
+              "16 LGAs, including Ikeja, the state capital of Lagos State",
+              "majority religion and shapes the city's institutions, though Christianity is widely practised, especially in the cosmopolitan parts of the city"
+            ],
+            "answer": "largest Christian denomination in Igboland, but Anglicanism is also strong, as are Pentecostalism and other Evangelical denominations",
+            "source_url": "https://en.wikipedia.org/wiki/Demographics_of_Nigeria"
+          }
+        ]
       }
     },
     {
@@ -157,7 +213,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as two main religions practiced in Nigeria?",
+            "options": [
+              "Islam and Christianity",
+              "The accepted flag now",
+              "Nigeria",
+              "Afrobeat"
+            ],
+            "answer": "Islam and Christianity",
+            "source_url": "https://en.wikipedia.org/wiki/Religion_in_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Their name?",
+            "options": [
+              "genre that developed in the 1960s and 1970s, taking influences from Fuji music and highlife, mixed in with American jazz and funk",
+              "his music as 'banku music' to denote the influence Ghana has had on his music (banku is a Ghanaian dish)",
+              "current republican government of Nigeria",
+              "\"a mere man said it\" referring to the narrators of the sayings of Muhammad"
+            ],
+            "answer": "\"a mere man said it\" referring to the narrators of the sayings of Muhammad",
+            "source_url": "https://en.wikipedia.org/wiki/Religion_in_Nigeria"
+          },
+          {
+            "question": "What is Cardinal Francis Arinze?",
+            "options": [
+              "most populous country in Africa and the sixth most populous in the world",
+              "\"a mere man said it\" referring to the narrators of the sayings of Muhammad",
+              "Catholic cardinal from Nigeria",
+              "current republican government of Nigeria"
+            ],
+            "answer": "Catholic cardinal from Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Religion_in_Nigeria"
+          },
+          {
+            "question": "Which term is best described as hot spot for West African music (\"Afrobeats\"); in its recording studios Nigerian stars like Wizkid, Tems, Davido, and Asake have started their careers?",
+            "options": [
+              "The Fourth Republic",
+              "The lagoon city also",
+              "Afrobeat",
+              "Nigeria"
+            ],
+            "answer": "The lagoon city also",
+            "source_url": "https://en.wikipedia.org/wiki/Lagos"
+          },
+          {
+            "question": "Which of the following best describes Present-day Lagos?",
+            "options": [
+              "two main religions practiced in Nigeria",
+              "majority religion and shapes the city's institutions, though Christianity is widely practised, especially in the cosmopolitan parts of the city",
+              "16 LGAs, including Ikeja, the state capital of Lagos State",
+              "Catholic cardinal from Nigeria"
+            ],
+            "answer": "16 LGAs, including Ikeja, the state capital of Lagos State",
+            "source_url": "https://en.wikipedia.org/wiki/Lagos"
+          },
+          {
+            "question": "What is Although there?",
+            "options": [
+              "gambling law in place, many illegal casinos operate in the country",
+              "hot spot for West African music (\"Afrobeats\"); in its recording studios Nigerian stars like Wizkid, Tems, Davido, and Asake have started their careers",
+              "16 LGAs, including Ikeja, the state capital of Lagos State",
+              "largest Christian denomination in Igboland, but Anglicanism is also strong, as are Pentecostalism and other Evangelical denominations"
+            ],
+            "answer": "gambling law in place, many illegal casinos operate in the country",
+            "source_url": "https://en.wikipedia.org/wiki/Gambling_in_Nigeria"
+          }
+        ]
       }
     },
     {
@@ -234,7 +357,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as vertical bicolour green-white-green design, with green representing agriculture and white representing peace and unity?",
+            "options": [
+              "The flag",
+              "Cardinal Francis Arinze",
+              "The accepted flag now",
+              "Islam and Christianity"
+            ],
+            "answer": "The flag",
+            "source_url": "https://en.wikipedia.org/wiki/Flag_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes The accepted flag now?",
+            "options": [
+              "current republican government of Nigeria",
+              "16 LGAs, including Ikeja, the state capital of Lagos State",
+              "two main religions practiced in Nigeria",
+              "a vertical bicolour green-white-green; the green stands for agriculture and the white stands for unity and peace"
+            ],
+            "answer": "a vertical bicolour green-white-green; the green stands for agriculture and the white stands for unity and peace",
+            "source_url": "https://en.wikipedia.org/wiki/Flag_of_Nigeria"
+          },
+          {
+            "question": "What is Afrobeat?",
+            "options": [
+              "a vertical bicolour green-white-green; the green stands for agriculture and the white stands for unity and peace",
+              "\"a mere man said it\" referring to the narrators of the sayings of Muhammad",
+              "gambling law in place, many illegal casinos operate in the country",
+              "genre that developed in the 1960s and 1970s, taking influences from Fuji music and highlife, mixed in with American jazz and funk"
+            ],
+            "answer": "genre that developed in the 1960s and 1970s, taking influences from Fuji music and highlife, mixed in with American jazz and funk",
+            "source_url": "https://en.wikipedia.org/wiki/Afrobeats"
+          },
+          {
+            "question": "Which term is best described as his music as 'banku music' to denote the influence Ghana has had on his music (banku is a Ghanaian dish)?",
+            "options": [
+              "Mr Eazi also",
+              "Afrobeat",
+              "Roman Catholicism",
+              "Ilorin"
+            ],
+            "answer": "Mr Eazi also",
+            "source_url": "https://en.wikipedia.org/wiki/Afrobeats"
+          }
+        ]
       }
     }
   ],

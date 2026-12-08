@@ -1,18 +1,20 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Check, Circle, LoaderCircle, LockKeyhole, Mail, RefreshCw, UserRound } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Circle, GraduationCap, LockKeyhole, Mail, RefreshCw, UserRound } from "lucide-react";
 import { useState, type FormEvent } from "react";
+import { getSecondarySchoolImage, getSecondarySchoolImageAlt } from "@/lib/course-images";
 import styles from "./auth-form.module.css";
 
 type AuthMode = "login" | "signup";
 type FormState = "idle" | "loading" | "resending" | "error" | "success";
 type AuthFormProps = { mode: AuthMode };
-type FieldName = "name" | "email" | "password" | "code";
+type FieldName = "name" | "classLevel" | "email" | "password" | "code";
 
 type ApiResult = { message?: string; error?: string; challengeToken?: string };
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const classLevels = ["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"] as const;
 
 export default function AuthForm({ mode }: AuthFormProps) {
   const [formState, setFormState] = useState<FormState>("idle");
@@ -21,16 +23,18 @@ export default function AuthForm({ mode }: AuthFormProps) {
   const [challengeToken, setChallengeToken] = useState("");
   const [challengeEmail, setChallengeEmail] = useState("");
   const [name, setName] = useState("");
+  const [classLevel, setClassLevel] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [code, setCode] = useState("");
-  const [touched, setTouched] = useState<Record<FieldName, boolean>>({ name: false, email: false, password: false, code: false });
+  const [touched, setTouched] = useState<Record<FieldName, boolean>>({ name: false, classLevel: false, email: false, password: false, code: false });
   const [attempted, setAttempted] = useState(false);
   const isSignup = mode === "signup";
   const normalizedName = name.trim().replace(/\s+/g, " ");
   const normalizedEmail = email.trim().toLowerCase();
   const emailValid = normalizedEmail.length <= 254 && emailPattern.test(normalizedEmail);
   const nameValid = normalizedName.length >= 2 && normalizedName.length <= 120;
+  const classLevelValid = classLevels.some((level) => level === classLevel);
   const passwordRequirements = [
     { label: "At least 8 characters", valid: password.length >= 8 },
     { label: "One uppercase letter", valid: /[A-Z]/.test(password) },
@@ -40,7 +44,9 @@ export default function AuthForm({ mode }: AuthFormProps) {
   ];
   const passwordValid = password.length >= 8 && password.length <= 200 && (!isSignup || passwordRequirements.slice(1, 4).every((item) => item.valid));
   const codeValid = /^\d{6}$/.test(code);
-  const formValid = stage === "verify" ? codeValid : emailValid && passwordValid && (!isSignup || nameValid);
+  const formValid = stage === "verify"
+    ? codeValid
+    : emailValid && passwordValid && (!isSignup || (nameValid && classLevelValid));
   const busy = formState === "loading" || formState === "resending";
 
   function markTouched(field: FieldName) {
@@ -64,6 +70,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
       : normalizedName.length > 120
         ? "Name must be 120 characters or fewer."
         : "";
+  const classLevelError = classLevelValid ? "" : "Choose your current class level.";
   const emailError = normalizedEmail.length === 0
     ? "Email address is required."
     : normalizedEmail.length > 254
@@ -85,12 +92,12 @@ export default function AuthForm({ mode }: AuthFormProps) {
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setAttempted(true);
-    if (!emailValid || !passwordValid || (isSignup && !nameValid)) return;
+    if (!emailValid || !passwordValid || (isSignup && (!nameValid || !classLevelValid))) return;
     setFormState("loading");
     setMessage("");
 
     const payload = {
-      ...(isSignup ? { name: normalizedName } : {}),
+      ...(isSignup ? { name: normalizedName, classLevel } : {}),
       email: normalizedEmail,
       password,
     };
@@ -236,11 +243,40 @@ export default function AuthForm({ mode }: AuthFormProps) {
                 <span className={styles.fieldMeta}><span id="code-error">{showError("code") && !codeValid ? (codeError || "Enter the six-digit code.") : "Enter the 6-digit code from your email."}</span><span id="code-count">{code.length}/6</span></span>
               </div>
             ) : isSignup ? (
+              <>
               <div className={styles.field}>
                 <label htmlFor="account-name">Name</label>
                 <span className={styles.inputWrap}><UserRound size={17} strokeWidth={1.8} /><input id="account-name" name="name" type="text" autoComplete="name" value={name} maxLength={120} placeholder="Your name" aria-invalid={showError("name") && !nameValid} aria-describedby="name-count name-error" onChange={(event) => { setName(event.target.value); clearMessageOnEdit(); }} onBlur={() => { setName((value) => value.trim().replace(/\s+/g, " ")); markTouched("name"); }} /></span>
                 <span className={styles.fieldMeta}><span id="name-error" className={showError("name") && nameError ? styles.inlineError : ""}>{showError("name") && nameError ? nameError : "Use the name you want shown on your learning account."}</span><span id="name-count">{name.length}/120</span></span>
               </div>
+              <div className={styles.field}>
+                <label htmlFor="account-class-level">Current class</label>
+                <span className={styles.inputWrap}>
+                  <GraduationCap size={17} strokeWidth={1.8} aria-hidden="true" />
+                  <select
+                    id="account-class-level"
+                    name="classLevel"
+                    value={classLevel}
+                    required
+                    aria-invalid={showError("classLevel") && !classLevelValid}
+                    aria-describedby="class-level-error"
+                    onChange={(event) => {
+                      setClassLevel(event.target.value);
+                      clearMessageOnEdit();
+                    }}
+                    onBlur={() => markTouched("classLevel")}
+                  >
+                    <option value="">Choose your class</option>
+                    {classLevels.map((level) => <option value={level} key={level}>{level}</option>)}
+                  </select>
+                </span>
+                <span id="class-level-error" className={`${styles.fieldMeta} ${showError("classLevel") && classLevelError ? styles.inlineError : ""}`}>
+                  {showError("classLevel") && classLevelError
+                    ? classLevelError
+                    : "You can update this later from your profile."}
+                </span>
+              </div>
+              </>
             ) : null}
             {stage === "credentials" ? (
               <>
@@ -280,14 +316,14 @@ export default function AuthForm({ mode }: AuthFormProps) {
 
             <button className={styles.submitButton} type="submit" disabled={!formValid || busy || (isSignup && stage === "credentials" && formState === "success")}>
               {formState === "loading"
-                ? <><LoaderCircle className={styles.spinner} size={17} aria-hidden="true" /> {stage === "verify" ? "Verifying code…" : isSignup ? "Creating account…" : "Checking details…"}</>
+                ? <><span className={`${styles.loadingSkeleton} ${styles.submitSkeleton} shimmer-skeleton`} aria-hidden="true" /> {stage === "verify" ? "Verifying code…" : isSignup ? "Creating account…" : "Checking details…"}</>
                 : formState === "resending"
-                  ? <><LoaderCircle className={styles.spinner} size={17} aria-hidden="true" /> Sending a new code…</>
+                  ? <><span className={`${styles.loadingSkeleton} ${styles.submitSkeleton} shimmer-skeleton`} aria-hidden="true" /> Sending a new code…</>
                 : isSignup && stage === "credentials" && formState === "success"
                   ? <>Account created <Check size={16} /></>
                 : <>{stage === "verify" ? "Verify code" : isSignup ? "Create account" : "Continue"} <ArrowRight size={16} /></>}
             </button>
-            {busy ? <p className={styles.pendingState} role="status"><LoaderCircle className={styles.spinner} size={15} aria-hidden="true" /> Working securely…</p> : null}
+            {busy ? <p className={styles.pendingState} role="status"><span className={`${styles.loadingSkeleton} shimmer-skeleton`} aria-hidden="true" /> Working securely…</p> : null}
           </form>
 
           {stage === "verify" ? (
@@ -301,13 +337,12 @@ export default function AuthForm({ mode }: AuthFormProps) {
             {isSignup ? "Already have an account? " : "New to School Note? "}
             <Link href={isSignup ? "/login" : "/signup"}>{isSignup ? "Log in" : "Create an account"}</Link>
           </p>
-          <p className={styles.privacyNote}>Your password is sent only to the configured authentication service over the app’s server-side route.</p>
           </>
           )}
         </div>
 
         <aside className={styles.sidePanel}>
-          <img className={styles.schoolPhoto} src="/media/course-images/photo-1503676260728-1c00da094a0b.jpg" alt="Secondary school students studying together in a classroom" />
+          <img className={styles.schoolPhoto} src={getSecondarySchoolImage("auth")} alt={getSecondarySchoolImageAlt("auth")} />
           <span className={styles.panelIcon}><LockKeyhole size={20} strokeWidth={1.7} /></span>
           <p className={styles.sideEyebrow}>SECONDARY SCHOOL LEARNING</p>
           <h2>Courses, lessons, and assessments.</h2>

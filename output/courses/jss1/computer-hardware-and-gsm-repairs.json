@@ -126,7 +126,206 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as technology that uses one core but adds a virtual processor to an additional thread at the same time?",
+            "options": [
+              "Hyper Threading Hyper Threading",
+              "An important subtopic",
+              "Computer science",
+              "A device driver"
+            ],
+            "answer": "Hyper Threading Hyper Threading",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Hardware"
+          },
+          {
+            "question": "Which of the following best describes LCDs?",
+            "options": [
+              "more recent development, and are gradually replacing CRTs as they become more affordable",
+              "graphics processing unit",
+              "different thread priority schemes that can be used by the scheduler",
+              "part of physics and electrical engineering"
+            ],
+            "answer": "more recent development, and are gradually replacing CRTs as they become more affordable",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Hardware"
+          },
+          {
+            "question": "What is VGA?",
+            "options": [
+              "older analog standard which almost every monitor still supports",
+              "part of physics and electrical engineering",
+              "home of I/O in a computer",
+              "different thread priority schemes that can be used by the scheduler"
+            ],
+            "answer": "older analog standard which almost every monitor still supports",
+            "source_url": "https://en.wikiversity.org/wiki/Computer_Hardware/Introduction"
+          },
+          {
+            "question": "Which term is best described as home of I/O in a computer?",
+            "options": [
+              "Cost",
+              "The motherboard",
+              "Hyper Threading Hyper Threading",
+              "A bus"
+            ],
+            "answer": "The motherboard",
+            "source_url": "https://en.wikiversity.org/wiki/Computer_hardware_and_software"
+          },
+          {
+            "question": "Which of the following best describes The motherboard?",
+            "options": [
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+              "piece of hardware that makes connections in the right places between all of the other components in a computer",
+              "part of physics and electrical engineering",
+              "list of instructions the computer has to perform"
+            ],
+            "answer": "piece of hardware that makes connections in the right places between all of the other components in a computer",
+            "source_url": "https://en.wikiversity.org/wiki/Computer_hardware_and_software"
+          },
+          {
+            "question": "What is The motherboard?",
+            "options": [
+              "piece of hardware that makes connections in the right places between all of the other components in a computer",
+              "using a larger instruction set to minimize the number of instructions the machines need to use",
+              "different thread priority schemes that can be used by the scheduler",
+              "part of physics and electrical engineering"
+            ],
+            "answer": "piece of hardware that makes connections in the right places between all of the other components in a computer",
+            "source_url": "https://en.wikiversity.org/wiki/Computer_Hardware_Types"
+          },
+          {
+            "question": "Which term is best described as communication system that transfers data between components inside a computer, or between computers?",
+            "options": [
+              "A computer",
+              "A bus",
+              "A computer mouse",
+              "Electronics"
+            ],
+            "answer": "A bus",
+            "source_url": "https://en.wikiversity.org/wiki/Computer_Hardware_Types"
+          },
+          {
+            "question": "Which of the following best describes This person?",
+            "options": [
+              "data using the binary numeral system",
+              "mobile phone inventor Martin Cooper",
+              "using a larger instruction set to minimize the number of instructions the machines need to use",
+              "study of how to control the flow of electrons"
+            ],
+            "answer": "mobile phone inventor Martin Cooper",
+            "source_url": "https://en.wikibooks.org/wiki/Transportation_Deployment_Casebook/2018/China_Mobile_phone_(1987-2016)"
+          },
+          {
+            "question": "What is Computer hardware?",
+            "options": [
+              "piece of hardware that makes connections in the right places between all of the other components in a computer",
+              "same physical size as the HW2.5 board, but carries more components",
+              "the physical parts or components of a computer",
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer"
+            ],
+            "answer": "the physical parts or components of a computer",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which term is best described as collection and manipulation of items of data to produce meaningful information?",
+            "options": [
+              "Data processing",
+              "VGA",
+              "A computer",
+              "Serial substitution"
+            ],
+            "answer": "Data processing",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which of the following best describes A modern digital computer?",
+            "options": [
+              "to read information from a keyboard, a storage device like a hard drive, or a sensor",
+              "graphics processing unit",
+              "communication system that transfers data between components inside a computer, or between computers",
+              "data using the binary numeral system"
+            ],
+            "answer": "data using the binary numeral system",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "What is The byte?",
+            "options": [
+              "to read information from a keyboard, a storage device like a hard drive, or a sensor",
+              "logical, systematic search for the source of a problem so that it can be solved, and so the product or process can be made operational again",
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+              "older analog standard which almost every monitor still supports"
+            ],
+            "answer": "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which term is best described as logical, systematic search for the source of a problem so that it can be solved, and so the product or process can be made operational again?",
+            "options": [
+              "Troubleshooting",
+              "A device driver",
+              "An important subtopic",
+              "The computer"
+            ],
+            "answer": "Troubleshooting",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which of the following best describes Serial substitution?",
+            "options": [
+              "DRAM, and is distinct from caches and scratchpads",
+              "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+              "separating a larger system into two or more subsystems to isolate and identify problems and causes",
+              "thing that lets people communicate between their computers"
+            ],
+            "answer": "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "What is Bisection?",
+            "options": [
+              "communication system that transfers data between components inside a computer, or between computers",
+              "data using the binary numeral system",
+              "DRAM, and is distinct from caches and scratchpads",
+              "separating a larger system into two or more subsystems to isolate and identify problems and causes"
+            ],
+            "answer": "separating a larger system into two or more subsystems to isolate and identify problems and causes",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which term is best described as program that lets the operating system communicate with specific computer hardware?",
+            "options": [
+              "This person",
+              "LCDs",
+              "A device driver",
+              "The Internet"
+            ],
+            "answer": "A device driver",
+            "source_url": "https://simple.wikipedia.org/wiki/Device_driver"
+          },
+          {
+            "question": "Which of the following best describes CISC?",
+            "options": [
+              "piece of hardware that makes connections in the right places between all of the other components in a computer",
+              "using a larger instruction set to minimize the number of instructions the machines need to use",
+              "data using the binary numeral system",
+              "home of I/O in a computer"
+            ],
+            "answer": "using a larger instruction set to minimize the number of instructions the machines need to use",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_hardware"
+          },
+          {
+            "question": "What is Cost?",
+            "options": [
+              "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+              "particular concern with these systems, with designers often choosing the cheapest option that satisfies the performance requirements",
+              "logical, systematic search for the source of a problem so that it can be solved, and so the product or process can be made operational again",
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer"
+            ],
+            "answer": "particular concern with these systems, with designers often choosing the cheapest option that satisfies the performance requirements",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_hardware"
+          }
+        ]
       }
     },
     {
@@ -249,7 +448,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as critically important, integral component of modern industrial technology?",
+            "options": [
+              "A computer mouse",
+              "The Internet",
+              "Computing",
+              "Data processing"
+            ],
+            "answer": "Computing",
+            "source_url": "https://en.wikiversity.org/wiki/English-Chinese/Computer"
+          },
+          {
+            "question": "Which of the following best describes A common example?",
+            "options": [
+              "mobile phone inventor Martin Cooper",
+              "home of I/O in a computer",
+              "graphics processing unit",
+              "piece of hardware that makes connections in the right places between all of the other components in a computer"
+            ],
+            "answer": "graphics processing unit",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_computer_hardware_terms"
+          },
+          {
+            "question": "What is Main memory usually?",
+            "options": [
+              "to read information from a keyboard, a storage device like a hard drive, or a sensor",
+              "graphics processing unit",
+              "program that lets the operating system communicate with specific computer hardware",
+              "DRAM, and is distinct from caches and scratchpads"
+            ],
+            "answer": "DRAM, and is distinct from caches and scratchpads",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_computer_hardware_terms"
+          },
+          {
+            "question": "Which term is best described as older analog standard which almost every monitor still supports?",
+            "options": [
+              "Bisection",
+              "The byte",
+              "VGA",
+              "The computer"
+            ],
+            "answer": "VGA",
+            "source_url": "https://en.wikiversity.org/wiki/Computer_Hardware/Introduction"
+          },
+          {
+            "question": "Which of the following best describes Computer science?",
+            "options": [
+              "science of information",
+              "study of how to control the flow of electrons",
+              "older analog standard which almost every monitor still supports",
+              "a piece of software that directly controls a piece of hardware"
+            ],
+            "answer": "science of information",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_science"
+          },
+          {
+            "question": "What is A computer mouse?",
+            "options": [
+              "separating a larger system into two or more subsystems to isolate and identify problems and causes",
+              "same physical size as the HW2.5 board, but carries more components",
+              "list of instructions the computer has to perform",
+              "input device which is used with a computer or a laptop"
+            ],
+            "answer": "input device which is used with a computer or a laptop",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_mouse"
+          },
+          {
+            "question": "Which term is best described as handheld hardware input device that controls a cursor in a GUI and can move and select text, icons, files, and folders?",
+            "options": [
+              "This person",
+              "Computer hardware",
+              "A computer mouse",
+              "Cost"
+            ],
+            "answer": "A computer mouse",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_mouse"
+          },
+          {
+            "question": "Which of the following best describes A computer port?",
+            "options": [
+              "technology that uses one core but adds a virtual processor to an additional thread at the same time",
+              "that it is possible to tell this particular computer anything that it is mathematically possible to tell a computer",
+              "hardware piece on a computer where an electrical connector can be plugged to link the device to external devices, such as another computer, a peripheral device or network equipment",
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer"
+            ],
+            "answer": "hardware piece on a computer where an electrical connector can be plugged to link the device to external devices, such as another computer, a peripheral device or network equipment",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_port_(hardware)"
+          }
+        ]
       }
     },
     {
@@ -372,7 +660,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Mobileye EyeQ3; as implemented, this chip is built on a 40 nm process with a TDP of 2.5 W and a clock speed of 500 MHz?",
+            "options": [
+              "An important subtopic",
+              "The byte",
+              "Computing",
+              "The computer"
+            ],
+            "answer": "The computer",
+            "source_url": "https://en.wikipedia.org/wiki/Tesla_Autopilot_hardware"
+          },
+          {
+            "question": "Which of the following best describes The HW3 system board?",
+            "options": [
+              "same physical size as the HW2.5 board, but carries more components",
+              "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+              "part of physics and electrical engineering",
+              "separating a larger system into two or more subsystems to isolate and identify problems and causes"
+            ],
+            "answer": "same physical size as the HW2.5 board, but carries more components",
+            "source_url": "https://en.wikipedia.org/wiki/Tesla_Autopilot_hardware"
+          },
+          {
+            "question": "What is Electronics?",
+            "options": [
+              "study of how to control the flow of electrons",
+              "machine that uses electronics to input, process, store, and output data",
+              "same physical size as the HW2.5 board, but carries more components",
+              "piece of hardware that makes connections in the right places between all of the other components in a computer"
+            ],
+            "answer": "study of how to control the flow of electrons",
+            "source_url": "https://en.wikiversity.org/wiki/English-Chinese/Electronics"
+          },
+          {
+            "question": "Which term is best described as part of physics and electrical engineering?",
+            "options": [
+              "Data processing",
+              "Electronics",
+              "The Internet",
+              "Main memory usually"
+            ],
+            "answer": "Electronics",
+            "source_url": "https://en.wikiversity.org/wiki/English-Chinese/Electronics"
+          },
+          {
+            "question": "Which of the following best describes A computer?",
+            "options": [
+              "that it is possible to tell this particular computer anything that it is mathematically possible to tell a computer",
+              "science of information",
+              "DRAM, and is distinct from caches and scratchpads",
+              "machine that uses electronics to input, process, store, and output data"
+            ],
+            "answer": "machine that uses electronics to input, process, store, and output data",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "question": "What is Input of data?",
+            "options": [
+              "communication system that transfers data between components inside a computer, or between computers",
+              "to read information from a keyboard, a storage device like a hard drive, or a sensor",
+              "more recent development, and are gradually replacing CRTs as they become more affordable",
+              "that it is possible to tell this particular computer anything that it is mathematically possible to tell a computer"
+            ],
+            "answer": "to read information from a keyboard, a storage device like a hard drive, or a sensor",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "question": "Which term is best described as list of instructions the computer has to perform?",
+            "options": [
+              "Main memory usually",
+              "VGA",
+              "A computer program",
+              "Serial substitution"
+            ],
+            "answer": "A computer program",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "few of the computers they built: Konrad Zuse's electromechanical \"Z machines\"",
+              "that it is possible to tell this particular computer anything that it is mathematically possible to tell a computer",
+              "using \"Yes\" and \"No.\" to add numbers together",
+              "logical, systematic search for the source of a problem so that it can be solved, and so the product or process can be made operational again"
+            ],
+            "answer": "few of the computers they built: Konrad Zuse's electromechanical \"Z machines\"",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "question": "What is Binary arithmetic?",
+            "options": [
+              "using \"Yes\" and \"No.\" to add numbers together",
+              "same physical size as the HW2.5 board, but carries more components",
+              "set of instructions that the computer follows",
+              "using a larger instruction set to minimize the number of instructions the machines need to use"
+            ],
+            "answer": "using \"Yes\" and \"No.\" to add numbers together",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "question": "Which term is best described as that it is possible to tell this particular computer anything that it is mathematically possible to tell a computer?",
+            "options": [
+              "Turing complete",
+              "Computer hardware",
+              "A common example",
+              "Data processing"
+            ],
+            "answer": "Turing complete",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "question": "Which of the following best describes The Internet?",
+            "options": [
+              "list of instructions the computer has to perform",
+              "a piece of software that directly controls a piece of hardware",
+              "particular concern with these systems, with designers often choosing the cheapest option that satisfies the performance requirements",
+              "thing that lets people communicate between their computers"
+            ],
+            "answer": "thing that lets people communicate between their computers",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "question": "What is An important subtopic?",
+            "options": [
+              "that it is possible to tell this particular computer anything that it is mathematically possible to tell a computer",
+              "more recent development, and are gradually replacing CRTs as they become more affordable",
+              "different thread priority schemes that can be used by the scheduler",
+              "critically important, integral component of modern industrial technology"
+            ],
+            "answer": "different thread priority schemes that can be used by the scheduler",
+            "source_url": "https://en.wikipedia.org/wiki/Multithreading_(computer_architecture)"
+          },
+          {
+            "question": "Which term is best described as set of instructions that the computer follows?",
+            "options": [
+              "Main memory usually",
+              "Here",
+              "Software",
+              "A bus"
+            ],
+            "answer": "Software",
+            "source_url": "https://simple.wikipedia.org/wiki/Software"
+          },
+          {
+            "question": "Which of the following best describes Firmware usually?",
+            "options": [
+              "study of how to control the flow of electrons",
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+              "handheld hardware input device that controls a cursor in a GUI and can move and select text, icons, files, and folders",
+              "a piece of software that directly controls a piece of hardware"
+            ],
+            "answer": "a piece of software that directly controls a piece of hardware",
+            "source_url": "https://simple.wikipedia.org/wiki/Software"
+          }
+        ]
       }
     }
   ],

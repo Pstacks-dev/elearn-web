@@ -80,7 +80,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Arabic equivalence of English technical terms used?",
+            "options": [
+              "Sufism",
+              "The Sufi",
+              "Islamic studies",
+              "The following"
+            ],
+            "answer": "The following",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Glossary"
+          },
+          {
+            "question": "Which of the following best describes Constitution of Medina?",
+            "options": [
+              "first religion-neutral charter in history between Believers, Jews, Christian and Others since the Ancient Islam Charter",
+              "Arabic equivalence of English technical terms used",
+              "second largest religion after Christianity in many European countries, and is slowly catching up to that status in the Americas",
+              "movement to return to the Prophet's example of Civil State and the universality of Islam"
+            ],
+            "answer": "first religion-neutral charter in history between Believers, Jews, Christian and Others since the Ancient Islam Charter",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Glossary"
+          },
+          {
+            "question": "What is The Post-Modern Islam?",
+            "options": [
+              "Arabic equivalence of English technical terms used",
+              "Trinity in Al-Ma'ida 5:73 which says \"They have certainly disbelieved who say, \"Allah is the third of three.\" And there is no god except one God",
+              "final prophet, and that the Qur'an was given to him by Gabriel",
+              "movement to return to the Prophet's example of Civil State and the universality of Islam"
+            ],
+            "answer": "movement to return to the Prophet's example of Civil State and the universality of Islam",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Glossary"
+          },
+          {
+            "question": "Which term is best described as pure Darwinism that totally rejects the existence of The Creator?",
+            "options": [
+              "The Quran itself",
+              "The exception",
+              "Assuming partnership with God",
+              "The Quran"
+            ],
+            "answer": "The exception",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Glossary"
+          },
+          {
+            "question": "Which of the following best describes Assuming partnership with God?",
+            "options": [
+              "movement to return to the Prophet's example of Civil State and the universality of Islam",
+              "highest violation possible against the moral code",
+              "normal part of daily life for most people in Muslim countries",
+              "mystic tradition with individual schools within Islam"
+            ],
+            "answer": "highest violation possible against the moral code",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Glossary"
+          },
+          {
+            "question": "What is The payment of zakat?",
+            "options": [
+              "obligation for all Muslims",
+              "branch Sunnism that focuses more on the spiritual and mystic elements of Islam",
+              "final messenger of all messengers that are sent before him",
+              "mystic tradition with individual schools within Islam"
+            ],
+            "answer": "obligation for all Muslims",
+            "source_url": "https://en.wikiversity.org/wiki/Islam/5_Pillars"
+          },
+          {
+            "question": "Which term is best described as exacting act of deeply personal worship in which Muslims seek a raised level of closeness to God?",
+            "options": [
+              "Being called to solah",
+              "The fast",
+              "Constitution of Medina",
+              "Assuming partnership with God"
+            ],
+            "answer": "The fast",
+            "source_url": "https://en.wikiversity.org/wiki/Islam/5_Pillars"
+          }
+        ]
       }
     },
     {
@@ -157,7 +235,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as mystic tradition with individual schools within Islam?",
+            "options": [
+              "Sufism",
+              "Islamic studies",
+              "Islam",
+              "They believe that he"
+            ],
+            "answer": "Sufism",
+            "source_url": "https://en.wikiversity.org/wiki/Islam/Sufism_and_Islamic_Mysticism"
+          },
+          {
+            "question": "Which of the following best describes Wahhabism?",
+            "options": [
+              "term that can mean two different things",
+              "term used to describe a movement of Islamic reform based on the teachings of Muhammad ibn Abd al Wahhab (1703–1792)",
+              "obligation for all Muslims",
+              "first religion-neutral charter in history between Believers, Jews, Christian and Others since the Ancient Islam Charter"
+            ],
+            "answer": "term used to describe a movement of Islamic reform based on the teachings of Muhammad ibn Abd al Wahhab (1703–1792)",
+            "source_url": "https://en.wikiversity.org/wiki/Islam/Wahhabism"
+          }
+        ]
       }
     },
     {
@@ -234,7 +335,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as term that can mean two different things?",
+            "options": [
+              "Islamic studies",
+              "The Quran itself",
+              "Assuming partnership with God",
+              "Wahhabism"
+            ],
+            "answer": "Islamic studies",
+            "source_url": "https://simple.wikipedia.org/wiki/Islamic_studies"
+          },
+          {
+            "question": "Which of the following best describes Christianity and Islam?",
+            "options": [
+              "final prophet, and that the Qur'an was given to him by Gabriel",
+              "central point of reference and is a link which connects humanity with God",
+              "Trinity in Al-Ma'ida 5:73 which says \"They have certainly disbelieved who say, \"Allah is the third of three.\" And there is no god except one God",
+              "two largest religions in the world, with approximately 2.3 billion and 2 billion adherents, respectively"
+            ],
+            "answer": "two largest religions in the world, with approximately 2.3 billion and 2 billion adherents, respectively",
+            "source_url": "https://en.wikipedia.org/wiki/Christianity_and_Islam"
+          },
+          {
+            "question": "What is The Quran itself?",
+            "options": [
+              "Trinity in Al-Ma'ida 5:73 which says \"They have certainly disbelieved who say, \"Allah is the third of three.\" And there is no god except one God",
+              "two largest religions in the world, with approximately 2.3 billion and 2 billion adherents, respectively",
+              "exacting act of deeply personal worship in which Muslims seek a raised level of closeness to God",
+              "term used to describe a movement of Islamic reform based on the teachings of Muhammad ibn Abd al Wahhab (1703–1792)"
+            ],
+            "answer": "Trinity in Al-Ma'ida 5:73 which says \"They have certainly disbelieved who say, \"Allah is the third of three.\" And there is no god except one God",
+            "source_url": "https://en.wikipedia.org/wiki/Christianity_and_Islam"
+          },
+          {
+            "question": "Which term is best described as Lamb of God who takes away the sins of the world (John 1:29), and God has laid on Him the iniquity of us all (Isaiah 53:6)?",
+            "options": [
+              "The Sufi",
+              "The following",
+              "He alone",
+              "They believe that he"
+            ],
+            "answer": "He alone",
+            "source_url": "https://en.wikipedia.org/wiki/Christianity_and_Islam"
+          },
+          {
+            "question": "Which of the following best describes The word Islam?",
+            "options": [
+              "submitting to the will of God",
+              "term used to describe a movement of Islamic reform based on the teachings of Muhammad ibn Abd al Wahhab (1703–1792)",
+              "exacting act of deeply personal worship in which Muslims seek a raised level of closeness to God",
+              "final messenger of all messengers that are sent before him"
+            ],
+            "answer": "submitting to the will of God",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          },
+          {
+            "question": "What is Muslims believe Muhammad?",
+            "options": [
+              "Lamb of God who takes away the sins of the world (John 1:29), and God has laid on Him the iniquity of us all (Isaiah 53:6)",
+              "pure Darwinism that totally rejects the existence of The Creator",
+              "final prophet, and that the Qur'an was given to him by Gabriel",
+              "branch Sunnism that focuses more on the spiritual and mystic elements of Islam"
+            ],
+            "answer": "final prophet, and that the Qur'an was given to him by Gabriel",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          },
+          {
+            "question": "Which term is best described as final messenger of all messengers that are sent before him?",
+            "options": [
+              "The Sufi",
+              "Islam",
+              "They believe that he",
+              "Being called to solah"
+            ],
+            "answer": "They believe that he",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          },
+          {
+            "question": "Which of the following best describes The Quran?",
+            "options": [
+              "submitting to the will of God",
+              "central point of reference and is a link which connects humanity with God",
+              "final messenger of all messengers that are sent before him",
+              "term that can mean two different things"
+            ],
+            "answer": "central point of reference and is a link which connects humanity with God",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          },
+          {
+            "question": "What is A Hafiz?",
+            "options": [
+              "normal part of daily life for most people in Muslim countries",
+              "Muslim who has memorised the Quran and can accurately say every word in the Quran without flipping a single page and apply them to daily life",
+              "exacting act of deeply personal worship in which Muslims seek a raised level of closeness to God",
+              "two largest religions in the world, with approximately 2.3 billion and 2 billion adherents, respectively"
+            ],
+            "answer": "Muslim who has memorised the Quran and can accurately say every word in the Quran without flipping a single page and apply them to daily life",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          },
+          {
+            "question": "Which term is best described as normal part of daily life for most people in Muslim countries?",
+            "options": [
+              "Being called to solah",
+              "The Post-Modern Islam",
+              "Muslims believe Muhammad",
+              "Christianity and Islam"
+            ],
+            "answer": "Being called to solah",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          },
+          {
+            "question": "Which of the following best describes Islam?",
+            "options": [
+              "Arabic equivalence of English technical terms used",
+              "second largest religion after Christianity in many European countries, and is slowly catching up to that status in the Americas",
+              "Trinity in Al-Ma'ida 5:73 which says \"They have certainly disbelieved who say, \"Allah is the third of three.\" And there is no god except one God",
+              "term that can mean two different things"
+            ],
+            "answer": "second largest religion after Christianity in many European countries, and is slowly catching up to that status in the Americas",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          },
+          {
+            "question": "What is The Sufi?",
+            "options": [
+              "pure Darwinism that totally rejects the existence of The Creator",
+              "branch Sunnism that focuses more on the spiritual and mystic elements of Islam",
+              "final messenger of all messengers that are sent before him",
+              "final prophet, and that the Qur'an was given to him by Gabriel"
+            ],
+            "answer": "branch Sunnism that focuses more on the spiritual and mystic elements of Islam",
+            "source_url": "https://simple.wikipedia.org/wiki/Islam"
+          }
+        ]
       }
     }
   ],

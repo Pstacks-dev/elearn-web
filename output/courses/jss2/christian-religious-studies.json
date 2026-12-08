@@ -124,7 +124,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as majestic proclamation that God, whoever he is, does not change?",
+            "options": [
+              "The Chronicles of Narnia",
+              "This declaration",
+              "John 15",
+              "John 1"
+            ],
+            "answer": "This declaration",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Christian_Theology/Immutability"
+          },
+          {
+            "question": "Which of the following best describes The Son?",
+            "options": [
+              "heir of the Father, and God has given all power and authority to Jesus",
+              "majestic proclamation that God, whoever he is, does not change",
+              "largest non-united Lutheran Christian denomination in the world (see list of Christian denominations by number of members)",
+              "series of seven fantasy novels for children written by C"
+            ],
+            "answer": "heir of the Father, and God has given all power and authority to Jesus",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Christian_art/Primitive"
+          }
+        ]
       }
     },
     {
@@ -245,7 +268,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as largest non-united Lutheran Christian denomination in the world (see list of Christian denominations by number of members)?",
+            "options": [
+              "John 14",
+              "The Ethiopian Lutheran denomination",
+              "Eschatology",
+              "John 18"
+            ],
+            "answer": "The Ethiopian Lutheran denomination",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Ethiopian%E2%80%93Eritrean_Evangelicalism"
+          },
+          {
+            "question": "Which of the following best describes The Chronicles of Narnia?",
+            "options": [
+              "majestic proclamation that God, whoever he is, does not change",
+              "heir of the Father, and God has given all power and authority to Jesus",
+              "series of seven fantasy novels for children written by C",
+              "largest non-united Lutheran Christian denomination in the world (see list of Christian denominations by number of members)"
+            ],
+            "answer": "series of seven fantasy novels for children written by C",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Famous_works_of_fiction/Chronicles_of_Narnia"
+          },
+          {
+            "question": "What is Screwtape?",
+            "options": [
+              "largest non-united Lutheran Christian denomination in the world (see list of Christian denominations by number of members)",
+              "upper-level functionary in the complex bureaucracy of the underworld",
+              "series of seven fantasy novels for children written by C",
+              "heir of the Father, and God has given all power and authority to Jesus"
+            ],
+            "answer": "upper-level functionary in the complex bureaucracy of the underworld",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Famous_works_of_fiction/The_Screwtape_Letters"
+          }
+        ]
       }
     },
     {

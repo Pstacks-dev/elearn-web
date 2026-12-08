@@ -124,7 +124,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as the fruits of certain species becoming ripe in June?",
+            "options": [
+              "Camouflage",
+              "The vascular cambium",
+              "Juneberry",
+              "The mandibles"
+            ],
+            "answer": "Juneberry",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Amelanchier"
+          },
+          {
+            "question": "Which of the following best describes The fruit?",
+            "options": [
+              "common folk remedy used for removing warts",
+              "the fruits of certain species becoming ripe in June",
+              "perpetually growing layer of a tree's trunk beneath the bark that makes it increase in diameter each year",
+              "berry-like pome, red to purple to nearly black at maturity, 5–15 mm diameter, insipid to delectably sweet, maturing in summer"
+            ],
+            "answer": "berry-like pome, red to purple to nearly black at maturity, 5–15 mm diameter, insipid to delectably sweet, maturing in summer",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Amelanchier"
+          },
+          {
+            "question": "What is Milkweed?",
+            "options": [
+              "pair of hard, often tooth-like structures that move horizontally to grasp, crush, or cut food or enemies (see Defence, below)",
+              "the fruits of certain species becoming ripe in June",
+              "common folk remedy used for removing warts",
+              "excellent nectar source for attracting pollinators and beneficial insects"
+            ],
+            "answer": "common folk remedy used for removing warts",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Asclepias"
+          }
+        ]
       }
     },
     {
@@ -245,7 +279,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as excellent nectar source for attracting pollinators and beneficial insects?",
+            "options": [
+              "Camouflage",
+              "Milkweed",
+              "In the garden they",
+              "Juneberry"
+            ],
+            "answer": "In the garden they",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Aster"
+          },
+          {
+            "question": "What is Although bamboo?",
+            "options": [
+              "the fruits of certain species becoming ripe in June",
+              "grass, many of the larger bamboos are very tree-like in appearance and they are sometimes called \"bamboo trees\"",
+              "perpetually growing layer of a tree's trunk beneath the bark that makes it increase in diameter each year",
+              "primary diet for many species"
+            ],
+            "answer": "grass, many of the larger bamboos are very tree-like in appearance and they are sometimes called \"bamboo trees\"",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Bamboo"
+          },
+          {
+            "question": "Which term is best described as perpetually growing layer of a tree's trunk beneath the bark that makes it increase in diameter each year?",
+            "options": [
+              "The vascular cambium",
+              "Juneberry",
+              "The ladybird",
+              "Milkweed"
+            ],
+            "answer": "The vascular cambium",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Bamboo"
+          },
+          {
+            "question": "Which of the following best describes The mandibles?",
+            "options": [
+              "glossy bright red to orange-red, ovoid berry 7–10 mm long and 4–7 mm broad, containing a single seed",
+              "pair of hard, often tooth-like structures that move horizontally to grasp, crush, or cut food or enemies (see Defence, below)",
+              "berry-like pome, red to purple to nearly black at maturity, 5–15 mm diameter, insipid to delectably sweet, maturing in summer",
+              "very familiar beetle with red and black markings, whilst its larvae are initially small and spidery, growing up to 17 mm long"
+            ],
+            "answer": "pair of hard, often tooth-like structures that move horizontally to grasp, crush, or cut food or enemies (see Defence, below)",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Beetles"
+          },
+          {
+            "question": "What is Camouflage?",
+            "options": [
+              "the fruits of certain species becoming ripe in June",
+              "excellent nectar source for attracting pollinators and beneficial insects",
+              "a specific symptom that can be expressed by plants in response to infection by a plant pathogenic organism",
+              "the use of colouration or shape to blend into the surrounding environment"
+            ],
+            "answer": "the use of colouration or shape to blend into the surrounding environment",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Beetles"
+          },
+          {
+            "question": "Which term is best described as primary diet for many species?",
+            "options": [
+              "The ladybird",
+              "Although bamboo",
+              "The fruit",
+              "Decaying organic matter"
+            ],
+            "answer": "Decaying organic matter",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Beetles"
+          }
+        ]
       }
     },
     {
@@ -366,7 +467,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as glossy bright red to orange-red, ovoid berry 7–10 mm long and 4–7 mm broad, containing a single seed?",
+            "options": [
+              "Camouflage",
+              "The ladybird",
+              "Decaying organic matter",
+              "The fruit"
+            ],
+            "answer": "The fruit",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Berberis_thunbergii"
+          },
+          {
+            "question": "Which of the following best describes The ladybird?",
+            "options": [
+              "very familiar beetle with red and black markings, whilst its larvae are initially small and spidery, growing up to 17 mm long",
+              "grass, many of the larger bamboos are very tree-like in appearance and they are sometimes called \"bamboo trees\"",
+              "the fruits of certain species becoming ripe in June",
+              "pair of hard, often tooth-like structures that move horizontally to grasp, crush, or cut food or enemies (see Defence, below)"
+            ],
+            "answer": "very familiar beetle with red and black markings, whilst its larvae are initially small and spidery, growing up to 17 mm long",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Biological_Pest_Control"
+          },
+          {
+            "question": "What is Blight?",
+            "options": [
+              "the use of colouration or shape to blend into the surrounding environment",
+              "perpetually growing layer of a tree's trunk beneath the bark that makes it increase in diameter each year",
+              "a specific symptom that can be expressed by plants in response to infection by a plant pathogenic organism",
+              "primary diet for many species"
+            ],
+            "answer": "a specific symptom that can be expressed by plants in response to infection by a plant pathogenic organism",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Blights"
+          }
+        ]
       }
     }
   ],

@@ -91,7 +91,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Nigerian bandit conflict, in which gangs carry out attacks, mostly in the northwest?",
+            "options": [
+              "Another",
+              "Their nearest linguistic relatives",
+              "The main rivers",
+              "Colonialism"
+            ],
+            "answer": "Another",
+            "source_url": "https://simple.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "Which of the following best describes The main rivers?",
+            "options": [
+              "multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages",
+              "Niger and the Benue River",
+              "Nigerian bandit conflict, in which gangs carry out attacks, mostly in the northwest",
+              "50th-largest export market for U.S"
+            ],
+            "answer": "Niger and the Benue River",
+            "source_url": "https://simple.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "What is Of note?",
+            "options": [
+              "multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages",
+              "violent social group that arose, partly in response to the social and economic deprivation of Nigeria's northeastern population",
+              "evidence of a thriving glass bead industry in Ile-Ife",
+              "largest ethnic group in the southeast, with the Efik, Ibibio, and Ijaw comprising a substantial segment of the population in that area"
+            ],
+            "answer": "evidence of a thriving glass bead industry in Ile-Ife",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_Nigeria"
+          },
+          {
+            "question": "Which term is best described as Igala who live on the opposite side of the Niger's divergence from the Benue, and from whom they are believed to have split about 2,000 years ago?",
+            "options": [
+              "Pidgin English",
+              "Their nearest linguistic relatives",
+              "The predominantly Catholic Igbo",
+              "Another"
+            ],
+            "answer": "Their nearest linguistic relatives",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Pidgin English?",
+            "options": [
+              "largest foreign investor in Nigeria",
+              "special operations unit of the Nigerian Navy",
+              "50th-largest export market for U.S",
+              "creolized form of the language"
+            ],
+            "answer": "creolized form of the language",
+            "source_url": "https://en.wikibooks.org/wiki/World_Cultures/Culture_in_Africa/Culture_of_Nigeria"
+          },
+          {
+            "question": "What is The predominantly Catholic Igbo?",
+            "options": [
+              "largest ethnic group in the southeast, with the Efik, Ibibio, and Ijaw comprising a substantial segment of the population in that area",
+              "Igala who live on the opposite side of the Niger's divergence from the Benue, and from whom they are believed to have split about 2,000 years ago",
+              "violent social group that arose, partly in response to the social and economic deprivation of Nigeria's northeastern population",
+              "Hausa name for the people who call themselves Fulbe"
+            ],
+            "answer": "largest ethnic group in the southeast, with the Efik, Ibibio, and Ijaw comprising a substantial segment of the population in that area",
+            "source_url": "https://en.wikiversity.org/wiki/Comparative_law_and_justice/Nigeria"
+          },
+          {
+            "question": "Which term is best described as fifth-largest exporter of oil to the United States?",
+            "options": [
+              "Significance The anthem",
+              "Colonialism",
+              "The main rivers",
+              "Nigeria"
+            ],
+            "answer": "Nigeria",
+            "source_url": "https://en.wikiversity.org/wiki/Comparative_law_and_justice/Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Nigeria?",
+            "options": [
+              "50th-largest export market for U.S",
+              "fifth-largest exporter of oil to the United States",
+              "multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages",
+              "Niger and the Benue River"
+            ],
+            "answer": "50th-largest export market for U.S",
+            "source_url": "https://en.wikiversity.org/wiki/Comparative_law_and_justice/Nigeria"
+          },
+          {
+            "question": "What is The United States?",
+            "options": [
+              "largest foreign investor in Nigeria",
+              "Hausa name for the people who call themselves Fulbe",
+              "50th-largest export market for U.S",
+              "fifth-largest exporter of oil to the United States"
+            ],
+            "answer": "largest foreign investor in Nigeria",
+            "source_url": "https://en.wikiversity.org/wiki/Comparative_law_and_justice/Nigeria"
+          }
+        ]
       }
     },
     {
@@ -179,7 +279,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as major feature of the economic history of Nigeria?",
+            "options": [
+              "Colonialism",
+              "Another",
+              "The main rivers",
+              "The Special Boat Service"
+            ],
+            "answer": "Colonialism",
+            "source_url": "https://en.wikipedia.org/wiki/Economic_history_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Fulani?",
+            "options": [
+              "violent social group that arose, partly in response to the social and economic deprivation of Nigeria's northeastern population",
+              "fifth-largest exporter of oil to the United States",
+              "Hausa name for the people who call themselves Fulbe",
+              "evidence of a thriving glass bead industry in Ile-Ife"
+            ],
+            "answer": "Hausa name for the people who call themselves Fulbe",
+            "source_url": "https://en.wikipedia.org/wiki/Economic_history_of_Nigeria"
+          },
+          {
+            "question": "What is Boko Haram?",
+            "options": [
+              "major feature of the economic history of Nigeria",
+              "violent social group that arose, partly in response to the social and economic deprivation of Nigeria's northeastern population",
+              "tribute to Nigeria's diversity and unity, calling on citizens to honor the sacrifices of the nation’s founders",
+              "special operations unit of the Nigerian Navy"
+            ],
+            "answer": "violent social group that arose, partly in response to the social and economic deprivation of Nigeria's northeastern population",
+            "source_url": "https://en.wikipedia.org/wiki/Economic_history_of_Nigeria"
+          },
+          {
+            "question": "Which term is best described as special operations unit of the Nigerian Navy?",
+            "options": [
+              "The Special Boat Service",
+              "The United States",
+              "Another",
+              "Nigeria"
+            ],
+            "answer": "The Special Boat Service",
+            "source_url": "https://simple.wikipedia.org/wiki/Nigerian_Navy"
+          },
+          {
+            "question": "What is Significance The anthem?",
+            "options": [
+              "tribute to Nigeria's diversity and unity, calling on citizens to honor the sacrifices of the nation’s founders",
+              "Hausa name for the people who call themselves Fulbe",
+              "largest foreign investor in Nigeria",
+              "Igala who live on the opposite side of the Niger's divergence from the Benue, and from whom they are believed to have split about 2,000 years ago"
+            ],
+            "answer": "tribute to Nigeria's diversity and unity, calling on citizens to honor the sacrifices of the nation’s founders",
+            "source_url": "https://simple.wikipedia.org/wiki/Nigeria,_We_Hail_Thee"
+          }
+        ]
       }
     },
     {

@@ -47,7 +47,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Igbo town the headquarters of Oshimili North Local Government Area of Delta State, Nigeria?",
+            "options": [
+              "Igbo Eze South",
+              "Akwukwu-Igbo",
+              "Pete Edochie",
+              "Biafra"
+            ],
+            "answer": "Akwukwu-Igbo",
+            "source_url": "https://en.wikipedia.org/wiki/Akwukwu-Igbo"
+          },
+          {
+            "question": "Which of the following best describes Igbo Eze North?",
+            "options": [
+              "local government area of Enugu State, Nigeria",
+              "Igbo town the headquarters of Oshimili North Local Government Area of Delta State, Nigeria",
+              "Local Government Area in the north of Enugu State, Nigeria",
+              "main economic activities"
+            ],
+            "answer": "Local Government Area in the north of Enugu State, Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_Eze_North"
+          },
+          {
+            "question": "What is Igbo?",
+            "options": [
+              "major and commonly used language",
+              "Igbo town the headquarters of Oshimili North Local Government Area of Delta State, Nigeria",
+              "Local Government Area in the north of Enugu State, Nigeria",
+              "most widely used language in Igbo Eze North local government area"
+            ],
+            "answer": "major and commonly used language",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_Eze_North"
+          },
+          {
+            "question": "Which term is best described as most widely used language in Igbo Eze North local government area?",
+            "options": [
+              "The Igbo language",
+              "Nri",
+              "Igbo Eze North",
+              "Igbo Etiti"
+            ],
+            "answer": "The Igbo language",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_Eze_North"
+          }
+        ]
       }
     },
     {
@@ -91,7 +136,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Igbo city-state in Anambra State, Nigeria?",
+            "options": [
+              "Igbo Etiti",
+              "Ukara cloth",
+              "Nri",
+              "Pete Edochie"
+            ],
+            "answer": "Nri",
+            "source_url": "https://en.wikipedia.org/wiki/Nri-Igbo"
+          },
+          {
+            "question": "Which of the following best describes Agriculture and trade?",
+            "options": [
+              "local government area of Enugu State, Nigeria",
+              "major and commonly used language",
+              "most widely used language in Igbo Eze North local government area",
+              "main economic activities"
+            ],
+            "answer": "main economic activities",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_Eze_South"
+          }
+        ]
       }
     },
     {
@@ -135,7 +203,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as local government area of Enugu State, Nigeria?",
+            "options": [
+              "Nri",
+              "Igbo",
+              "Igbo Etiti",
+              "Agriculture and trade"
+            ],
+            "answer": "Igbo Etiti",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_Etiti"
+          }
+        ]
       }
     }
   ],

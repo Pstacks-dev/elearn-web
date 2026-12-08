@@ -98,7 +98,7 @@ app.use((request, response, next) => {
   if (request.method === "OPTIONS") return response.sendStatus(204);
   return next();
 });
-app.use(express.json({ limit: "16kb" }));
+app.use(express.json({ limit: "256kb" }));
 
 const authLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
@@ -209,6 +209,18 @@ async function initializeDatabase() {
         KEY idx_2fa_expires_at (expires_at),
         CONSTRAINT fk_2fa_user
           FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+      ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+    `);
+    await connection.query(`
+      CREATE TABLE IF NOT EXISTS chat_conversations (
+        conversation_id CHAR(36) NOT NULL,
+        course_id VARCHAR(120) NOT NULL,
+        course_title VARCHAR(180) NOT NULL,
+        messages JSON NOT NULL,
+        created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+        updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+        PRIMARY KEY (conversation_id),
+        KEY idx_chat_conversations_updated_at (updated_at)
       ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
     `);
 
@@ -1530,12 +1542,16 @@ app.post("/auth/signup", authLimiter, async (request, response, next) => {
       ? request.body.email.trim().toLowerCase()
       : "";
     const password = typeof request.body?.password === "string" ? request.body.password : "";
+    const classLevel = typeof request.body?.classLevel === "string"
+      ? request.body.classLevel.trim().toUpperCase()
+      : "";
 
     if (
       name.length < 2 || name.length > 120 ||
       email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
       password.length < 8 || password.length > 200 ||
-      !/[A-Z]/.test(password) || !/[a-z]/.test(password) || !/\d/.test(password)
+      !/[A-Z]/.test(password) || !/[a-z]/.test(password) || !/\d/.test(password) ||
+      !["JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"].includes(classLevel)
     ) {
       return response.status(400).json({ message: "Check the highlighted fields and password requirements." });
     }
@@ -1559,9 +1575,9 @@ app.post("/auth/signup", authLimiter, async (request, response, next) => {
     try {
       await connection.beginTransaction();
       const [userResult] = await connection.execute(
-        `INSERT INTO users (full_name, email, password_hash, email_verified_at)
-         VALUES (?, ?, ?, NULL)`,
-        [name, email, passwordHash]
+        `INSERT INTO users (full_name, email, password_hash, class_level, email_verified_at)
+         VALUES (?, ?, ?, ?, NULL)`,
+        [name, email, passwordHash, classLevel]
       );
       userId = Number(userResult.insertId);
       const [challengeResult] = await connection.execute(
@@ -2177,6 +2193,116 @@ app.post("/api/feedback", async (request, response, next) => {
   }
 });
 
+
+app.post("/api/chat/conversations", async (request, response, next) => {
+  try {
+    const timestamp = request.get("x-chat-timestamp") || "";
+    const signature = request.get("x-chat-signature") || "";
+    const timestampValue = Number(timestamp);
+    if (
+      !/^\d{13}$/.test(timestamp) ||
+      !Number.isSafeInteger(timestampValue) ||
+      Math.abs(Date.now() - timestampValue) > 60_000 ||
+      !/^[a-f0-9]{64}$/i.test(signature)
+    ) {
+      return response.status(401).json({ message: "Invalid chat log signature." });
+    }
+
+    const serializedBody = JSON.stringify(request.body);
+    const expected = createHmac("sha256", requireSessionSecret())
+      .update(`${timestamp}.${serializedBody}`)
+      .digest();
+    const received = Buffer.from(signature, "hex");
+    if (received.length !== expected.length || !timingSafeEqual(received, expected)) {
+      return response.status(401).json({ message: "Invalid chat log signature." });
+    }
+
+    const { conversationId, courseId, courseTitle, messages } = request.body ?? {};
+    if (
+      typeof conversationId !== "string" ||
+      !/^[\da-f]{8}-([\da-f]{4}-){3}[\da-f]{12}$/i.test(conversationId) ||
+      typeof courseId !== "string" ||
+      !/^[\w.-]{1,120}$/.test(courseId) ||
+      typeof courseTitle !== "string" ||
+      !courseTitle.trim() ||
+      courseTitle.length > 180 ||
+      !Array.isArray(messages) ||
+      messages.length === 0 ||
+      messages.length > 40 ||
+      messages.at(-1)?.role !== "assistant" ||
+      !messages.some((message) => message?.role === "user") ||
+      messages.some((message) =>
+        !message ||
+        typeof message !== "object" ||
+        !["user", "assistant"].includes(message.role) ||
+        typeof message.content !== "string" ||
+        !message.content.trim() ||
+        message.content.length > 12_000,
+      )
+    ) {
+      return response.status(400).json({ message: "Invalid chat conversation." });
+    }
+
+    const serializedMessages = JSON.stringify(messages);
+    await pool.execute(
+      `INSERT INTO chat_conversations
+         (conversation_id, course_id, course_title, messages)
+       VALUES (?, ?, ?, ?)
+       ON DUPLICATE KEY UPDATE
+         course_id = ?, course_title = ?, messages = ?, updated_at = CURRENT_TIMESTAMP`,
+      [
+        conversationId,
+        courseId,
+        courseTitle.trim(),
+        serializedMessages,
+        courseId,
+        courseTitle.trim(),
+        serializedMessages,
+      ],
+    );
+    return response.sendStatus(204);
+  } catch (error) {
+    return next(error);
+  }
+});
+
+app.get("/api/admin/chat-conversations", async (request, response, next) => {
+  try {
+    await requireAdmin(request, response, async () => {
+      const [rows] = await pool.query(
+        `SELECT conversation_id, course_id, course_title, messages, created_at, updated_at
+           FROM chat_conversations
+          ORDER BY updated_at DESC
+          LIMIT 200`,
+      );
+      return response.json(rows);
+    });
+  } catch (error) {
+    return next(error);
+  }
+});
+
+app.delete("/api/admin/chat-conversations/:conversationId", async (request, response, next) => {
+  try {
+    await requireAdmin(request, response, async () => {
+      const conversationId = request.params.conversationId;
+      if (!/^[\da-f]{8}-([\da-f]{4}-){3}[\da-f]{12}$/i.test(conversationId)) {
+        return response.status(400).json({ message: "Invalid conversation id." });
+      }
+
+      const [result] = await pool.execute(
+        "DELETE FROM chat_conversations WHERE conversation_id = ?",
+        [conversationId],
+      );
+      if (result.affectedRows === 0) {
+        return response.status(404).json({ message: "Conversation not found." });
+      }
+      return response.json({ ok: true });
+    });
+  } catch (error) {
+    return next(error);
+  }
+});
 
 app.get("/api/admin/stats", async (request, response, next) => {
   try {

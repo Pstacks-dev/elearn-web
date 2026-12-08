@@ -1,4 +1,5 @@
 import { nodeApiUrl } from "@/lib/node-api";
+import { stripSourceUrls } from "@/lib/course-index";
 
 export async function GET() {
 try {
@@ -10,13 +11,11 @@ Accept: "application/json",
 });
 
 
-const body = await upstream.text();
+const payload: unknown = await upstream.json();
 
-return new Response(body, {
+return Response.json(stripSourceUrls(payload), {
   status: upstream.status,
   headers: {
-    "Content-Type":
-      upstream.headers.get("content-type") ?? "application/json",
     "Cache-Control": "no-store",
   },
 });

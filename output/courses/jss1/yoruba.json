@@ -208,7 +208,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as expression whose meanings cannot be inferred from the meanings of the words that make it up?",
+            "options": [
+              "Pronunciation",
+              "loan Words",
+              "Numbers",
+              "Idiomatic expression in Yoruba"
+            ],
+            "answer": "Idiomatic expression in Yoruba",
+            "source_url": "https://en.wikibooks.org/wiki/Yoruba/Idioms_in_Yoruba"
+          }
+        ]
       }
     }
   ],

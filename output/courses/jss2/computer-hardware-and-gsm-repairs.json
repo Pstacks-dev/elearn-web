@@ -128,7 +128,250 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as special computer designed for technical or scientific applications?",
+            "options": [
+              "Ubuntu Linux",
+              "Pragmatic motivations",
+              "Some computer museums",
+              "A workstation"
+            ],
+            "answer": "A workstation",
+            "source_url": "https://en.wikipedia.org/wiki/Workstation"
+          },
+          {
+            "question": "Which of the following best describes SCSI?",
+            "options": [
+              "an anti-dependency, when the second segment produces a variable needed by the first segment",
+              "advanced controller interface good for multitasking and daisy chaining",
+              "application that emulates hardware; in other words, it operates as much as possible like the actual hardware the operating system was designed to run on",
+              "special computer designed for technical or scientific applications"
+            ],
+            "answer": "advanced controller interface good for multitasking and daisy chaining",
+            "source_url": "https://en.wikipedia.org/wiki/Workstation"
+          },
+          {
+            "question": "What is The TPB?",
+            "options": [
+              "most widespread psychological theory which attempts to explain human social behaviour and what influences it (Ajzen, 2011)",
+              "listing of different types of computer input devices",
+              "the social approval or disapproval of a behaviour and the likely social consequence of the behaviour if performed (Armitage & Conner, 2001)",
+              "that information about the hardware is easily discerned so that others can make it – coupling it closely to the maker movement"
+            ],
+            "answer": "most widespread psychological theory which attempts to explain human social behaviour and what influences it (Ajzen, 2011)",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Mobile_phone_use_while_driving_motivation"
+          },
+          {
+            "question": "Which term is best described as rational based behaviour model with a main focus on controlled aspects of human information processing?",
+            "options": [
+              "Microkernels",
+              "Subjective norms",
+              "The TPB",
+              "Ubuntu Linux"
+            ],
+            "answer": "The TPB",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Mobile_phone_use_while_driving_motivation"
+          },
+          {
+            "question": "Which of the following best describes Subjective norms?",
+            "options": [
+              "computing unit of the processor and in multi-core processors each core is independent and can access the same memory concurrently",
+              "the social approval or disapproval of a behaviour and the likely social consequence of the behaviour if performed (Armitage & Conner, 2001)",
+              "activities that require, benefit from, or create computers",
+              "the probability that a system is operational at a given time, i.e"
+            ],
+            "answer": "the social approval or disapproval of a behaviour and the likely social consequence of the behaviour if performed (Armitage & Conner, 2001)",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Mobile_phone_use_while_driving_motivation"
+          },
+          {
+            "question": "What is Social pressure?",
+            "options": [
+              "a site that hosts the interface (front-end) of the system",
+              "computing unit of the processor and in multi-core processors each core is independent and can access the same memory concurrently",
+              "world's fifth-largest PC vendor by 2013 unit sales (after Lenovo, HP, Dell and Acer)",
+              "key motivator in many instances, you may feel pressured to perform an act, or pressured to stop a behaviour (Armitage & Conner, 2001)"
+            ],
+            "answer": "key motivator in many instances, you may feel pressured to perform an act, or pressured to stop a behaviour (Armitage & Conner, 2001)",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Mobile_phone_use_while_driving_motivation"
+          },
+          {
+            "question": "Which term is best described as the individual's perceived ability to perform a behaviour, not their actual ability to perform the behaviour?",
+            "options": [
+              "A lock",
+              "Subjective norms",
+              "Perceived behavioural control",
+              "Information technology"
+            ],
+            "answer": "Perceived behavioural control",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Mobile_phone_use_while_driving_motivation"
+          },
+          {
+            "question": "Which of the following best describes Addiction?",
+            "options": [
+              "extreme circumstance of the brain's reward or want system",
+              "artistic styling of computer cases, often to draw attention to the use of advanced or unusual components",
+              "key motivator in many instances, you may feel pressured to perform an act, or pressured to stop a behaviour (Armitage & Conner, 2001)",
+              "brain's endogenous opiates and relieve sadness (Reeve, 2018, p"
+            ],
+            "answer": "extreme circumstance of the brain's reward or want system",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Mobile_phone_use_while_driving_motivation"
+          },
+          {
+            "question": "What is Self-esteem?",
+            "options": [
+              "special computer designed for technical or scientific applications",
+              "a site that hosts the interface (front-end) of the system",
+              "the individual's perceived ability to perform a behaviour, not their actual ability to perform the behaviour",
+              "individual's own sense of value or worth, and can have major implications for that individual's decision making (Mruk, 2006)"
+            ],
+            "answer": "individual's own sense of value or worth, and can have major implications for that individual's decision making (Mruk, 2006)",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Mobile_phone_use_while_driving_motivation"
+          },
+          {
+            "question": "Which term is best described as subtype of instrumental motivations, focusing on immediate benefits such as reassurance during emergencies or quick information access (Meng et al., 2020)?",
+            "options": [
+              "The main parts",
+              "Social pressure",
+              "The PC Card",
+              "Pragmatic motivations"
+            ],
+            "answer": "Pragmatic motivations",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2025/Mobile_phone_use_motivation"
+          },
+          {
+            "question": "Which of the following best describes Computing?",
+            "options": [
+              "the probability that a system is operational at a given time, i.e",
+              "activities that require, benefit from, or create computers",
+              "motherboard, CPU, memory, and a data storage device, such as a hard disk or solid-state drive",
+              "one or more computer programs and data held in the storage of the computer"
+            ],
+            "answer": "activities that require, benefit from, or create computers",
+            "source_url": "https://en.wikipedia.org/wiki/Computing"
+          },
+          {
+            "question": "What is Software?",
+            "options": [
+              "application of computer science and computer engineering",
+              "one or more computer programs and data held in the storage of the computer",
+              "subtype of instrumental motivations, focusing on immediate benefits such as reassurance during emergencies or quick information access (Meng et al., 2020)",
+              "urge for social connection"
+            ],
+            "answer": "one or more computer programs and data held in the storage of the computer",
+            "source_url": "https://en.wikipedia.org/wiki/Computing"
+          },
+          {
+            "question": "Which term is best described as urge for social connection?",
+            "options": [
+              "The Linux kernel",
+              "One key factor",
+              "Addiction",
+              "Information technology"
+            ],
+            "answer": "One key factor",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2023/Mobile_phone_use_motivation"
+          },
+          {
+            "question": "Which of the following best describes Another psychological driver?",
+            "options": [
+              "fear of missing out (FOMO)(Zhang et al., 2025)",
+              "large library of standard chip design subcomponents which can be combined into larger designs",
+              "that information about the hardware is easily discerned so that others can make it – coupling it closely to the maker movement",
+              "the probability that a system is operational at a given time, i.e"
+            ],
+            "answer": "fear of missing out (FOMO)(Zhang et al., 2025)",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2023/Mobile_phone_use_motivation"
+          },
+          {
+            "question": "What is These endorphins?",
+            "options": [
+              "most widespread psychological theory which attempts to explain human social behaviour and what influences it (Ajzen, 2011)",
+              "part of larger institutions",
+              "department or staff that incurs expenses, or \"costs,\" within a company rather than generating profits or revenue streams",
+              "brain's endogenous opiates and relieve sadness (Reeve, 2018, p"
+            ],
+            "answer": "brain's endogenous opiates and relieve sadness (Reeve, 2018, p",
+            "source_url": "https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2023/Mobile_phone_use_motivation"
+          },
+          {
+            "question": "Which term is best described as world's fifth-largest PC vendor by 2013 unit sales (after Lenovo, HP, Dell and Acer)?",
+            "options": [
+              "Availability",
+              "These endorphins",
+              "Units that",
+              "ASUS"
+            ],
+            "answer": "ASUS",
+            "source_url": "https://simple.wikipedia.org/wiki/Asus"
+          },
+          {
+            "question": "Which of the following best describes Parallel computing?",
+            "options": [
+              "a site that hosts the interface (front-end) of the system",
+              "part of larger institutions",
+              "type of computation in which many calculations or processes are carried out simultaneously",
+              "motherboard, CPU, memory, and a data storage device, such as a hard disk or solid-state drive"
+            ],
+            "answer": "type of computation in which many calculations or processes are carried out simultaneously",
+            "source_url": "https://en.wikipedia.org/wiki/Parallel_computing"
+          },
+          {
+            "question": "What is The core?",
+            "options": [
+              "computing unit of the processor and in multi-core processors each core is independent and can access the same memory concurrently",
+              "the individual's perceived ability to perform a behaviour, not their actual ability to perform the behaviour",
+              "convenient alternative to PCI cards for desktop computers and they're also commonly used with video game consoles and other consumer devices lacking PCMCIA slots and devices",
+              "activities that require, benefit from, or create computers"
+            ],
+            "answer": "computing unit of the processor and in multi-core processors each core is independent and can access the same memory concurrently",
+            "source_url": "https://en.wikipedia.org/wiki/Parallel_computing"
+          },
+          {
+            "question": "Which term is best described as an anti-dependency, when the second segment produces a variable needed by the first segment?",
+            "options": [
+              "The term usually",
+              "The second condition",
+              "Open Source Ecology",
+              "SCSI"
+            ],
+            "answer": "The second condition",
+            "source_url": "https://en.wikipedia.org/wiki/Parallel_computing"
+          },
+          {
+            "question": "Which of the following best describes A lock?",
+            "options": [
+              "type of computation in which many calculations or processes are carried out simultaneously",
+              "an anti-dependency, when the second segment produces a variable needed by the first segment",
+              "convenient alternative to PCI cards for desktop computers and they're also commonly used with video game consoles and other consumer devices lacking PCMCIA slots and devices",
+              "programming language construct that allows one thread to take control of a variable and prevent other threads from reading or writing it, until that variable is unlocked"
+            ],
+            "answer": "programming language construct that allows one thread to take control of a variable and prevent other threads from reading or writing it, until that variable is unlocked",
+            "source_url": "https://en.wikipedia.org/wiki/Parallel_computing"
+          },
+          {
+            "question": "What is Task parallelism?",
+            "options": [
+              "part of larger institutions",
+              "subtype of instrumental motivations, focusing on immediate benefits such as reassurance during emergencies or quick information access (Meng et al., 2020)",
+              "common PCMCIA device, although only certain PC Card and PCMCIA products support Ethernet",
+              "the decomposition of a task into sub-tasks and then allocating each sub-task to a processor for execution"
+            ],
+            "answer": "the decomposition of a task into sub-tasks and then allocating each sub-task to a processor for execution",
+            "source_url": "https://en.wikipedia.org/wiki/Parallel_computing"
+          },
+          {
+            "question": "Which term is best described as the fact that the memory is logically distributed, but often implies that it is physically distributed as well?",
+            "options": [
+              "Microkernels",
+              "Open Source Ecology",
+              "Availability",
+              "Distributed memory"
+            ],
+            "answer": "Distributed memory",
+            "source_url": "https://en.wikipedia.org/wiki/Parallel_computing"
+          }
+        ]
       }
     },
     {
@@ -249,7 +492,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as last receiver or generate data are called hosts, end systems or data terminal equipment?",
+            "options": [
+              "Social pressure",
+              "Units that",
+              "Very rarely",
+              "Some computer museums"
+            ],
+            "answer": "Units that",
+            "source_url": "https://en.wikipedia.org/wiki/Networking_hardware"
+          },
+          {
+            "question": "Which of the following best describes The PC Card?",
+            "options": [
+              "way of solving this problem",
+              "a site that hosts the interface (front-end) of the system",
+              "common PCMCIA device, although only certain PC Card and PCMCIA products support Ethernet",
+              "the fact that the memory is logically distributed, but often implies that it is physically distributed as well"
+            ],
+            "answer": "common PCMCIA device, although only certain PC Card and PCMCIA products support Ethernet",
+            "source_url": "https://simple.wikipedia.org/wiki/Network_card"
+          },
+          {
+            "question": "What is These devices?",
+            "options": [
+              "simplicity and speed with which a system can be repaired or maintained; if the time to repair a failed system increases, then availability will decrease",
+              "rational based behaviour model with a main focus on controlled aspects of human information processing",
+              "version of the Apache License version 2.0, amended by lawyer Andrew Katz to render it more appropriate for hardware use",
+              "convenient alternative to PCI cards for desktop computers and they're also commonly used with video game consoles and other consumer devices lacking PCMCIA slots and devices"
+            ],
+            "answer": "convenient alternative to PCI cards for desktop computers and they're also commonly used with video game consoles and other consumer devices lacking PCMCIA slots and devices",
+            "source_url": "https://simple.wikipedia.org/wiki/Network_card"
+          },
+          {
+            "question": "Which term is best described as that information about the hardware is easily discerned so that others can make it – coupling it closely to the maker movement?",
+            "options": [
+              "The term usually",
+              "Open Source Ecology",
+              "Task parallelism",
+              "Subjective norms"
+            ],
+            "answer": "The term usually",
+            "source_url": "https://en.wikipedia.org/wiki/Open-source_hardware"
+          },
+          {
+            "question": "Which of the following best describes OpenCores?",
+            "options": [
+              "the probability that a system is operational at a given time, i.e",
+              "convenient alternative to PCI cards for desktop computers and they're also commonly used with video game consoles and other consumer devices lacking PCMCIA slots and devices",
+              "application of computer science and computer engineering",
+              "large library of standard chip design subcomponents which can be combined into larger designs"
+            ],
+            "answer": "large library of standard chip design subcomponents which can be combined into larger designs",
+            "source_url": "https://en.wikipedia.org/wiki/Open-source_hardware"
+          },
+          {
+            "question": "What is Open Source Ecology?",
+            "options": [
+              "large project which seeks to develop a complete ecosystem of mechanical tools and components which aim to be able to replicate themselves",
+              "a site that hosts the interface (front-end) of the system",
+              "version of the Apache License version 2.0, amended by lawyer Andrew Katz to render it more appropriate for hardware use",
+              "that information about the hardware is easily discerned so that others can make it – coupling it closely to the maker movement"
+            ],
+            "answer": "large project which seeks to develop a complete ecosystem of mechanical tools and components which aim to be able to replicate themselves",
+            "source_url": "https://en.wikipedia.org/wiki/Open-source_hardware"
+          },
+          {
+            "question": "Which term is best described as version of the Apache License version 2.0, amended by lawyer Andrew Katz to render it more appropriate for hardware use?",
+            "options": [
+              "The Solderpad License",
+              "Some computer museums",
+              "Addiction",
+              "Self-esteem"
+            ],
+            "answer": "The Solderpad License",
+            "source_url": "https://en.wikipedia.org/wiki/Open-source_hardware"
+          },
+          {
+            "question": "Which of the following best describes A computer museum?",
+            "options": [
+              "museum for the study of historic computer hardware and software",
+              "computing unit of the processor and in multi-core processors each core is independent and can access the same memory concurrently",
+              "version of the Apache License version 2.0, amended by lawyer Andrew Katz to render it more appropriate for hardware use",
+              "the fact that the memory is logically distributed, but often implies that it is physically distributed as well"
+            ],
+            "answer": "museum for the study of historic computer hardware and software",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_museum"
+          },
+          {
+            "question": "What is Some computer museums?",
+            "options": [
+              "example of a monolithic kernel",
+              "part of larger institutions",
+              "the probability that a system is operational at a given time, i.e",
+              "museum for the study of historic computer hardware and software"
+            ],
+            "answer": "part of larger institutions",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_museum"
+          },
+          {
+            "question": "Which term is best described as application of computer science and computer engineering?",
+            "options": [
+              "Information technology",
+              "These devices",
+              "Some computer museums",
+              "Case modding"
+            ],
+            "answer": "Information technology",
+            "source_url": "https://en.wikipedia.org/wiki/Information_technology"
+          },
+          {
+            "question": "Which of the following best describes A search engine usually?",
+            "options": [
+              "a site that hosts the interface (front-end) of the system",
+              "world's fifth-largest PC vendor by 2013 unit sales (after Lenovo, HP, Dell and Acer)",
+              "the fact that the memory is logically distributed, but often implies that it is physically distributed as well",
+              "the individual's perceived ability to perform a behaviour, not their actual ability to perform the behaviour"
+            ],
+            "answer": "a site that hosts the interface (front-end) of the system",
+            "source_url": "https://en.wikipedia.org/wiki/Information_technology"
+          },
+          {
+            "question": "What is A cost center?",
+            "options": [
+              "common PCMCIA device, although only certain PC Card and PCMCIA products support Ethernet",
+              "application that emulates hardware; in other words, it operates as much as possible like the actual hardware the operating system was designed to run on",
+              "the individual's perceived ability to perform a behaviour, not their actual ability to perform the behaviour",
+              "department or staff that incurs expenses, or \"costs,\" within a company rather than generating profits or revenue streams"
+            ],
+            "answer": "department or staff that incurs expenses, or \"costs,\" within a company rather than generating profits or revenue streams",
+            "source_url": "https://en.wikipedia.org/wiki/Information_technology"
+          },
+          {
+            "question": "Which term is best described as listing of different types of computer input devices?",
+            "options": [
+              "The Solderpad License",
+              "Addiction",
+              "Parallel computing",
+              "Below"
+            ],
+            "answer": "Below",
+            "source_url": "https://simple.wikipedia.org/wiki/Peripheral_equipment"
+          },
+          {
+            "question": "Which of the following best describes Ubuntu Linux?",
+            "options": [
+              "most-used Linux distribution",
+              "listing of different types of computer input devices",
+              "central part of an operating system",
+              "fear of missing out (FOMO)(Zhang et al., 2025)"
+            ],
+            "answer": "most-used Linux distribution",
+            "source_url": "https://simple.wikipedia.org/wiki/Personal_computer"
+          },
+          {
+            "question": "What is The main parts?",
+            "options": [
+              "motherboard, CPU, memory, and a data storage device, such as a hard disk or solid-state drive",
+              "compiled software compatible with multiple different CPU architectures",
+              "extreme circumstance of the brain's reward or want system",
+              "listing of different types of computer input devices"
+            ],
+            "answer": "motherboard, CPU, memory, and a data storage device, such as a hard disk or solid-state drive",
+            "source_url": "https://simple.wikipedia.org/wiki/Personal_computer"
+          }
+        ]
       }
     },
     {
@@ -370,7 +779,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as central part of an operating system?",
+            "options": [
+              "Some computer museums",
+              "A kernel",
+              "Very rarely",
+              "Self-esteem"
+            ],
+            "answer": "A kernel",
+            "source_url": "https://simple.wikipedia.org/wiki/Kernel_(computer_science)"
+          },
+          {
+            "question": "Which of the following best describes The Linux kernel?",
+            "options": [
+              "advanced controller interface good for multitasking and daisy chaining",
+              "example of a monolithic kernel",
+              "urge for social connection",
+              "fear of missing out (FOMO)(Zhang et al., 2025)"
+            ],
+            "answer": "example of a monolithic kernel",
+            "source_url": "https://simple.wikipedia.org/wiki/Kernel_(computer_science)"
+          },
+          {
+            "question": "What is Microkernels?",
+            "options": [
+              "urge for social connection",
+              "way of solving this problem",
+              "the decomposition of a task into sub-tasks and then allocating each sub-task to a processor for execution",
+              "special computer designed for technical or scientific applications"
+            ],
+            "answer": "way of solving this problem",
+            "source_url": "https://simple.wikipedia.org/wiki/Kernel_(computer_science)"
+          },
+          {
+            "question": "Which term is best described as application that emulates hardware; in other words, it operates as much as possible like the actual hardware the operating system was designed to run on?",
+            "options": [
+              "Software",
+              "The Solderpad License",
+              "The virtual machine",
+              "Some computer museums"
+            ],
+            "answer": "The virtual machine",
+            "source_url": "https://en.wikipedia.org/wiki/Operating_system"
+          },
+          {
+            "question": "Which of the following best describes Availability?",
+            "options": [
+              "fear of missing out (FOMO)(Zhang et al., 2025)",
+              "world's fifth-largest PC vendor by 2013 unit sales (after Lenovo, HP, Dell and Acer)",
+              "the probability that a system is operational at a given time, i.e",
+              "a site that hosts the interface (front-end) of the system"
+            ],
+            "answer": "the probability that a system is operational at a given time, i.e",
+            "source_url": "https://en.wikipedia.org/wiki/Reliability,_availability_and_serviceability"
+          },
+          {
+            "question": "What is Serviceability or maintainability?",
+            "options": [
+              "rational based behaviour model with a main focus on controlled aspects of human information processing",
+              "simplicity and speed with which a system can be repaired or maintained; if the time to repair a failed system increases, then availability will decrease",
+              "programming language construct that allows one thread to take control of a variable and prevent other threads from reading or writing it, until that variable is unlocked",
+              "that information about the hardware is easily discerned so that others can make it – coupling it closely to the maker movement"
+            ],
+            "answer": "simplicity and speed with which a system can be repaired or maintained; if the time to repair a failed system increases, then availability will decrease",
+            "source_url": "https://en.wikipedia.org/wiki/Reliability,_availability_and_serviceability"
+          },
+          {
+            "question": "Which term is best described as artistic styling of computer cases, often to draw attention to the use of advanced or unusual components?",
+            "options": [
+              "Very rarely",
+              "The PC Card",
+              "Case modding",
+              "The second condition"
+            ],
+            "answer": "Case modding",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_case"
+          },
+          {
+            "question": "Which of the following best describes Very rarely?",
+            "options": [
+              "fear of missing out (FOMO)(Zhang et al., 2025)",
+              "compiled software compatible with multiple different CPU architectures",
+              "special computer designed for technical or scientific applications",
+              "key motivator in many instances, you may feel pressured to perform an act, or pressured to stop a behaviour (Armitage & Conner, 2001)"
+            ],
+            "answer": "compiled software compatible with multiple different CPU architectures",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_compatibility"
+          }
+        ]
       }
     }
   ],

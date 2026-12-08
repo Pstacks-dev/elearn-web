@@ -91,7 +91,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 25th largest state by land area, and its landscape is shaped by the many rivers that run through it, including the Bonny River?",
+            "options": [
+              "Hausa",
+              "Edo State",
+              "The Oba",
+              "Rivers"
+            ],
+            "answer": "Rivers",
+            "source_url": "https://simple.wikipedia.org/wiki/Rivers_State"
+          },
+          {
+            "question": "Which of the following best describes Aba?",
+            "options": [
+              "major urban settlement and commercial centre in Abia State, which is surrounded by small villages and towns",
+              "Paramount Ruler of Item and Clan Head of Item",
+              "current traditional institution inside the city boundaries of Kano, and under the authority of the Government of Kano State",
+              "Nigeria's Most Spectacular Horseparade that marks a celebration of northern Nigeria's cultural treasure"
+            ],
+            "answer": "major urban settlement and commercial centre in Abia State, which is surrounded by small villages and towns",
+            "source_url": "https://en.wikipedia.org/wiki/Aba,_Nigeria"
+          },
+          {
+            "question": "What is This minibus service?",
+            "options": [
+              "Aniocha, Ndokwa/Ukwuani, Ika and Oshimilli of Delta state",
+              "25th largest state by land area, and its landscape is shaped by the many rivers that run through it, including the Bonny River",
+              "popular means of transportation nowadays",
+              "very atypical Chadic language, with a reduced tonal system and a phonology influenced by Arabic"
+            ],
+            "answer": "popular means of transportation nowadays",
+            "source_url": "https://en.wikipedia.org/wiki/Aba,_Nigeria"
+          }
+        ]
       }
     },
     {
@@ -168,7 +202,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as familiar expression for greeting by Muslims and Allahu Akbar is used as a call to prayer?",
+            "options": [
+              "Although it",
+              "Kano Emirate Council",
+              "Also worthy of note",
+              "Assalam Alaykum"
+            ],
+            "answer": "Assalam Alaykum",
+            "source_url": "https://en.wikipedia.org/wiki/Islam_in_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes The Okpi?",
+            "options": [
+              "Aniocha, Ndokwa/Ukwuani, Ika and Oshimilli of Delta state",
+              "familiar expression for greeting by Muslims and Allahu Akbar is used as a call to prayer",
+              "Enuani dialect, a variation of the Igbo that is spoken among parts of Anioma",
+              "Paramount Ruler of Item and Clan Head of Item"
+            ],
+            "answer": "Paramount Ruler of Item and Clan Head of Item",
+            "source_url": "https://simple.wikipedia.org/wiki/Item,_Nigeria"
+          },
+          {
+            "question": "What is Okpi of Item?",
+            "options": [
+              "head of the executive, legislature and judiciary in Item traditional system of government",
+              "Christian–Muslim strife in Nigeria tracing back to 1953",
+              "major centre for the production and export of agricultural products like hides, skins, peanuts, and cotton",
+              "popular means of transportation nowadays"
+            ],
+            "answer": "head of the executive, legislature and judiciary in Item traditional system of government",
+            "source_url": "https://simple.wikipedia.org/wiki/Item,_Nigeria"
+          },
+          {
+            "question": "Which term is best described as father of Item and the pinnacle of the whole genealogy?",
+            "options": [
+              "Aba",
+              "Kano",
+              "Okpi was and still",
+              "Edo"
+            ],
+            "answer": "Okpi was and still",
+            "source_url": "https://simple.wikipedia.org/wiki/Item,_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes The following?",
+            "options": [
+              "ancestral royal and ruling kindred in Item: Ndi Okorocha Apuanu Item, Umuafiaji Okoko Item, Ekwo Amaokwe Item and Umuovum Ameke Item",
+              "incorporate body that was founded on July 6, 1996 in Los Angeles, California",
+              "Christian–Muslim strife in Nigeria tracing back to 1953",
+              "head of the executive, legislature and judiciary in Item traditional system of government"
+            ],
+            "answer": "ancestral royal and ruling kindred in Item: Ndi Okorocha Apuanu Item, Umuafiaji Okoko Item, Ekwo Amaokwe Item and Umuovum Ameke Item",
+            "source_url": "https://simple.wikipedia.org/wiki/Item,_Nigeria"
+          },
+          {
+            "question": "What is Hausa?",
+            "options": [
+              "very atypical Chadic language, with a reduced tonal system and a phonology influenced by Arabic",
+              "ancestral royal and ruling kindred in Item: Ndi Okorocha Apuanu Item, Umuafiaji Okoko Item, Ekwo Amaokwe Item and Umuovum Ameke Item",
+              "current traditional institution inside the city boundaries of Kano, and under the authority of the Government of Kano State",
+              "incorporate body that was founded on July 6, 1996 in Los Angeles, California"
+            ],
+            "answer": "very atypical Chadic language, with a reduced tonal system and a phonology influenced by Arabic",
+            "source_url": "https://en.wikipedia.org/wiki/Languages_of_Nigeria"
+          },
+          {
+            "question": "Which term is best described as single Atlantic language, of Senegambian origin but now spoken by cattle pastoralists across the Sahel and largely in the northeastern states of Nigeria, especially Adamawa?",
+            "options": [
+              "Kano",
+              "The Oba",
+              "Okpi of Item",
+              "Fulfulde"
+            ],
+            "answer": "Fulfulde",
+            "source_url": "https://en.wikipedia.org/wiki/Languages_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Also worthy of note?",
+            "options": [
+              "current traditional institution inside the city boundaries of Kano, and under the authority of the Government of Kano State",
+              "father of Item and the pinnacle of the whole genealogy",
+              "familiar expression for greeting by Muslims and Allahu Akbar is used as a call to prayer",
+              "Enuani dialect, a variation of the Igbo that is spoken among parts of Anioma"
+            ],
+            "answer": "Enuani dialect, a variation of the Igbo that is spoken among parts of Anioma",
+            "source_url": "https://en.wikipedia.org/wiki/Languages_of_Nigeria"
+          },
+          {
+            "question": "What is The Anioma?",
+            "options": [
+              "Emir's Palace, the Great Mosque, and the Gidan Makama Museum",
+              "state in Nigeria located in the South-South geopolitical zone of Nigeria",
+              "Paramount Ruler of Item and Clan Head of Item",
+              "Aniocha, Ndokwa/Ukwuani, Ika and Oshimilli of Delta state"
+            ],
+            "answer": "Aniocha, Ndokwa/Ukwuani, Ika and Oshimilli of Delta state",
+            "source_url": "https://en.wikipedia.org/wiki/Languages_of_Nigeria"
+          },
+          {
+            "question": "Which term is best described as state in Nigeria located in the South-South geopolitical zone of Nigeria?",
+            "options": [
+              "Edo",
+              "In the Old City",
+              "The Okpi",
+              "Kano"
+            ],
+            "answer": "Edo",
+            "source_url": "https://en.wikipedia.org/wiki/Edo_State"
+          },
+          {
+            "question": "Which of the following best describes Edo State?",
+            "options": [
+              "21st largest state by landmass in Nigeria",
+              "major centre for the production and export of agricultural products like hides, skins, peanuts, and cotton",
+              "Enuani dialect, a variation of the Igbo that is spoken among parts of Anioma",
+              "most successful women's football team in Africa"
+            ],
+            "answer": "21st largest state by landmass in Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Edo_State"
+          },
+          {
+            "question": "What is Edo State?",
+            "options": [
+              "oldest and traditional leader of the Borgu confederacy, Bussa was sometimes overshadowed by the more economically and politically powerful city of Nikki",
+              "diverse state that is predominantly inhabited by the Edoid people, including the Edo (or Bini), Esan, Ora, Akoko-Edo, Owan and Afemai people and Igala people among others",
+              "very atypical Chadic language, with a reduced tonal system and a phonology influenced by Arabic",
+              "focal point of the Benin political system and institution is based squarely on that of divine kingship"
+            ],
+            "answer": "diverse state that is predominantly inhabited by the Edoid people, including the Edo (or Bini), Esan, Ora, Akoko-Edo, Owan and Afemai people and Igala people among others",
+            "source_url": "https://en.wikipedia.org/wiki/Edo_State"
+          },
+          {
+            "question": "Which term is best described as focal point of the Benin political system and institution is based squarely on that of divine kingship?",
+            "options": [
+              "The Oba",
+              "Edo",
+              "The city",
+              "The Anioma"
+            ],
+            "answer": "The Oba",
+            "source_url": "https://en.wikipedia.org/wiki/Edo_State"
+          },
+          {
+            "question": "Which of the following best describes This team?",
+            "options": [
+              "focal point of the Benin political system and institution is based squarely on that of divine kingship",
+              "current traditional institution inside the city boundaries of Kano, and under the authority of the Government of Kano State",
+              "ancestral royal and ruling kindred in Item: Ndi Okorocha Apuanu Item, Umuafiaji Okoko Item, Ekwo Amaokwe Item and Umuovum Ameke Item",
+              "most successful women's football team in Africa"
+            ],
+            "answer": "most successful women's football team in Africa",
+            "source_url": "https://simple.wikipedia.org/wiki/Nigeria_women%27s_national_football_team"
+          }
+        ]
       }
     },
     {
@@ -245,7 +434,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as incorporate body that was founded on July 6, 1996 in Los Angeles, California?",
+            "options": [
+              "OIUSA",
+              "In the Old City",
+              "Religious violence in Nigeria",
+              "Okpi of Item"
+            ],
+            "answer": "OIUSA",
+            "source_url": "https://en.wikipedia.org/wiki/Nigerian_Americans"
+          },
+          {
+            "question": "Which of the following best describes Although it?",
+            "options": [
+              "major centre for the production and export of agricultural products like hides, skins, peanuts, and cotton",
+              "current traditional institution inside the city boundaries of Kano, and under the authority of the Government of Kano State",
+              "major urban settlement and commercial centre in Abia State, which is surrounded by small villages and towns",
+              "oldest and traditional leader of the Borgu confederacy, Bussa was sometimes overshadowed by the more economically and politically powerful city of Nikki"
+            ],
+            "answer": "oldest and traditional leader of the Borgu confederacy, Bussa was sometimes overshadowed by the more economically and politically powerful city of Nikki",
+            "source_url": "https://en.wikipedia.org/wiki/Bussa,_Nigeria"
+          },
+          {
+            "question": "What is Religious violence in Nigeria?",
+            "options": [
+              "Christian–Muslim strife in Nigeria tracing back to 1953",
+              "25th largest state by land area, and its landscape is shaped by the many rivers that run through it, including the Bonny River",
+              "Emir's Palace, the Great Mosque, and the Gidan Makama Museum",
+              "Paramount Ruler of Item and Clan Head of Item"
+            ],
+            "answer": "Christian–Muslim strife in Nigeria tracing back to 1953",
+            "source_url": "https://en.wikipedia.org/wiki/Religious_violence_in_Nigeria"
+          },
+          {
+            "question": "Which term is best described as current traditional institution inside the city boundaries of Kano, and under the authority of the Government of Kano State?",
+            "options": [
+              "Kano Emirate Council",
+              "Kano Durbar Festival",
+              "Edo",
+              "Okpi of Item"
+            ],
+            "answer": "Kano Emirate Council",
+            "source_url": "https://en.wikipedia.org/wiki/Kano_(city)"
+          },
+          {
+            "question": "Which of the following best describes Kano?",
+            "options": [
+              "most successful women's football team in Africa",
+              "familiar expression for greeting by Muslims and Allahu Akbar is used as a call to prayer",
+              "major centre for the production and export of agricultural products like hides, skins, peanuts, and cotton",
+              "major urban settlement and commercial centre in Abia State, which is surrounded by small villages and towns"
+            ],
+            "answer": "major centre for the production and export of agricultural products like hides, skins, peanuts, and cotton",
+            "source_url": "https://en.wikipedia.org/wiki/Kano_(city)"
+          },
+          {
+            "question": "What is Kano Durbar Festival?",
+            "options": [
+              "Nigeria's Most Spectacular Horseparade that marks a celebration of northern Nigeria's cultural treasure",
+              "popular means of transportation nowadays",
+              "Aniocha, Ndokwa/Ukwuani, Ika and Oshimilli of Delta state",
+              "current traditional institution inside the city boundaries of Kano, and under the authority of the Government of Kano State"
+            ],
+            "answer": "Nigeria's Most Spectacular Horseparade that marks a celebration of northern Nigeria's cultural treasure",
+            "source_url": "https://en.wikipedia.org/wiki/Kano_(city)"
+          },
+          {
+            "question": "Which term is best described as leading axis of Sudano-Sahelian architecture, developing the local Tubali style which manifested in mosques, walls, common compounds, and gates?",
+            "options": [
+              "The city",
+              "Religious violence in Nigeria",
+              "Edo",
+              "The Anioma"
+            ],
+            "answer": "The city",
+            "source_url": "https://en.wikipedia.org/wiki/Kano_(city)"
+          },
+          {
+            "question": "Which of the following best describes In the Old City?",
+            "options": [
+              "major centre for the production and export of agricultural products like hides, skins, peanuts, and cotton",
+              "ancestral royal and ruling kindred in Item: Ndi Okorocha Apuanu Item, Umuafiaji Okoko Item, Ekwo Amaokwe Item and Umuovum Ameke Item",
+              "most successful women's football team in Africa",
+              "Emir's Palace, the Great Mosque, and the Gidan Makama Museum"
+            ],
+            "answer": "Emir's Palace, the Great Mosque, and the Gidan Makama Museum",
+            "source_url": "https://en.wikipedia.org/wiki/Kano_(city)"
+          }
+        ]
       }
     }
   ],

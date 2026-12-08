@@ -127,7 +127,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as first thing you see on the screen when you turn on the computer?",
+            "options": [
+              "Chamravattam",
+              "Author Nicholson Baker",
+              "The operating system",
+              "A writing center"
+            ],
+            "answer": "The operating system",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Operating_system"
+          },
+          {
+            "question": "Which of the following best describes Functional illiteracy?",
+            "options": [
+              "that a person is not able to read, write, and do math well in regular life",
+              "Co-Educational institution",
+              "place where many books are kept",
+              "understanding how data shapes online experiences, like algorithmic recommendations, targeted ads, and feedback loops"
+            ],
+            "answer": "that a person is not able to read, write, and do math well in regular life",
+            "source_url": "https://simple.wikipedia.org/wiki/Functional_illiteracy"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "leading repository of information",
+              "Co-Educational institution",
+              "few examples Arrow, pointer, cursor, mouse (I prefer arrow, pointer works well also)",
+              "the ability to understand, interpret, critically evaluate, and effectively communicate data in context to inform decisions and drive action"
+            ],
+            "answer": "few examples Arrow, pointer, cursor, mouse (I prefer arrow, pointer works well also)",
+            "source_url": "https://en.wikibooks.org/wiki/Teaching_Computer_Literacy"
+          },
+          {
+            "question": "Which term is best described as free program that can record video of all or part of the computer screen in use, including audio recording?",
+            "options": [
+              "Desktops",
+              "Microsoft Windows Media Encoder",
+              "It also",
+              "The Library of Congress"
+            ],
+            "answer": "Microsoft Windows Media Encoder",
+            "source_url": "https://en.wikibooks.org/wiki/Teaching_Computer_Literacy"
+          },
+          {
+            "question": "Which of the following best describes Computer literacy?",
+            "options": [
+              "place for individual students to seek help from individual writing tutors with print-based texts",
+              "art/act of recording language on a visual medium using a set of symbols",
+              "parts into which learning can be divided",
+              "ability to fully utilize capabilities of computers"
+            ],
+            "answer": "ability to fully utilize capabilities of computers",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Contributing"
+          },
+          {
+            "question": "What is Text mostly?",
+            "options": [
+              "helping people to learn how to do things and support them to think about what they learn",
+              "simpler system of signs",
+              "leading repository of information",
+              "instructions to follow and ideas to try"
+            ],
+            "answer": "instructions to follow and ideas to try",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Contributing"
+          },
+          {
+            "question": "Which term is best described as essential core skill, but there are specialized websites and apps for it?",
+            "options": [
+              "Educational assessment",
+              "Touch typing",
+              "Functional illiteracy",
+              "PAIKPARA F P SCHOOL"
+            ],
+            "answer": "Touch typing",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Contributing"
+          },
+          {
+            "question": "Which of the following best describes Subjects?",
+            "options": [
+              "firm believer that adopting new technologies can come at the expense of preserving history",
+              "person who went to university to study library science",
+              "parts into which learning can be divided",
+              "place for individual students to seek help from individual writing tutors with print-based texts"
+            ],
+            "answer": "parts into which learning can be divided",
+            "source_url": "https://simple.wikipedia.org/wiki/Subject_(school)"
+          }
+        ]
       }
     },
     {
@@ -255,7 +344,184 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as place for individual students to seek help from individual writing tutors with print-based texts?",
+            "options": [
+              "A writing center",
+              "The Computer Programme",
+              "Paikpara",
+              "Computer literacy"
+            ],
+            "answer": "A writing center",
+            "source_url": "https://en.wikipedia.org/wiki/Digital_studio"
+          },
+          {
+            "question": "Which of the following best describes Writing?",
+            "options": [
+              "firm believer that adopting new technologies can come at the expense of preserving history",
+              "art/act of recording language on a visual medium using a set of symbols",
+              "village located in Malappuram district, Kerala, India",
+              "10,344 books in general section and 5,100 books in Mobile library section"
+            ],
+            "answer": "art/act of recording language on a visual medium using a set of symbols",
+            "source_url": "https://simple.wikipedia.org/wiki/Writing"
+          },
+          {
+            "question": "What is Some claim they?",
+            "options": [
+              "village located in Block 1 of Basirhat in North Twenty Four Parganas district of West Bengal",
+              "Primary school with newly added class v in the year 2020",
+              "TV series, produced by Paul Kriwaczek, originally broadcast by the BBC (on BBC 2) in 1982",
+              "yet undeciphered language"
+            ],
+            "answer": "yet undeciphered language",
+            "source_url": "https://simple.wikipedia.org/wiki/Writing"
+          },
+          {
+            "question": "Which term is best described as simpler system of signs?",
+            "options": [
+              "Author Nicholson Baker",
+              "Chamravattam",
+              "Others think it",
+              "Data literacy now"
+            ],
+            "answer": "Others think it",
+            "source_url": "https://simple.wikipedia.org/wiki/Writing"
+          },
+          {
+            "question": "Which of the following best describes Data literacy?",
+            "options": [
+              "understanding how data shapes online experiences, like algorithmic recommendations, targeted ads, and feedback loops",
+              "simpler system of signs",
+              "ability to read, understand, create, and communicate data as information",
+              "leading repository of information"
+            ],
+            "answer": "ability to read, understand, create, and communicate data as information",
+            "source_url": "https://en.wikipedia.org/wiki/Data_literacy"
+          },
+          {
+            "question": "What is Data literacy?",
+            "options": [
+              "process of making documentation of the student's knowledge and skills; That can happen formally or informally and can take place before, during, or after the learning activity",
+              "the ability to understand, interpret, critically evaluate, and effectively communicate data in context to inform decisions and drive action",
+              "few examples Arrow, pointer, cursor, mouse (I prefer arrow, pointer works well also)",
+              "understanding how data shapes online experiences, like algorithmic recommendations, targeted ads, and feedback loops"
+            ],
+            "answer": "the ability to understand, interpret, critically evaluate, and effectively communicate data in context to inform decisions and drive action",
+            "source_url": "https://en.wikipedia.org/wiki/Data_literacy"
+          },
+          {
+            "question": "Which term is best described as understanding how data shapes online experiences, like algorithmic recommendations, targeted ads, and feedback loops?",
+            "options": [
+              "Touch typing",
+              "Computer literacy",
+              "A professional librarian",
+              "Data literacy now"
+            ],
+            "answer": "Data literacy now",
+            "source_url": "https://en.wikipedia.org/wiki/Data_literacy"
+          },
+          {
+            "question": "Which of the following best describes It also?",
+            "options": [
+              "process of making documentation of the student's knowledge and skills; That can happen formally or informally and can take place before, during, or after the learning activity",
+              "awareness of privacy risk, bias in data, and broader social and ethical questions raised by the increased reliance on data for decision making",
+              "person who went to university to study library science",
+              "Primary school with newly added class v in the year 2020"
+            ],
+            "answer": "awareness of privacy risk, bias in data, and broader social and ethical questions raised by the increased reliance on data for decision making",
+            "source_url": "https://en.wikipedia.org/wiki/Data_literacy"
+          },
+          {
+            "question": "What is Desktops?",
+            "options": [
+              "village located in Malappuram district, Kerala, India",
+              "least costly option, even when compared to tablets",
+              "parts into which learning can be divided",
+              "essential core skill, but there are specialized websites and apps for it"
+            ],
+            "answer": "least costly option, even when compared to tablets",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Printable_version"
+          },
+          {
+            "question": "Which term is best described as least costly option, even when compared to tablets?",
+            "options": [
+              "Desktops",
+              "Microsoft Windows Media Encoder",
+              "Some claim they",
+              "Paikpara"
+            ],
+            "answer": "Desktops",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Printable_version"
+          },
+          {
+            "question": "Which of the following best describes The operating system?",
+            "options": [
+              "place for individual students to seek help from individual writing tutors with print-based texts",
+              "Primary school with newly added class v in the year 2020",
+              "essential core skill, but there are specialized websites and apps for it",
+              "first thing you see on the screen when you turn on the computer"
+            ],
+            "answer": "first thing you see on the screen when you turn on the computer",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Printable_version"
+          },
+          {
+            "question": "What is Computer literacy?",
+            "options": [
+              "instructions to follow and ideas to try",
+              "essential core skill, but there are specialized websites and apps for it",
+              "ability to fully utilize capabilities of computers",
+              "free program that can record video of all or part of the computer screen in use, including audio recording"
+            ],
+            "answer": "ability to fully utilize capabilities of computers",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Printable_version"
+          },
+          {
+            "question": "Which term is best described as instructions to follow and ideas to try?",
+            "options": [
+              "The Library of Congress",
+              "Chamravattam",
+              "Text mostly",
+              "Microsoft Windows Media Encoder"
+            ],
+            "answer": "Text mostly",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Printable_version"
+          },
+          {
+            "question": "Which of the following best describes Touch typing?",
+            "options": [
+              "few examples Arrow, pointer, cursor, mouse (I prefer arrow, pointer works well also)",
+              "firm believer that adopting new technologies can come at the expense of preserving history",
+              "essential core skill, but there are specialized websites and apps for it",
+              "the ability to understand, interpret, critically evaluate, and effectively communicate data in context to inform decisions and drive action"
+            ],
+            "answer": "essential core skill, but there are specialized websites and apps for it",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Printable_version"
+          },
+          {
+            "question": "What is A library?",
+            "options": [
+              "TV series, produced by Paul Kriwaczek, originally broadcast by the BBC (on BBC 2) in 1982",
+              "place where many books are kept",
+              "understanding how data shapes online experiences, like algorithmic recommendations, targeted ads, and feedback loops",
+              "person who went to university to study library science"
+            ],
+            "answer": "place where many books are kept",
+            "source_url": "https://simple.wikipedia.org/wiki/Library"
+          },
+          {
+            "question": "Which term is best described as person who went to university to study library science?",
+            "options": [
+              "Computer literacy",
+              "Here",
+              "A library",
+              "A professional librarian"
+            ],
+            "answer": "A professional librarian",
+            "source_url": "https://simple.wikipedia.org/wiki/Library"
+          }
+        ]
       }
     },
     {
@@ -379,7 +645,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as village located in Malappuram district, Kerala, India?",
+            "options": [
+              "Computer literacy",
+              "Chamravattam",
+              "Desktops",
+              "Others think it"
+            ],
+            "answer": "Chamravattam",
+            "source_url": "https://en.wikipedia.org/wiki/Chamravattam"
+          },
+          {
+            "question": "Which of the following best describes Paikpara?",
+            "options": [
+              "village located in Block 1 of Basirhat in North Twenty Four Parganas district of West Bengal",
+              "art/act of recording language on a visual medium using a set of symbols",
+              "instructions to follow and ideas to try",
+              "Co-Educational institution"
+            ],
+            "answer": "village located in Block 1 of Basirhat in North Twenty Four Parganas district of West Bengal",
+            "source_url": "https://simple.wikipedia.org/wiki/Paikpara,_North_24_Parganas"
+          },
+          {
+            "question": "What is PAIKPARA F P SCHOOL?",
+            "options": [
+              "person who went to university to study library science",
+              "Primary school with newly added class v in the year 2020",
+              "Co-Educational institution",
+              "ability to fully utilize capabilities of computers"
+            ],
+            "answer": "Primary school with newly added class v in the year 2020",
+            "source_url": "https://simple.wikipedia.org/wiki/Paikpara,_North_24_Parganas"
+          },
+          {
+            "question": "Which term is best described as Co-Educational institution?",
+            "options": [
+              "Desktops",
+              "It also",
+              "Data literacy now",
+              "PAIKPARA F P SCHOOL"
+            ],
+            "answer": "PAIKPARA F P SCHOOL",
+            "source_url": "https://simple.wikipedia.org/wiki/Paikpara,_North_24_Parganas"
+          },
+          {
+            "question": "Which of the following best describes Its stock?",
+            "options": [
+              "few examples Arrow, pointer, cursor, mouse (I prefer arrow, pointer works well also)",
+              "village located in Malappuram district, Kerala, India",
+              "person who went to university to study library science",
+              "10,344 books in general section and 5,100 books in Mobile library section"
+            ],
+            "answer": "10,344 books in general section and 5,100 books in Mobile library section",
+            "source_url": "https://en.wikipedia.org/wiki/Bihar_Hitaishi_District_Central_Library,_Patna_City"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "process of making documentation of the student's knowledge and skills; That can happen formally or informally and can take place before, during, or after the learning activity",
+              "least costly option, even when compared to tablets",
+              "helping people to learn how to do things and support them to think about what they learn",
+              "place where many books are kept"
+            ],
+            "answer": "helping people to learn how to do things and support them to think about what they learn",
+            "source_url": "https://simple.wikipedia.org/wiki/Education"
+          },
+          {
+            "question": "Which term is best described as process of making documentation of the student's knowledge and skills; That can happen formally or informally and can take place before, during, or after the learning activity?",
+            "options": [
+              "The Computer Programme",
+              "Desktops",
+              "Educational assessment",
+              "Touch typing"
+            ],
+            "answer": "Educational assessment",
+            "source_url": "https://simple.wikipedia.org/wiki/Education"
+          },
+          {
+            "question": "Which of the following best describes The Library of Congress?",
+            "options": [
+              "free program that can record video of all or part of the computer screen in use, including audio recording",
+              "ability to read, understand, create, and communicate data as information",
+              "instructions to follow and ideas to try",
+              "leading repository of information"
+            ],
+            "answer": "leading repository of information",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Library_and_Information_Science/Technology_and_Libraries:_Impacts_and_Implications"
+          },
+          {
+            "question": "What is Author Nicholson Baker?",
+            "options": [
+              "TV series, produced by Paul Kriwaczek, originally broadcast by the BBC (on BBC 2) in 1982",
+              "firm believer that adopting new technologies can come at the expense of preserving history",
+              "free program that can record video of all or part of the computer screen in use, including audio recording",
+              "place where many books are kept"
+            ],
+            "answer": "firm believer that adopting new technologies can come at the expense of preserving history",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Library_and_Information_Science/Technology_and_Libraries:_Impacts_and_Implications"
+          },
+          {
+            "question": "Which term is best described as TV series, produced by Paul Kriwaczek, originally broadcast by the BBC (on BBC 2) in 1982?",
+            "options": [
+              "Data literacy",
+              "Others think it",
+              "The Computer Programme",
+              "Its stock"
+            ],
+            "answer": "The Computer Programme",
+            "source_url": "https://en.wikipedia.org/wiki/The_Computer_Programme"
+          }
+        ]
       }
     }
   ],

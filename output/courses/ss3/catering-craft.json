@@ -124,7 +124,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as two bowls placed inside each other with the inner bowl painted black on the outside?",
+            "options": [
+              "An alternative",
+              "Solar cookers",
+              "The Solar Bowling Oven",
+              "Raw meats"
+            ],
+            "answer": "The Solar Bowling Oven",
+            "source_url": "https://www.appropedia.org/How_to_make_the_Solar_Bowling_Oven"
+          },
+          {
+            "question": "Which of the following best describes The design also?",
+            "options": [
+              "a reflector panel which is made out of a cardboard box and aluminum foil and bent into a parabolic shape",
+              "smearing the inside of the pan with whole butter and adding aromatics to the pan",
+              "any style of cooking, including its practices, traditions and recipes",
+              "only cost of acquiring this wood, many low-income households are solely dependent upon it"
+            ],
+            "answer": "a reflector panel which is made out of a cardboard box and aluminum foil and bent into a parabolic shape",
+            "source_url": "https://www.appropedia.org/How_to_make_the_Solar_Bowling_Oven"
+          },
+          {
+            "question": "What is If there?",
+            "options": [
+              "lid accompanied with the smaller bowl, put the lid on with the food inside",
+              "project from Cal Poly Humboldt's Engineering 215 class",
+              "any style of cooking, including its practices, traditions and recipes",
+              "example of a high-temperature solar stove"
+            ],
+            "answer": "lid accompanied with the smaller bowl, put the lid on with the food inside",
+            "source_url": "https://www.appropedia.org/How_to_make_the_Solar_Bowling_Oven"
+          },
+          {
+            "question": "Which term is best described as palm tree in the family Arecaceae (palm family)?",
+            "options": [
+              "Another commonly used technique",
+              "Here",
+              "The Solar Swing",
+              "The coconut"
+            ],
+            "answer": "The coconut",
+            "source_url": "https://simple.wikipedia.org/wiki/Coconut_palm"
+          },
+          {
+            "question": "Which of the following best describes The term coconut?",
+            "options": [
+              "palm tree in the family Arecaceae (palm family)",
+              "green fruit, and the tree fruit itself",
+              "French word that means \"kitchen\", but it originally comes from the Latin word coquere, which means \"to cook\"",
+              "the fruit of the coconut palm"
+            ],
+            "answer": "the fruit of the coconut palm",
+            "source_url": "https://simple.wikipedia.org/wiki/Coconut_palm"
+          },
+          {
+            "question": "What is Poaching?",
+            "options": [
+              "swing that is suspended from a wooden dowel",
+              "cooking technique that involves heating food submerged in a liquid, such as water, milk, stock or wine",
+              "discovery of red clay shards that scientists estimate are 1.42 million years old",
+              "only cost of acquiring this wood, many low-income households are solely dependent upon it"
+            ],
+            "answer": "cooking technique that involves heating food submerged in a liquid, such as water, milk, stock or wine",
+            "source_url": "https://en.wikipedia.org/wiki/Poaching_(cooking)"
+          },
+          {
+            "question": "Which term is best described as smearing the inside of the pan with whole butter and adding aromatics to the pan?",
+            "options": [
+              "Raw meats",
+              "Here",
+              "This preparation",
+              "Television"
+            ],
+            "answer": "This preparation",
+            "source_url": "https://en.wikipedia.org/wiki/Poaching_(cooking)"
+          },
+          {
+            "question": "Which of the following best describes Lime?",
+            "options": [
+              "a reflector panel which is made out of a cardboard box and aluminum foil and bent into a parabolic shape",
+              "green fruit, and the tree fruit itself",
+              "lid accompanied with the smaller bowl, put the lid on with the food inside",
+              "blast furnace, crafted using five iron ingots, three smooth stone, and a regular furnace"
+            ],
+            "answer": "green fruit, and the tree fruit itself",
+            "source_url": "https://simple.wikipedia.org/wiki/Lime"
+          },
+          {
+            "question": "What is This method?",
+            "options": [
+              "clipping the open side of the bag to the side of the pot to keep water from leaking into the opening",
+              "most likely causes of foodborne illnesses, and should be handled carefully in order to avoid cross contamination",
+              "project from Cal Poly Humboldt's Engineering 215 class",
+              "solar oven designed to be implemented in elementary schools across the United States to give children confidence while they learn about solar technology and practice cooking skills"
+            ],
+            "answer": "clipping the open side of the bag to the side of the pot to keep water from leaking into the opening",
+            "source_url": "https://en.wikipedia.org/wiki/Sous_vide"
+          }
+        ]
       }
     },
     {
@@ -247,7 +347,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as only cost of acquiring this wood, many low-income households are solely dependent upon it?",
+            "options": [
+              "The design also",
+              "One such alternative",
+              "Because labor",
+              "This method"
+            ],
+            "answer": "Because labor",
+            "source_url": "https://en.wikibooks.org/wiki/Lentis/Cooking_with_Wood_Fuel"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "swing that is suspended from a wooden dowel",
+              "the fruit of the coconut palm",
+              "YouTube clip of a wood gasification stove",
+              "clipping the open side of the bag to the side of the pot to keep water from leaking into the opening"
+            ],
+            "answer": "YouTube clip of a wood gasification stove",
+            "source_url": "https://www.appropedia.org/Hexayurt_project/Gas"
+          },
+          {
+            "question": "What is One such alternative?",
+            "options": [
+              "preparation of food in the outdoors",
+              "blast furnace, crafted using five iron ingots, three smooth stone, and a regular furnace",
+              "system, for the “Transport of Emotion” it moves human experiences towards us",
+              "most likely causes of foodborne illnesses, and should be handled carefully in order to avoid cross contamination"
+            ],
+            "answer": "blast furnace, crafted using five iron ingots, three smooth stone, and a regular furnace",
+            "source_url": "https://en.wikibooks.org/wiki/Simple_Guide_to_Minecraft/Smelting_%26_Cooking"
+          },
+          {
+            "question": "Which term is best described as smoker, specifically designed for cooking food items?",
+            "options": [
+              "Inside the oven",
+              "Television",
+              "Another alternative",
+              "Here"
+            ],
+            "answer": "Another alternative",
+            "source_url": "https://en.wikibooks.org/wiki/Simple_Guide_to_Minecraft/Smelting_%26_Cooking"
+          },
+          {
+            "question": "Which of the following best describes Working with Bart?",
+            "options": [
+              "system, for the “Transport of Emotion” it moves human experiences towards us",
+              "that this project had the benefit of the innovative design that comes from years of experience",
+              "preparation of food in the outdoors",
+              "two bowls placed inside each other with the inner bowl painted black on the outside"
+            ],
+            "answer": "that this project had the benefit of the innovative design that comes from years of experience",
+            "source_url": "https://www.appropedia.org/Papasan_chair_solar_cooker"
+          },
+          {
+            "question": "What is Cuisine?",
+            "options": [
+              "smearing the inside of the pan with whole butter and adding aromatics to the pan",
+              "any style of cooking, including its practices, traditions and recipes",
+              "French word that means \"kitchen\", but it originally comes from the Latin word coquere, which means \"to cook\"",
+              "example of a high-temperature solar stove"
+            ],
+            "answer": "any style of cooking, including its practices, traditions and recipes",
+            "source_url": "https://simple.wikipedia.org/wiki/Cuisine"
+          },
+          {
+            "question": "Which term is best described as French word that means \"kitchen\", but it originally comes from the Latin word coquere, which means \"to cook\"?",
+            "options": [
+              "The Solar Swing",
+              "Oregano",
+              "This preparation",
+              "Cuisine"
+            ],
+            "answer": "Cuisine",
+            "source_url": "https://simple.wikipedia.org/wiki/Cuisine"
+          }
+        ]
       }
     },
     {
@@ -368,7 +546,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as most likely causes of foodborne illnesses, and should be handled carefully in order to avoid cross contamination?",
+            "options": [
+              "Raw meats",
+              "The design also",
+              "Because labor",
+              "Another commonly used technique"
+            ],
+            "answer": "Raw meats",
+            "source_url": "https://en.wikiversity.org/wiki/Food_Safety/Tips_for_Pregnant_Women"
+          },
+          {
+            "question": "Which of the following best describes The evidence at Chesowanja?",
+            "options": [
+              "discovery of red clay shards that scientists estimate are 1.42 million years old",
+              "the fruit of the coconut palm",
+              "any style of cooking, including its practices, traditions and recipes",
+              "two bowls placed inside each other with the inner bowl painted black on the outside"
+            ],
+            "answer": "discovery of red clay shards that scientists estimate are 1.42 million years old",
+            "source_url": "https://simple.wikipedia.org/wiki/Control_of_fire_by_early_humans"
+          },
+          {
+            "question": "What is Outdoor cooking?",
+            "options": [
+              "smearing the inside of the pan with whole butter and adding aromatics to the pan",
+              "blast furnace, crafted using five iron ingots, three smooth stone, and a regular furnace",
+              "most likely causes of foodborne illnesses, and should be handled carefully in order to avoid cross contamination",
+              "preparation of food in the outdoors"
+            ],
+            "answer": "preparation of food in the outdoors",
+            "source_url": "https://en.wikipedia.org/wiki/Outdoor_cooking"
+          },
+          {
+            "question": "Which term is best described as use of a metal thread or mesh fire basket?",
+            "options": [
+              "If there",
+              "An alternative",
+              "One such alternative",
+              "Poaching"
+            ],
+            "answer": "An alternative",
+            "source_url": "https://en.wikipedia.org/wiki/Outdoor_cooking"
+          },
+          {
+            "question": "Which of the following best describes Another commonly used technique?",
+            "options": [
+              "baking of food in aluminum foil packets",
+              "swing that is suspended from a wooden dowel",
+              "a reflector panel which is made out of a cardboard box and aluminum foil and bent into a parabolic shape",
+              "two bowls placed inside each other with the inner bowl painted black on the outside"
+            ],
+            "answer": "baking of food in aluminum foil packets",
+            "source_url": "https://en.wikipedia.org/wiki/Outdoor_cooking"
+          },
+          {
+            "question": "What is Solar cookers?",
+            "options": [
+              "YouTube clip of a wood gasification stove",
+              "any style of cooking, including its practices, traditions and recipes",
+              "type of equipment that is powered by the sun, and no other fuel is required, creating a positive environmental impact",
+              "that this project had the benefit of the innovative design that comes from years of experience"
+            ],
+            "answer": "type of equipment that is powered by the sun, and no other fuel is required, creating a positive environmental impact",
+            "source_url": "https://en.wikipedia.org/wiki/Outdoor_cooking"
+          },
+          {
+            "question": "Which term is best described as example of a high-temperature solar stove?",
+            "options": [
+              "Television",
+              "An alternative",
+              "SolSource solar stove",
+              "The term coconut"
+            ],
+            "answer": "SolSource solar stove",
+            "source_url": "https://en.wikipedia.org/wiki/Outdoor_cooking"
+          },
+          {
+            "question": "Which of the following best describes The Solar Swing?",
+            "options": [
+              "a reflector panel which is made out of a cardboard box and aluminum foil and bent into a parabolic shape",
+              "project from Cal Poly Humboldt's Engineering 215 class",
+              "YouTube clip of a wood gasification stove",
+              "discovery of red clay shards that scientists estimate are 1.42 million years old"
+            ],
+            "answer": "project from Cal Poly Humboldt's Engineering 215 class",
+            "source_url": "https://www.appropedia.org/Locally_Delicious_school_solar_oven"
+          },
+          {
+            "question": "What is The Solar Swing?",
+            "options": [
+              "French word that means \"kitchen\", but it originally comes from the Latin word coquere, which means \"to cook\"",
+              "solar oven designed to be implemented in elementary schools across the United States to give children confidence while they learn about solar technology and practice cooking skills",
+              "that this project had the benefit of the innovative design that comes from years of experience",
+              "most likely causes of foodborne illnesses, and should be handled carefully in order to avoid cross contamination"
+            ],
+            "answer": "solar oven designed to be implemented in elementary schools across the United States to give children confidence while they learn about solar technology and practice cooking skills",
+            "source_url": "https://www.appropedia.org/Locally_Delicious_school_solar_oven"
+          },
+          {
+            "question": "Which term is best described as swing that is suspended from a wooden dowel?",
+            "options": [
+              "The Solar Swing",
+              "If there",
+              "Inside the oven",
+              "Lime"
+            ],
+            "answer": "Inside the oven",
+            "source_url": "https://www.appropedia.org/Locally_Delicious_school_solar_oven"
+          },
+          {
+            "question": "Which of the following best describes Oregano?",
+            "options": [
+              "ingredient needed for Turkish cuisine",
+              "YouTube clip of a wood gasification stove",
+              "baking of food in aluminum foil packets",
+              "smearing the inside of the pan with whole butter and adding aromatics to the pan"
+            ],
+            "answer": "ingredient needed for Turkish cuisine",
+            "source_url": "https://simple.wikipedia.org/wiki/Oregano"
+          },
+          {
+            "question": "What is Television?",
+            "options": [
+              "any style of cooking, including its practices, traditions and recipes",
+              "system, for the “Transport of Emotion” it moves human experiences towards us",
+              "smearing the inside of the pan with whole butter and adding aromatics to the pan",
+              "French word that means \"kitchen\", but it originally comes from the Latin word coquere, which means \"to cook\""
+            ],
+            "answer": "system, for the “Transport of Emotion” it moves human experiences towards us",
+            "source_url": "https://www.appropedia.org/The_Future_We_Deserve/The_Future_of_Television_-_Glenn_Hall"
+          }
+        ]
       }
     }
   ],

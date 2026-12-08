@@ -5,17 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "course-summaries:generate": "node scripts/generate-course-card-summaries.mjs",
+    "assessments:generate": "node --env-file=.env.local scripts/generate-nerdc-assessments.mjs",
     "api:dev": "node --env-file=.env.local server/index.mjs",
-    "api:start": "node server/index.mjs",
-    "db:check": "node --env-file=.env.local scripts/check-db.cjs",
-    "db:audit-curriculum": "node --env-file=.env.local scripts/audit-curriculum-db.mjs",
-    "db:migrate-auth": "node --env-file=.env.local scripts/migrate-auth.mjs",
-    "db:seed": "node --env-file=.env.local scripts/seed-curriculum.mjs",
-    "curriculum:sync": "node --env-file=.env.local scripts/sync-curriculum-content.mjs",
-    "media:download": "node scripts/download-course-images.mjs",
-    "lesson-art:generate": "node scripts/generate-lesson-diagrams.mjs",
-    "generate-data": "node scripts/generate-data.mjs",
-    "assessments:audit": "node scripts/audit-assessments.mjs"
+    "api:start": "node server/index.mjs"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
@@ -29,15 +22,14 @@
     "next": "16.3.6",
     "nodemailer": "^10.0.13",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@google/genai": "^3.3.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "dotenv": "^18.0.10",
     "eslint": "^9",
     "eslint-config-next": "16.3.6",
     "tailwindcss": "^4",

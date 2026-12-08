@@ -1,0 +1,50 @@
+.player { margin-top: 20px; overflow: hidden; border: 1px solid #dce6df; border-radius: 10px; background: #fff; color: #19372b; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 21px 24px; border-bottom: 1px solid #e8eee9; }
+.heading p { margin: 0 0 6px; color: #63806d; font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+.heading h2 { margin: 0; color: #19372b; font: 500 clamp(20px, 3vw, 26px)/1.2 Georgia, "Times New Roman", serif; }
+.questionCount { flex: 0 0 auto; padding: 7px 10px; border-radius: 5px; background: #edf4ee; color: #536d5b; font-size: 11px; font-weight: 700; }
+.intro { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; }
+.intro p { margin: 0; color: #617267; font-size: 13px; line-height: 1.6; }
+.primaryButton { flex: 0 0 auto; padding: 10px 15px; border: 1px solid #1d6941; border-radius: 5px; background: #1d6941; color: #fff; font-size: 12px; font-weight: 750; cursor: pointer; }
+.primaryButton:hover { border-color: #155331; background: #155331; }
+.statusBar { padding: 15px 24px 14px; background: #f8faf8; }
+.progressCopy { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 9px; color: #566a5c; font-size: 11px; font-weight: 700; }
+.warning { color: #ad4b31; }
+.progressTrack { height: 6px; overflow: hidden; border-radius: 99px; background: #e2eae3; }
+.progressTrack span { display: block; height: 100%; border-radius: inherit; background: #3a8052; transition: width 180ms ease; }
+.result { margin: 16px 24px 0; padding: 11px 13px; border-left: 3px solid #4f8a61; background: #f0f7f1; color: #314d39; font-size: 12px; line-height: 1.55; }
+.questions { display: grid; gap: 14px; margin: 0; padding: 18px 24px 22px; list-style: none; }
+.question { min-width: 0; padding: 17px; border: 1px solid #e4ebe5; border-radius: 7px; background: #fff; }
+.questionNumber { margin-bottom: 9px; color: #64806d; font-size: 9px; font-weight: 850; letter-spacing: .9px; }
+.prompt { margin: 0 0 14px; color: #2d4035; font-size: 14px; font-weight: 650; line-height: 1.6; white-space: pre-wrap; }
+.options { display: grid; gap: 8px; margin: 0; padding: 0; border: 0; }
+.option { display: grid; grid-template-columns: 17px 22px 1fr; align-items: start; gap: 9px; padding: 10px 12px; border: 1px solid #e3ebe5; border-radius: 5px; color: #31483a; font-size: 12px; line-height: 1.5; cursor: pointer; }
+.option:has(input:checked) { border-color: #7fa28a; background: #f3f8f4; }
+.option:has(input:disabled) { cursor: default; }
+.correctOption { border-color: #58a36b !important; background: #edf8ef !important; color: #205a31; }
+.incorrectOption { border-color: #d47769 !important; background: #fff1ef !important; color: #8d342b; }
+.option input { margin: 3px 0 0; accent-color: #34704a; }
+.optionLetter { color: #64806d; font-size: 10px; font-weight: 800; }
+.responseLabel { display: grid; gap: 7px; color: #617267; font-size: 11px; font-weight: 700; }
+.responseLabel textarea { width: 100%; min-height: 78px; resize: vertical; padding: 10px 11px; border: 1px solid #dce6df; border-radius: 5px; outline: none; color: #2d4035; font: inherit; font-size: 13px; line-height: 1.5; }
+.responseLabel textarea:focus { border-color: #6d9d7a; box-shadow: 0 0 0 2px #e6f0e8; }
+.responseLabel textarea:disabled { background: #f8faf8; color: #66746a; }
+.answer { margin: 12px 0 0; padding: 10px 12px; border-left: 3px solid #4f8a61; background: #f0f7f1; color: #314d39; font-size: 12px; line-height: 1.6; white-space: pre-wrap; }
+.correct,.incorrect { margin: 9px 0 0; font-size: 12px; line-height: 1.6; }
+.correct { color: #226144; }
+.incorrect { color: #a04736; }
+.footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 24px 20px; border-top: 1px solid #edf1ed; }
+.footer p { margin: 0; color: #758178; font-size: 11px; }
+.empty { margin: 0; padding: 18px 24px; color: #6d7c72; font-size: 12px; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; clip-path: inset(50%); }
+
+@media (max-width: 580px) {
+  .heading,.intro { align-items: flex-start; flex-direction: column; padding: 17px; }
+  .intro .primaryButton { width: 100%; }
+  .statusBar { padding: 13px 17px; }
+  .questions { padding: 15px 17px 18px; }
+  .question { padding: 14px; }
+  .footer { align-items: flex-start; flex-direction: column; padding: 14px 17px 18px; }
+  .footer .primaryButton { width: 100%; }
+  .result { margin: 14px 17px 0; }
+}

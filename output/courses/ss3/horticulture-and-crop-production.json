@@ -124,7 +124,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as dry capsule containing numerous small seeds?",
+            "options": [
+              "The entire plant",
+              "The fruit",
+              "Digitus",
+              "Forsythia suspensa"
+            ],
+            "answer": "The fruit",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Deutzia"
+          },
+          {
+            "question": "Which of the following best describes The scientific name?",
+            "options": [
+              "panicle in which the spike-like branches are arranged in digitate fashion",
+              "propane torch used for weed control, primarily in organic gardens and farms",
+              "\"finger-like\", and refers to the ease which a flower of Digitalis purpurea can be fitted over a human fingertip",
+              "large to very large shrub, can be grown as a weeping shrub on banks, and has paler flowers"
+            ],
+            "answer": "\"finger-like\", and refers to the ease which a flower of Digitalis purpurea can be fitted over a human fingertip",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Digitalis"
+          },
+          {
+            "question": "What is The entire plant?",
+            "options": [
+              "large to very large shrub, can be grown as a weeping shrub on banks, and has paler flowers",
+              "propane torch used for weed control, primarily in organic gardens and farms",
+              "poison (including the roots and seeds), although the leaves of the upper stem are particularly potent, with just a nibble being enough to potentially cause death",
+              "technique of defining the edges of a garden where it bumps up against lawn, hardscapes, or pathways"
+            ],
+            "answer": "poison (including the roots and seeds), although the leaves of the upper stem are particularly potent, with just a nibble being enough to potentially cause death",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Digitalis"
+          },
+          {
+            "question": "Which term is best described as Latin word for \"finger\", and they are distinguished by the long, finger-like inflorescences they produce?",
+            "options": [
+              "The entire plant",
+              "The fruit",
+              "Typically they",
+              "Digitus"
+            ],
+            "answer": "Digitus",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Digitaria"
+          },
+          {
+            "question": "Which of the following best describes The inflorescence?",
+            "options": [
+              "enzyme which is produced in a 'negative feedback\" loop",
+              "dry capsule, containing several winged seeds",
+              "panicle in which the spike-like branches are arranged in digitate fashion",
+              "nuisance because of their diet, but normally do not present serious hazards to crops"
+            ],
+            "answer": "panicle in which the spike-like branches are arranged in digitate fashion",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Digitaria"
+          },
+          {
+            "question": "What is Disposing of garden wastes?",
+            "options": [
+              "dry capsule, containing several winged seeds",
+              "dry capsule containing numerous small seeds",
+              "\"finger-like\", and refers to the ease which a flower of Digitalis purpurea can be fitted over a human fingertip",
+              "science all to itself, mostly involving composting"
+            ],
+            "answer": "science all to itself, mostly involving composting",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Disposing_of_Garden_Wastes"
+          }
+        ]
       }
     },
     {
@@ -245,7 +312,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as nuisance because of their diet, but normally do not present serious hazards to crops?",
+            "options": [
+              "PDE-5",
+              "A flame weeder",
+              "Typically they",
+              "The inflorescence"
+            ],
+            "answer": "Typically they",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Earwigs"
+          },
+          {
+            "question": "Which of the following best describes Edging?",
+            "options": [
+              "technique of defining the edges of a garden where it bumps up against lawn, hardscapes, or pathways",
+              "\"finger-like\", and refers to the ease which a flower of Digitalis purpurea can be fitted over a human fingertip",
+              "small yellow structures found in the center of each leaf bunch, which are called Cyathia",
+              "panicle in which the spike-like branches are arranged in digitate fashion"
+            ],
+            "answer": "technique of defining the edges of a garden where it bumps up against lawn, hardscapes, or pathways",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Edging"
+          },
+          {
+            "question": "What is PDE-5?",
+            "options": [
+              "enzyme which is produced in a 'negative feedback\" loop",
+              "Latin word for \"finger\", and they are distinguished by the long, finger-like inflorescences they produce",
+              "technique of defining the edges of a garden where it bumps up against lawn, hardscapes, or pathways",
+              "nuisance because of their diet, but normally do not present serious hazards to crops"
+            ],
+            "answer": "enzyme which is produced in a 'negative feedback\" loop",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Epimedium"
+          }
+        ]
       }
     },
     {
@@ -366,7 +467,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as small yellow structures found in the center of each leaf bunch, which are called Cyathia?",
+            "options": [
+              "Digitus",
+              "Galanthus nivalis",
+              "The actual flowers",
+              "The entire plant"
+            ],
+            "answer": "The actual flowers",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Euphorbia_pulcherrima"
+          },
+          {
+            "question": "Which of the following best describes A flame weeder?",
+            "options": [
+              "large to very large shrub, can be grown as a weeping shrub on banks, and has paler flowers",
+              "enzyme which is produced in a 'negative feedback\" loop",
+              "propane torch used for weed control, primarily in organic gardens and farms",
+              "best known species, but others are in cultivation, particularly by collectors"
+            ],
+            "answer": "propane torch used for weed control, primarily in organic gardens and farms",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Flame_Weeders"
+          },
+          {
+            "question": "What is The fruit?",
+            "options": [
+              "small yellow structures found in the center of each leaf bunch, which are called Cyathia",
+              "dry capsule, containing several winged seeds",
+              "\"finger-like\", and refers to the ease which a flower of Digitalis purpurea can be fitted over a human fingertip",
+              "technique of defining the edges of a garden where it bumps up against lawn, hardscapes, or pathways"
+            ],
+            "answer": "dry capsule, containing several winged seeds",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Forsythia"
+          },
+          {
+            "question": "Which term is best described as large to very large shrub, can be grown as a weeping shrub on banks, and has paler flowers?",
+            "options": [
+              "Forsythia suspensa",
+              "The entire plant",
+              "Disposing of garden wastes",
+              "The fruit"
+            ],
+            "answer": "Forsythia suspensa",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Forsythia"
+          },
+          {
+            "question": "Which of the following best describes Galanthus nivalis?",
+            "options": [
+              "best known species, but others are in cultivation, particularly by collectors",
+              "nuisance because of their diet, but normally do not present serious hazards to crops",
+              "propane torch used for weed control, primarily in organic gardens and farms",
+              "Latin word for \"finger\", and they are distinguished by the long, finger-like inflorescences they produce"
+            ],
+            "answer": "best known species, but others are in cultivation, particularly by collectors",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Galanthus"
+          }
+        ]
       }
     }
   ],

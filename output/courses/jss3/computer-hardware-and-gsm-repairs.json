@@ -124,7 +124,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as major manufacturers, and VIA also supported it with VIA Nano processors?",
+            "options": [
+              "Diminished",
+              "The result",
+              "A legacy computer port",
+              "AMD and Intel"
+            ],
+            "answer": "AMD and Intel",
+            "source_url": "https://simple.wikipedia.org/wiki/X64"
+          },
+          {
+            "question": "Which of the following best describes The result?",
+            "options": [
+              "hardware analog of a one-way function",
+              "swarm of particles, each representing a possible solution to the problem",
+              "the 2U Hyper Server, 5U GPU Server, 2U4N Liquid-Cooled Server, 2U Hyper-E Server, and the 1U 4N in an OCP ORW rack",
+              "nice waveform of our favorite digital medium, e.g"
+            ],
+            "answer": "nice waveform of our favorite digital medium, e.g",
+            "source_url": "https://simple.wikipedia.org/wiki/Sound_card"
+          },
+          {
+            "question": "What is Computer rage?",
+            "options": [
+              "heightened physiological response with associated feelings of anger and frustration resulting from using a computer or other complex electronic device",
+              "bottom-up process by which objects autonomously come together to form complex structures",
+              "input device that allows a person to enter letters, numbers, and other symbols (together, called characters) into a computer",
+              "harmful software designed to duplicate itself and spread from one device to another"
+            ],
+            "answer": "heightened physiological response with associated feelings of anger and frustration resulting from using a computer or other complex electronic device",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_rage"
+          },
+          {
+            "question": "Which term is best described as first and most prominent early example of a web application server that enabled dynamic page generation based on user interactions instead of static web content?",
+            "options": [
+              "WebObjects",
+              "The result",
+              "Bacteria",
+              "A server"
+            ],
+            "answer": "WebObjects",
+            "source_url": "https://en.wikipedia.org/wiki/NeXT"
+          },
+          {
+            "question": "Which of the following best describes A computer network?",
+            "options": [
+              "bottom-up process by which objects autonomously come together to form complex structures",
+              "series of computers, originally released in June 1984",
+              "computer or software system that provides data, resources, or services to other computers called \"clients\" on a computer network",
+              "group of two or more computers that are linked together"
+            ],
+            "answer": "group of two or more computers that are linked together",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_network"
+          },
+          {
+            "question": "What is A network?",
+            "options": [
+              "leisure activity that people do for fun or recreation",
+              "whitelist, which means only items on the list are allowed through whatever gate is being used while all other elements are blocked",
+              "computer which is easy to carry around",
+              "set of nodes connected by communication links"
+            ],
+            "answer": "set of nodes connected by communication links",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_network"
+          },
+          {
+            "question": "Which term is best described as sum of immediate latency measured Y times every X seconds divided by Y?",
+            "options": [
+              "Average latency",
+              "This approach",
+              "The Amstrad CPC",
+              "A computer virus"
+            ],
+            "answer": "Average latency",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_network"
+          },
+          {
+            "question": "Which of the following best describes In this respect it?",
+            "options": [
+              "swarm of particles, each representing a possible solution to the problem",
+              "series of computers, originally released in June 1984",
+              "hardware analog of a one-way function",
+              "system that handles the incoming and outgoing signals of the CPU by acting as a bridge between CPU and the I/O devices"
+            ],
+            "answer": "hardware analog of a one-way function",
+            "source_url": "https://en.wikipedia.org/wiki/Hardware_security"
+          }
+        ]
       }
     },
     {
@@ -245,7 +334,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as harmful software designed to duplicate itself and spread from one device to another?",
+            "options": [
+              "WebObjects",
+              "Bacteria",
+              "The result",
+              "A computer virus"
+            ],
+            "answer": "A computer virus",
+            "source_url": "https://simple.wikipedia.org/wiki/Computer_virus"
+          },
+          {
+            "question": "Which of the following best describes The series?",
+            "options": [
+              "whitelist, which means only items on the list are allowed through whatever gate is being used while all other elements are blocked",
+              "nice waveform of our favorite digital medium, e.g",
+              "type of computer connector that has been largely replaced by newer technologies but may still be found on older systems or specialized equipment",
+              "the 2U Hyper Server, 5U GPU Server, 2U4N Liquid-Cooled Server, 2U Hyper-E Server, and the 1U 4N in an OCP ORW rack"
+            ],
+            "answer": "the 2U Hyper Server, 5U GPU Server, 2U4N Liquid-Cooled Server, 2U Hyper-E Server, and the 1U 4N in an OCP ORW rack",
+            "source_url": "https://en.wikipedia.org/wiki/Supermicro"
+          },
+          {
+            "question": "What is The Amstrad CPC?",
+            "options": [
+              "bottom-up process by which objects autonomously come together to form complex structures",
+              "series of computers, originally released in June 1984",
+              "set of nodes connected by communication links",
+              "computational system based on the notion of simulated evolution"
+            ],
+            "answer": "series of computers, originally released in June 1984",
+            "source_url": "https://simple.wikipedia.org/wiki/Amstrad_CPC"
+          },
+          {
+            "question": "Which term is best described as first to document the use of gears for mechanical calculation?",
+            "options": [
+              "A computer keyboard",
+              "Guidobaldo",
+              "WebObjects",
+              "A computer network"
+            ],
+            "answer": "Guidobaldo",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_computing_hardware"
+          },
+          {
+            "question": "Which of the following best describes A legacy computer port?",
+            "options": [
+              "type of computer connector that has been largely replaced by newer technologies but may still be found on older systems or specialized equipment",
+              "state rather than an event forgives limited extents of overflow when adding more than two numbers, as long as none of the intermediate totals exceed twice the capacity of a word",
+              "group of two or more computers that are linked together",
+              "bottom-up process by which objects autonomously come together to form complex structures"
+            ],
+            "answer": "type of computer connector that has been largely replaced by newer technologies but may still be found on older systems or specialized equipment",
+            "source_url": "https://simple.wikipedia.org/wiki/Legacy_port"
+          },
+          {
+            "question": "What is This approach?",
+            "options": [
+              "input device that allows a person to enter letters, numbers, and other symbols (together, called characters) into a computer",
+              "electrical part of the I/O device",
+              "that any class that implements that interface can be used",
+              "computational system based on the notion of simulated evolution"
+            ],
+            "answer": "that any class that implements that interface can be used",
+            "source_url": "https://en.wikipedia.org/wiki/Interface_(computing)"
+          }
+        ]
       }
     },
     {
@@ -366,7 +522,195 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as system that handles the incoming and outgoing signals of the CPU by acting as a bridge between CPU and the I/O devices?",
+            "options": [
+              "A computer network",
+              "A computer keyboard",
+              "A device controller",
+              "An artificial evolutionary system"
+            ],
+            "answer": "A device controller",
+            "source_url": "https://simple.wikipedia.org/wiki/Device_controller"
+          },
+          {
+            "question": "Which of the following best describes A device controller?",
+            "options": [
+              "computer which is easy to carry around",
+              "leisure activity that people do for fun or recreation",
+              "electrical part of the I/O device",
+              "first to document the use of gears for mechanical calculation"
+            ],
+            "answer": "electrical part of the I/O device",
+            "source_url": "https://simple.wikipedia.org/wiki/Device_controller"
+          },
+          {
+            "question": "What is Device controller?",
+            "options": [
+              "hardware whereas device driver is a software",
+              "computer or software system that provides data, resources, or services to other computers called \"clients\" on a computer network",
+              "leisure activity that people do for fun or recreation",
+              "major manufacturers, and VIA also supported it with VIA Nano processors"
+            ],
+            "answer": "hardware whereas device driver is a software",
+            "source_url": "https://simple.wikipedia.org/wiki/Device_controller"
+          },
+          {
+            "question": "Which term is best described as computer or software system that provides data, resources, or services to other computers called \"clients\" on a computer network?",
+            "options": [
+              "A server",
+              "A computer keyboard",
+              "Diminished",
+              "Device controller"
+            ],
+            "answer": "A server",
+            "source_url": "https://en.wikipedia.org/wiki/Server_(computing)"
+          },
+          {
+            "question": "Which of the following best describes A computer keyboard?",
+            "options": [
+              "input device that allows a person to enter letters, numbers, and other symbols (together, called characters) into a computer",
+              "set of nodes connected by communication links",
+              "computer which is easy to carry around",
+              "sum of immediate latency measured Y times every X seconds divided by Y"
+            ],
+            "answer": "input device that allows a person to enter letters, numbers, and other symbols (together, called characters) into a computer",
+            "source_url": "https://simple.wikipedia.org/wiki/Keyboard_(computer)"
+          },
+          {
+            "question": "What is Diminished?",
+            "options": [
+              "sum of immediate latency measured Y times every X seconds divided by Y",
+              "computational system based on the notion of simulated evolution",
+              "\"decremented but not below zero\"",
+              "the removal of redundancy and the correction or detection of errors in the transmitted data"
+            ],
+            "answer": "\"decremented but not below zero\"",
+            "source_url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+          },
+          {
+            "question": "Which term is best described as state rather than an event forgives limited extents of overflow when adding more than two numbers, as long as none of the intermediate totals exceed twice the capacity of a word?",
+            "options": [
+              "The fact that overflow",
+              "An artificial neural network",
+              "A laptop",
+              "Device controller"
+            ],
+            "answer": "The fact that overflow",
+            "source_url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+          },
+          {
+            "question": "Which of the following best describes A laptop?",
+            "options": [
+              "network of artificial neurons",
+              "hardware analog of a one-way function",
+              "group of two or more computers that are linked together",
+              "computer which is easy to carry around"
+            ],
+            "answer": "computer which is easy to carry around",
+            "source_url": "https://simple.wikipedia.org/wiki/Laptop"
+          },
+          {
+            "question": "What is An artificial neural network?",
+            "options": [
+              "the removal of redundancy and the correction or detection of errors in the transmitted data",
+              "\"decremented but not below zero\"",
+              "network of artificial neurons",
+              "set of nodes connected by communication links"
+            ],
+            "answer": "network of artificial neurons",
+            "source_url": "https://en.wikipedia.org/wiki/Natural_computing"
+          },
+          {
+            "question": "Which term is best described as computational system based on the notion of simulated evolution?",
+            "options": [
+              "Average latency",
+              "An artificial evolutionary system",
+              "WebObjects",
+              "A legacy computer port"
+            ],
+            "answer": "An artificial evolutionary system",
+            "source_url": "https://en.wikipedia.org/wiki/Natural_computing"
+          },
+          {
+            "question": "Which of the following best describes The initial set-up?",
+            "options": [
+              "heightened physiological response with associated feelings of anger and frustration resulting from using a computer or other complex electronic device",
+              "swarm of particles, each representing a possible solution to the problem",
+              "hardware analog of a one-way function",
+              "leisure activity that people do for fun or recreation"
+            ],
+            "answer": "swarm of particles, each representing a possible solution to the problem",
+            "source_url": "https://en.wikipedia.org/wiki/Natural_computing"
+          },
+          {
+            "question": "What is Bacteria?",
+            "options": [
+              "example of a cognitive system modelled computationally, see Eshel Ben-Jacob and Microbes-mind",
+              "computer or software system that provides data, resources, or services to other computers called \"clients\" on a computer network",
+              "computer which is easy to carry around",
+              "hardware analog of a one-way function"
+            ],
+            "answer": "example of a cognitive system modelled computationally, see Eshel Ben-Jacob and Microbes-mind",
+            "source_url": "https://en.wikipedia.org/wiki/Natural_computing"
+          },
+          {
+            "question": "Which term is best described as parallel rewriting system that starts with an initial word, and applies its rewriting rules in parallel to all letters of the word?",
+            "options": [
+              "Device controller",
+              "This approach",
+              "An L-system",
+              "A computer network"
+            ],
+            "answer": "An L-system",
+            "source_url": "https://en.wikipedia.org/wiki/Natural_computing"
+          },
+          {
+            "question": "Which of the following best describes Self-assembly?",
+            "options": [
+              "swarm of particles, each representing a possible solution to the problem",
+              "bottom-up process by which objects autonomously come together to form complex structures",
+              "major manufacturers, and VIA also supported it with VIA Nano processors",
+              "computational system based on the notion of simulated evolution"
+            ],
+            "answer": "bottom-up process by which objects autonomously come together to form complex structures",
+            "source_url": "https://en.wikipedia.org/wiki/Natural_computing"
+          },
+          {
+            "question": "What is A hobby?",
+            "options": [
+              "leisure activity that people do for fun or recreation",
+              "harmful software designed to duplicate itself and spread from one device to another",
+              "electrical part of the I/O device",
+              "bottom-up process by which objects autonomously come together to form complex structures"
+            ],
+            "answer": "leisure activity that people do for fun or recreation",
+            "source_url": "https://simple.wikipedia.org/wiki/Hobby"
+          },
+          {
+            "question": "Which term is best described as whitelist, which means only items on the list are allowed through whatever gate is being used while all other elements are blocked?",
+            "options": [
+              "A legacy computer port",
+              "This approach",
+              "A computer keyboard",
+              "The opposite"
+            ],
+            "answer": "The opposite",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science"
+          },
+          {
+            "question": "Which of the following best describes This typically?",
+            "options": [
+              "example of a cognitive system modelled computationally, see Eshel Ben-Jacob and Microbes-mind",
+              "hardware analog of a one-way function",
+              "the removal of redundancy and the correction or detection of errors in the transmitted data",
+              "system that handles the incoming and outgoing signals of the CPU by acting as a bridge between CPU and the I/O devices"
+            ],
+            "answer": "the removal of redundancy and the correction or detection of errors in the transmitted data",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science"
+          }
+        ]
       }
     }
   ],

@@ -140,7 +140,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as period when everyone knows your product, but they aren't sure if they want to use it or not?",
+            "options": [
+              "A brand or marque",
+              "Digital marketing",
+              "Growth",
+              "Ambush marketing"
+            ],
+            "answer": "Growth",
+            "source_url": "https://en.wikiversity.org/wiki/Principles_of_marketing"
+          },
+          {
+            "question": "Which of the following best describes Maturity?",
+            "options": [
+              "what the business offers for sale and may include products or services",
+              "entity that offers the product to the market",
+              "the non-human elements of the service encounter, including equipment, furniture and facilities",
+              "least expensive segment of a product's lifecycle"
+            ],
+            "answer": "least expensive segment of a product's lifecycle",
+            "source_url": "https://en.wikiversity.org/wiki/Principles_of_marketing"
+          },
+          {
+            "question": "What is Decline?",
+            "options": [
+              "may offer some protection against this, yet there are limitations in recovering any losses or investment",
+              "most difficult segment for most companies",
+              "a \"set of activities that results in delivery of the product benefits\"",
+              "email series or other message sent because a person did something specific, such as viewing a product and leaving the site"
+            ],
+            "answer": "most difficult segment for most companies",
+            "source_url": "https://en.wikiversity.org/wiki/Principles_of_marketing"
+          },
+          {
+            "question": "Which term is best described as case, the company shouldn't just discontinue the product and leave the customer without replacement options?",
+            "options": [
+              "Digital marketing",
+              "Email marketing",
+              "If this",
+              "Marketing automation"
+            ],
+            "answer": "If this",
+            "source_url": "https://en.wikiversity.org/wiki/Principles_of_marketing"
+          },
+          {
+            "question": "Which of the following best describes Concept testing?",
+            "options": [
+              "blending of different distribution and promotional channels for the purpose of marketing",
+              "name given to marketing campaigns that are also done around the event, but where no money is paid for the event",
+              "what the business offers for sale and may include products or services",
+              "way of testing new product concepts with a group of target consumers to find out if the concepts have strong consumer appeal"
+            ],
+            "answer": "way of testing new product concepts with a group of target consumers to find out if the concepts have strong consumer appeal",
+            "source_url": "https://en.wikiversity.org/wiki/Principles_of_marketing"
+          },
+          {
+            "question": "What is Marketing?",
+            "options": [
+              "blending of different distribution and promotional channels for the purpose of marketing",
+              "entity that offers the product to the market",
+              "activity that connects producers with customers",
+              "may offer some protection against this, yet there are limitations in recovering any losses or investment"
+            ],
+            "answer": "activity that connects producers with customers",
+            "source_url": "https://simple.wikipedia.org/wiki/Marketing"
+          },
+          {
+            "question": "Which term is best described as component of marketing that uses digital technologies such as desktop computers, mobile phones, and other digital media platforms to promote products and services?",
+            "options": [
+              "Email marketing",
+              "Digital marketing",
+              "Product",
+              "Spam"
+            ],
+            "answer": "Digital marketing",
+            "source_url": "https://en.wikipedia.org/wiki/Digital_marketing"
+          },
+          {
+            "question": "Which of the following best describes Marketing automation?",
+            "options": [
+              "activity that connects producers with customers",
+              "process by which software is used to automate conventional marketing processes",
+              "a \"set of activities that results in delivery of the product benefits\"",
+              "the non-human elements of the service encounter, including equipment, furniture and facilities"
+            ],
+            "answer": "process by which software is used to automate conventional marketing processes",
+            "source_url": "https://en.wikipedia.org/wiki/Digital_marketing"
+          },
+          {
+            "question": "What is Legal?",
+            "options": [
+              "period when everyone knows your product, but they aren't sure if they want to use it or not",
+              "may offer some protection against this, yet there are limitations in recovering any losses or investment",
+              "using the results of a marketing campaign to analyze whether the campaign is going to succeed or fail at the end and adjusting the marketing strategy",
+              "act of sending a commercial message, typically to a group of people, using email"
+            ],
+            "answer": "may offer some protection against this, yet there are limitations in recovering any losses or investment",
+            "source_url": "https://en.wikipedia.org/wiki/Digital_marketing"
+          },
+          {
+            "question": "Which term is best described as using the results of a marketing campaign to analyze whether the campaign is going to succeed or fail at the end and adjusting the marketing strategy?",
+            "options": [
+              "Spam",
+              "Decline",
+              "Agile marketing",
+              "Growth"
+            ],
+            "answer": "Agile marketing",
+            "source_url": "https://simple.wikipedia.org/wiki/Agile_marketing"
+          },
+          {
+            "question": "Which of the following best describes Agile marketing?",
+            "options": [
+              "case, the company shouldn't just discontinue the product and leave the customer without replacement options",
+              "biggest threat to organic search engines, whose goal is to provide quality search results for keywords or phrases entered by their users",
+              "study of when, why, how, and where people do or do not buy a product",
+              "collective effort of a team rather than a few members"
+            ],
+            "answer": "collective effort of a team rather than a few members",
+            "source_url": "https://simple.wikipedia.org/wiki/Agile_marketing"
+          },
+          {
+            "question": "What is Affiliate marketing?",
+            "options": [
+              "the total cost to a customer to acquire the product, and may involve both monetary and psychological costs such as the time and effort spent in acquisition",
+              "marketing arrangement in which affiliates receive a commission for each visit, signup or sale they generate for a merchant",
+              "biggest threat to organic search engines, whose goal is to provide quality search results for keywords or phrases entered by their users",
+              "name given to marketing campaigns that are also done around the event, but where no money is paid for the event"
+            ],
+            "answer": "marketing arrangement in which affiliates receive a commission for each visit, signup or sale they generate for a merchant",
+            "source_url": "https://en.wikipedia.org/wiki/Affiliate_marketing"
+          },
+          {
+            "question": "Which term is best described as different levels of compensation offered by companies to different tiers of distributor?",
+            "options": [
+              "Multi-level",
+              "Affiliate marketing",
+              "Legal",
+              "Growth"
+            ],
+            "answer": "Multi-level",
+            "source_url": "https://en.wikipedia.org/wiki/Affiliate_marketing"
+          },
+          {
+            "question": "Which of the following best describes Spam?",
+            "options": [
+              "biggest threat to organic search engines, whose goal is to provide quality search results for keywords or phrases entered by their users",
+              "case, the company shouldn't just discontinue the product and leave the customer without replacement options",
+              "name given to marketing campaigns that are also done around the event, but where no money is paid for the event",
+              "period when everyone knows your product, but they aren't sure if they want to use it or not"
+            ],
+            "answer": "biggest threat to organic search engines, whose goal is to provide quality search results for keywords or phrases entered by their users",
+            "source_url": "https://en.wikipedia.org/wiki/Affiliate_marketing"
+          },
+          {
+            "question": "What is SWOT?",
+            "options": [
+              "using the results of a marketing campaign to analyze whether the campaign is going to succeed or fail at the end and adjusting the marketing strategy",
+              "name, term, design, symbol or any other feature that distinguishes one seller's goods or service from those of other sellers",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "act of sending a commercial message, typically to a group of people, using email"
+            ],
+            "answer": "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Marketing_Plan"
+          }
+        ]
       }
     },
     {
@@ -271,7 +437,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as use of social media platforms and websites to promote a product or service?",
+            "options": [
+              "Physical evidence",
+              "Social media marketing",
+              "Affiliate marketing",
+              "Brand valuation"
+            ],
+            "answer": "Social media marketing",
+            "source_url": "https://simple.wikipedia.org/wiki/Social_media_marketing"
+          },
+          {
+            "question": "Which of the following best describes A brand or marque?",
+            "options": [
+              "name, term, design, symbol or any other feature that distinguishes one seller's goods or service from those of other sellers",
+              "act of sending a commercial message, typically to a group of people, using email",
+              "email series or other message sent because a person did something specific, such as viewing a product and leaving the site",
+              "marketing arrangement in which affiliates receive a commission for each visit, signup or sale they generate for a merchant"
+            ],
+            "answer": "name, term, design, symbol or any other feature that distinguishes one seller's goods or service from those of other sellers",
+            "source_url": "https://en.wikipedia.org/wiki/Brand"
+          },
+          {
+            "question": "What is Brand equity?",
+            "options": [
+              "entity that offers the product to the market",
+              "email series or other message sent because a person did something specific, such as viewing a product and leaving the site",
+              "measurable totality of a brand's worth and is validated by observing the effectiveness of these branding components",
+              "use of social media platforms and websites to promote a product or service"
+            ],
+            "answer": "measurable totality of a brand's worth and is validated by observing the effectiveness of these branding components",
+            "source_url": "https://en.wikipedia.org/wiki/Brand"
+          },
+          {
+            "question": "Which term is best described as management technique that ascribes a monetary value to a brand?",
+            "options": [
+              "Marketing automation",
+              "Brand valuation",
+              "Email marketing",
+              "Multi-level"
+            ],
+            "answer": "Brand valuation",
+            "source_url": "https://en.wikipedia.org/wiki/Brand"
+          },
+          {
+            "question": "Which of the following best describes Market research?",
+            "options": [
+              "the voice of the consumer in a company",
+              "email series or other message sent because a person did something specific, such as viewing a product and leaving the site",
+              "act of sending a commercial message, typically to a group of people, using email",
+              "case, the company shouldn't just discontinue the product and leave the customer without replacement options"
+            ],
+            "answer": "the voice of the consumer in a company",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Market_Research"
+          },
+          {
+            "question": "What is Product?",
+            "options": [
+              "name given to marketing campaigns that are also done around the event, but where no money is paid for the event",
+              "most difficult segment for most companies",
+              "management technique that ascribes a monetary value to a brand",
+              "what the business offers for sale and may include products or services"
+            ],
+            "answer": "what the business offers for sale and may include products or services",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_mix"
+          },
+          {
+            "question": "Which term is best described as decisions surrounding \"list pricing, discount pricing, special offer pricing, credit payment or credit terms\"?",
+            "options": [
+              "Price",
+              "Brand valuation",
+              "Decline",
+              "Digital marketing"
+            ],
+            "answer": "Price",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_mix"
+          },
+          {
+            "question": "Which of the following best describes Price?",
+            "options": [
+              "case, the company shouldn't just discontinue the product and leave the customer without replacement options",
+              "the total cost to a customer to acquire the product, and may involve both monetary and psychological costs such as the time and effort spent in acquisition",
+              "way of testing new product concepts with a group of target consumers to find out if the concepts have strong consumer appeal",
+              "act of sending a commercial message, typically to a group of people, using email"
+            ],
+            "answer": "the total cost to a customer to acquire the product, and may involve both monetary and psychological costs such as the time and effort spent in acquisition",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_mix"
+          },
+          {
+            "question": "What is When people?",
+            "options": [
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "product, they impact public perception of an organization as much as any tangible consumer goods",
+              "may offer some protection against this, yet there are limitations in recovering any losses or investment",
+              "entity that offers the product to the market"
+            ],
+            "answer": "product, they impact public perception of an organization as much as any tangible consumer goods",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_mix"
+          },
+          {
+            "question": "Which term is best described as a \"set of activities that results in delivery of the product benefits\"?",
+            "options": [
+              "Agile marketing",
+              "Growth",
+              "Process",
+              "SWOT"
+            ],
+            "answer": "Process",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_mix"
+          },
+          {
+            "question": "Which of the following best describes Physical evidence?",
+            "options": [
+              "product, they impact public perception of an organization as much as any tangible consumer goods",
+              "the non-human elements of the service encounter, including equipment, furniture and facilities",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "decisions surrounding \"list pricing, discount pricing, special offer pricing, credit payment or credit terms\""
+            ],
+            "answer": "the non-human elements of the service encounter, including equipment, furniture and facilities",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_mix"
+          },
+          {
+            "question": "What is A common case?",
+            "options": [
+              "management technique that ascribes a monetary value to a brand",
+              "email series or other message sent because a person did something specific, such as viewing a product and leaving the site",
+              "period when everyone knows your product, but they aren't sure if they want to use it or not",
+              "decisions surrounding \"list pricing, discount pricing, special offer pricing, credit payment or credit terms\""
+            ],
+            "answer": "email series or other message sent because a person did something specific, such as viewing a product and leaving the site",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_automation"
+          }
+        ]
       }
     },
     {
@@ -408,7 +707,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as study of when, why, how, and where people do or do not buy a product?",
+            "options": [
+              "Brand equity",
+              "Market research",
+              "Affiliate marketing",
+              "Consumer behaviour"
+            ],
+            "answer": "Consumer behaviour",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Consumer_Behavior"
+          },
+          {
+            "question": "Which of the following best describes Ambush marketing?",
+            "options": [
+              "name given to marketing campaigns that are also done around the event, but where no money is paid for the event",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "biggest threat to organic search engines, whose goal is to provide quality search results for keywords or phrases entered by their users",
+              "way of testing new product concepts with a group of target consumers to find out if the concepts have strong consumer appeal"
+            ],
+            "answer": "name given to marketing campaigns that are also done around the event, but where no money is paid for the event",
+            "source_url": "https://simple.wikipedia.org/wiki/Ambush_marketing"
+          },
+          {
+            "question": "What is Email marketing?",
+            "options": [
+              "activity that connects producers with customers",
+              "name given to marketing campaigns that are also done around the event, but where no money is paid for the event",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "act of sending a commercial message, typically to a group of people, using email"
+            ],
+            "answer": "act of sending a commercial message, typically to a group of people, using email",
+            "source_url": "https://en.wikipedia.org/wiki/Email_marketing"
+          },
+          {
+            "question": "Which term is best described as blending of different distribution and promotional channels for the purpose of marketing?",
+            "options": [
+              "Multichannel marketing",
+              "Multi-level",
+              "Physical evidence",
+              "Legal"
+            ],
+            "answer": "Multichannel marketing",
+            "source_url": "https://en.wikipedia.org/wiki/Multichannel_marketing"
+          },
+          {
+            "question": "Which of the following best describes The producer?",
+            "options": [
+              "name given to marketing campaigns that are also done around the event, but where no money is paid for the event",
+              "way of testing new product concepts with a group of target consumers to find out if the concepts have strong consumer appeal",
+              "decisions surrounding \"list pricing, discount pricing, special offer pricing, credit payment or credit terms\"",
+              "entity that offers the product to the market"
+            ],
+            "answer": "entity that offers the product to the market",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Introduction"
+          },
+          {
+            "question": "What is Promotion?",
+            "options": [
+              "product, they impact public perception of an organization as much as any tangible consumer goods",
+              "providing information about a product, product line, brand, or company",
+              "different levels of compensation offered by companies to different tiers of distributor",
+              "may offer some protection against this, yet there are limitations in recovering any losses or investment"
+            ],
+            "answer": "providing information about a product, product line, brand, or company",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Introduction"
+          }
+        ]
       }
     }
   ],

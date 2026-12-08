@@ -124,7 +124,195 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as literature written in the English language?",
+            "options": [
+              "The term English literature",
+              "Much longer",
+              "The next important landmark",
+              "The poem"
+            ],
+            "answer": "The term English literature",
+            "source_url": "https://simple.wikipedia.org/wiki/English_literature"
+          },
+          {
+            "question": "Which of the following best describes English?",
+            "options": [
+              "king, and his court looks very much like a human royal court",
+              "greater integration of concepts; it may also involve some re-organisation of the structure",
+              "short summary of an author's personal experience",
+              "language known by many millions of people"
+            ],
+            "answer": "language known by many millions of people",
+            "source_url": "https://simple.wikipedia.org/wiki/English_literature"
+          },
+          {
+            "question": "What is The next important landmark?",
+            "options": [
+              "literary form of modernism",
+              "greater integration of concepts; it may also involve some re-organisation of the structure",
+              "works of the poet Geoffrey Chaucer (c",
+              "description of a technique or piece of equipment that has been modified from an existing one to be new and more effective"
+            ],
+            "answer": "works of the poet Geoffrey Chaucer (c",
+            "source_url": "https://simple.wikipedia.org/wiki/English_literature"
+          },
+          {
+            "question": "Which term is best described as author of the most famous sentence written in English: To be, or not to be, that is the question?",
+            "options": [
+              "A pictorial essay",
+              "The term English literature",
+              "Galician-language literature",
+              "Shakespeare"
+            ],
+            "answer": "Shakespeare",
+            "source_url": "https://simple.wikipedia.org/wiki/English_literature"
+          },
+          {
+            "question": "Which of the following best describes His best known work?",
+            "options": [
+              "analysis of various aspects of translation of books for young readers",
+              "short summary of an author's personal experience",
+              "10th-century, seventeen-line charm Tomida femina probably for dispersing the pain of childbirth",
+              "poem The Waste Land that was published in 1922"
+            ],
+            "answer": "poem The Waste Land that was published in 1922",
+            "source_url": "https://simple.wikipedia.org/wiki/English_literature"
+          },
+          {
+            "question": "What is Modernist literature?",
+            "options": [
+              "oldest surviving written evidence of French",
+              "brief discussion on children's literature in general",
+              "literary form of modernism",
+              "greater integration of concepts; it may also involve some re-organisation of the structure"
+            ],
+            "answer": "literary form of modernism",
+            "source_url": "https://simple.wikipedia.org/wiki/Modernist_literature"
+          },
+          {
+            "question": "Which term is best described as book of this title by Colin Wilson?",
+            "options": [
+              "The poem",
+              "A good survey",
+              "These Oaths of Strasbourg",
+              "Shakespeare"
+            ],
+            "answer": "A good survey",
+            "source_url": "https://simple.wikipedia.org/wiki/Modernist_literature"
+          },
+          {
+            "question": "Which of the following best describes Galician-language literature?",
+            "options": [
+              "short summary of an author's personal experience",
+              "series of high-quality images published for teaching purposes",
+              "literature written in Galician",
+              "Provençal burden (Fr"
+            ],
+            "answer": "literature written in Galician",
+            "source_url": "https://en.wikipedia.org/wiki/Galician_literature"
+          },
+          {
+            "question": "What is This course?",
+            "options": [
+              "study, intended for women and men, of the tradition of literature by women and its relationship to movements and periods of the mainstream male-dominated canon",
+              "description of a technique or piece of equipment that has been modified from an existing one to be new and more effective",
+              "section by section checklist that will help you ask questions that will help you evaluate what to think about the article",
+              "academic papers that present original empirical research and theoretical contributions"
+            ],
+            "answer": "study, intended for women and men, of the tradition of literature by women and its relationship to movements and periods of the mainstream male-dominated canon",
+            "source_url": "https://en.wikiversity.org/wiki/Women_in_literature"
+          },
+          {
+            "question": "Which term is best described as oldest surviving written evidence of French?",
+            "options": [
+              "His best known work",
+              "The next important landmark",
+              "Often the second draft",
+              "These Oaths of Strasbourg"
+            ],
+            "answer": "These Oaths of Strasbourg",
+            "source_url": "https://simple.wikipedia.org/wiki/French_literature"
+          },
+          {
+            "question": "Which of the following best describes Noble the lion?",
+            "options": [
+              "language known by many millions of people",
+              "expert in the field however, critiquing is hard",
+              "Provençal burden (Fr",
+              "king, and his court looks very much like a human royal court"
+            ],
+            "answer": "king, and his court looks very much like a human royal court",
+            "source_url": "https://simple.wikipedia.org/wiki/French_literature"
+          },
+          {
+            "question": "What is The oldest surviving text?",
+            "options": [
+              "Provençal burden (Fr",
+              "detailed analysis of recent developments on a topic",
+              "book of this title by Colin Wilson",
+              "language known by many millions of people"
+            ],
+            "answer": "Provençal burden (Fr",
+            "source_url": "https://en.wikipedia.org/wiki/Occitan_literature"
+          },
+          {
+            "question": "Which term is best described as 10th-century, seventeen-line charm Tomida femina probably for dispersing the pain of childbirth?",
+            "options": [
+              "Here",
+              "The earliest Occitan poem",
+              "Much longer",
+              "A literature review"
+            ],
+            "answer": "The earliest Occitan poem",
+            "source_url": "https://en.wikipedia.org/wiki/Occitan_literature"
+          },
+          {
+            "question": "Which of the following best describes Much longer?",
+            "options": [
+              "story of slavery, brief freedom, and their lasting psychological presence",
+              "expert in the field however, critiquing is hard",
+              "greater integration of concepts; it may also involve some re-organisation of the structure",
+              "11th-century fragment of two hundred and fifty-seven decasyllabic verses preserved in an Orléans manuscript, first printed by Raynouard"
+            ],
+            "answer": "11th-century fragment of two hundred and fifty-seven decasyllabic verses preserved in an Orléans manuscript, first printed by Raynouard",
+            "source_url": "https://en.wikipedia.org/wiki/Occitan_literature"
+          },
+          {
+            "question": "What is The poem?",
+            "options": [
+              "greater integration of concepts; it may also involve some re-organisation of the structure",
+              "description of a technique or piece of equipment that has been modified from an existing one to be new and more effective",
+              "didactic piece composed by a clerk",
+              "detailed analysis of recent developments on a topic"
+            ],
+            "answer": "didactic piece composed by a clerk",
+            "source_url": "https://en.wikipedia.org/wiki/Occitan_literature"
+          },
+          {
+            "question": "Which term is best described as principal poetic forms which the troubadours employed?",
+            "options": [
+              "The following",
+              "It primarily",
+              "The oldest surviving text",
+              "A technical note"
+            ],
+            "answer": "The following",
+            "source_url": "https://en.wikipedia.org/wiki/Occitan_literature"
+          },
+          {
+            "question": "Which of the following best describes The tenson?",
+            "options": [
+              "story of slavery, brief freedom, and their lasting psychological presence",
+              "11th-century fragment of two hundred and fifty-seven decasyllabic verses preserved in an Orléans manuscript, first printed by Raynouard",
+              "analysis of various aspects of translation of books for young readers",
+              "debate between two interlocutors, each of whom has a stanza, or more generally a group of lines (each group having the same structure) in turn"
+            ],
+            "answer": "debate between two interlocutors, each of whom has a stanza, or more generally a group of lines (each group having the same structure) in turn",
+            "source_url": "https://en.wikipedia.org/wiki/Occitan_literature"
+          }
+        ]
       }
     },
     {
@@ -292,7 +480,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as expert in the field however, critiquing is hard?",
+            "options": [
+              "The first one",
+              "The next important landmark",
+              "Unless you",
+              "The poem"
+            ],
+            "answer": "Unless you",
+            "source_url": "https://en.wikiversity.org/wiki/Sport_research/Critiquing_the_literature"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "study, intended for women and men, of the tradition of literature by women and its relationship to movements and periods of the mainstream male-dominated canon",
+              "oldest surviving written evidence of French",
+              "lot of works written in Aragonese mixed with Spanish such as Razón feita d'amor, Lo Libre dels Tres Reys d'Orient or Bida de Santa María Egipciaca",
+              "section by section checklist that will help you ask questions that will help you evaluate what to think about the article"
+            ],
+            "answer": "section by section checklist that will help you ask questions that will help you evaluate what to think about the article",
+            "source_url": "https://en.wikiversity.org/wiki/Sport_research/Critiquing_the_literature"
+          },
+          {
+            "question": "What is It primarily?",
+            "options": [
+              "process of purposefully changing data to make the information more in the favor of the author",
+              "books written and published during the rule of Queen Victoria (1837–1901)",
+              "academic papers that present original empirical research and theoretical contributions",
+              "literary form of modernism"
+            ],
+            "answer": "academic papers that present original empirical research and theoretical contributions",
+            "source_url": "https://en.wikipedia.org/wiki/Scientific_literature"
+          },
+          {
+            "question": "Which term is best described as description of a technique or piece of equipment that has been modified from an existing one to be new and more effective?",
+            "options": [
+              "From this century there",
+              "A technical note",
+              "It primarily",
+              "The oldest surviving text"
+            ],
+            "answer": "A technical note",
+            "source_url": "https://en.wikipedia.org/wiki/Scientific_literature"
+          },
+          {
+            "question": "Which of the following best describes A pictorial essay?",
+            "options": [
+              "series of high-quality images published for teaching purposes",
+              "works of the poet Geoffrey Chaucer (c",
+              "story of slavery, brief freedom, and their lasting psychological presence",
+              "greater integration of concepts; it may also involve some re-organisation of the structure"
+            ],
+            "answer": "series of high-quality images published for teaching purposes",
+            "source_url": "https://en.wikipedia.org/wiki/Scientific_literature"
+          },
+          {
+            "question": "What is A review?",
+            "options": [
+              "description of a technique or piece of equipment that has been modified from an existing one to be new and more effective",
+              "literature written in Galician",
+              "detailed analysis of recent developments on a topic",
+              "expert in the field however, critiquing is hard"
+            ],
+            "answer": "detailed analysis of recent developments on a topic",
+            "source_url": "https://en.wikipedia.org/wiki/Scientific_literature"
+          },
+          {
+            "question": "Which term is best described as short summary of an author's personal experience?",
+            "options": [
+              "Shakespeare",
+              "These Oaths of Strasbourg",
+              "A commentary",
+              "English"
+            ],
+            "answer": "A commentary",
+            "source_url": "https://en.wikipedia.org/wiki/Scientific_literature"
+          },
+          {
+            "question": "Which of the following best describes Data fabrication?",
+            "options": [
+              "process of purposefully changing data to make the information more in the favor of the author",
+              "books written and published during the rule of Queen Victoria (1837–1901)",
+              "detailed analysis of recent developments on a topic",
+              "greater integration of concepts; it may also involve some re-organisation of the structure"
+            ],
+            "answer": "process of purposefully changing data to make the information more in the favor of the author",
+            "source_url": "https://en.wikipedia.org/wiki/Scientific_literature"
+          },
+          {
+            "question": "What is Often the second draft?",
+            "options": [
+              "greater integration of concepts; it may also involve some re-organisation of the structure",
+              "books written and published during the rule of Queen Victoria (1837–1901)",
+              "didactic piece composed by a clerk",
+              "debate between two interlocutors, each of whom has a stanza, or more generally a group of lines (each group having the same structure) in turn"
+            ],
+            "answer": "greater integration of concepts; it may also involve some re-organisation of the structure",
+            "source_url": "https://en.wikiversity.org/wiki/Honours_thesis_in_psychology/Developing_a_literature_review"
+          },
+          {
+            "question": "Which term is best described as books written and published during the rule of Queen Victoria (1837–1901)?",
+            "options": [
+              "Much longer",
+              "Victorian literature",
+              "Here",
+              "Beloved"
+            ],
+            "answer": "Victorian literature",
+            "source_url": "https://simple.wikipedia.org/wiki/Victorian_literature"
+          },
+          {
+            "question": "Which of the following best describes Beloved?",
+            "options": [
+              "literature written in Galician",
+              "Provençal burden (Fr",
+              "story of slavery, brief freedom, and their lasting psychological presence",
+              "academic papers that present original empirical research and theoretical contributions"
+            ],
+            "answer": "story of slavery, brief freedom, and their lasting psychological presence",
+            "source_url": "https://en.wikiversity.org/wiki/Women%27s_studies/African-American_Women_Writers"
+          }
+        ]
       }
     },
     {
@@ -432,7 +742,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as critical overview and synthesis of previously published research on a particular topic or within specific field of knowledge?",
+            "options": [
+              "English",
+              "A literature review",
+              "The tenson",
+              "His best known work"
+            ],
+            "answer": "A literature review",
+            "source_url": "https://en.wikipedia.org/wiki/Literature_review"
+          },
+          {
+            "question": "Which of the following best describes From this century there?",
+            "options": [
+              "11th-century fragment of two hundred and fifty-seven decasyllabic verses preserved in an Orléans manuscript, first printed by Raynouard",
+              "study, intended for women and men, of the tradition of literature by women and its relationship to movements and periods of the mainstream male-dominated canon",
+              "10th-century, seventeen-line charm Tomida femina probably for dispersing the pain of childbirth",
+              "lot of works written in Aragonese mixed with Spanish such as Razón feita d'amor, Lo Libre dels Tres Reys d'Orient or Bida de Santa María Egipciaca"
+            ],
+            "answer": "lot of works written in Aragonese mixed with Spanish such as Razón feita d'amor, Lo Libre dels Tres Reys d'Orient or Bida de Santa María Egipciaca",
+            "source_url": "https://en.wikipedia.org/wiki/Aragonese_literature"
+          },
+          {
+            "question": "What is The first one?",
+            "options": [
+              "series of high-quality images published for teaching purposes",
+              "author of the most famous sentence written in English: To be, or not to be, that is the question",
+              "brief discussion on children's literature in general",
+              "principal poetic forms which the troubadours employed"
+            ],
+            "answer": "brief discussion on children's literature in general",
+            "source_url": "https://en.wikiversity.org/wiki/Editing_Internet_Texts/Translation_of_children%27s_literature"
+          },
+          {
+            "question": "Which term is best described as analysis of various aspects of translation of books for young readers?",
+            "options": [
+              "And the last part",
+              "The tenson",
+              "The next important landmark",
+              "Victorian literature"
+            ],
+            "answer": "And the last part",
+            "source_url": "https://en.wikiversity.org/wiki/Editing_Internet_Texts/Translation_of_children%27s_literature"
+          }
+        ]
       }
     }
   ],

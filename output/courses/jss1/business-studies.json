@@ -394,7 +394,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as effective way to engage with the customer and interact with them in a way that will cater to their wants and needs?",
+            "options": [
+              "Social media",
+              "Backfeed",
+              "Verifiable objectives",
+              "Earning money"
+            ],
+            "answer": "Social media",
+            "source_url": "https://en.wikiversity.org/wiki/Business/Markets/Social_Media_Networking"
+          }
+        ]
       }
     }
   ],

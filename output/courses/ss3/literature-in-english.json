@@ -124,7 +124,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as young adult novel about the relationship between two 17-year-old girls, Annie and Liza?",
+            "options": [
+              "Annie On My Mind",
+              "Spanish Baroque literature",
+              "Beatrice",
+              "Life"
+            ],
+            "answer": "Annie On My Mind",
+            "source_url": "https://en.wikibooks.org/wiki/LGBT_Young_Adult_Literature/Annie_on_My_Mind"
+          },
+          {
+            "question": "Which of the following best describes Liza?",
+            "options": [
+              "witness of two families' life and the conflict between them",
+              "valid and essential feeling and it can push us to connect with others",
+              "fictitious detective in the Victorian era created by Doyle whose methods are still studied, so the rumours have it, at Interpol",
+              "student body president at her private school, Foster Academy, where she is studying hard to get into MIT and become an architect"
+            ],
+            "answer": "student body president at her private school, Foster Academy, where she is studying hard to get into MIT and become an architect",
+            "source_url": "https://en.wikibooks.org/wiki/LGBT_Young_Adult_Literature/Annie_on_My_Mind"
+          },
+          {
+            "question": "What is Restoration literature?",
+            "options": [
+              "theological foundation of the Ethiopic Church",
+              "English books written during the historical period commonly referred to as the English Restoration (1660–1689)",
+              "style favoured by ancient cultures, such as ancient Greece, where travelling bards would remember long adventure stories more easily by saying them all in rhyming couplets",
+              "that the story will be attracting, and makes the reader stick to the book, read it eagerly"
+            ],
+            "answer": "English books written during the historical period commonly referred to as the English Restoration (1660–1689)",
+            "source_url": "https://simple.wikipedia.org/wiki/Restoration_literature"
+          },
+          {
+            "question": "Which term is best described as the literature in Uzbekistan with additional literary works by the other parts of Afghanistan, Tajikistan, and Kyrgyzstan people of Central Asia?",
+            "options": [
+              "The Ameto",
+              "Restoration literature",
+              "Uzbek literature",
+              "Petrarch"
+            ],
+            "answer": "Uzbek literature",
+            "source_url": "https://simple.wikipedia.org/wiki/Uzbek_literature"
+          },
+          {
+            "question": "Which of the following best describes Fast-moving?",
+            "options": [
+              "new literary movement which started at the beginning of the 20th century and modernist writers try to explore the chaotic and fragmentary contemporary reality",
+              "that the story will be attracting, and makes the reader stick to the book, read it eagerly",
+              "mixture of prose and poetry, and is the first Italian pastoral romance",
+              "style favoured by ancient cultures, such as ancient Greece, where travelling bards would remember long adventure stories more easily by saying them all in rhyming couplets"
+            ],
+            "answer": "that the story will be attracting, and makes the reader stick to the book, read it eagerly",
+            "source_url": "https://en.wikibooks.org/wiki/Guide_to_English_Literature"
+          },
+          {
+            "question": "What is Holmes?",
+            "options": [
+              "fictitious detective in the Victorian era created by Doyle whose methods are still studied, so the rumours have it, at Interpol",
+              "the literary works produced in Spain during the Baroque period, approximately from the late 1500s to the late 1600s",
+              "the literature in Uzbekistan with additional literary works by the other parts of Afghanistan, Tajikistan, and Kyrgyzstan people of Central Asia",
+              "English books written during the historical period commonly referred to as the English Restoration (1660–1689)"
+            ],
+            "answer": "fictitious detective in the Victorian era created by Doyle whose methods are still studied, so the rumours have it, at Interpol",
+            "source_url": "https://en.wikibooks.org/wiki/Guide_to_English_Literature"
+          },
+          {
+            "question": "Which term is best described as style favoured by ancient cultures, such as ancient Greece, where travelling bards would remember long adventure stories more easily by saying them all in rhyming couplets?",
+            "options": [
+              "But the final exclamation",
+              "Volume two",
+              "Spanish Baroque literature",
+              "Epic poetry"
+            ],
+            "answer": "Epic poetry",
+            "source_url": "https://en.wikibooks.org/wiki/Guide_to_English_Literature"
+          }
+        ]
       }
     },
     {
@@ -253,7 +331,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as numerous exclusive photographs from the event taken by 17-year-old Dan Garson who somehow managed to acquire a press pass for the Woodstock Music and Art Fair?",
+            "options": [
+              "Beatrice",
+              "Volume two",
+              "Holmes",
+              "Fast-moving"
+            ],
+            "answer": "Volume two",
+            "source_url": "https://en.wikiversity.org/wiki/Woodstock_Scholarship:_An_Interdisciplinary_Annotated_Bibliography/Arts_%26_Literature"
+          },
+          {
+            "question": "Which of the following best describes One of the co-authors?",
+            "options": [
+              "mixture of prose and poetry, and is the first Italian pastoral romance",
+              "relative of Max Yasgur",
+              "young adult novel about the relationship between two 17-year-old girls, Annie and Liza",
+              "desperate cry of a conscious man who will always be settled by an enemy consuming vital momentum: boredom"
+            ],
+            "answer": "relative of Max Yasgur",
+            "source_url": "https://en.wikiversity.org/wiki/Woodstock_Scholarship:_An_Interdisciplinary_Annotated_Bibliography/Arts_%26_Literature"
+          },
+          {
+            "question": "What is The need to belong?",
+            "options": [
+              "relative of Max Yasgur",
+              "major literary movement of the first part of the twentieth-century",
+              "lengthy period of waiting, during which the passage of time has little importance",
+              "valid and essential feeling and it can push us to connect with others"
+            ],
+            "answer": "valid and essential feeling and it can push us to connect with others",
+            "source_url": "https://en.wikibooks.org/wiki/Themes_in_Literature/Isolation_and_Community/Belonging"
+          },
+          {
+            "question": "Which term is best described as scene of George laughing and eating with his fellow boy scouts to illustrate the happiness that George felt when he belonged?",
+            "options": [
+              "One of the co-authors",
+              "Liza",
+              "Another example",
+              "These works"
+            ],
+            "answer": "Another example",
+            "source_url": "https://en.wikibooks.org/wiki/Themes_in_Literature/Isolation_and_Community/Belonging"
+          },
+          {
+            "question": "Which of the following best describes She?",
+            "options": [
+              "relative of Max Yasgur",
+              "witness of two families' life and the conflict between them",
+              "fictitious detective in the Victorian era created by Doyle whose methods are still studied, so the rumours have it, at Interpol",
+              "young adult novel about the relationship between two 17-year-old girls, Annie and Liza"
+            ],
+            "answer": "witness of two families' life and the conflict between them",
+            "source_url": "https://en.wikiversity.org/wiki/Editing_Internet_Texts/Servants_in_literature"
+          },
+          {
+            "question": "What is Spanish Baroque literature?",
+            "options": [
+              "fictitious detective in the Victorian era created by Doyle whose methods are still studied, so the rumours have it, at Interpol",
+              "theological foundation of the Ethiopic Church",
+              "the literary works produced in Spain during the Baroque period, approximately from the late 1500s to the late 1600s",
+              "that the story will be attracting, and makes the reader stick to the book, read it eagerly"
+            ],
+            "answer": "the literary works produced in Spain during the Baroque period, approximately from the late 1500s to the late 1600s",
+            "source_url": "https://simple.wikipedia.org/wiki/Spanish_Baroque_literature"
+          },
+          {
+            "question": "Which term is best described as symbol of the supernatural aid mankind must have to attain the supreme end, which is God?",
+            "options": [
+              "One of the co-authors",
+              "Life",
+              "Annie On My Mind",
+              "Beatrice"
+            ],
+            "answer": "Beatrice",
+            "source_url": "https://en.wikipedia.org/wiki/Western_literature"
+          },
+          {
+            "question": "Which of the following best describes Petrarch?",
+            "options": [
+              "psychological poet, who examines all his feelings and renders them with an art of exquisite sweetness",
+              "the literary works produced in Spain during the Baroque period, approximately from the late 1500s to the late 1600s",
+              "theological foundation of the Ethiopic Church",
+              "lengthy period of waiting, during which the passage of time has little importance"
+            ],
+            "answer": "psychological poet, who examines all his feelings and renders them with an art of exquisite sweetness",
+            "source_url": "https://en.wikipedia.org/wiki/Western_literature"
+          },
+          {
+            "question": "What is The Ameto?",
+            "options": [
+              "student body president at her private school, Foster Academy, where she is studying hard to get into MIT and become an architect",
+              "mixture of prose and poetry, and is the first Italian pastoral romance",
+              "the literature in Uzbekistan with additional literary works by the other parts of Afghanistan, Tajikistan, and Kyrgyzstan people of Central Asia",
+              "numerous exclusive photographs from the event taken by 17-year-old Dan Garson who somehow managed to acquire a press pass for the Woodstock Music and Art Fair"
+            ],
+            "answer": "mixture of prose and poetry, and is the first Italian pastoral romance",
+            "source_url": "https://en.wikipedia.org/wiki/Western_literature"
+          }
+        ]
       }
     },
     {
@@ -382,7 +560,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as major literary movement of the first part of the twentieth-century?",
+            "options": [
+              "The Ameto",
+              "Epic poetry",
+              "Restoration literature",
+              "Modernism"
+            ],
+            "answer": "Modernism",
+            "source_url": "https://simple.wikipedia.org/wiki/Twentieth-century_English_literature"
+          },
+          {
+            "question": "Which of the following best describes These works?",
+            "options": [
+              "relative of Max Yasgur",
+              "major literary movement of the first part of the twentieth-century",
+              "theological foundation of the Ethiopic Church",
+              "psychological poet, who examines all his feelings and renders them with an art of exquisite sweetness"
+            ],
+            "answer": "theological foundation of the Ethiopic Church",
+            "source_url": "https://en.wikipedia.org/wiki/Ethiopian_literature"
+          },
+          {
+            "question": "What is But the final exclamation?",
+            "options": [
+              "psychological poet, who examines all his feelings and renders them with an art of exquisite sweetness",
+              "scene of George laughing and eating with his fellow boy scouts to illustrate the happiness that George felt when he belonged",
+              "relative of Max Yasgur",
+              "desperate cry of a conscious man who will always be settled by an enemy consuming vital momentum: boredom"
+            ],
+            "answer": "desperate cry of a conscious man who will always be settled by an enemy consuming vital momentum: boredom",
+            "source_url": "https://en.wikiversity.org/wiki/Editing_Internet_Texts/The_Concept_of_Time_in_Literature"
+          },
+          {
+            "question": "Which term is best described as new literary movement which started at the beginning of the 20th century and modernist writers try to explore the chaotic and fragmentary contemporary reality?",
+            "options": [
+              "Modernism",
+              "But the final exclamation",
+              "Annie On My Mind",
+              "These works"
+            ],
+            "answer": "Modernism",
+            "source_url": "https://en.wikiversity.org/wiki/Editing_Internet_Texts/The_Concept_of_Time_in_Literature"
+          },
+          {
+            "question": "Which of the following best describes Life?",
+            "options": [
+              "the literary works produced in Spain during the Baroque period, approximately from the late 1500s to the late 1600s",
+              "lengthy period of waiting, during which the passage of time has little importance",
+              "relative of Max Yasgur",
+              "that the story will be attracting, and makes the reader stick to the book, read it eagerly"
+            ],
+            "answer": "lengthy period of waiting, during which the passage of time has little importance",
+            "source_url": "https://en.wikiversity.org/wiki/Editing_Internet_Texts/The_Concept_of_Time_in_Literature"
+          }
+        ]
       }
     }
   ],

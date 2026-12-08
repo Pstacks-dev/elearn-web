@@ -58,7 +58,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as same as the class name, though they are frequently subject to phonological processes, most frequently the dropping of the suffix's initial consonant?",
+            "options": [
+              "Glottal stop",
+              "These suffixes",
+              "Ofé Ọha",
+              "Akara"
+            ],
+            "answer": "These suffixes",
+            "source_url": "https://en.wikipedia.org/wiki/Fula_language"
+          },
+          {
+            "question": "Which of the following best describes The Daura Emirate?",
+            "options": [
+              "martial art of the Hausa people from Nigeria",
+              "same as the class name, though they are frequently subject to phonological processes, most frequently the dropping of the suffix's initial consonant",
+              "healers who specialized in the use of herbs and prayer as a means to heal, called the malam and the yan bori",
+              "religious and traditional state in Northern Nigeria, the Emir of Daura still rules as a ceremonial hereditary monarch, and maintains a palace"
+            ],
+            "answer": "religious and traditional state in Northern Nigeria, the Emir of Daura still rules as a ceremonial hereditary monarch, and maintains a palace",
+            "source_url": "https://en.wikipedia.org/wiki/Daura_Emirate"
+          }
+        ]
       }
     },
     {
@@ -113,7 +136,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as martial art of the Hausa people from Nigeria?",
+            "options": [
+              "The Daura Emirate",
+              "First",
+              "Daura Emirate",
+              "Dambe"
+            ],
+            "answer": "Dambe",
+            "source_url": "https://en.wikipedia.org/wiki/Dambe"
+          }
+        ]
       }
     },
     {
@@ -168,7 +203,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as healers who specialized in the use of herbs and prayer as a means to heal, called the malam and the yan bori?",
+            "options": [
+              "The Daura Emirate",
+              "Daura Emirate",
+              "Akara",
+              "First"
+            ],
+            "answer": "First",
+            "source_url": "https://en.wikipedia.org/wiki/Traditional_Hausa_medicine"
+          }
+        ]
       }
     }
   ],

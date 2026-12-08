@@ -140,7 +140,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as status bestowed by a city or other government on a foreign or native individual whom it considers to be especially admirable or otherwise worthy of the distinction?",
+            "options": [
+              "Honorary citizenship",
+              "The Constitution",
+              "Lagodekhi",
+              "It also"
+            ],
+            "answer": "Honorary citizenship",
+            "source_url": "https://en.wikipedia.org/wiki/Honorary_citizenship"
+          },
+          {
+            "question": "Which of the following best describes The American Civil War?",
+            "options": [
+              "example of a country torn apart by the opposing interests of culturally distinct regions",
+              "supreme law of the United States, and the Preamble states its very purpose",
+              "center of the forested Borjomi-Kharagauli National Park area, and a famous spa",
+              "individual who takes the initiative to improve their country"
+            ],
+            "answer": "example of a country torn apart by the opposing interests of culturally distinct regions",
+            "source_url": "https://en.wikibooks.org/wiki/Scouting/BSA/Citizenship_in_the_World_Merit_Badge/Requirement_4"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "individual who takes the initiative to improve their country",
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "same when the home state says someone might no longer enjoy these rights",
+              "government of the people, by the people and for the people"
+            ],
+            "answer": "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(Jamaica)"
+          },
+          {
+            "question": "Which term is best described as group of people that have the power to rule in a territory, according to the administrative law?",
+            "options": [
+              "The European Union citizenship",
+              "Lagodekhi",
+              "A good citizen",
+              "A government"
+            ],
+            "answer": "A government",
+            "source_url": "https://simple.wikipedia.org/wiki/Government"
+          },
+          {
+            "question": "Which of the following best describes Democracy?",
+            "options": [
+              "town of about 7,000 inhabitants in Georgia's Kaheti province",
+              "individual who takes the initiative to improve their country",
+              "government of the people, by the people and for the people",
+              "supreme law of the United States, and the Preamble states its very purpose"
+            ],
+            "answer": "government of the people, by the people and for the people",
+            "source_url": "https://simple.wikipedia.org/wiki/Government"
+          },
+          {
+            "question": "What is A fictional example?",
+            "options": [
+              "dystopian society of Oceania in the book Nineteen Eighty-Four",
+              "key to avoid trading U.S",
+              "town of about 7,000 inhabitants in Georgia's Kaheti province",
+              "group of people that have the power to rule in a territory, according to the administrative law"
+            ],
+            "answer": "dystopian society of Oceania in the book Nineteen Eighty-Four",
+            "source_url": "https://simple.wikipedia.org/wiki/Government"
+          },
+          {
+            "question": "Which term is best described as individual who takes the initiative to improve their country?",
+            "options": [
+              "Naturalization usually",
+              "A good citizen",
+              "If there",
+              "Gyumri"
+            ],
+            "answer": "A good citizen",
+            "source_url": "https://en.wikipedia.org/wiki/Good_citizenship"
+          },
+          {
+            "question": "Which of the following best describes It also?",
+            "options": [
+              "village of the region of Lake Arpi which is located the north, directly at the Georgian border",
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "legal status afforded to all nationals of member states of the European Union (EU)",
+              "government of the people, by the people and for the people"
+            ],
+            "answer": "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(United_States)"
+          },
+          {
+            "question": "What is The Constitution?",
+            "options": [
+              "legal status afforded to all nationals of member states of the European Union (EU)",
+              "supreme law of the United States, and the Preamble states its very purpose",
+              "key to avoid trading U.S",
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services"
+            ],
+            "answer": "supreme law of the United States, and the Preamble states its very purpose",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(United_States)"
+          }
+        ]
       }
     },
     {
@@ -264,7 +364,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as capital of the province (Arm.: marz) Shirak, in whichs north-west part the national park of Lake Arpi is located?",
+            "options": [
+              "The Constitution",
+              "A fictional example",
+              "Gyumri",
+              "A government"
+            ],
+            "answer": "Gyumri",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Field_Trip_to_Lake_Arpi,_2012"
+          },
+          {
+            "question": "Which of the following best describes Bavra?",
+            "options": [
+              "an application or a motion and approval by legal authorities",
+              "town of about 7,000 inhabitants in Georgia's Kaheti province",
+              "status bestowed by a city or other government on a foreign or native individual whom it considers to be especially admirable or otherwise worthy of the distinction",
+              "village of the region of Lake Arpi which is located the north, directly at the Georgian border"
+            ],
+            "answer": "village of the region of Lake Arpi which is located the north, directly at the Georgian border",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Field_Trip_to_Lake_Arpi,_2012"
+          },
+          {
+            "question": "What is The NGO?",
+            "options": [
+              "individual who takes the initiative to improve their country",
+              "government of the people, by the people and for the people",
+              "legal status afforded to all nationals of member states of the European Union (EU)",
+              "good model of self help and initiative of a few people, who can achive a lot"
+            ],
+            "answer": "good model of self help and initiative of a few people, who can achive a lot",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Field_Trip_to_Lake_Arpi,_2012"
+          },
+          {
+            "question": "Which term is best described as center of the forested Borjomi-Kharagauli National Park area, and a famous spa?",
+            "options": [
+              "Naturalization usually",
+              "Being law-abiding",
+              "In Borjomi",
+              "Gyumri"
+            ],
+            "answer": "In Borjomi",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Field_Trip_to_Javakheti,_2012-03"
+          },
+          {
+            "question": "Which of the following best describes The European Union citizenship?",
+            "options": [
+              "legal status afforded to all nationals of member states of the European Union (EU)",
+              "example of a country torn apart by the opposing interests of culturally distinct regions",
+              "capital of the province (Arm.: marz) Shirak, in whichs north-west part the national park of Lake Arpi is located",
+              "center of the forested Borjomi-Kharagauli National Park area, and a famous spa"
+            ],
+            "answer": "legal status afforded to all nationals of member states of the European Union (EU)",
+            "source_url": "https://en.wikipedia.org/wiki/European_Union_citizenship"
+          },
+          {
+            "question": "What is The situation?",
+            "options": [
+              "same when the home state says someone might no longer enjoy these rights",
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "capital of the province (Arm.: marz) Shirak, in whichs north-west part the national park of Lake Arpi is located",
+              "village of the region of Lake Arpi which is located the north, directly at the Georgian border"
+            ],
+            "answer": "same when the home state says someone might no longer enjoy these rights",
+            "source_url": "https://en.wikipedia.org/wiki/European_Union_citizenship"
+          },
+          {
+            "question": "Which term is best described as key to avoid trading U.S?",
+            "options": [
+              "A government",
+              "Naturalization usually",
+              "Democracy",
+              "Being law-abiding"
+            ],
+            "answer": "Being law-abiding",
+            "source_url": "https://en.wikibooks.org/wiki/Citizenship_and_Nationality/United_States/Loss"
+          }
+        ]
       }
     },
     {
@@ -401,7 +579,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as an application or a motion and approval by legal authorities?",
+            "options": [
+              "If there",
+              "Naturalization usually",
+              "A government",
+              "Bavra"
+            ],
+            "answer": "Naturalization usually",
+            "source_url": "https://en.wikipedia.org/wiki/Naturalization"
+          },
+          {
+            "question": "What is Lagodekhi?",
+            "options": [
+              "example of a country torn apart by the opposing interests of culturally distinct regions",
+              "village of the region of Lake Arpi which is located the north, directly at the Georgian border",
+              "row of flags, the National Flag must be in the middle or on the left side from the observer’s point of view or at the highest point of the group == 4",
+              "town of about 7,000 inhabitants in Georgia's Kaheti province"
+            ],
+            "answer": "town of about 7,000 inhabitants in Georgia's Kaheti province",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Lagodekhi_Case_Study"
+          },
+          {
+            "question": "Which term is best described as row of flags, the National Flag must be in the middle or on the left side from the observer’s point of view or at the highest point of the group == 4?",
+            "options": [
+              "If there",
+              "In Borjomi",
+              "A fictional example",
+              "The situation"
+            ],
+            "answer": "If there",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(South_Africa)"
+          }
+        ]
       }
     }
   ],

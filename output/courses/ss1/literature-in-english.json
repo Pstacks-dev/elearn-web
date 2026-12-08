@@ -145,7 +145,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as various privileges or perks that the poet would have due to his career such as a big house, a nice salary etc?",
+            "options": [
+              "Or maybe they",
+              "Wisdom literature",
+              "Interspersed with these there",
+              "Literature"
+            ],
+            "answer": "Or maybe they",
+            "source_url": "https://en.wikiversity.org/wiki/Literature_Analysis/He_Wishes_for_the_Cloths_of_Heaven"
+          },
+          {
+            "question": "Which of the following best describes Literature?",
+            "options": [
+              "genre of literature that was common in the ancient Near East",
+              "group of works of art that are made of words",
+              "literature of Russia, its émigrés, and Russian-language literature",
+              "a well-thought out thesis statement"
+            ],
+            "answer": "group of works of art that are made of words",
+            "source_url": "https://simple.wikipedia.org/wiki/Literature"
+          },
+          {
+            "question": "What is Literature usually?",
+            "options": [
+              "a work of poetry, theatre or narrative",
+              "Ostromir Gospels written in 1056–1057, which belongs to the set of liturgical texts that were translated from other languages",
+              "literature of Russia, its émigrés, and Russian-language literature",
+              "terrific little poem about what would happen if our noses were upside down"
+            ],
+            "answer": "a work of poetry, theatre or narrative",
+            "source_url": "https://simple.wikipedia.org/wiki/Literature"
+          },
+          {
+            "question": "Which term is best described as death and when he will die?",
+            "options": [
+              "Of major concern",
+              "This sleep here",
+              "The oldest one",
+              "His best-known work"
+            ],
+            "answer": "This sleep here",
+            "source_url": "https://en.wikiversity.org/wiki/Literature_Analysis/Stopping_by_Woods_on_a_Snowy_Evening"
+          },
+          {
+            "question": "Which of the following best describes Writing?",
+            "options": [
+              "longevity of OER repositories that have been set up using significant financial investment",
+              "Primary Chronicle or Tale of Nestor the Chronicler (c",
+              "process, a method, a means of discovery that leads the writer to new ideas and new discoveries",
+              "group of works of art that are made of words"
+            ],
+            "answer": "process, a method, a means of discovery that leads the writer to new ideas and new discoveries",
+            "source_url": "https://en.wikiversity.org/wiki/Literary_composition"
+          },
+          {
+            "question": "What is Drafting - This?",
+            "options": [
+              "genre of literature that was common in the ancient Near East",
+              "literature of Russia, its émigrés, and Russian-language literature",
+              "process of getting all those ideas in your head down on paper",
+              "literature (Spanish poetry, prose, and drama) written in the Spanish language in what today is the Kingdom of Spain"
+            ],
+            "answer": "process of getting all those ideas in your head down on paper",
+            "source_url": "https://en.wikiversity.org/wiki/Literary_composition"
+          },
+          {
+            "question": "Which term is best described as a well-thought out thesis statement?",
+            "options": [
+              "Interspersed with these there",
+              "I Like My Nose",
+              "Exposition usually",
+              "This sleep here"
+            ],
+            "answer": "Exposition usually",
+            "source_url": "https://en.wikiversity.org/wiki/Literary_composition"
+          },
+          {
+            "question": "Which of the following best describes If you?",
+            "options": [
+              "literature (Spanish poetry, prose, and drama) written in the Spanish language in what today is the Kingdom of Spain",
+              "terrific little poem about what would happen if our noses were upside down",
+              "various privileges or perks that the poet would have due to his career such as a big house, a nice salary etc",
+              "type that thinks fast and types faster, then a laptop might be the perfect writing tool for you"
+            ],
+            "answer": "type that thinks fast and types faster, then a laptop might be the perfect writing tool for you",
+            "source_url": "https://en.wikiversity.org/wiki/Literary_composition"
+          }
+        ]
       }
     },
     {
@@ -268,7 +357,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as genre of literature that was common in the ancient Near East?",
+            "options": [
+              "Another earliest Russian book",
+              "Wisdom literature",
+              "The club",
+              "His best-known work"
+            ],
+            "answer": "Wisdom literature",
+            "source_url": "https://simple.wikipedia.org/wiki/Wisdom_literature"
+          },
+          {
+            "question": "Which of the following best describes The story-telling used?",
+            "options": [
+              "Primary Chronicle or Tale of Nestor the Chronicler (c",
+              "process of getting all those ideas in your head down on paper",
+              "type that thinks fast and types faster, then a laptop might be the perfect writing tool for you",
+              "same than in other forms of literature"
+            ],
+            "answer": "same than in other forms of literature",
+            "source_url": "https://simple.wikipedia.org/wiki/Wisdom_literature"
+          },
+          {
+            "question": "What is The term erotic literature?",
+            "options": [
+              "fictional or factual stories and accounts of eros (passionate, romantic, or sexual relationships) intended to sexually arouse readers",
+              "terrific little poem about what would happen if our noses were upside down",
+              "genre of literature that was common in the ancient Near East",
+              "Non-Winners of the Nobel Prize in Literature"
+            ],
+            "answer": "fictional or factual stories and accounts of eros (passionate, romantic, or sexual relationships) intended to sexually arouse readers",
+            "source_url": "https://en.wikipedia.org/wiki/Erotic_literature"
+          },
+          {
+            "question": "Which term is best described as number of stories which are intended to give context and amusement?",
+            "options": [
+              "Interspersed with these there",
+              "Exposition usually",
+              "The term erotic literature",
+              "Writing"
+            ],
+            "answer": "Interspersed with these there",
+            "source_url": "https://en.wikipedia.org/wiki/Erotic_literature"
+          },
+          {
+            "question": "Which of the following best describes Latin American literature?",
+            "options": [
+              "the poetry, novels, essays, and drama written by people born in Latin America",
+              "longevity of OER repositories that have been set up using significant financial investment",
+              "a work of poetry, theatre or narrative",
+              "process, a method, a means of discovery that leads the writer to new ideas and new discoveries"
+            ],
+            "answer": "the poetry, novels, essays, and drama written by people born in Latin America",
+            "source_url": "https://simple.wikipedia.org/wiki/Latin_American_literature"
+          },
+          {
+            "question": "What is Russian literature?",
+            "options": [
+              "a well-thought out thesis statement",
+              "the poetry, novels, essays, and drama written by people born in Latin America",
+              "literature of Russia, its émigrés, and Russian-language literature",
+              "pre-realistic novel in verse, Eugene Onegin (1833)"
+            ],
+            "answer": "literature of Russia, its émigrés, and Russian-language literature",
+            "source_url": "https://en.wikipedia.org/wiki/Russian_literature"
+          },
+          {
+            "question": "Which term is best described as Ostromir Gospels written in 1056–1057, which belongs to the set of liturgical texts that were translated from other languages?",
+            "options": [
+              "Literature",
+              "Latin American literature",
+              "Another earliest Russian book",
+              "Interspersed with these there"
+            ],
+            "answer": "Another earliest Russian book",
+            "source_url": "https://en.wikipedia.org/wiki/Russian_literature"
+          },
+          {
+            "question": "Which of the following best describes The oldest one?",
+            "options": [
+              "a work of poetry, theatre or narrative",
+              "a well-thought out thesis statement",
+              "Primary Chronicle or Tale of Nestor the Chronicler (c",
+              "Ostromir Gospels written in 1056–1057, which belongs to the set of liturgical texts that were translated from other languages"
+            ],
+            "answer": "Primary Chronicle or Tale of Nestor the Chronicler (c",
+            "source_url": "https://en.wikipedia.org/wiki/Russian_literature"
+          },
+          {
+            "question": "What is His best-known work?",
+            "options": [
+              "pre-realistic novel in verse, Eugene Onegin (1833)",
+              "a work of poetry, theatre or narrative",
+              "the poetry, novels, essays, and drama written by people born in Latin America",
+              "Ostromir Gospels written in 1056–1057, which belongs to the set of liturgical texts that were translated from other languages"
+            ],
+            "answer": "pre-realistic novel in verse, Eugene Onegin (1833)",
+            "source_url": "https://en.wikipedia.org/wiki/Russian_literature"
+          }
+        ]
       }
     },
     {
@@ -389,7 +578,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as terrific little poem about what would happen if our noses were upside down?",
+            "options": [
+              "Or maybe they",
+              "Interspersed with these there",
+              "I Like My Nose",
+              "Of major concern"
+            ],
+            "answer": "I Like My Nose",
+            "source_url": "https://en.wikibooks.org/wiki/Choosing_High_Quality_Children%27s_Literature/Poetry"
+          },
+          {
+            "question": "Which of the following best describes Spanish literature?",
+            "options": [
+              "number of stories which are intended to give context and amusement",
+              "group of works of art that are made of words",
+              "literature (Spanish poetry, prose, and drama) written in the Spanish language in what today is the Kingdom of Spain",
+              "the poetry, novels, essays, and drama written by people born in Latin America"
+            ],
+            "answer": "literature (Spanish poetry, prose, and drama) written in the Spanish language in what today is the Kingdom of Spain",
+            "source_url": "https://simple.wikipedia.org/wiki/Spanish_literature"
+          },
+          {
+            "question": "What is The club?",
+            "options": [
+              "the poetry, novels, essays, and drama written by people born in Latin America",
+              "type that thinks fast and types faster, then a laptop might be the perfect writing tool for you",
+              "literature of Russia, its émigrés, and Russian-language literature",
+              "Non-Winners of the Nobel Prize in Literature"
+            ],
+            "answer": "Non-Winners of the Nobel Prize in Literature",
+            "source_url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Literature"
+          },
+          {
+            "question": "Which term is best described as longevity of OER repositories that have been set up using significant financial investment?",
+            "options": [
+              "His best-known work",
+              "Interspersed with these there",
+              "Or maybe they",
+              "Of major concern"
+            ],
+            "answer": "Of major concern",
+            "source_url": "https://en.wikibooks.org/wiki/Open_Education_Practices:_A_User_Guide_for_Organisations/OER_Literature_Review"
+          }
+        ]
       }
     }
   ],

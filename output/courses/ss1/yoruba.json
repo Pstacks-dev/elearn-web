@@ -71,7 +71,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as slang for a young man, typically of Yoruba descent who is often a smooth talker or a playboy?",
+            "options": [
+              "The da Silva Museum",
+              "Yoruba demon",
+              "The Yoruba people",
+              "Its main rivers"
+            ],
+            "answer": "Yoruba demon",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_demon"
+          },
+          {
+            "question": "Which of the following best describes Jardin Place Jean Bayol?",
+            "options": [
+              "large plaza which has a statue of the first King of Porto-Novo",
+              "Regla de palo, Arara, Dominican Vudu, Santería etc",
+              "slang for a young man, typically of Yoruba descent who is often a smooth talker or a playboy",
+              "Brazilian-style church which is now a mosque"
+            ],
+            "answer": "large plaza which has a statue of the first King of Porto-Novo",
+            "source_url": "https://simple.wikipedia.org/wiki/Porto-Novo"
+          },
+          {
+            "question": "What is The da Silva Museum?",
+            "options": [
+              "museum of Benin history",
+              "smallest state in the Southeast Region and one of the smallest in Brazil",
+              "Regla de palo, Arara, Dominican Vudu, Santería etc",
+              "typical music of the Dominican Republic"
+            ],
+            "answer": "museum of Benin history",
+            "source_url": "https://simple.wikipedia.org/wiki/Porto-Novo"
+          },
+          {
+            "question": "Which term is best described as Brazilian-style church which is now a mosque?",
+            "options": [
+              "Jardin Place Jean Bayol",
+              "The Yoruba people",
+              "Another place of interest",
+              "Yoruba demon"
+            ],
+            "answer": "Another place of interest",
+            "source_url": "https://simple.wikipedia.org/wiki/Porto-Novo"
+          },
+          {
+            "question": "Which of the following best describes Known survived religions?",
+            "options": [
+              "large plaza which has a statue of the first King of Porto-Novo",
+              "Brazilian-style church which is now a mosque",
+              "typical music of the Dominican Republic",
+              "Regla de palo, Arara, Dominican Vudu, Santería etc"
+            ],
+            "answer": "Regla de palo, Arara, Dominican Vudu, Santería etc",
+            "source_url": "https://simple.wikipedia.org/wiki/Afro-Dominicans"
+          },
+          {
+            "question": "What is Merengue?",
+            "options": [
+              "Brazilian-style church which is now a mosque",
+              "typical music of the Dominican Republic",
+              "Regla de palo, Arara, Dominican Vudu, Santería etc",
+              "smallest state in the Southeast Region and one of the smallest in Brazil"
+            ],
+            "answer": "typical music of the Dominican Republic",
+            "source_url": "https://simple.wikipedia.org/wiki/Afro-Dominicans"
+          }
+        ]
       }
     },
     {
@@ -137,7 +204,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Guandu River, the Piraí, the Paraíba do Sul, the Macaé and the Muriaé?",
+            "options": [
+              "Merengue",
+              "The da Silva Museum",
+              "Known survived religions",
+              "Its main rivers"
+            ],
+            "answer": "Its main rivers",
+            "source_url": "https://simple.wikipedia.org/wiki/Rio_de_Janeiro_(state)"
+          },
+          {
+            "question": "Which of the following best describes Rio de Janeiro?",
+            "options": [
+              "smallest state in the Southeast Region and one of the smallest in Brazil",
+              "Guandu River, the Piraí, the Paraíba do Sul, the Macaé and the Muriaé",
+              "slang for a young man, typically of Yoruba descent who is often a smooth talker or a playboy",
+              "Brazilian-style church which is now a mosque"
+            ],
+            "answer": "smallest state in the Southeast Region and one of the smallest in Brazil",
+            "source_url": "https://simple.wikipedia.org/wiki/Rio_de_Janeiro_(state)"
+          }
+        ]
       }
     },
     {
@@ -192,7 +282,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Yoruba word meaning \"worm\", \"grub\" or \"insect\"?",
+            "options": [
+              "Kokoro",
+              "Jardin Place Jean Bayol",
+              "The da Silva Museum",
+              "Known survived religions"
+            ],
+            "answer": "Kokoro",
+            "source_url": "https://en.wikipedia.org/wiki/Kokoro_(Yoruba)"
+          },
+          {
+            "question": "Which of the following best describes The Yoruba people?",
+            "options": [
+              "slang for a young man, typically of Yoruba descent who is often a smooth talker or a playboy",
+              "Guandu River, the Piraí, the Paraíba do Sul, the Macaé and the Muriaé",
+              "West African ethnic group that predominantly inhabits southwestern Nigeria, with smaller indigenous communities in Benin and Togo",
+              "Regla de palo, Arara, Dominican Vudu, Santería etc"
+            ],
+            "answer": "West African ethnic group that predominantly inhabits southwestern Nigeria, with smaller indigenous communities in Benin and Togo",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_Americans"
+          }
+        ]
       }
     }
   ],

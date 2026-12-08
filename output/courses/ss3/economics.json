@@ -356,7 +356,203 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "A country called Sherwood is very heavily covered with a forest of 50,000 trees. There are proposals to clear some of Sherwood’s forest and grow corn, but obtaining this additional economic output will have an environmental cost from reducing the number of trees. shows possible combinations of economic output and environmental protection. Combos Corn Bushels (thousands) Number of Trees (thousands) P 9 1 Q 2 7.5 R 7 5 S 2 1 T 6 2 Sketch a graph of a production possibility frontier with environmental quality on the horizontal axis, measured by the number of trees, and the quantity of economic output, measured in corn, on the vertical axis. Which choices display productive efficiency? How can you tell? Which choices show allocative efficiency? How can you tell? In the choice between T and R, decide which one is better. Why? In the choice between T and S, can you say which one is better, and why? If you had to guess, which choice would you think is more likely to represent a command-and-control environmental policy and which choice is more likely to represent a market-oriented environmental policy, choice Q or S? Why?",
+            "answer": "Of the choices provided, P, R, and S demonstrate productive efficiency. These are the choices on the production possibility frontier. Allocative efficiency is determined by the preferences—in this case by the preferences of society as expressed through government and other social institutions. Because you do not have information about these preferences, you really cannot say much about allocative efficiency. In the choice between T and R, R should clearly be preferred, because it has both more corn and more trees. This answer illustrates why productive efficiency is beneficial. Compared with choices inside the PPF, it means more of one or both goods. In the choice between T and S, it is not possible to say which choice is better. True, S is on the PPF and T is not—but that only addresses the issue of productive efficiency. If a society has a strong preference for economic output and places a lower value on trees, then allocative efficiency may lead to a choice of T over S. Of course, the reverse could also be true, leading to a choice of S. Without information on society’s preferences to judge allocative efficiency, this question cannot be answered. Compared with command-and-control policies, market-oriented policies allow either more output with the same environmental protection or more environmental protection with the same level of output—or more of both environmental protection and output. Thus, a choice like Q inside the PPF is more likely to represent a command-and-control policy demand than a choice like S on the frontier of the PPF.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63696/index.cnxml"
+          },
+          {
+            "question": "Do market demand curves reflect positive externalities? Why or why not?",
+            "answer": "No. A market demand curve reflects only the private benefits of those who are consuming the product. Positive externalities are benefits that spill over to third parties, so they create social benefits, and are not captured by a market (or private benefit) demand curve.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63698/index.cnxml"
+          },
+          {
+            "question": "Suppose that Sony's R&D investment in digital devices has increased profits by 20%. Is this a private or social benefit?",
+            "answer": "Clearly Samsung is benefiting from the investment, so the 20% increase in profits is a private benefit. If Samsung is unable to capture all of the benefit, perhaps because other companies quickly copy and produce close substitutes, then Samsung’s investment will produce social benefits.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63698/index.cnxml"
+          },
+          {
+            "question": "The Gizmo Company is planning to develop new household gadgets. shows the company’s demand for financial capital for research and development of these gadgets, based on expected rates of return from sales. Now, say that every investment would have an additional 5% social benefit—that is, an investment that pays at least a 6% return to the Gizmo Company will pay at least an 11% return for society as a whole; an investment that pays at least 7% for the Gizmo Company will pay at least 12% for society as a whole, and so on. Answer the questions that follow based on this information. Estimated Rate of ReturnPrivate profits of the firm from an R&D project (in $ millions) 10%$100 9%$102 8%$108 7%$118 6%$133 5%$153 4%$183 3%$223 If the going interest rate is 9%, how much will Gizmo invest in R&D if it receives only the private benefits of this investment? Assume that the interest rate is still 9%. How much will the firm invest if it also receives the social benefits of its investment? (Add an additional 5% return on all levels of investment.)",
+            "answer": "$102 million. If the interest rate is 9%, the cost of financial capital, and the firm can capture the 5% return to society, the firm would invest as if its effective rate of return is 4%, so it will invest $183 million.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63698/index.cnxml"
+          },
+          {
+            "question": "The Junkbuyers Company travels from home to home, looking for opportunities to buy items that would otherwise end up with the garbage, but which the company can resell or recycle. Which will be larger, the private or the social benefits?",
+            "answer": "When the Junkbuyers Company purchases something for resale, presumably both the buyer and the seller benefit—otherwise, they would not need to make the transaction. However, the company also reduces the amount of garbage produced, which saves money for households and/or for the city that disposes of garbage. So the social benefits are larger than the private benefits.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63698/index.cnxml"
+          },
+          {
+            "question": "When residents in a neighborhood tidy it and keep it neat, there are a number of positive spillovers: higher property values, less crime, happier residents. What types of government policies can encourage neighborhoods to clean up?",
+            "answer": "Government programs that either pay for neighborhood clean-up directly or that provide reduced tax payments for those who clean up or fix up their own property could be enacted. It is also easy to imagine how a city might allow its businesses to form a group that would pay for and manage neighborhood cleanup.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63699/index.cnxml"
+          },
+          {
+            "question": "Education provides both private benefits to those who receive it and broader social benefits for the economy as a whole. Think about the types of policies a government can follow to address the issue of positive spillovers in technology and then suggest a parallel set of policies that governments could follow for addressing positive externalities in education.",
+            "answer": "Government programs that either pay for education directly or that provide loans or reduced tax payments for education could create positive spillovers. A city might allow its businesses to form a group that would coordinate business efforts with schools and local colleges and universities—allowing students to obtain real-world experience in their chosen fields and providing businesses with enthusiastic, trained workers.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63699/index.cnxml"
+          },
+          {
+            "question": "Which of the following goods or services are nonexcludable? police protection streaming music from satellite transmission programs roads primary education cell phone service",
+            "answer": "Once citizens are protected from crime, it is difficult to exclude someone from this protection, so it is nonexcludable. Some satellite radio services, such as SiriusXM, are sold by subscription fee, so it is excludable. Once a road is built it is difficult to exclude people, although toll roads can exclude non-payers. Primary education can be provided by private companies and so it is excludable. Companies sell cell phone service and exclude those who do not pay.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63700/index.cnxml"
+          },
+          {
+            "question": "Are the following goods non-rival in consumption? slice of pizza laptop computer public radio ice cream cone",
+            "answer": "Two people cannot enjoy the same slice of pizza at the same time, so private goods, such as a slice of pizza, are rivalrous. Two people cannot use one laptop at the same time, so they are rivalrous in consumption. Public radio can be heard by anyone with a radio, so many people can listen at the same time—the good is nonrivalrous. It is difficult for two people to simultaneously eat an ice cream cone, so it is rivalrous in consumption.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63700/index.cnxml"
+          },
+          {
+            "question": "shows levels of employment (Labor), the marginal product at each of those levels, and the price at which the firm can sell output in the perfectly competitive market where it operates. Labor Marginal Product of Labor Price of the Product 1 10 $4 2 8 $4 3 7 $4 4 5 $4 5 3 $4 6 1 $4 What is the value of the marginal product at each level of labor? If the firm operates in a perfectly competitive labor market where the going market wage is $12, what is the firm’s profit maximizing level of employment?",
+            "answer": "For a firm operating in a perfectly competitive output market, the value of the marginal product is the marginal product of labor multiplied by the firm’s output price.In a perfectly competitive labor market where the going market wage is $12, a profit-maximizing firm will hire workers up to the point where the market wage equals the marginal revenue product. In this case, the market wage equals the marginal revenue product when the labor is 5 because at that level, the marginal revenue product is $12.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "shows levels of employment (Labor), the marginal product at each of those levels, and a monopoly’s marginal revenue. Labor Marginal Product of Labor Price of the Product 1 10 $10 2 8 $7 3 7 $5 4 5 $4 5 3 $2 6 1 $1 What is the monopoly’s marginal revenue product at each level of employment? If the monopoly operates in a perfectly competitive labor market where the going market wage is $20, what is the firm’s profit maximizing level of employment?",
+            "answer": "For firms with some market power in their output market, like a monopoly, the value of additional output sold is the firm’s marginal revenue, not the price. This is because they face a downward sloping demand curve for output, which means that in order to sell additional output, the firm must lower its price. The marginal revenue product equals the marginal product of labor multiplied by the marginal revenue.A profit-maximizing firm will hire workers up to the point where the market wage equals the marginal revenue product. If the going market wage is $20, in this scenario, the profit-maximizing level of employment is 4 because at that point, the marginal revenue product is $20.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "shows the quantity demanded and supplied in the labor market for driving city buses in the town of Unionville, where all the bus drivers belong to a union. Wage Per Hour Quantity of Workers Demanded Quantity of Workers Supplied $14 12,000 6,000 $16 10,000 7,000 $18 8,000 8,000 $20 6,000 9,000 $22 4,000 10,000 $24 2,000 11,000 What would the equilibrium wage and quantity be in this market if no union existed? Assume that the union has enough negotiating power to raise the wage to $4 per hour higher than it would otherwise be. Is there now excess demand or excess supply of labor?",
+            "answer": "With no union, the equilibrium wage rate would be $18 per hour and there would be 8,000 bus drivers. If the union has enough negotiating power to raise the wage to $4 per hour higher than under the original equilibrium, the new wage would be $22 per hour. At this wage, 4,000 workers would be demanded while 10,000 would be supplied, leading to an excess supply of 6,000 workers.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "Do unions typically oppose new technology out of a fear that it will reduce the number of union jobs? Why or why not?",
+            "answer": "Unions have sometimes opposed new technology out of a fear of losing jobs, but in other cases unions have helped to facilitate the introduction of new technology because unionized workers felt that the union was looking after their interests or that their higher skills meant that their jobs were essentially protected. And the new technologies meant increased productivity.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "Compared with the share of workers in most other high-income countries, is the share of U.S. workers whose wages are determined by union bargaining higher or lower? Why or why not?",
+            "answer": "In a few other countries (such as France and Spain), the percentage of workers belonging to a union is similar to that in the United States. Union membership rates, however, are generally lower in the United States. When the share of workers whose wages are determined by union negotiations is considered, the United States ranks by far the lowest (because in countries like France and Spain, union negotiations often determine pay even for nonunion employees).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "Are firms with a high percentage of union employees more likely to go bankrupt because of the higher wages that they pay? Why or why not?",
+            "answer": "No. While some unions may cause firms to go bankrupt, other unions help firms to become more competitive. No overall pattern exists.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "Do countries with a higher percentage of unionized workers usually have less growth in productivity because of strikes and other disruptions caused by the unions? Why or why not?",
+            "answer": "From a social point of view, the benefits of unions and the costs seem to counterbalance. There is no evidence that in countries with a higher percentage of unionized workers, the economies grow more or less slowly.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as the firm’s demand for financial capital and reflects the company’s willingness to borrow to finance research and development projects at various interest rates?",
+            "options": [
+              "A labor union",
+              "The downward-sloping DPrivate curve",
+              "Those companies",
+              "Protecting some necessarily"
+            ],
+            "answer": "The downward-sloping DPrivate curve",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63698/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Unless there?",
+            "options": [
+              "way for the company to fully enjoy the total benefits, then it will borrow less than the socially optimal level of $52 million",
+              "interest rate calculation on the principal plus the accumulated interest",
+              "financial contract through which a borrower agrees to repay the amount that it borrowed",
+              "amount of income per year rising from low to higher amounts of income"
+            ],
+            "answer": "way for the company to fully enjoy the total benefits, then it will borrow less than the socially optimal level of $52 million",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63698/index.cnxml"
+          },
+          {
+            "question": "What is The federal government?",
+            "options": [
+              "this policy as the research and experimentation (R&E) tax credit",
+              "sole employer in a labor market, it can offer any wage that it wishes",
+              "cause of the moral hazard problem",
+              "selling off company ownership to the public and becoming responsible to a board of directors and the shareholders"
+            ],
+            "answer": "this policy as the research and experimentation (R&E) tax credit",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63699/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as good example of a public good?",
+            "options": [
+              "Those companies",
+              "Spending on national defense",
+              "Discrimination",
+              "A bond"
+            ],
+            "answer": "Spending on national defense",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63700/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Protecting some necessarily?",
+            "options": [
+              "protecting others, too",
+              "useful way of presenting the quintile data that provides an image of all the quintile data at once",
+              "that it is costly or impossible for one user to exclude others from using the good",
+              "lowest fifth or 20%, the second quintile is the next lowest, and so on"
+            ],
+            "answer": "protecting others, too",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63700/index.cnxml"
+          },
+          {
+            "question": "What is Nonexcludable?",
+            "options": [
+              "that it is costly or impossible for one user to exclude others from using the good",
+              "way for the company to fully enjoy the total benefits, then it will borrow less than the socially optimal level of $52 million",
+              "a situation in which two or more legislators agree to vote for each other’s legislation, which can then encourage pork-barrel spending in many districts",
+              "additional output a firm can produce by adding one more worker to the production process"
+            ],
+            "answer": "that it is costly or impossible for one user to exclude others from using the good",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63700/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as that when one person uses the good, it does not prevent others from using it?",
+            "options": [
+              "Discrimination",
+              "Spending on national defense",
+              "Non-rival",
+              "Because a union"
+            ],
+            "answer": "Non-rival",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63700/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes The labor market?",
+            "options": [
+              "term that economists use for all the different markets for labor",
+              "method that households and firms use to prevent any single event from having a significant detrimental financial effect",
+              "impact on state and local government budgets",
+              "organization of workers that negotiates with employers over wages and working conditions"
+            ],
+            "answer": "term that economists use for all the different markets for labor",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          },
+          {
+            "question": "What is Marginal product?",
+            "options": [
+              "way for the company to fully enjoy the total benefits, then it will borrow less than the socially optimal level of $52 million",
+              "healthcare system that strikes the right balance between quality, access, and cost",
+              "additional output a firm can produce by adding one more worker to the production process",
+              "comparing those with high incomes, middle incomes, and low incomes—not just looking at those below or near the poverty line"
+            ],
+            "answer": "additional output a firm can produce by adding one more worker to the production process",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63937/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -781,7 +977,188 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "shows information from the supply curve for labor for a monopsonist, that is, the wage rate required at each level of employment. Labor Wage 1 1 2 3 3 5 4 7 5 8 6 10 What is the monopsonist’s marginal cost of labor at each level of employment? If each unit of labor’s marginal revenue product is $13, what is the firm’s profit maximizing level of employment and wage?",
+            "answer": "The marginal cost of labor is the cost to the firm of hiring one more worker. To find the marginal cost of labor, one must divide the change in wage by the change in labor. Because the monopsonist is the sole employer in the labor market, it can offer any wage that it wishes. However, the marginal cost of labor will be greater than the wage for any number of workers more than one because hiring more than one worker requires paying a higher wage rate for both the new worker and all previous hires. A monopsony will hire workers up to the point where its demand for labor equals the marginal cost of additional labor.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m64067/index.cnxml"
+          },
+          {
+            "question": "Explain in each of the following situations how market forces might give a business an incentive to act in a less discriminatory fashion. A local flower delivery business that had intentionally served only White customers notices that many of the local residents are Black. An assembly line has traditionally only hired men, but it is having a hard time hiring sufficiently qualified workers. A relationship counselor who had a strict policy of only serving straight couples notes the significant increase of LGBTQ people moving into the town.",
+            "answer": "Firms have a profit incentive to sell to everyone, regardless of race, ethnicity, religion, or gender. A business that needs to hire workers to expand may also find that if it draws only from its accustomed pool of workers—say, White men—it lacks the workers it needs to expand production. Such a business would have an incentive to hire more women and minorities. A discriminatory business that is underpaying its workers may find those workers leaving for jobs with another employer who offers better pay. This market pressure could cause the discriminatory business to behave better.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m64067/index.cnxml"
+          },
+          {
+            "question": "Does the earnings gap between the average wages of females and the average wages of males prove labor market discrimination? Why or why not?",
+            "answer": "No. The earnings gap does not prove discrimination because it does not compare the wages of men and women in the same job who have the same amounts of education, experience, and productivity.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m64067/index.cnxml"
+          },
+          {
+            "question": "If immigration is reduced, what is the impact on the wage for low-skilled labor? Explain.",
+            "answer": "If a large share of immigrants have relatively low skills, then reducing the number of immigrants would shift the supply curve of low-skill labor back to the left, which would tend to raise the equilibrium wage for low-skill labor.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m64068/index.cnxml"
+          },
+          {
+            "question": "Describe how each of these changes is likely to affect poverty and inequality: Incomes rise for low-income and high-income workers, but rise more for the high-income earners. Incomes fall for low-income and high-income workers, but fall more for high-income earners.",
+            "answer": "Poverty falls, inequality rises. Poverty rises, inequality falls.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63907/index.cnxml"
+          },
+          {
+            "question": "Jonathon is a single father with one child. He can work as a server for $6 per hour for up to 1,500 hours per year. He is eligible for welfare, and so if he does not earn any income, he will receive a total of $10,000 per year. He can work and still receive government benefits, but for every $1 of income, his welfare stipend is $1 less. Create a table similar to that shows Jonathan’s options. Use four columns, the first showing number of hours to work, the second showing his earnings from work, the third showing the government benefits he will receive, and the fourth column showing his total income (earnings + government support). Sketch a labor-leisure diagram of Jonathan’s opportunity set with and without government support.",
+            "answer": "Jonathon’s options for working and total income are shown in the following table. His labor-leisure diagram is shown in the figure following the table. Number of Work Hours Earnings from Work Government Benefits Total Income 1,500 $9,000 $1,000 $10,000 1,200 $7,200 $2,800 $10,000 900 $5,400 $4,600 $10,000 600 $3,600 $6,400 $10,000 300 $1,800 $8,200 $10,000 0 $0 $10,000 $10,000",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63909/index.cnxml"
+          },
+          {
+            "question": "Imagine that the government reworks the welfare policy that was affecting Jonathan in question 2, so that for each dollar someone like Jonathan earns at work, his government benefits diminish by only 30 cents. Reconstruct the table from question 2 to account for this change in policy. Draw Jonathan’s labor-leisure opportunity sets, both for before this welfare program is enacted and after it is enacted.",
+            "answer": "The following table shows a policy where only 30 cents in government support is pulled right back for every $1 of income earned. Jonathon’s labor-leisure diagram is shown in the figure following the table. “Opportunity set after program” extends from (0, $16,300) to (1,500, $10,000). “Opportunity set before program” slopes downward from (0, $9,000) to (1,500, $0). Number of Work Hours Earnings from Work Government Benefits Total Income 1,500 $9,000 $7,300 $16,300 1,200 $7,200 $7,840 $15,040 900 $5,400 $8,380 $13,780 600 $3,600 $8,920 $12,520 300 $1,800 $9,460 $22,260 0 $0 $10,000 $10,000",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63909/index.cnxml"
+          },
+          {
+            "question": "We have discovered that the welfare system discourages recipients from working because the more income they earn, the less welfare benefits they receive. How does the earned income tax credit attempt to loosen the poverty trap?",
+            "answer": "The earned income tax credit works like this: a family receives a tax break that increases according to how much they work. Families that work more get more. In that sense it loosens the poverty trap by encouraging work. As families earn above the poverty level, the earned income tax credit is gradually reduced. For those near-poor families, the earned income tax credit is a partial disincentive to work.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63910/index.cnxml"
+          },
+          {
+            "question": "How does the TANF attempt to loosen the poverty trap?",
+            "answer": "TANF attempts to loosen the poverty trap by providing incentives to work in other ways. Specifically, it requires that people work (or complete their education) as a condition of receiving TANF benefits, and it places a time limit on benefits.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63910/index.cnxml"
+          },
+          {
+            "question": "A group of 10 people have the following annual incomes: $24,000, $18,000, $50,000, $100,000, $12,000, $36,000, $80,000, $10,000, $24,000, $16,000. Calculate the share of total income that each quintile receives from this income distribution. Do the top and bottom quintiles in this distribution have a greater or larger share of total income than the top and bottom quintiles of the U.S. income distribution?",
+            "answer": "A useful first step is to rank the households by income, from lowest to highest. Then, since there are 10 households total, the bottom quintile will be the bottom two households, the second quintile will be the third and fourth households, and so on up to the top quintile. The quintiles and percentage of total income for the data provided are shown in the following table. Comparing this distribution to the U.S. income distribution for 2005, the top quintile in the example has a smaller share of total income than in the U.S. distribution and the bottom quintile has a larger share. This pattern usually means that the income distribution in the example is more equal than the U.S. distribution. Income Quintile % of Total Income $10,000 Total first quintile income: $22,000 6.0% $12,000 $16,000 Total second quintile income: $34,000 9.2% $18,000 $24,000 Total third quintile income: $48,000 13.0% $24,000 $36,000 Total fourth quintile income: $86,000 23.2% $50,000 $80,000 Total top quintile income: $180,000 48.6% $100,000 $370,000 Total Income",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63904/index.cnxml"
+          },
+          {
+            "question": "shows the share of income going to each quintile of the income distribution for the United Kingdom in 1979 and 1991. Use this data to calculate what the points on a Lorenz curve would be, and sketch the Lorenz curve. How did inequality in the United Kingdom shift over this time period? How can you see the patterns in the quintiles in the Lorenz curves? Income Distribution in the United Kingdom, 1979 and 1991 Share of Income 1979 1991 Top quintile 39.7% 42.9% Fourth quintile 24.8% 22.7% Middle quintile 17.0% 16.3% Second quintile 11.5% 11.5% Bottom quintile 7.0% 6.6%",
+            "answer": "Just from glancing at the quintile information, it is fairly obvious that income inequality increased in the United Kingdom over this time: The top quintile is getting a lot more, and the lowest quintile is getting a bit less. Converting this information into a Lorenz curve, however, is a little trickier, because the Lorenz curve graphs the cumulative distribution, not the amount received by individual quintiles. Thus, as explained in the text, you have to add up the individual quintile data to convert the data to this form. The following table shows the actual calculations for the share of income in 1979 versus 1991. The figure following the table shows the perfect equality line and the Lorenz curves for 1979 and 1991. As shown, the income distribution in 1979 was closer to the perfect equality line than the income distribution in 1991—that is, the United Kingdom income distribution became more unequal over time. Share of income received 1979 1991 Bottom 20% 7.0% 6.6% Bottom 40% 18.5% 18.1% Bottom 60% 35.5% 34.4% Bottom 80% 60.3% 57.1% All 100% 100.0% 100.0%",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63904/index.cnxml"
+          },
+          {
+            "question": "Using two demand and supply diagrams, one for the low-wage labor market and one for the high-wage labor market, explain how information technology can increase income inequality if it is a complement to high-income workers like salespeople and managers, but a substitute for low-income workers like file clerks and telephone receptionists.",
+            "answer": "In the market for low-wage labor, information technology shifts the demand for low-wage labor to the left. One reason is that technology can often substitute for low-wage labor in certain kinds of telephone or bookkeeping jobs. In addition, information technology makes it easier for companies to manage connections with low-wage workers in other countries, thus reducing the demand for low-wage workers in the United States. In the market for high-wage labor, information technology shifts the demand for high-wage labor to the right. By using the new information and communications technologies, high-wage labor can become more productive and can oversee more tasks than before. The following figure illustrates these two labor markets. The combination of lower wages for low-wage labor and higher wages for high-wage labor means greater inequality.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63904/index.cnxml"
+          },
+          {
+            "question": "Using two demand and supply diagrams, one for the low-wage labor market and one for the high-wage labor market, explain how a program that increased educational levels for a substantial number of low-skill workers could reduce income inequality.",
+            "answer": "In the market for low-wage labor, a skills program will shift supply to the left, which will tend to drive up wages for the remaining low-skill workers. In the market for high-wage labor, a skills program will shift supply to the right (because after the training program there are now more high-skilled workers at every wage), which will tend to drive down wages for high-skill workers. The combination of these two programs will result in a lesser degree of inequality. The following figure illustrates these two labor markets. In the market for high-wage labor, a skills program will shift supply to the right, which will tend to drive down wages for high-skill workers.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63904/index.cnxml"
+          },
+          {
+            "question": "Here is one hypothesis: A well-funded social safety net can increase economic equality but will reduce economic output. Explain why this might be so, and sketch a production possibility curve that shows this tradeoff.",
+            "answer": "A very strong push for economic equality might include extremely high taxes on high-wage earners to pay for extremely large government social payments for people with much lower incomes. Such a policy could limit incentives for the high-wage workers, lock the poor into a poverty trap, and thus reduce output. The PPF in this case will have the standard appearance: it will be downward sloping.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63908/index.cnxml"
+          },
+          {
+            "question": "Here is a second hypothesis: A well-funded social safety net may lead to less regulation of the market economy. Explain why this might be so, and sketch a production possibility curve that shows this tradeoff.",
+            "answer": "For the second hypothesis, a well-funded social safety net might make people feel that even if their company goes bankrupt or they need to change jobs or industries, they will have some degree of protection. As a result, people may be more willing to allow markets to work without interference, and not to lobby as hard for rules that would prevent layoffs, set price controls, or block foreign trade. In this case, safety net programs that increase equality could also allow the market to work more freely in a way that could increase output. In this case, at least some portion of the PPF between equality and economic output would slope up.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63908/index.cnxml"
+          },
+          {
+            "question": "Which set of policies is more likely to cause a tradeoff between economic output and equality: policies of redistribution or policies aimed at the ladder of opportunity? Explain how the production possibility frontier tradeoff between economic equality and output might look in each case.",
+            "answer": "Pure redistribution is more likely to cause a sharp tradeoff between economic output and equality than policies aimed at the ladder of opportunity. A production possibility frontier showing a strict tradeoff between economic output and equality will be downward sloping. A PPF showing that it is possible to increase equality, at least to some extent, while either increasing output or at least not diminishing it would have a PPF that first rises, perhaps has a flat area, and then falls.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63908/index.cnxml"
+          },
+          {
+            "question": "Why is there reluctance on the part of some in the United States to redistribute income so that greater equality can be achieved?",
+            "answer": "Many view the redistribution of income to achieve greater equality as taking away from the rich to pay the poor, or as a “zero sum” game. By taking taxes from one group of people and redistributing them to another, the tax system is robbing some of the American Dream.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63908/index.cnxml"
+          },
+          {
+            "question": "For each of the following purchases, say whether you would expect the degree of imperfect information to be relatively high or relatively low: Buying apples at a roadside stand Buying dinner at the neighborhood restaurant around the corner Buying a used laptop computer at a garage sale Ordering flowers over the internet for your friend in a different city",
+            "answer": "Imperfect information is relatively low; after all, you can see the apples. Imperfect information is relatively low. The neighborhood restaurant probably has a certain local reputation. Imperfect information is relatively high. How can you tell whether the computer is really in good working order? Why are they selling it? Imperfect information is relatively high. What do those flowers really look like?",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63684/index.cnxml"
+          },
+          {
+            "question": "Why is there asymmetric information in the labor market? What signals can an employer look for that might indicate the traits they are seeking in a new employee?",
+            "answer": "Asymmetric information often exists in the labor market because employers cannot observe many key employee attributes until after the person is hired. Employees, however, know whether they are energetic or detailed-oriented. Employers, therefore, often seek schools to pre-screen candidates. Employers may not even interview a candidate unless he has a degree and often a degree from a particular school. Employers may also view awards, a high grade point average, and other accolades as a signal of hard work, perseverance, and ability. Finally, employers seek references for insights into key attributes such as energy level, work ethic, and so on.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63684/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as acting on the belief that members of a certain group are inferior or deserve less solely because of a factor such as race, gender, or religion?",
+            "options": [
+              "Discrimination",
+              "This kind of immigration",
+              "Redistribution Redistribution",
+              "Income"
+            ],
+            "answer": "Discrimination",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m64067/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes This kind of immigration?",
+            "options": [
+              "sustained increase in the overall level of prices, and is measured by the consumer price index",
+              "flow of money received, often measured on a monthly or an annual basis",
+              "selling off company ownership to the public and becoming responsible to a board of directors and the shareholders",
+              "a shift to the right in the supply of unskilled labor for a number of jobs, which will lead to lower wages for these jobs"
+            ],
+            "answer": "a shift to the right in the supply of unskilled labor for a number of jobs, which will lead to lower wages for these jobs",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m64068/index.cnxml"
+          },
+          {
+            "question": "What is Another potential disruptive effect?",
+            "options": [
+              "the disparity between those with higher and lower incomes",
+              "useful way of presenting the quintile data that provides an image of all the quintile data at once",
+              "impact on state and local government budgets",
+              "organization of workers that negotiates with employers over wages and working conditions"
+            ],
+            "answer": "impact on state and local government budgets",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m64068/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as the disparity between those with higher and lower incomes?",
+            "options": [
+              "The challenge",
+              "A labor union",
+              "Income inequality",
+              "Additional education typically"
+            ],
+            "answer": "Income inequality",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63907/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes On the vertical axis?",
+            "options": [
+              "amount of income per year rising from low to higher amounts of income",
+              "name economists give to the institutions that are supposed to watch over top executives, though it does not always work",
+              "ones that will pay high dividends or whose stock price will climb in the future",
+              "sole supplier of labor, it can act like a monopoly and ask for whatever wage rate it can obtain for its workers"
+            ],
+            "answer": "amount of income per year rising from low to higher amounts of income",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63909/index.cnxml"
+          },
+          {
+            "question": "What is Lower-income adults?",
+            "options": [
+              "a shift to the right in the supply of unskilled labor for a number of jobs, which will lead to lower wages for these jobs",
+              "healthcare system that strikes the right balance between quality, access, and cost",
+              "next largest group enrolled in Medicaid at 38%",
+              "sustained increase in the overall level of prices, and is measured by the consumer price index"
+            ],
+            "answer": "next largest group enrolled in Medicaid at 38%",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63910/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1233,12 +1610,407 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Why is it difficult to measure health outcomes?",
+            "answer": "It is almost impossible to distinguish whether a health outcome such as life expectancy was the result of personal preferences that might affect health and longevity, such as diet, exercise, certain risky behavior, and consumption of certain items like tobacco, or the result of expenditures on health care (for example, annual check-ups).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63685/index.cnxml"
+          },
+          {
+            "question": "Answer these three questions about early-stage corporate finance: Why do very small companies tend to raise money from private investors instead of through an IPO? Why do small, young companies often prefer an IPO to borrowing from a bank or issuing bonds? Who has better information about whether a small firm is likely to earn profits, a venture capitalist or a potential bondholder, and why?",
+            "answer": "The management of small companies might rather do an IPO right away, but until they get the company up and running, most people would not pay very much for the stock because of the risks involved. A small company may be earning few or zero profits, and its owners want to reinvest their earnings in the future growth of the company. If this company issues bonds or borrows money, it is obligated to make interest payments, which can eat up the company’s cash. If the company issues stock, it is not obligated to make payments to anyone (although it may choose to pay dividends). Venture capitalists are private investors who can keep close tabs on the management and strategy of the company—and thus reduce the problems of imperfect information about whether the firm is being well run. Venture capitalists often own a substantial portion of the firm and have much better information than a typical shareholder would.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63861/index.cnxml"
+          },
+          {
+            "question": "From a firm’s point of view, how is a bond similar to a bank loan? How are they different?",
+            "answer": "From a firm’s point of view, a bond is very similar to a bank loan. Both are ways of borrowing money. Both require paying interest. The major difference is who must be persuaded to lend money: a bank loan requires persuading the bank, while issuing bonds requires persuading a number of separate bondholders. Since a bank often knows a great deal about a firm (especially if the firm has its accounts with that bank), bank loans are more common where imperfect information would otherwise be a problem.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63861/index.cnxml"
+          },
+          {
+            "question": "Calculate the equity each of these people has in their home: Eva just bought a house for $200,000 by putting 10% as a down payment and borrowing the rest from the bank. Freda bought a house for $150,000 in cash, but if she were to sell it now, it would sell for $250,000. Ben bought a house for $100,000. He put 20% down and borrowed the rest from the bank. However, the value of the house has now increased to $160,000 and he has paid off $20,000 of the bank loan.",
+            "answer": "Remember, equity is the market value of the house minus what is still owed to the bank. Thus: the value of the house is $200,000, Fred owes $180,000 to the bank, and his equity is $20,000. The value of Freda’s house is $250,000. It does not matter what price she bought it for. She owes zero to the bank, so her equity is the whole $250,000. The value of Frank’s house is $160,000. He owes $60,000 to the bank (the original $80,000 minus the $20,000 he has paid off the loan). His equity is $100,000.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63862/index.cnxml"
+          },
+          {
+            "question": "Which has a higher average return over time: stocks, bonds, or a savings account? Explain your answer.",
+            "answer": "Over a sustained period of time, stocks have an average return higher than bonds, and bonds have an average return higher than a savings account. This is because in any given year the value of a savings account changes very little. In contrast, stock values can grow or decline by a very large amount (for example, the S&P 500 increased 26% in 2009 after declining 37% in 2008. The value of a bond, which depends largely on interest rate fluctuations, varies far less than a stock, but more than a savings account.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63862/index.cnxml"
+          },
+          {
+            "question": "Investors sometimes fear that a high-risk investment is especially likely to have low returns. Is this fear true? Does a high risk mean the return must be low?",
+            "answer": "When people believe that a high-risk investment must have a low return, they are getting confused between what risk and return mean. Yes, a high-risk investment might have a low return, but it might also have a high return. Risk refers to the fact that a wide range of outcomes is possible. However, a high-risk investment must, on average, expect a relatively high return or else no one would be willing to take the risk. Thus, it is quite possible—even likely—for an investment to have high risk and high return. Indeed, the reason that an investment has a high expected return is that it also has a high risk.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63862/index.cnxml"
+          },
+          {
+            "question": "What is the total amount of interest from a $5,000 loan after three years with a simple interest rate of 6%?",
+            "answer": "Principal + (principal × rate × time) $5,000 + ($5,000 × 0.06 × 3) = $5,900",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63863/index.cnxml"
+          },
+          {
+            "question": "If you receive $500 in simple interest on a loan that you made for $10,000 for five years, what was the interest rate you charged?",
+            "answer": "Principal + (principal × rate × time); Interest = Principal × rate × time; $500 = $10,000 × rate × 5 years; $500 = $50,000 × rate; $500/$50,000 = rate; Rate = 1%",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63863/index.cnxml"
+          },
+          {
+            "question": "You open a 5-year CD for $1,000 that pays 2% interest, compounded annually. What is the value of that CD at the end of the five years?",
+            "answer": "Principal(1 + interest rate)time = $1,000(1+0.02)5 =$1,104.08",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63863/index.cnxml"
+          },
+          {
+            "question": "Based on the theory of rational ignorance, what should we expect to happen to voter turnout as the internet makes information easier to obtain?",
+            "answer": "All other things being equal, voter turnout should increase as the cost of casting an informed vote decreases.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63903/index.cnxml"
+          },
+          {
+            "question": "What is the cost of voting in an election?",
+            "answer": "The cost in time of voting, transportation costs to and from the polling place, and any additional time and effort spent becoming informed about the candidates.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63903/index.cnxml"
+          },
+          {
+            "question": "What is the main factor preventing a large community from influencing policy in the same way as a special interest group?",
+            "answer": "The costs of organization and the small benefit to the individual.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63902/index.cnxml"
+          },
+          {
+            "question": "Why might legislators vote to impose a tariff on Egyptian cotton, when consumers in their districts would benefit from its availability?",
+            "answer": "Domestic cotton producers would lobby heavily to protect themselves from the competition, whereas the consumers have little incentive to organize.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63902/index.cnxml"
+          },
+          {
+            "question": "True or false: Majority rule can fail to produce a single preferred outcome when there are more than two choices.",
+            "answer": "True. This is exactly what occurs in a voting cycle. That is, the majority can prefer policy A to policy B, policy B to policy C, but also prefer policy C to policy A. Then, the majority will never reach a conclusive outcome.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63898/index.cnxml"
+          },
+          {
+            "question": "Anastasia, Emma, and Greta are deciding what to do on a weekend getaway. They each suggest a first, second, and third choice and then vote on the options. shows their first, second, and third choice preferences . Explain why they will have a hard time reaching a decision. Does the group prefer mountain biking to canoeing? What about canoeing compared to the beach? What about the beach compared to the original choice of mountain biking? Anastasia Emma Greta First Choice Beach Mountain biking Canoeing Second Choice Mountain biking Canoeing Beach Third Choice Canoeing Beach Mountain biking",
+            "answer": "The problem is an example of a voting cycle. The group will vote for mountain biking over canoeing by 2–1. It will vote for canoeing over the beach by 2–1. If mountain biking is preferred to canoeing and canoeing is preferred to the beach, it might seem that it must be true that mountain biking is the favorite. But in a vote of the beach versus mountain biking, the beach wins by a 2–1 vote. When a voting cycle occurs, choosing a single favorite that is always preferred by a majority becomes impossible.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63898/index.cnxml"
+          },
+          {
+            "question": "Suppose there is an election for Soft Drink Commissioner. The field consists of one candidate from the Pepsi party and four from the Coca-Cola party. This would seem to indicate a strong preference for Coca-Cola among the voting population, but the Pepsi candidate ends up winning in a landslide. Why does this happen?",
+            "answer": "The four Coca-Cola candidates compete with each other for Coca-Cola voters, whereas everyone who prefers Pepsi had only one candidate to vote for. Thus the will of the majority is not satisfied.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63898/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as method that households and firms use to prevent any single event from having a significant detrimental financial effect?",
+            "options": [
+              "The federal government",
+              "Protecting some necessarily",
+              "Insurance",
+              "Spending on national defense"
+            ],
+            "answer": "Insurance",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63685/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Imperfect information?",
+            "options": [
+              "organization of workers that negotiates with employers over wages and working conditions",
+              "cause of the moral hazard problem",
+              "financial contract through which a borrower agrees to repay the amount that it borrowed",
+              "additional output a firm can produce by adding one more worker to the production process"
+            ],
+            "answer": "cause of the moral hazard problem",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63685/index.cnxml"
+          },
+          {
+            "question": "What is The challenge?",
+            "options": [
+              "financial contract: a borrower agrees to repay the amount that it borrowed and also an interest rate over a period of time in the future",
+              "healthcare system that strikes the right balance between quality, access, and cost",
+              "name economists give to the institutions that are supposed to watch over top executives, though it does not always work",
+              "good example of a public good"
+            ],
+            "answer": "healthcare system that strikes the right balance between quality, access, and cost",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63685/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as financial contract: a borrower agrees to repay the amount that it borrowed and also an interest rate over a period of time in the future?",
+            "options": [
+              "Inflation",
+              "A bond",
+              "Those companies",
+              "Because the monopsonist"
+            ],
+            "answer": "A bond",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63861/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Stock?",
+            "options": [
+              "a situation in which two or more legislators agree to vote for each other’s legislation, which can then encourage pork-barrel spending in many districts",
+              "same financially as you were before",
+              "protecting others, too",
+              "firm ownership; that is, a person who owns 100% of a company’s stock, by definition, owns the entire company"
+            ],
+            "answer": "firm ownership; that is, a person who owns 100% of a company’s stock, by definition, owns the entire company",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63861/index.cnxml"
+          },
+          {
+            "question": "What is Issuing stock?",
+            "options": [
+              "selling off company ownership to the public and becoming responsible to a board of directors and the shareholders",
+              "the firm’s demand for financial capital and reflects the company’s willingness to borrow to finance research and development projects at various interest rates",
+              "condition where one party, either the buyer or the seller, has more information about the product's quality or price than the other party",
+              "useful way of presenting the quintile data that provides an image of all the quintile data at once"
+            ],
+            "answer": "selling off company ownership to the public and becoming responsible to a board of directors and the shareholders",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63861/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as financial contract through which a borrower agrees to repay the amount that it borrowed?",
+            "options": [
+              "The federal government",
+              "A bond",
+              "Imperfect information",
+              "Additional education typically"
+            ],
+            "answer": "A bond",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63861/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Corporate governance?",
+            "options": [
+              "deferring earning income and living as a student for more years",
+              "firm ownership; that is, a person who owns 100% of a company’s stock, by definition, owns the entire company",
+              "way for the company to fully enjoy the total benefits, then it will borrow less than the socially optimal level of $52 million",
+              "name economists give to the institutions that are supposed to watch over top executives, though it does not always work"
+            ],
+            "answer": "name economists give to the institutions that are supposed to watch over top executives, though it does not always work",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63861/index.cnxml"
+          },
+          {
+            "question": "What is Interest rate risk?",
+            "options": [
+              "financial contract: a borrower agrees to repay the amount that it borrowed and also an interest rate over a period of time in the future",
+              "sustained increase in the overall level of prices, and is measured by the consumer price index",
+              "firm ownership; that is, a person who owns 100% of a company’s stock, by definition, owns the entire company",
+              "danger that you might buy a long term bond at a 6% interest rate right before market rates suddenly rise, so had you waited, you could have received a similar bond that paid 9%"
+            ],
+            "answer": "danger that you might buy a long term bond at a 6% interest rate right before market rates suddenly rise, so had you waited, you could have received a similar bond that paid 9%",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63862/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "Which term is best described as sole employer in a labor market, it can offer any wage that it wishes?",
+        "options": [
+          "The first quintile",
+          "Because the monopsonist",
+          "Those companies",
+          "Income"
+        ],
+        "answer": "Because the monopsonist",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63938/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as comparing those with high incomes, middle incomes, and low incomes—not just looking at those below or near the poverty line?",
+        "options": [
+          "Inflation",
+          "Macroeconomics",
+          "Those companies",
+          "Income inequality"
+        ],
+        "answer": "Income inequality",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63904/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as ones that will pay high dividends or whose stock price will climb in the future?",
+        "options": [
+          "Corporate governance",
+          "Nonexcludable",
+          "The first quintile",
+          "Those companies"
+        ],
+        "answer": "Those companies",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63863/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes A labor union?",
+        "options": [
+          "flow of money received, often measured on a monthly or an annual basis",
+          "name economists give to the institutions that are supposed to watch over top executives, though it does not always work",
+          "method that households and firms use to prevent any single event from having a significant detrimental financial effect",
+          "organization of workers that negotiates with employers over wages and working conditions"
+        ],
+        "answer": "organization of workers that negotiates with employers over wages and working conditions",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63939/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes The first quintile?",
+        "options": [
+          "lowest fifth or 20%, the second quintile is the next lowest, and so on",
+          "amount of income per year rising from low to higher amounts of income",
+          "term that economists use for all the different markets for labor",
+          "financial contract through which a borrower agrees to repay the amount that it borrowed"
+        ],
+        "answer": "lowest fifth or 20%, the second quintile is the next lowest, and so on",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63904/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Compound interest?",
+        "options": [
+          "interest rate calculation on the principal plus the accumulated interest",
+          "protecting others, too",
+          "lowest fifth or 20%, the second quintile is the next lowest, and so on",
+          "sustained increase in the overall level of prices, and is measured by the consumer price index"
+        ],
+        "answer": "interest rate calculation on the principal plus the accumulated interest",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63863/index.cnxml"
+      },
+      {
+        "question": "What is Because a union?",
+        "options": [
+          "additional output a firm can produce by adding one more worker to the production process",
+          "good example of a public good",
+          "sole supplier of labor, it can act like a monopoly and ask for whatever wage rate it can obtain for its workers",
+          "interest rate calculation on the principal plus the accumulated interest"
+        ],
+        "answer": "sole supplier of labor, it can act like a monopoly and ask for whatever wage rate it can obtain for its workers",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63939/index.cnxml"
+      },
+      {
+        "question": "What is The Lorenz curve?",
+        "options": [
+          "interest rate calculation on the principal plus the accumulated interest",
+          "useful way of presenting the quintile data that provides an image of all the quintile data at once",
+          "the disparity between those with higher and lower incomes",
+          "next largest group enrolled in Medicaid at 38%"
+        ],
+        "answer": "useful way of presenting the quintile data that provides an image of all the quintile data at once",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63904/index.cnxml"
+      },
+      {
+        "question": "What is Additional education typically?",
+        "options": [
+          "additional output a firm can produce by adding one more worker to the production process",
+          "deferring earning income and living as a student for more years",
+          "selling off company ownership to the public and becoming responsible to a board of directors and the shareholders",
+          "method that households and firms use to prevent any single event from having a significant detrimental financial effect"
+        ],
+        "answer": "deferring earning income and living as a student for more years",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63863/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as flow of money received, often measured on a monthly or an annual basis?",
+        "options": [
+          "Interest rate risk",
+          "Because the monopsonist",
+          "Income",
+          "Because a union"
+        ],
+        "answer": "Income",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63908/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as a situation in which two or more legislators agree to vote for each other’s legislation, which can then encourage pork-barrel spending in many districts?",
+        "options": [
+          "Additional education typically",
+          "The labor market",
+          "Logrolling",
+          "Inflation"
+        ],
+        "answer": "Logrolling",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63902/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Wealth?",
+        "options": [
+          "way for the company to fully enjoy the total benefits, then it will borrow less than the socially optimal level of $52 million",
+          "sum of the value of all assets, including money in bank accounts, financial investments, a pension fund, and the value of a home",
+          "ones that will pay high dividends or whose stock price will climb in the future",
+          "danger that you might buy a long term bond at a 6% interest rate right before market rates suddenly rise, so had you waited, you could have received a similar bond that paid 9%"
+        ],
+        "answer": "sum of the value of all assets, including money in bank accounts, financial investments, a pension fund, and the value of a home",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63908/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Macroeconomics?",
+        "options": [
+          "sole supplier of labor, it can act like a monopoly and ask for whatever wage rate it can obtain for its workers",
+          "that when one person uses the good, it does not prevent others from using it",
+          "useful way of presenting the quintile data that provides an image of all the quintile data at once",
+          "adding up the economic activity of all households and all businesses in all markets to obtain the overall demand and supply in the economy"
+        ],
+        "answer": "adding up the economic activity of all households and all businesses in all markets to obtain the overall demand and supply in the economy",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63717/index.cnxml"
+      },
+      {
+        "question": "What is Redistribution Redistribution?",
+        "options": [
+          "method that households and firms use to prevent any single event from having a significant detrimental financial effect",
+          "name economists give to the institutions that are supposed to watch over top executives, though it does not always work",
+          "sole supplier of labor, it can act like a monopoly and ask for whatever wage rate it can obtain for its workers",
+          "taking income from those with higher incomes and providing income to those with lower incomes"
+        ],
+        "answer": "taking income from those with higher incomes and providing income to those with lower incomes",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63908/index.cnxml"
+      },
+      {
+        "question": "What is Inflation?",
+        "options": [
+          "sole supplier of labor, it can act like a monopoly and ask for whatever wage rate it can obtain for its workers",
+          "a situation in which two or more legislators agree to vote for each other’s legislation, which can then encourage pork-barrel spending in many districts",
+          "the situation where buyers and/or sellers do not have all of the necessary information to make an informed decision about the product's price or quality",
+          "sustained increase in the overall level of prices, and is measured by the consumer price index"
+        ],
+        "answer": "sustained increase in the overall level of prices, and is measured by the consumer price index",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63717/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as the situation where buyers and/or sellers do not have all of the necessary information to make an informed decision about the product's price or quality?",
+        "options": [
+          "Non-rival",
+          "Imperfect information",
+          "Additional education typically",
+          "Marginal product"
+        ],
+        "answer": "Imperfect information",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63684/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Asymmetric information?",
+        "options": [
+          "acting on the belief that members of a certain group are inferior or deserve less solely because of a factor such as race, gender, or religion",
+          "taking income from those with higher incomes and providing income to those with lower incomes",
+          "condition where one party, either the buyer or the seller, has more information about the product's quality or price than the other party",
+          "the firm’s demand for financial capital and reflects the company’s willingness to borrow to finance research and development projects at various interest rates"
+        ],
+        "answer": "condition where one party, either the buyer or the seller, has more information about the product's quality or price than the other party",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63684/index.cnxml"
+      },
+      {
+        "question": "What is You?",
+        "options": [
+          "same financially as you were before",
+          "that when one person uses the good, it does not prevent others from using it",
+          "deferring earning income and living as a student for more years",
+          "sole supplier of labor, it can act like a monopoly and ask for whatever wage rate it can obtain for its workers"
+        ],
+        "answer": "same financially as you were before",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63684/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Economics (SS3)"

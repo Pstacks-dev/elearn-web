@@ -1,13 +1,20 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight, Atom, BookOpen, Calculator, GraduationCap, Landmark,
   Users, ClipboardCheck, Award, type LucideIcon,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { CourseSummary } from "@/lib/course-types";
-import { getCourseImage, getCourseSubject } from "@/lib/course-images";
+import {
+  getCourseImage,
+  getCourseImageAlt,
+  getCourseSubject,
+  getSecondarySchoolImage,
+  getSecondarySchoolImageAlt,
+} from "@/lib/course-images";
 import styles from "./landing.module.css";
 
 type LoadState = "loading" | "ready" | "error";
@@ -35,6 +42,12 @@ const SECONDARY_SUBJECTS = new Set([
   "Data Processing", "History", "Christian Religious Studies", "Islamic Studies",
   "Animal Husbandry", "Commerce", "Financial Accounting", "Business Studies",
 ]);
+const FEATURED_SUBJECTS = [
+  { label: "Mathematics", subject: "Mathematics" },
+  { label: "English", subject: "English Language" },
+  { label: "Chemistry", subject: "Chemistry" },
+];
+
 function normalizeLevel(value: string) {
   const normalized = value.toUpperCase().replace(/[^A-Z0-9]/g, "");
   const junior = normalized.match(/^(?:JSS|JUNIORSECONDARY(?:SCHOOL)?)([1-3])$/);
@@ -46,7 +59,7 @@ function isSecondaryCourse(course: CourseSummary) {
 }
 
 const howSteps = [
-  { number: "01", title: "Choose a course", body: "Browse subjects and choose a course that matches your interests and class level." },
+  { number: "01", title: "Choose a subject", body: "Browse subjects and choose one that matches your interests and class level." },
   { number: "02", title: "Learn from clear lessons", body: "Follow structured lessons, examples and helpful learning materials at your own pace." },
   { number: "03", title: "Practice what you learn", body: "Take short quizzes and activities to check your understanding as you go." },
   { number: "04", title: "Track your progress", body: "See what you have completed and keep moving towards your learning goals." },
@@ -84,7 +97,10 @@ export default function LandingPage() {
 
   const totalLessons = courses.reduce((sum, course) => sum + course.lessonCount, 0);
   const subjects = Array.from(new Set(courses.map((course) => course.subject)));
-  const featuredCourses = courses;
+  const featuredCourses = FEATURED_SUBJECTS.flatMap((featured) => {
+    const course = courses.find((item) => item.subject === featured.subject);
+    return course ? [{ ...featured, course }] : [];
+  });
 
   return (
     <div className={styles.site}>
@@ -97,9 +113,6 @@ export default function LandingPage() {
           <Link href="/courses">Courses</Link>
           <a href="#programs">Subjects</a>
           <a href="#how-it-works">How it works</a>
-          <Link href="/profile">My profile</Link>
-          <Link href="/feedback">Feedback</Link>
-          <Link href="/assistant">Study assistant</Link>
           <Link href="/login" className={styles.loginLink}>Log in</Link>
           <Link href="/signup" className={styles.navCta}>Join now <ArrowRight size={15} /></Link>
         </nav>
@@ -112,7 +125,7 @@ export default function LandingPage() {
               <h1>Making secondary school learning simpler, one lesson at a time.</h1>
               <p className={styles.heroLead}>Everything you need to succeed in secondary school, from clear lessons to practice exercises, all in one place.</p>
               <div className={styles.heroActions}>
-                <Link href="/explore" className={styles.primaryButton}>Start learning free <ArrowRight size={17} /></Link>
+                <Link href="/signup" className={styles.primaryButton}>Start learning free <ArrowRight size={17} /></Link>
                 <Link href="/courses" className={styles.secondaryButton}>Browse all courses</Link>
               </div>
               <div className={styles.heroStats}>
@@ -122,7 +135,7 @@ export default function LandingPage() {
               </div>
             </div>
             <div className={styles.heroVisual}>
-              <img src="/media/course-images/photo-1503676260728-1c00da094a0b.jpg" alt="Students learning together in a bright classroom" fetchPriority="high" />
+              <Image src={getSecondarySchoolImage("landing")} alt={getSecondarySchoolImageAlt("landing")} fill sizes="(max-width: 720px) 100vw, (max-width: 1000px) 48vw, 45vw" fetchPriority="high" />
               <div className={styles.heroImageCaption}><span><Users size={19} /></span><div><strong>Learn at your own pace</strong><small>Lessons, practice and progress in one place</small></div></div>
               <div className={styles.heroImageLabel}>A place to grow your knowledge</div>
             </div>
@@ -138,11 +151,10 @@ export default function LandingPage() {
           {loadState === "loading" && <div className={styles.courseGrid}>{[1,2,3].map((item) => <div className={styles.skeletonCard} key={item}><div /><span /><span /></div>)}</div>}
           {loadState === "error" && <div className={styles.stateCard}><p>We couldn’t load the course library right now.</p><button onClick={() => { setLoadState("loading"); setReload((value) => value + 1); }}>Try again <ArrowRight size={15} /></button></div>}
           {loadState === "ready" && featuredCourses.length > 0 && <div className={styles.courseGrid}>
-            {featuredCourses.map((course) => {
-              const Icon = subjectIcons[course.subject] ?? GraduationCap;
+            {featuredCourses.map(({ course, label }) => {
               return <Link href={`/courses/${course.id}`} className={styles.courseCard} key={course.id}>
-                <div className={styles.courseImage}><img src={getCourseImage(course.title, course.subject, course.thumbnailUrl)} alt={course.title} loading="lazy" /><span className={styles.imagePill}>{course.subject}</span></div>
-                <div className={styles.courseBody}><span className={styles.courseLevel}>{course.level}</span><h3>{course.title}</h3><p>{course.description || `Build your understanding of ${course.title} with guided lessons and practice for ${course.level}.`}</p><div className={styles.courseFooter}><span>{course.lessonCount} lessons · {course.quizCount} quizzes</span><b><ArrowRight size={17} /></b></div></div>
+                <div className={styles.courseImage}><img src={getCourseImage(course.title, course.subject)} alt={getCourseImageAlt(course.title, course.subject)} loading="lazy" /><span className={styles.imagePill}>{label}</span></div>
+                <div className={styles.courseBody}><span className={styles.courseLevel}>{course.level}</span><h3>{label}</h3><p>{`Build your understanding of ${label} with guided lessons and practice for ${course.level}.`}</p><div className={styles.courseFooter}><span>{course.lessonCount} lessons · {course.quizCount} quizzes</span><b><ArrowRight size={17} /></b></div></div>
               </Link>;
             })}
           </div>}
@@ -169,10 +181,9 @@ export default function LandingPage() {
         <section className={styles.subjectSection}>
           <div className={styles.sectionHeading}><div><span className={styles.sectionEyebrow}>LEARN ACROSS SUBJECTS</span><h2>Explore your interests.</h2></div><Link href="/courses" className={styles.textLink}>All subjects <ArrowRight size={16} /></Link></div>
           <div className={styles.subjectGrid}>
-            {(subjects.length ? subjects.slice(0, 6) : ["Mathematics", "English Language", "Basic Science", "Biology", "Chemistry", "Physics"]).map((subject, index) => {
-              const Icon = subjectIcons[subject] ?? GraduationCap;
-              const art = ["/media/course-images/photo-1509228468518-180dd4864904.jpg", "/media/course-images/photo-1506880018603-83d5b814b5a6.jpg", "/media/course-images/photo-1532094349884-543bc11b234d.jpg", "/media/course-images/photo-1576086213369-97a306d36557.jpg", "/media/course-images/photo-1532094349884-543bc11b234d.jpg", "/media/course-images/photo-1635070041078-e363dbe005cb.jpg"][index % 6];
-              return <Link href={`/courses?subject=${encodeURIComponent(subject)}`} className={styles.subjectCard} key={subject}><img src={art} alt="" loading="lazy" /><span className={styles.subjectIcon}><Icon size={19} /></span><strong>{subject}</strong><ArrowRight size={17} /></Link>;
+            {featuredCourses.map(({ course, label }) => {
+              const Icon = subjectIcons[course.subject] ?? GraduationCap;
+              return <Link href={`/courses?subject=${encodeURIComponent(course.subject)}`} className={styles.subjectCard} key={label}><img src={getCourseImage(course.subject, course.subject)} alt={getCourseImageAlt(course.subject, course.subject)} loading="lazy" /><span className={styles.subjectIcon}><Icon size={19} /></span><strong>{label}</strong><ArrowRight size={17} /></Link>;
             })}
           </div>
         </section>

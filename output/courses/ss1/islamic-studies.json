@@ -80,7 +80,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as range of religious and political ideological movements that believe that Islam should influence political systems?",
+            "options": [
+              "The HCM",
+              "Islamism",
+              "The book",
+              "The Islamic College"
+            ],
+            "answer": "Islamism",
+            "source_url": "https://en.wikipedia.org/wiki/Islamism"
+          }
+        ]
       }
     },
     {
@@ -157,7 +169,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as academic study of the Quran, the central religious text of Islam?",
+            "options": [
+              "The HCM",
+              "The Islamic College",
+              "Quranic studies",
+              "Muslims"
+            ],
+            "answer": "Quranic studies",
+            "source_url": "https://en.wikipedia.org/wiki/Quranic_studies"
+          },
+          {
+            "question": "Which of the following best describes The third?",
+            "options": [
+              "study and appreciation of the Quran as literature independently of the other two goals",
+              "Black nationalist religious movement",
+              "London-based academic institution specialising in Islamic Studies at both the graduate and the undergraduate levels",
+              "overwhelming majority in Central Asia, make up half of the Caucasus, and widespread in Southeast Asia"
+            ],
+            "answer": "study and appreciation of the Quran as literature independently of the other two goals",
+            "source_url": "https://en.wikipedia.org/wiki/Quranic_studies"
+          },
+          {
+            "question": "What is The HCM?",
+            "options": [
+              "overwhelming majority in Central Asia, make up half of the Caucasus, and widespread in Southeast Asia",
+              "range of religious and political ideological movements that believe that Islam should influence political systems",
+              "big guide to Islamic law, religious acts, and good behavior",
+              "approach that \"delays any assessment of scripture's truth and relevance until after the act of interpretation has been carried out\""
+            ],
+            "answer": "approach that \"delays any assessment of scripture's truth and relevance until after the act of interpretation has been carried out\"",
+            "source_url": "https://en.wikipedia.org/wiki/Quranic_studies"
+          },
+          {
+            "question": "Which term is best described as major goal of the Corpus Coranicum project has, though so far, it has focused on publishing text editions of early manuscripts?",
+            "options": [
+              "The creation of one",
+              "It reportedly",
+              "The third",
+              "The Nation of Islam"
+            ],
+            "answer": "The creation of one",
+            "source_url": "https://en.wikipedia.org/wiki/Quranic_studies"
+          },
+          {
+            "question": "Which of the following best describes The Nation of Islam?",
+            "options": [
+              "London-based academic institution specialising in Islamic Studies at both the graduate and the undergraduate levels",
+              "big guide to Islamic law, religious acts, and good behavior",
+              "the universe and a banner of universal peace and harmony",
+              "Black nationalist religious movement"
+            ],
+            "answer": "Black nationalist religious movement",
+            "source_url": "https://simple.wikipedia.org/wiki/Nation_of_Islam"
+          },
+          {
+            "question": "What is It reportedly?",
+            "options": [
+              "the universe and a banner of universal peace and harmony",
+              "big guide to Islamic law, religious acts, and good behavior",
+              "Black nationalist religious movement",
+              "London-based academic institution specialising in Islamic Studies at both the graduate and the undergraduate levels"
+            ],
+            "answer": "the universe and a banner of universal peace and harmony",
+            "source_url": "https://simple.wikipedia.org/wiki/Nation_of_Islam"
+          }
+        ]
       }
     },
     {
@@ -234,7 +313,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as symbol consisting of a star with a crescent at the concave side?",
+            "options": [
+              "The HCM",
+              "Quranic studies",
+              "Islamism",
+              "The star and crescent"
+            ],
+            "answer": "The star and crescent",
+            "source_url": "https://simple.wikipedia.org/wiki/Star_and_crescent"
+          },
+          {
+            "question": "Which of the following best describes The term Muslim-majority countries?",
+            "options": [
+              "big guide to Islamic law, religious acts, and good behavior",
+              "alternative often used for the latter sense",
+              "study and appreciation of the Quran as literature independently of the other two goals",
+              "academic study of the Quran, the central religious text of Islam"
+            ],
+            "answer": "alternative often used for the latter sense",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_world"
+          },
+          {
+            "question": "What is Muslims?",
+            "options": [
+              "range of religious and political ideological movements that believe that Islam should influence political systems",
+              "symbol consisting of a star with a crescent at the concave side",
+              "academic study of the Quran, the central religious text of Islam",
+              "overwhelming majority in Central Asia, make up half of the Caucasus, and widespread in Southeast Asia"
+            ],
+            "answer": "overwhelming majority in Central Asia, make up half of the Caucasus, and widespread in Southeast Asia",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_world"
+          },
+          {
+            "question": "Which term is best described as majority in 49 countries, they speak hundreds of languages and come from diverse ethnic backgrounds?",
+            "options": [
+              "Quranic studies",
+              "Muslims",
+              "The Islamic College",
+              "The HCM"
+            ],
+            "answer": "Muslims",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_world"
+          },
+          {
+            "question": "Which of the following best describes The book?",
+            "options": [
+              "big guide to Islamic law, religious acts, and good behavior",
+              "academic study of the Quran, the central religious text of Islam",
+              "study and appreciation of the Quran as literature independently of the other two goals",
+              "majority in 49 countries, they speak hundreds of languages and come from diverse ethnic backgrounds"
+            ],
+            "answer": "big guide to Islamic law, religious acts, and good behavior",
+            "source_url": "https://simple.wikipedia.org/wiki/Bahishti_Zewar"
+          },
+          {
+            "question": "What is The Islamic College?",
+            "options": [
+              "the universe and a banner of universal peace and harmony",
+              "London-based academic institution specialising in Islamic Studies at both the graduate and the undergraduate levels",
+              "major goal of the Corpus Coranicum project has, though so far, it has focused on publishing text editions of early manuscripts",
+              "academic study of the Quran, the central religious text of Islam"
+            ],
+            "answer": "London-based academic institution specialising in Islamic Studies at both the graduate and the undergraduate levels",
+            "source_url": "https://en.wikipedia.org/wiki/The_Islamic_College"
+          }
+        ]
       }
     }
   ],

@@ -124,7 +124,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as a person, place, thing, or idea?",
+            "options": [
+              "A noun",
+              "An object in grammar",
+              "Appositive",
+              "Direct address"
+            ],
+            "answer": "A noun",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "Which of the following best describes A noun?",
+            "options": [
+              "a noun phrase and a predicative expression, e.g",
+              "kind of word that is usually the name of something such as a person, place, thing, or idea",
+              "a person, place, thing, or idea",
+              "list of some regular verbs in their different parts"
+            ],
+            "answer": "kind of word that is usually the name of something such as a person, place, thing, or idea",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "What is Subject?",
+            "options": [
+              "adverb or occasionally (as in How are you?) an adjective",
+              "part of speech used as a modifier that describes a noun or pronoun: 1",
+              "the word about something said in a sentence",
+              "name or word by which a person is addressed"
+            ],
+            "answer": "the word about something said in a sentence",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "Which term is best described as the receiver of the action in a sentence?",
+            "options": [
+              "If it",
+              "Direct address",
+              "Direct object",
+              "A typical clause"
+            ],
+            "answer": "Direct object",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "Which of the following best describes Appositive?",
+            "options": [
+              "simple form of the English language",
+              "a noun that identifies or provides further information about another word in the sentence",
+              "the receiver of the action in a sentence",
+              "part of speech used as a modifier that describes a noun or pronoun: 1"
+            ],
+            "answer": "a noun that identifies or provides further information about another word in the sentence",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "What is Direct address?",
+            "options": [
+              "subordinator then it is the only one that marks a verb phrase, not a clause, as subordinate",
+              "rules that govern how you make sentences, clauses, and words in a language",
+              "name or word by which a person is addressed",
+              "word or words used to show the relationship between one notion and another notion"
+            ],
+            "answer": "name or word by which a person is addressed",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "Which term is best described as rules that govern how you make sentences, clauses, and words in a language?",
+            "options": [
+              "Grammar",
+              "A noun",
+              "Special English",
+              "A conjunction"
+            ],
+            "answer": "Grammar",
+            "source_url": "https://en.wikibooks.org/wiki/Old_English/Grammar"
+          },
+          {
+            "question": "Which of the following best describes A conjunction?",
+            "options": [
+              "class of phonological agreement, including consonant harmony, vowel harmony, and vowel–consonant harmony",
+              "word or words used to show the relationship between one notion and another notion",
+              "speech of Hamlet: To be or not to be, that is the question",
+              "a person, place, thing, or idea"
+            ],
+            "answer": "word or words used to show the relationship between one notion and another notion",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Conjunctions"
+          },
+          {
+            "question": "What is Duolingo?",
+            "options": [
+              "dependent of the main verb of the matrix clause and the second is a dependent of the object noun",
+              "popular language-learning app that offers gamified lessons to help users improve their English skills through interactive exercises",
+              "a noun phrase and a predicative expression, e.g",
+              "subordinator then it is the only one that marks a verb phrase, not a clause, as subordinate"
+            ],
+            "answer": "popular language-learning app that offers gamified lessons to help users improve their English skills through interactive exercises",
+            "source_url": "https://simple.wikipedia.org/wiki/Learning_English"
+          },
+          {
+            "question": "Which term is best described as a subject and a syntactic predicate, the latter typically a verb phrase composed of a verb with or without any objects and other modifiers?",
+            "options": [
+              "Grammar",
+              "A typical small clause",
+              "Coherent",
+              "A typical clause"
+            ],
+            "answer": "A typical clause",
+            "source_url": "https://en.wikipedia.org/wiki/Clause"
+          },
+          {
+            "question": "Which of the following best describes When it?",
+            "options": [
+              "part of speech used as a modifier that describes a noun or pronoun: 1",
+              "they are linked by a consistent theme",
+              "a noun that identifies or provides further information about another word in the sentence",
+              "subject (or something embedded in the subject) that is focused, however, subject-auxiliary inversion does not occur"
+            ],
+            "answer": "subject (or something embedded in the subject) that is focused, however, subject-auxiliary inversion does not occur",
+            "source_url": "https://en.wikipedia.org/wiki/Clause"
+          },
+          {
+            "question": "What is The first?",
+            "options": [
+              "the word about something said in a sentence",
+              "study of texts above the level of the sentence",
+              "dependent of the main verb of the matrix clause and the second is a dependent of the object noun",
+              "small number of learned borrowings from Latin, such as Italia (\"Italy\") and discipula (\" disciple\")"
+            ],
+            "answer": "dependent of the main verb of the matrix clause and the second is a dependent of the object noun",
+            "source_url": "https://en.wikipedia.org/wiki/Clause"
+          },
+          {
+            "question": "Which term is best described as a noun phrase and a predicative expression, e.g?",
+            "options": [
+              "The first object",
+              "If it",
+              "A typical small clause",
+              "A typical clause"
+            ],
+            "answer": "A typical small clause",
+            "source_url": "https://en.wikipedia.org/wiki/Clause"
+          },
+          {
+            "question": "Which of the following best describes Harmony?",
+            "options": [
+              "class of phonological agreement, including consonant harmony, vowel harmony, and vowel–consonant harmony",
+              "a noun phrase and a predicative expression, e.g",
+              "part of speech used as a modifier that describes a noun or pronoun: 1",
+              "target of an action, and occurs in any sentence with a transitive verb"
+            ],
+            "answer": "class of phonological agreement, including consonant harmony, vowel harmony, and vowel–consonant harmony",
+            "source_url": "https://en.wikipedia.org/wiki/Agreement_(linguistics)"
+          }
+        ]
       }
     },
     {
@@ -246,7 +401,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as part of speech used as a modifier that describes a noun or pronoun: 1?",
+            "options": [
+              "An adjective",
+              "Grammar",
+              "A famous example",
+              "The first object"
+            ],
+            "answer": "An adjective",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Adjectives"
+          },
+          {
+            "question": "Which of the following best describes Grammar?",
+            "options": [
+              "study of words, how they are used in sentences, and how they change in different situations",
+              "word or group of words expressing an action or a state",
+              "example of inflection, which is often an affix, a part of a word that is added to other words, that signals a grammatical relationship",
+              "subject (or something embedded in the subject) that is focused, however, subject-auxiliary inversion does not occur"
+            ],
+            "answer": "study of words, how they are used in sentences, and how they change in different situations",
+            "source_url": "https://simple.wikipedia.org/wiki/Grammar"
+          },
+          {
+            "question": "What is A famous example?",
+            "options": [
+              "the word about something said in a sentence",
+              "speech of Hamlet: To be or not to be, that is the question",
+              "relic of the nd-stems' origin as present participles",
+              "adverb or occasionally (as in How are you?) an adjective"
+            ],
+            "answer": "speech of Hamlet: To be or not to be, that is the question",
+            "source_url": "https://simple.wikipedia.org/wiki/Grammar"
+          },
+          {
+            "question": "Which term is best described as study of texts above the level of the sentence?",
+            "options": [
+              "A typical clause",
+              "The exceptions",
+              "A verb",
+              "A text grammar"
+            ],
+            "answer": "A text grammar",
+            "source_url": "https://simple.wikipedia.org/wiki/Text_grammar"
+          },
+          {
+            "question": "Which of the following best describes Coherent?",
+            "options": [
+              "the receiver of the action in a sentence",
+              "plugin tool offered by Etteplan to check content for adherence to the rules and grammar of the standard",
+              "they are linked by a consistent theme",
+              "indirect object, the second is a direct object"
+            ],
+            "answer": "they are linked by a consistent theme",
+            "source_url": "https://simple.wikipedia.org/wiki/Text_grammar"
+          },
+          {
+            "question": "What is Case?",
+            "options": [
+              "example of inflection, which is often an affix, a part of a word that is added to other words, that signals a grammatical relationship",
+              "study of texts above the level of the sentence",
+              "speech of Hamlet: To be or not to be, that is the question",
+              "subordinator then it is the only one that marks a verb phrase, not a clause, as subordinate"
+            ],
+            "answer": "example of inflection, which is often an affix, a part of a word that is added to other words, that signals a grammatical relationship",
+            "source_url": "https://simple.wikipedia.org/wiki/Case_(grammar)"
+          }
+        ]
       }
     },
     {
@@ -376,7 +598,124 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Ask: Who is playing?",
+            "answer": "the little boy",
+            "options": [],
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Subject_and_Predicate/Finding_the_Subject_of_a_Sentence"
+          },
+          {
+            "question": "Which term is best described as word or group of words expressing an action or a state?",
+            "options": [
+              "Harmony",
+              "If it",
+              "A typical clause",
+              "A verb"
+            ],
+            "answer": "A verb",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Verbs"
+          },
+          {
+            "question": "Which of the following best describes Following?",
+            "options": [
+              "rules that govern how you make sentences, clauses, and words in a language",
+              "class of phonological agreement, including consonant harmony, vowel harmony, and vowel–consonant harmony",
+              "name or word by which a person is addressed",
+              "list of some regular verbs in their different parts"
+            ],
+            "answer": "list of some regular verbs in their different parts",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Verbs"
+          },
+          {
+            "question": "What is The exceptions?",
+            "options": [
+              "small number of learned borrowings from Latin, such as Italia (\"Italy\") and discipula (\" disciple\")",
+              "the receiver of the action in a sentence",
+              "part of speech used as a modifier that describes a noun or pronoun: 1",
+              "rules that govern how you make sentences, clauses, and words in a language"
+            ],
+            "answer": "small number of learned borrowings from Latin, such as Italia (\"Italy\") and discipula (\" disciple\")",
+            "source_url": "https://en.wikipedia.org/wiki/Old_English_grammar"
+          },
+          {
+            "question": "Which term is best described as relic of the nd-stems' origin as present participles?",
+            "options": [
+              "The adjectival endings",
+              "A typical clause",
+              "A famous example",
+              "A noun"
+            ],
+            "answer": "The adjectival endings",
+            "source_url": "https://en.wikipedia.org/wiki/Old_English_grammar"
+          },
+          {
+            "question": "Which of the following best describes If it?",
+            "options": [
+              "they are linked by a consistent theme",
+              "subordinator then it is the only one that marks a verb phrase, not a clause, as subordinate",
+              "a noun that identifies or provides further information about another word in the sentence",
+              "small number of learned borrowings from Latin, such as Italia (\"Italy\") and discipula (\" disciple\")"
+            ],
+            "answer": "subordinator then it is the only one that marks a verb phrase, not a clause, as subordinate",
+            "source_url": "https://en.wikipedia.org/wiki/English_subordinators"
+          },
+          {
+            "question": "What is Elsewhere how?",
+            "options": [
+              "simple form of the English language",
+              "part of speech used as a modifier that describes a noun or pronoun: 1",
+              "a person, place, thing, or idea",
+              "adverb or occasionally (as in How are you?) an adjective"
+            ],
+            "answer": "adverb or occasionally (as in How are you?) an adjective",
+            "source_url": "https://en.wikipedia.org/wiki/English_subordinators"
+          },
+          {
+            "question": "Which term is best described as target of an action, and occurs in any sentence with a transitive verb?",
+            "options": [
+              "Special English",
+              "An object in grammar",
+              "A conjunction",
+              "Direct address"
+            ],
+            "answer": "An object in grammar",
+            "source_url": "https://simple.wikipedia.org/wiki/Object_(grammar)"
+          },
+          {
+            "question": "Which of the following best describes The first object?",
+            "options": [
+              "study of words, how they are used in sentences, and how they change in different situations",
+              "class of phonological agreement, including consonant harmony, vowel harmony, and vowel–consonant harmony",
+              "adverb or occasionally (as in How are you?) an adjective",
+              "indirect object, the second is a direct object"
+            ],
+            "answer": "indirect object, the second is a direct object",
+            "source_url": "https://simple.wikipedia.org/wiki/Object_(grammar)"
+          },
+          {
+            "question": "What is Special English?",
+            "options": [
+              "plugin tool offered by Etteplan to check content for adherence to the rules and grammar of the standard",
+              "simple form of the English language",
+              "study of texts above the level of the sentence",
+              "name or word by which a person is addressed"
+            ],
+            "answer": "simple form of the English language",
+            "source_url": "https://simple.wikipedia.org/wiki/Special_English"
+          },
+          {
+            "question": "Which term is best described as plugin tool offered by Etteplan to check content for adherence to the rules and grammar of the standard?",
+            "options": [
+              "An object in grammar",
+              "The adjectival endings",
+              "Case",
+              "HyperSTE"
+            ],
+            "answer": "HyperSTE",
+            "source_url": "https://en.wikipedia.org/wiki/Simplified_Technical_English"
+          }
+        ]
       }
     }
   ],

@@ -1,18 +1,7 @@
-const MEDIA_CACHE = "fieldnote-media-v2";
+const MEDIA_CACHE = "fieldnote-media-v3";
 
 self.addEventListener("install", (event) => {
-  event.waitUntil((async () => {
-    const cache = await caches.open(MEDIA_CACHE);
-    const response = await fetch("/media/images-manifest.json");
-    if (response.ok) {
-      const images = await response.json();
-      await cache.add("/media/images-manifest.json");
-      for (let index = 0; index < images.length; index += 40) {
-        await cache.addAll(images.slice(index, index + 40));
-      }
-    }
-    await self.skipWaiting();
-  })());
+  event.waitUntil(self.skipWaiting());
 });
 
 self.addEventListener("activate", (event) => {

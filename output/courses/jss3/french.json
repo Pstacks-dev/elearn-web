@@ -157,7 +157,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as famous specialist in a kind of haute cuisine specifically designed to be eaten by working police officers?",
+            "options": [
+              "French/Grammar/Tenses/Present conditional",
+              "French and Indian War",
+              "French/Grammar/Verbs/Auxiliary",
+              "Nescaffier"
+            ],
+            "answer": "Nescaffier",
+            "source_url": "https://en.wikipedia.org/wiki/The_French_Dispatch"
+          },
+          {
+            "question": "Which of the following best describes The book?",
+            "options": [
+              "letters to the different people who have been in her life",
+              "same for -re, -ir, and -er verbs all alike, respectively (i.e",
+              "famous specialist in a kind of haute cuisine specifically designed to be eaten by working police officers",
+              "supporter of her parents' hometown football team Plymouth Argyle"
+            ],
+            "answer": "letters to the different people who have been in her life",
+            "source_url": "https://en.wikipedia.org/wiki/Dawn_French"
+          },
+          {
+            "question": "What is French?",
+            "options": [
+              "letters to the different people who have been in her life",
+              "supporter of her parents' hometown football team Plymouth Argyle",
+              "same for -re, -ir, and -er verbs all alike, respectively (i.e",
+              "famous specialist in a kind of haute cuisine specifically designed to be eaten by working police officers"
+            ],
+            "answer": "supporter of her parents' hometown football team Plymouth Argyle",
+            "source_url": "https://en.wikipedia.org/wiki/Dawn_French"
+          }
+        ]
       }
     },
     {
@@ -234,7 +268,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as same for -re, -ir, and -er verbs all alike, respectively (i.e?",
+            "options": [
+              "Nescaffier",
+              "French Mentoring/Templates",
+              "This process",
+              "French and Indian War"
+            ],
+            "answer": "This process",
+            "source_url": "https://en.wikiversity.org/wiki/Learning_the_basics_of_French/Learn_the_tenses/Indicative"
+          }
+        ]
       }
     }
   ],

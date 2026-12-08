@@ -80,7 +80,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as religious law that is solely based on the Muslim faith and applies to the members of such faith?",
+            "options": [
+              "The Legislature",
+              "Religion",
+              "Nigeria",
+              "Muslim law"
+            ],
+            "answer": "Muslim law",
+            "source_url": "https://en.wikipedia.org/wiki/Politics_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes In democracies it?",
+            "options": [
+              "fan of English football team Arsenal F.C",
+              "cloudiest month of the year in Kumo, with the sky being overcast or mostly overcast 78% of the time on average",
+              "signatory to the 2000 United Nations Protocol to Prevent, Suppress and Punish Trafficking in Persons, especially Women and Children",
+              "primary means of ensuring that governments are responsible to the governed"
+            ],
+            "answer": "primary means of ensuring that governments are responsible to the governed",
+            "source_url": "https://en.wikipedia.org/wiki/Politics_of_Nigeria"
+          },
+          {
+            "question": "What is The Legislature?",
+            "options": [
+              "prostitution of a minor, or person under the legal age of consent, which can vary from country to country",
+              "cloudiest month of the year in Kumo, with the sky being overcast or mostly overcast 78% of the time on average",
+              "lower chamber of Nigeria's bicameral National Assembly and is presided over by the speaker of the House of Representatives",
+              "symbol of democracy all over the world"
+            ],
+            "answer": "symbol of democracy all over the world",
+            "source_url": "https://en.wikipedia.org/wiki/Politics_of_Nigeria"
+          },
+          {
+            "question": "Which term is best described as lower chamber of Nigeria's bicameral National Assembly and is presided over by the speaker of the House of Representatives?",
+            "options": [
+              "Muslim law",
+              "The House of Representatives",
+              "Religion",
+              "The term normally"
+            ],
+            "answer": "The House of Representatives",
+            "source_url": "https://en.wikipedia.org/wiki/Politics_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes The legislative process?",
+            "options": [
+              "lower chamber of Nigeria's bicameral National Assembly and is presided over by the speaker of the House of Representatives",
+              "contentious topic in Nigeria because of heated, ongoing conflicts between Christians and Muslims within the state",
+              "bills being drafted and presented in either of the two chambers",
+              "prostitution of a minor, or person under the legal age of consent, which can vary from country to country"
+            ],
+            "answer": "bills being drafted and presented in either of the two chambers",
+            "source_url": "https://en.wikipedia.org/wiki/Politics_of_Nigeria"
+          },
+          {
+            "question": "What is Religion?",
+            "options": [
+              "contentious topic in Nigeria because of heated, ongoing conflicts between Christians and Muslims within the state",
+              "form of fraud and is a common scam",
+              "signatory to the 2000 United Nations Protocol to Prevent, Suppress and Punish Trafficking in Persons, especially Women and Children",
+              "Islamic branch in Nigeria under the caliph in London"
+            ],
+            "answer": "contentious topic in Nigeria because of heated, ongoing conflicts between Christians and Muslims within the state",
+            "source_url": "https://en.wikipedia.org/wiki/Politics_of_Nigeria"
+          }
+        ]
       }
     },
     {
@@ -157,7 +224,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Islamic branch in Nigeria under the caliph in London?",
+            "options": [
+              "In democracies it",
+              "Ahmadiyya",
+              "Religion",
+              "The House of Representatives"
+            ],
+            "answer": "Ahmadiyya",
+            "source_url": "https://en.wikipedia.org/wiki/Ahmadiyya_in_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes May?",
+            "options": [
+              "fan of English football team Arsenal F.C",
+              "contentious topic in Nigeria because of heated, ongoing conflicts between Christians and Muslims within the state",
+              "symbol of democracy all over the world",
+              "cloudiest month of the year in Kumo, with the sky being overcast or mostly overcast 78% of the time on average"
+            ],
+            "answer": "cloudiest month of the year in Kumo, with the sky being overcast or mostly overcast 78% of the time on average",
+            "source_url": "https://en.wikipedia.org/wiki/Kumo,_Nigeria"
+          },
+          {
+            "question": "What is Dangote?",
+            "options": [
+              "cloudiest month of the year in Kumo, with the sky being overcast or mostly overcast 78% of the time on average",
+              "contentious topic in Nigeria because of heated, ongoing conflicts between Christians and Muslims within the state",
+              "prostitution of a minor, or person under the legal age of consent, which can vary from country to country",
+              "fan of English football team Arsenal F.C"
+            ],
+            "answer": "fan of English football team Arsenal F.C",
+            "source_url": "https://en.wikipedia.org/wiki/Aliko_Dangote"
+          }
+        ]
       }
     },
     {
@@ -234,7 +335,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as form of fraud and is a common scam?",
+            "options": [
+              "An advance-fee scam",
+              "Dangote",
+              "In democracies it",
+              "Religion"
+            ],
+            "answer": "An advance-fee scam",
+            "source_url": "https://en.wikipedia.org/wiki/Advance-fee_scam"
+          },
+          {
+            "question": "Which of the following best describes Nigeria?",
+            "options": [
+              "prostitution of a minor, or person under the legal age of consent, which can vary from country to country",
+              "primary means of ensuring that governments are responsible to the governed",
+              "religious law that is solely based on the Muslim faith and applies to the members of such faith",
+              "signatory to the 2000 United Nations Protocol to Prevent, Suppress and Punish Trafficking in Persons, especially Women and Children"
+            ],
+            "answer": "signatory to the 2000 United Nations Protocol to Prevent, Suppress and Punish Trafficking in Persons, especially Women and Children",
+            "source_url": "https://en.wikipedia.org/wiki/Prostitution_in_Nigeria"
+          },
+          {
+            "question": "What is The term normally?",
+            "options": [
+              "religious law that is solely based on the Muslim faith and applies to the members of such faith",
+              "lower chamber of Nigeria's bicameral National Assembly and is presided over by the speaker of the House of Representatives",
+              "fan of English football team Arsenal F.C",
+              "prostitution of a minor, or person under the legal age of consent, which can vary from country to country"
+            ],
+            "answer": "prostitution of a minor, or person under the legal age of consent, which can vary from country to country",
+            "source_url": "https://en.wikipedia.org/wiki/Prostitution_in_Nigeria"
+          }
+        ]
       }
     }
   ],

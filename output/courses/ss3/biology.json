@@ -370,7 +370,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which subunit of the E. coli polymerase confers specificity to transcription? α β β' σ",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66498/index.cnxml"
+          },
+          {
+            "question": "The -10 and -35 regions of prokaryotic promoters are called consensus sequences because ________. they are identical in all bacterial species they are similar in all bacterial species they exist in all organisms they have the same function in all organisms",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66498/index.cnxml"
+          },
+          {
+            "question": "Three different bacteria species have the following consensus sequences upstream of a conserved gene. Species A Species B Species C -10 TAATAAT TTTAAT TATATT -35 TTGACA TTGGCC TTGAAA Order the bacteria from most to least efficient initiation of gene transcription. A > B > C B > C > A C > B > A A > C > B",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66498/index.cnxml"
+          },
+          {
+            "question": "If mRNA is complementary to the DNA template strand and the DNA template strand is complementary to the DNA nontemplate strand, then why are base sequences of mRNA and the DNA nontemplate strand not identical? Could they ever be?",
+            "answer": "DNA is different from RNA in that T nucleotides in DNA are replaced with U nucleotides in RNA. Therefore, they could never be identical in base sequence.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66498/index.cnxml"
+          },
+          {
+            "question": "In your own words, describe the difference between rho-dependent and rho-independent termination of transcription in prokaryotes.",
+            "answer": "Rho-dependent termination is controlled by the rho protein, which tracks along behind the polymerase on the growing mRNA chain. Near the end of the gene, the polymerase stalls at a run of G nucleotides on the DNA template. The rho protein collides with the polymerase and releases mRNA from the transcription bubble. Rho-independent termination is controlled by specific sequences in the DNA template strand. As the polymerase nears the end of the gene being transcribed, it encounters a region rich in C–G nucleotides. This creates an mRNA hairpin that causes the polymerase to stall right as it begins to transcribe a region rich in A–T nucleotides. Because A–U bonds are less thermostable, the core enzyme falls away.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66498/index.cnxml"
+          },
+          {
+            "question": "A fragment of bacterial DNA reads: 3’ –TACCTATAATCTCAATTGATAGAAGCACTCTAC– 5’ Assuming that this fragment is the template strand, what is the sequence of mRNA that would be transcribed? (Hint: Be sure to identify the initiation site.)",
+            "answer": "ACUAUCUUCGUGAGAUG By examining the DNA sequence, we can see that there is a -10 consensus sequence near the 3’ end of the fragment. If we then count downstream, the +1 initiation site is the T immediately following the sequence AAT. This means the DNA fragment that will serve as the template for transcription has the sequence TGATAGAAGCACTCTAC. The mRNA made from this template will have complimentary base pairing with uracil (U) instead of thymine (T). This gives us ACUAUCUUCGUGAGAUG as the transcribed mRNA sequence.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66498/index.cnxml"
+          },
+          {
+            "question": "A scientist splices a eukaryotic promoter in front of a bacterial gene and inserts the gene in a bacterial chromosome. Would you expect the bacteria to transcribe the gene?",
+            "answer": "No. Prokaryotes use different promoters than eukaryotes.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66499/index.cnxml"
+          },
+          {
+            "question": "Which feature of promoters can be found in both prokaryotes and eukaryotes? GC box TATA box octamer box -10 and -35 sequences",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66499/index.cnxml"
+          },
+          {
+            "question": "What transcripts will be most affected by low levels of α-amanitin? 18S and 28S rRNAs pre-mRNAs 5S rRNAs and tRNAs other small nuclear RNAs",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66499/index.cnxml"
+          },
+          {
+            "question": "How do enhancers and promoters differ? Enhancers bind transcription factors to silence gene expression, while promoters activate transcription. Enhancers increase the efficiency of gene expression, but are not essential for transcription. Promoter recognition is essential to transcription initiation. Promoters bind transcription factors to increase the efficiency of transcription. Enhancers bind RNA polymerases to initiate transcription. There is no difference. Both are transcription factor-binding sequences in DNA.",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66499/index.cnxml"
+          },
+          {
+            "question": "A scientist observes that a cell has an RNA polymerase deficiency that prevents it from making proteins. Describe three additional observations that would together support the conclusion that a defect in RNA polymerase I activity, and not problems with the other polymerases, causes the defect.",
+            "answer": "To determine that a RNA polymerase I mutation or deficiency is causing the defect in protein production, the scientist would need to make observations that provide evidence that RNA polymerases II and III are working in the cell. The observations eliminating RNA polymerase II as the defect could include: Transcription of mRNAs in the nucleus; Presence of processed mRNAs in the cytoplasm The observations eliminating RNA polymerase III could include: Isolation of small nuclear RNAs from the cell; Isolation of microRNAs from the cell; Transcription of 5S rRNA in the nucleus; Presence of tRNAs in the cytoplasm The observations implicating RNA polymerase I could include: A lack of functional ribosomes in the cytoplasm (RNA polymerase I or III); A lack of RNA polymerase I protein; RNA polymerase I protein is non-functional",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66499/index.cnxml"
+          },
+          {
+            "question": "Errors in splicing are implicated in cancers and other human diseases. What kinds of mutations might lead to splicing errors? Think of different possible outcomes if splicing errors occur.",
+            "answer": "Mutations in the spliceosome recognition sequence at each end of the intron, or in the proteins and RNAs that make up the spliceosome, may impair splicing. Mutations may also add new spliceosome recognition sites. Splicing errors could lead to introns being retained in spliced RNA, exons being excised, or changes in the location of the splice site.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66500/index.cnxml"
+          },
+          {
+            "question": "Which pre-mRNA processing step is important for initiating translation? poly-A tail RNA editing splicing 7-methylguanosine cap",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66500/index.cnxml"
+          },
+          {
+            "question": "What processing step enhances the stability of pre-tRNAs and pre-rRNAs? methylation nucleotide modification cleavage splicing",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66500/index.cnxml"
+          },
+          {
+            "question": "A scientist identifies a pre-mRNA with the following structure. What is the predicted size of the corresponding mature mRNA in base pairs (bp), excluding the 5’ cap and 3’ poly-A tail? 220bp 295bp 140bp 435bp",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66500/index.cnxml"
+          },
+          {
+            "question": "Chronic lymphocytic leukemia patients often harbor nonsense mutations in their spliceosome machinery. Describe how this mutation of the spliceosome would change the final location and sequence of a pre-mRNA.",
+            "answer": "Nonsense spliceosome mutations would eliminate the splicing step of mRNA processing, so the mature mRNAs would retain their introns and be perfectly complementary to the entire DNA template sequence. However, the mRNAs would still undergo addition of the 5’ cap and poly-A tail, and therefore each has the potential to be exported to the cytoplasm for translation.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66500/index.cnxml"
+          },
+          {
+            "question": "Many antibiotics inhibit bacterial protein synthesis. For example, tetracycline blocks the A site on the bacterial ribosome, and chloramphenicol blocks peptidyl transfer. What specific effect would you expect each of these antibiotics to have on protein synthesis? Tetracycline would directly affect: tRNA binding to the ribosome ribosome assembly growth of the protein chain Chloramphenicol would directly affect tRNA binding to the ribosome ribosome assembly growth of the protein chain",
+            "answer": "Tetracycline: a; Chloramphenicol: c.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66501/index.cnxml"
+          },
+          {
+            "question": "The RNA components of ribosomes are synthesized in the ________. cytoplasm nucleus nucleolus endoplasmic reticulum",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66501/index.cnxml"
+          },
+          {
+            "question": "In any given species, there are at least how many types of aminoacyl tRNA synthetases? 20 40 100 200",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66501/index.cnxml"
+          },
+          {
+            "question": "A scientist introduces a mutation that makes the 60S ribosomal subunit nonfunctional in a human cell line. What would be the predicted effect on translation? Translation stalls after the initiation AUG codon is identified. The ribosome cannot catalyze the formation of peptide bonds between the tRNAs in the A and P sites. The ribosome cannot interact with mRNAs. tRNAs cannot exit the E site of the ribosome.",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66501/index.cnxml"
+          },
+          {
+            "question": "Transcribe and translate the following DNA sequence (nontemplate strand): 5'-ATGGCCGGTTATTAAGCA-3'",
+            "answer": "The mRNA would be: 5'-AUGGCCGGUUAUUAAGCA-3'. The protein would be: MAGY. Even though there are six codons, the fifth codon corresponds to a stop, so the sixth codon would not be translated.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66501/index.cnxml"
+          },
+          {
+            "question": "Explain how single nucleotide changes can have vastly different effects on protein function.",
+            "answer": "Nucleotide changes in the third position of codons may not change the amino acid and would have no effect on the protein. Other nucleotide changes that change important amino acids or create or delete start or stop codons would have severe effects on the amino acid sequence of the protein.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66501/index.cnxml"
+          },
+          {
+            "question": "A normal mRNA that reads 5’ – UGCCAUGGUAAUAACACAUGAGGCCUGAAC– 3’ has an insertion mutation that changes the sequence to 5’ -UGCCAUGGUUAAUAACACAUGAGGCCUGAAC– 3’. Translate the original mRNA and the mutated mRNA, and explain how insertion mutations can have dramatic effects on proteins. (Hint: Be sure to find the initiation site.)",
+            "answer": "Original mRNA: 5’ –UGCC AUG GUA AUA ACA CAU GAG GCC UGA AC– 3’; Translation: Met – Val – Ile – Thr – His – Glu – Ala; Mutated mRNA: 5’ –UGCC AUG GUU AAU AAC ACA UGA GGCCUGAAC– 3’; Translation: Met – Val – Asn – Asn – Thr; Insertion mutations can have dramatic effects on proteins because they shift the reading frame for the codons. This changes the amino acids encoded by the mRNA, and can introduce premature start or stop sites.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66501/index.cnxml"
+          },
+          {
+            "question": "Control of gene expression in eukaryotic cells occurs at which level(s)? only the transcriptional level epigenetic and transcriptional levels epigenetic, transcriptional, and translational levels epigenetic, transcriptional, post-transcriptional, translational, and post-translational levels",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66503/index.cnxml"
+          },
+          {
+            "question": "Post-translational control refers to: regulation of gene expression after transcription regulation of gene expression after translation control of epigenetic activation period between transcription and translation",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66503/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -773,7 +924,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Cancer causing genes are called ________. transformation genes tumor suppressor genes oncogenes mutated genes",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66509/index.cnxml"
+          },
+          {
+            "question": "Targeted therapies are used in patients with a set gene expression pattern. A targeted therapy that prevents the activation of the estrogen receptor in breast cancer would be beneficial to which type of patient? patients who express the EGFR receptor in normal cells patients with a mutation that inactivates the estrogen receptor patients with lots of the estrogen receptor expressed in their tumor patients that have no estrogen receptor expressed in their tumor",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66509/index.cnxml"
+          },
+          {
+            "question": "New drugs are being developed that decrease DNA methylation and prevent the removal of acetyl groups from histone proteins. Explain how these drugs could affect gene expression to help kill tumor cells.",
+            "answer": "These drugs will keep the histone proteins and the DNA methylation patterns in the open chromosomal configuration so that transcription is feasible. If a gene is silenced, these drugs could reverse the epigenetic configuration to re-express the gene.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66509/index.cnxml"
+          },
+          {
+            "question": "How can understanding the gene expression pattern in a cancer cell tell you something about that specific form of cancer?",
+            "answer": "Understanding which genes are expressed in a cancer cell can help diagnose the specific form of cancer. It can also help identify treatment options for that patient. For example, if a breast cancer tumor expresses the EGFR in high numbers, it might respond to specific anti-EGFR therapy. If that receptor is not expressed, it would not respond to that therapy.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66509/index.cnxml"
+          },
+          {
+            "question": "You are working in a molecular biology lab and, unbeknownst to you, your lab partner left the foreign genomic DNA that you are planning to clone on the lab bench overnight instead of storing it in the freezer. As a result, it was degraded by nucleases, but still used in the experiment. The plasmid, on the other hand, is fine. What results would you expect from your molecular cloning experiment? There will be no colonies on the bacterial plate. There will be blue colonies only. There will be blue and white colonies. The will be white colonies only.",
+            "answer": "B. The experiment would result in blue colonies only.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "Do you think Dolly was a Finn-Dorset or a Scottish Blackface sheep?",
+            "answer": "Dolly was a Finn-Dorset sheep because even though the original cell came from a Scottish blackface sheep and the surrogate mother was a Scottish blackface, the DNA came from a Finn-Dorset.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "GMOs are created by ________. generating genomic DNA fragments with restriction endonucleases introducing recombinant DNA into an organism by any means overexpressing proteins in E. coli all of the above",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "Gene therapy can be used to introduce foreign DNA into cells ________. for molecular cloning by PCR of tissues to cure inheritable disease all of the above",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "Insulin produced by molecular cloning: is of pig origin is a recombinant protein is made by the human pancreas is recombinant DNA",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "Bt toxin is considered to be ________. a gene for modifying insect DNA an organic insecticide produced by bacteria useful for humans to fight against insects a recombinant protein",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "The Flavr Savr Tomato: is a variety of vine-ripened tomato in the supermarket was created to have better flavor and shelf-life does not undergo soft rot all of the above",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "Describe the process of Southern blotting.",
+            "answer": "Southern blotting is the transfer of DNA that has been enzymatically cut into fragments and run on an agarose gel onto a nylon membrane. The DNA fragments that are on the nylon membrane can be denatured to make them single-stranded, and then probed with small DNA fragments that are radioactively or fluorescently labeled, to detect the presence of specific sequences. An example of the use of Southern blotting would be in analyzing the presence, absence, or variation of a disease gene in genomic DNA from a group of patients.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "A researcher wants to study cancer cells from a patient with breast cancer. Is cloning the cancer cells an option?",
+            "answer": "Cellular cloning of the breast cancer cells will establish a cell line, which can be used for further analysis",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "How would a scientist introduce a gene for herbicide resistance into a plant?",
+            "answer": "By identifying an herbicide resistance gene and cloning it into a plant expression vector system, like the Ti plasmid system from Agrobacterium tumefaciens. The scientist would then introduce it into the plant cells by transformation, and select cells that have taken up and integrated the herbicide-resistance gene into the genome.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "If you had a chance to get your genome sequenced, what are some questions you might be able to have answered about yourself?",
+            "answer": "What diseases am I prone to and what precautions should I take? Am I a carrier for any disease-causing genes that may be passed on to children?",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66511/index.cnxml"
+          },
+          {
+            "question": "ESTs are ________. generated after a cDNA library is made unique sequences in the genome useful for mapping using sequence information all of the above",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66512/index.cnxml"
+          },
+          {
+            "question": "Linkage analysis ________. is used to create a physical map is based on the natural recombination process requires radiation hybrid mapping involves breaking and rejoining of DNA artificially",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66512/index.cnxml"
+          },
+          {
+            "question": "Genetic recombination occurs by which process? independent assortment crossing over chromosome segregation sister chromatids",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66512/index.cnxml"
+          },
+          {
+            "question": "Individual genetic maps in a given species are: genetically similar genetically identical genetically dissimilar not useful in species analysis",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66512/index.cnxml"
+          },
+          {
+            "question": "Information obtained by microscopic analysis of stained chromosomes is used in: radiation hybrid mapping sequence mapping RFLP mapping cytogenetic mapping",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66512/index.cnxml"
+          },
+          {
+            "question": "Why is so much effort being poured into genome mapping applications?",
+            "answer": "Genome mapping has many different applications and provides comprehensive information that can be used for predictive purposes.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66512/index.cnxml"
+          },
+          {
+            "question": "How could a genetic map of the human genome help find a cure for cancer?",
+            "answer": "A human genetic map can help identify genetic markers and sequences associated with high cancer risk, which can help to screen and provide early detection of different types of cancer.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66512/index.cnxml"
+          },
+          {
+            "question": "The chain termination method of sequencing: uses labeled ddNTPs uses only dideoxynucleotides uses only deoxynucleotides uses labeled dNTPs",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66513/index.cnxml"
+          },
+          {
+            "question": "Whole-genome sequencing can be used for advances in: the medical field agriculture biofuels all of the above",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66513/index.cnxml"
+          },
+          {
+            "question": "Sequencing an individual person’s genome is currently possible could lead to legal issues regarding discrimination and privacy could help make informed choices about medical treatment all of the above",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66513/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1228,12 +1530,464 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Do you think genetic drift would happen more quickly on an island or on the mainland?",
+            "answer": "Genetic drift is likely to occur more rapidly on an island where smaller populations are expected to occur.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "When male lions reach sexual maturity, they leave their group in search of a new pride. This can alter the allele frequencies of the population through which of the following mechanisms? natural selection genetic drift gene flow random mating",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "Which of the following evolutionary forces can introduce new genetic variation into a population? natural selection and genetic drift mutation and gene flow natural selection and nonrandom mating mutation and genetic drift",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "What is assortative mating? when individuals mate with those who are similar to themselves when individuals mate with those who are dissimilar to themselves when individuals mate with those who are the most fit in the population when individuals mate with those who are least fit in the population",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "When closely related individuals mate with each other, or inbreed, the offspring are often not as fit as the offspring of two unrelated individuals. Why? Close relatives are genetically incompatible. The DNA of close relatives reacts negatively in the offspring. Inbreeding can bring together rare, deleterious mutations that lead to harmful phenotypes. Inbreeding causes normally silent alleles to be expressed.",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "What is a cline? the slope of a mountain where a population lives the degree to which a mutation helps an individual survive the number of individuals in the population gradual geographic variation across an ecological gradient",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "Describe a situation in which a population would undergo the bottleneck effect and explain what impact that would have on the population’s gene pool.",
+            "answer": "A hurricane kills a large percentage of a population of sand-dwelling crustaceans—only a few individuals survive. The alleles carried by those surviving individuals would represent the entire population’s gene pool. If those surviving individuals are not representative of the original population, the post-hurricane gene pool will differ from the original gene pool.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "Describe natural selection and give an example of natural selection at work in a population.",
+            "answer": "The theory of natural selection stems from the observation that some individuals in a population survive longer and have more offspring than others: thus, more of their genes are passed to the next generation. For example, a big, powerful male gorilla is much more likely than a smaller, weaker one to become the population’s silverback: the pack’s leader who mates far more than the other males of the group. Therefore, the pack leader will father more offspring who share half of his genes and are likely to grow bigger and stronger like their father. Over time, the genes for bigger size will increase in frequency in the population, and the average body size, as a result, will grow larger on average.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "Explain what a cline is and provide examples.",
+            "answer": "A cline is a type of geographic variation that is seen in populations of a given species that vary gradually across an ecological gradient. For example, warm-blooded animals tend to have larger bodies in the cooler climates closer to the earth’s poles, allowing them to better conserve heat. This is considered a latitudinal cline. Flowering plants tend to bloom at different times depending on where they are along the slope of a mountain. This is known as an altitudinal cline.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66524/index.cnxml"
+          },
+          {
+            "question": "In recent years, factories have become cleaner, and less soot is released into the environment. What impact do you think this has had on the distribution of moth color in the population?",
+            "answer": "Moths have shifted to a lighter color.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66718/index.cnxml"
+          },
+          {
+            "question": "Which type of selection results in greater genetic variability in a population? stabilizing selection directional selection diversifying selection positive frequency-dependent selection",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66718/index.cnxml"
+          },
+          {
+            "question": "When males and females of a population look or act differently, it is referred to as ________. sexual dimorphism sexual selection diversifying selection a cline",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66718/index.cnxml"
+          },
+          {
+            "question": "The good genes hypothesis is a theory that explains what? why more fit individuals are more likely to have more offspring why alleles that confer beneficial traits or behaviors are selected for by natural selection why some deleterious mutations are maintained in the population why individuals of one sex develop impressive ornamental traits",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66718/index.cnxml"
+          },
+          {
+            "question": "Give an example of a trait that may have evolved as a result of the handicap principle and explain your reasoning.",
+            "answer": "The peacock’s tail is a good example of the handicap principle. The tail, which makes the males more visible to predators and less able to escape, is clearly a disadvantage to the bird’s survival. But because it is a disadvantage, only the most fit males should be able to survive with it. Thus, the tail serves as an honest signal of quality to the females of the population; therefore, the male will earn more matings and greater reproductive success.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66718/index.cnxml"
+          },
+          {
+            "question": "List the ways in which evolution can affect population variation and describe how they influence allele frequencies.",
+            "answer": "There are several ways evolution can affect population variation: stabilizing selection, directional selection, diversifying selection, frequency-dependent selection, and sexual selection. As these influence the allele frequencies in a population, individuals can either become more or less related, and the phenotypes displayed can become more similar or more disparate.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66718/index.cnxml"
+          },
+          {
+            "question": "At what levels are cats and dogs part of the same group?",
+            "answer": "Cats and dogs are part of the same group at five levels: both are in the domain Eukarya, the kingdom Animalia, the phylum Chordata, the class Mammalia, and the order Carnivora.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "What is used to determine phylogeny? mutations DNA evolutionary history organisms on earth",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "What do scientists in the field of systematics accomplish? discover new fossil sites organize and classify organisms name new species communicate among field biologists",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "Which statement about the taxonomic classification system is correct? There are more domains than kingdoms. Kingdoms are the top category of classification. Classes are divisions of orders. Subspecies are the most specific category of classification.",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "On a phylogenetic tree, which term refers to lineages that diverged from the same place? sister taxa basal taxa rooted taxa dichotomous taxa",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "How does a phylogenetic tree relate to the passing of time?",
+            "answer": "The phylogenetic tree shows the order in which evolutionary events took place and in what order certain characteristics and organisms evolved in relation to others. It does not relate to time.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "Some organisms that appear very closely related on a phylogenetic tree may not actually be closely related. Why is this?",
+            "answer": "In most cases, organisms that appear closely related actually are; however, there are cases where organisms evolved through convergence and appear closely related but are not.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "List the different levels of the taxonomic classification system.",
+            "answer": "domain, kingdom, phylum, class, order, family, genus, species",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66530/index.cnxml"
+          },
+          {
+            "question": "Which animals in this figure belong to a clade that includes animals with hair? Which evolved first, hair or the amniotic egg?",
+            "answer": "Rabbits and humans belong in the clade that includes animals with hair. The amniotic egg evolved before hair because the Amniota clade is larger than the clade that encompasses animals with hair.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+          },
+          {
+            "question": "What is the largest clade in this diagram?",
+            "answer": "The largest clade encompasses the entire tree.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "How does the regulation of gene expression support continued evolution of more complex organisms? Cells can become specialized within a multicellular organism. Organisms can conserve energy and resources. Cells grow larger to accommodate protein production. Both A and B.",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66503/index.cnxml"
+      },
+      {
+        "question": "What is the most challenging issue facing genome sequencing? the inability to develop fast and accurate sequencing techniques the ethics of using information from genomes at the individual level the availability and stability of DNA all of the above",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66513/index.cnxml"
+      },
+      {
+        "question": "Which statement about analogies is correct? They occur only as errors. They are synonymous with homologous traits. They are derived by similar environmental constraints. They are a form of mutation.",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+      },
+      {
+        "question": "Name two differences between prokaryotic and eukaryotic cells and how these differences benefit multicellular organisms.",
+        "answer": "Eukaryotic cells have a nucleus, whereas prokaryotic cells do not. In eukaryotic cells, DNA is confined within the nuclear region. Because of this, transcription and translation are physically separated. This creates a more complex mechanism for the control of gene expression that benefits multicellular organisms because it compartmentalizes gene regulation. Gene expression occurs at many stages in eukaryotic cells, whereas in prokaryotic cells, control of gene expression only occurs at the transcriptional level. This allows for greater control of gene expression in eukaryotes and more complex systems to be developed. Because of this, different cell types can arise in an individual organism.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66503/index.cnxml"
+      },
+      {
+        "question": "In 2011, the United States Preventative Services Task Force recommended against using the PSA test to screen healthy people for prostate cancer. Their recommendation is based on evidence that screening does not reduce the risk of death from prostate cancer. Prostate cancer often develops very slowly and does not cause problems, while the cancer treatment can have severe side effects. The PCA3 test is more accurate, but screening may still result in people who would not have been harmed by the cancer itself suffering side effects from treatment. What do you think? Should healthy people be screened for prostate cancer using the PCA3 or PSA test? Should people in general be screened to find out if they have a genetic risk for cancer or other diseases?",
+        "answer": "There are no right or wrong answers to these questions. While it is true that prostate cancer treatment itself can be harmful, many men would rather be aware that they have cancer so they can monitor the disease and begin treatment if it progresses. And while genetic screening may be useful, it is expensive and may cause needless worry. People with certain risk factors may never develop the disease, and preventative treatments may do more harm than good.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66514/index.cnxml"
+      },
+      {
+        "question": "What do scientists use to apply cladistics? homologous traits homoplasies analogous traits monophyletic groups",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+      },
+      {
+        "question": "Describe how controlling gene expression will alter the overall protein levels in the cell.",
+        "answer": "The cell controls which proteins are expressed and to what level each protein is expressed in the cell. Prokaryotic cells alter the transcription rate to turn genes on or off. This method will increase or decrease protein levels in response to what is needed by the cell. Eukaryotic cells change the accessibility (epigenetic), transcription, or translation of a gene. This will alter the amount of RNA and the lifespan of the RNA to alter the amount of protein that exists. Eukaryotic cells also control protein translation to increase or decrease the overall levels. Eukaryotic organisms are much more complex and can manipulate protein levels by changing many stages in the process.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66503/index.cnxml"
+      },
+      {
+        "question": "Genomics can be used in agriculture to: generate new hybrid strains improve disease resistance improve yield all of the above",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66514/index.cnxml"
+      },
+      {
+        "question": "What is true about organisms that are a part of the same clade? They all share the same basic characteristics. They evolved from a shared ancestor. They usually fall into the same classification taxa. They have identical phylogenies.",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+      },
+      {
+        "question": "In E. coli, the trp operon is on by default, while the lac operon is off. Why do you think that this is the case?",
+        "answer": "Tryptophan is an amino acid essential for making proteins, so the cell always needs to have some on hand. However, if plenty of tryptophan is present, it is wasteful to make more, and the expression of the trp receptor is repressed. Lactose, a sugar found in milk, is not always available. It makes no sense to make the enzymes necessary to digest an energy source that is not available, so the lac operon is only turned on when lactose is present.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66504/index.cnxml"
+      },
+      {
+        "question": "Genomics can be used on a personal level to: decrease transplant rejection predict genetic diseases that a person may have inherited determine the risks of genetic diseases for an individual’s children all of the above",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66514/index.cnxml"
+      },
+      {
+        "question": "Why do scientists apply the concept of maximum parsimony? to decipher accurate phylogenies to eliminate analogous traits to identify mutations in DNA codes to locate homoplasies",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+      },
+      {
+        "question": "If glucose is absent, but so is lactose, the lac operon will be ________. activated repressed activated, but only partially mutated",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66504/index.cnxml"
+      },
+      {
+        "question": "Explain why metagenomics is probably the most revolutionary application of genomics.",
+        "answer": "Metagenomics is revolutionary because it replaced the practice of using pure cultures. Pure cultures were used to study individual species in the laboratory, but did not accurately represent what happens in the environment. Metagenomics studies the genomes of bacterial populations in their environmental niche.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66514/index.cnxml"
+      },
+      {
+        "question": "Dolphins and fish have similar body shapes. Is this feature more likely a homologous or analogous trait?",
+        "answer": "Dolphins are mammals and fish are not, which means that their evolutionary paths (phylogenies) are quite separate. Dolphins probably adapted to have a similar body plan after returning to an aquatic lifestyle, and, therefore, this trait is probably analogous.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+      },
+      {
+        "question": "Prokaryotic cells lack a nucleus. Therefore, the genes in prokaryotic cells are: all expressed, all of the time transcribed and translated almost simultaneously transcriptionally controlled because translation begins before transcription ends b and c are both true",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66504/index.cnxml"
+      },
+      {
+        "question": "How can genomics be used to predict disease risk and treatment options?",
+        "answer": "Genomics can provide the unique DNA sequence of an individual, which can be used for personalized medicine and treatment options.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66514/index.cnxml"
+      },
+      {
+        "question": "Why is it so important for scientists to distinguish between homologous and analogous characteristics before building phylogenetic trees?",
+        "answer": "Phylogenetic trees are based on evolutionary connections. If an analogous similarity were used on a tree, this would be erroneous and, furthermore, would cause the subsequent branches to be inaccurate.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+      },
+      {
+        "question": "The ara operon is an inducible operon that controls the breakdown of the sugar arabinose. When arabinose is present in a bacterium it binds to the protein AraC, and the complex binds to the initiator site to promote transcription. In this scenario, AraC is a(n) ________. activator inducer repressor operator",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66504/index.cnxml"
+      },
+      {
+        "question": "What is a biomarker? the color coding of different genes a protein that is uniquely produced in a diseased state a molecule in the genome or proteome a marker that is genetically inherited",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66515/index.cnxml"
+      },
+      {
+        "question": "Describe maximum parsimony.",
+        "answer": "Maximum parsimony hypothesizes that events occurred in the simplest, most obvious way, and the pathway of evolution probably includes the fewest major events that coincide with the evidence at hand.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66531/index.cnxml"
+      },
+      {
+        "question": "Describe how transcription in prokaryotic cells can be altered by external stimulation such as excess lactose in the environment.",
+        "answer": "Environmental stimuli can increase or induce transcription in prokaryotic cells. In this example, lactose in the environment will induce the transcription of the lac operon, but only if glucose is not available in the environment.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66504/index.cnxml"
+      },
+      {
+        "question": "A protein signature is: the path followed by a protein after it is synthesized in the nucleus the path followed by a protein in the cytoplasm a protein expressed on the cell surface a unique set of proteins present in a diseased state",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66515/index.cnxml"
+      },
+      {
+        "question": "The transfer of genes by a mechanism not involving reproduction is called: meiosis web of life horizontal gene transfer gene fusion",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66532/index.cnxml"
+      },
+      {
+        "question": "What is the difference between a repressible and an inducible operon?",
+        "answer": "A repressible operon uses a protein bound to the promoter region of a gene to keep the gene repressed or silent. This repressor must be actively removed in order to transcribe the gene. An inducible operon is either activated or repressed depending on the needs of the cell and what is available in the local environment.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66504/index.cnxml"
+      },
+      {
+        "question": "How has proteomics been used in cancer detection and treatment?",
+        "answer": "Proteomics has provided a way to detect biomarkers and protein signatures, which have been used to screen for the early detection of cancer.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66515/index.cnxml"
+      },
+      {
+        "question": "Particles that transfer genetic material from one species to another, especially in marine prokaryotes: horizontal gene transfer lateral gene transfer genome fusion device gene transfer agents",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66532/index.cnxml"
+      },
+      {
+        "question": "In females, one of the two X chromosomes is inactivated during embryonic development because of epigenetic changes to the chromatin. What impact do you think these changes would have on nucleosome packing?",
+        "answer": "The nucleosomes would pack more tightly together.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66505/index.cnxml"
+      },
+      {
+        "question": "What is personalized medicine?",
+        "answer": "Personalized medicine is the use of an individual's genomic sequence to predict the risk for specific diseases. When a disease does occur, it can be used to develop a personalized treatment plan.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66515/index.cnxml"
+      },
+      {
+        "question": "What does the trunk of the classic phylogenetic tree represent? single common ancestor pool of ancestral organisms new species old species",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66532/index.cnxml"
+      },
+      {
+        "question": "What are epigenetic modifications? the addition of reversible changes to histone proteins and DNA the removal of nucleosomes from the DNA the addition of more nucleosomes to the DNA mutation of the DNA sequence",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66505/index.cnxml"
+      },
+      {
+        "question": "Which scientific concept did Charles Darwin and Alfred Wallace independently discover? mutation natural selection overbreeding sexual reproduction",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66518/index.cnxml"
+      },
+      {
+        "question": "Which phylogenetic model proposes that all three domains of life evolved from a pool of primitive prokaryotes? tree of life web of life ring of life network model",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66532/index.cnxml"
+      },
+      {
+        "question": "Which of the following are true of epigenetic changes? allow DNA to be transcribed move histones to open or close a chromosomal region are temporary all of the above",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66505/index.cnxml"
+      },
+      {
+        "question": "Which of the following situations will lead to natural selection? The seeds of two plants land near each other and one grows larger than the other. Two types of fish eat the same kind of food, and one is better able to gather food than the other. Male lions compete for the right to mate with females, with only one possible winner. all of the above",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66518/index.cnxml"
+      },
+      {
+        "question": "Compare three different ways that eukaryotic cells may have evolved.",
+        "answer": "Some hypotheses propose that mitochondria were acquired first, followed by the development of the nucleus. Others propose that the nucleus evolved first and that this new eukaryotic cell later acquired the mitochondria. Still others hypothesize that prokaryotes descended from eukaryotes by the loss of genes and complexity.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66532/index.cnxml"
+      },
+      {
+        "question": "In cancer cells, alteration to epigenetic modifications turns off genes that are normally expressed. Hypothetically, how could you reverse this process to turn these genes back on?",
+        "answer": "You can create medications that reverse the epigenetic processes (to add histone acetylation marks or to remove DNA methylation) and create an open chromosomal configuration.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66505/index.cnxml"
+      },
+      {
+        "question": "Which description is an example of a phenotype? A certain duck has a blue beak. A mutation occurred to a flower. Most cheetahs live solitary lives. both a and c",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66518/index.cnxml"
+      },
+      {
+        "question": "Describe how aphids acquired the ability to change color.",
+        "answer": "Aphids have acquired the ability to make the carotenoids on their own. DNA analysis has demonstrated that this ability is due to the transfer of fungal genes into the insect by HGT, presumably as the insect consumed fungi for food.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66532/index.cnxml"
+      },
+      {
+        "question": "A scientific study demonstrated that rat mothering behavior impacts the stress response in their pups. Rats that were born and grew up with attentive mothers showed low activation of stress-response genes later in life, while rats with inattentive mothers had high activation of stress-response genes in the same situation. An additional study that swapped the pups at birth (i.e., rats born to inattentive mothers grew up with attentive mothers and vice versa) showed the same positive effect of attentive mothering. How do genetics and/or epigenetics explain the results of this study?",
+        "answer": "Swapping the pups at birth indicates that the genes inherited from the attentive or inattentive mothers do not explain the rats’ stress-responses later in life. Instead, researchers found that the attentive mothering caused the methylation of genes that control the expression of stress receptors in the brain. Thus, rats that received attentive maternal care exhibited epigenetic changes that limited the expression of stress-response genes, and that the effect was durable over their lifespans.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66505/index.cnxml"
+      },
+      {
+        "question": "Which situation is most likely an example of convergent evolution? Squid and humans have eyes similar in structure. Worms and snakes both move without legs. Some bats and birds have wings that allow them to fly. all of the above",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66518/index.cnxml"
+      },
+      {
+        "question": "Which of the following statements about virus structure is true? All viruses are encased in a viral membrane. The capsomere is made up of small protein subunits called capsids. DNA is the genetic material in all viruses. Glycoproteins help the virus attach to the host cell.",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66534/index.cnxml"
+      },
+      {
+        "question": "Some autoimmune diseases show a positive correlation with dramatically decreased expression of histone deacetylase 9 (HDAC9, an enzyme that removes acetyl groups from histones). Why would the decreased expression of HDAC9 cause immune cells to produce inflammatory genes at inappropriate times?",
+        "answer": "Histone acetylation reduces the positive charge of histone proteins, loosening the DNA wrapped around the histones. This looser DNA can then interact with transcription factors to express genes found in that region. Normally, once the gene is no longer needed, histone deacetylase enzymes remove the acetyl groups from histones so that the DNA becomes tightly wound and inaccessible again. However, when there is a defect in HDAC9, the deacetylation may not occur. In an immune cell, this would mean that inflammatory genes that were made accessible during an infection are not tightly rewound around the histones.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66505/index.cnxml"
+      },
+      {
+        "question": "If a person scatters a handful of garden pea plant seeds in one area, how would natural selection work in this situation?",
+        "answer": "The plants that can best use the resources of the area, including competing with other individuals for those resources will produce more seeds themselves and those traits that allowed them to better use the resources will increase in the population of the next generation.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66518/index.cnxml"
+      },
+      {
+        "question": "Which statement is true? A virion contains DNA and RNA. Viruses are acellular. Viruses replicate outside of the cell. Most viruses are easily visualized with a light microscope.",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66534/index.cnxml"
+      },
+      {
+        "question": "The binding of ________ is required for transcription to start. a protein DNA polymerase RNA polymerase a transcription factor",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66506/index.cnxml"
+      },
+      {
+        "question": "Why do scientists consider vestigial structures evidence for evolution?",
+        "answer": "Vestigial structures are considered evidence for evolution because most structures do not exist in an organism without serving some function either presently or in the past. A vestigial structure indicates a past form or function that has since changed, but the structure remains present because it had a function in the ancestor.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66518/index.cnxml"
+      },
+      {
+        "question": "The viral ________ play(s) a role in attaching a virion to the host cell. core capsid envelope both b and c",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66534/index.cnxml"
+      },
+      {
+        "question": "What will result from the binding of a transcription factor to an enhancer region? decreased transcription of an adjacent gene increased transcription of a distant gene alteration of the translation of an adjacent gene initiation of the recruitment of RNA polymerase",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66506/index.cnxml"
+      },
+      {
+        "question": "How does the scientific meaning of “theory” differ from the common vernacular meaning?",
+        "answer": "In science, a theory is a thoroughly tested and verified set of explanations for a body of observations of nature. It is the strongest form of knowledge in science. In contrast, a theory in common vernacular can mean a guess or speculation about something, meaning that the knowledge implied by the theory is very weak.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66518/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Biology (SS3)"

@@ -124,7 +124,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as final cause of beauty, and so it is not a means to another end, but is an end in itself?",
+            "options": [
+              "The word renaissance",
+              "Currently this",
+              "The ballata",
+              "Pleasure"
+            ],
+            "answer": "Pleasure",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which of the following best describes Art?",
+            "options": [
+              "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+              "typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions",
+              "figured bass ### Words and music 1",
+              "realized expression of an idea, it can take many different forms and serve many different purposes"
+            ],
+            "answer": "realized expression of an idea, it can take many different forms and serve many different purposes",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "What is Aesthetics?",
+            "options": [
+              "dance in the form of A BB AA",
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges",
+              "realized expression of an idea, it can take many different forms and serve many different purposes"
+            ],
+            "answer": "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which term is best described as cluster of related concepts rather than a single concept?",
+            "options": [
+              "Theory of affection",
+              "Sometimes there",
+              "Pleasure",
+              "Another is that art"
+            ],
+            "answer": "Another is that art",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which of the following best describes Collecting such art?",
+            "options": [
+              "typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions",
+              "final cause of beauty, and so it is not a means to another end, but is an end in itself",
+              "preserve of the rich, in one viewpoint",
+              "stresses on notes or words in passages of text or music"
+            ],
+            "answer": "preserve of the rich, in one viewpoint",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "What is Graffiti?",
+            "options": [
+              "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+              "cluster of related concepts rather than a single concept",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges",
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art"
+            ],
+            "answer": "kind of graphic art, often painted on buildings, buses, trains and bridges",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which term is best described as substance the artistic work is made out of?",
+            "options": [
+              "The word renaissance",
+              "The mass ordinary",
+              "Pleasure",
+              "An artistic medium"
+            ],
+            "answer": "An artistic medium",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Preface"
+          },
+          {
+            "question": "Which of the following best describes The word renaissance?",
+            "options": [
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art",
+              "final cause of beauty, and so it is not a means to another end, but is an end in itself",
+              "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+              "five prayers set to music as five different movements"
+            ],
+            "answer": "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/Renaissance"
+          },
+          {
+            "question": "What is Art Nouveau?",
+            "options": [
+              "figured bass ### Words and music 1",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges",
+              "umbrella term but also refers to works of this style produced in France and Belgium",
+              "dance in the form of A BB AA"
+            ],
+            "answer": "umbrella term but also refers to works of this style produced in France and Belgium",
+            "source_url": "https://en.wikibooks.org/wiki/Art_History/20th_Century"
+          }
+        ]
       }
     },
     {
@@ -245,7 +345,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as figured bass ### Words and music 1?",
+            "options": [
+              "The basso",
+              "Graffiti",
+              "The mass ordinary",
+              "Sometimes there"
+            ],
+            "answer": "The basso",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Baroque_Period"
+          },
+          {
+            "question": "Which of the following best describes Minuet?",
+            "options": [
+              "typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions",
+              "social dance of French origin for two persons 2",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges",
+              "final cause of beauty, and so it is not a means to another end, but is an end in itself"
+            ],
+            "answer": "social dance of French origin for two persons 2",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Classical_Period"
+          },
+          {
+            "question": "What is The mass ordinary?",
+            "options": [
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art",
+              "final cause of beauty, and so it is not a means to another end, but is an end in itself",
+              "five prayers set to music as five different movements",
+              "Baroque Opera \"Dido and Aeneas\""
+            ],
+            "answer": "five prayers set to music as five different movements",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Medieval_Period"
+          },
+          {
+            "question": "Which term is best described as dance in the form of A BB AA?",
+            "options": [
+              "Progressive tonality",
+              "The basso",
+              "Metre",
+              "The ballata"
+            ],
+            "answer": "The ballata",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Medieval_Period"
+          },
+          {
+            "question": "Which of the following best describes Progressive tonality?",
+            "options": [
+              "realized expression of an idea, it can take many different forms and serve many different purposes",
+              "name given to the compositional practice whereby a piece of music does not finish in the key in which it began, but instead 'progresses' to an ending in a different key",
+              "rebirth in French and describes the rediscovery of the knowledge and art of Classical Greece and Rome",
+              "philosophy of beauty; aesthetic discussions engage us in disputes about the best way to define art"
+            ],
+            "answer": "name given to the compositional practice whereby a piece of music does not finish in the key in which it began, but instead 'progresses' to an ending in a different key",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Romantic_Period"
+          }
+        ]
       }
     },
     {
@@ -366,7 +522,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Baroque Opera \"Dido and Aeneas\"?",
+            "options": [
+              "Minuet",
+              "Currently this",
+              "Theory of affection",
+              "Sometimes there"
+            ],
+            "answer": "Currently this",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_Theory/Introduction"
+          },
+          {
+            "question": "Which of the following best describes Theory of affection?",
+            "options": [
+              "realized expression of an idea, it can take many different forms and serve many different purposes",
+              "typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions",
+              "umbrella term but also refers to works of this style produced in France and Belgium",
+              "cluster of related concepts rather than a single concept"
+            ],
+            "answer": "typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_Theory/Introduction"
+          },
+          {
+            "question": "What is Metre?",
+            "options": [
+              "stresses on notes or words in passages of text or music",
+              "kind of graphic art, often painted on buildings, buses, trains and bridges",
+              "typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions",
+              "final cause of beauty, and so it is not a means to another end, but is an end in itself"
+            ],
+            "answer": "stresses on notes or words in passages of text or music",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_Theory/Meter"
+          },
+          {
+            "question": "Which term is best described as conversation (call and response) between the piano and the orchestra?",
+            "options": [
+              "An artistic medium",
+              "Collecting such art",
+              "The mass ordinary",
+              "Sometimes there"
+            ],
+            "answer": "Sometimes there",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Prescribed_Works-2014/Texture"
+          }
+        ]
       }
     }
   ],

@@ -126,7 +126,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as left-wing Green Party and the indigenous rights-based Te Pāti Māori?",
+            "options": [
+              "Benzoyl peroxide",
+              "Another less common theme",
+              "The term kanzashi",
+              "Other opposition parties"
+            ],
+            "answer": "Other opposition parties",
+            "source_url": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+          },
+          {
+            "question": "Which of the following best describes The term kanzashi?",
+            "options": [
+              "a sequence of digits, but historically letters were also used in connection with telephone exchange names",
+              "class of consumer products associated with hygiene and personal grooming",
+              "a wide variety of accessories, including long, rigid hairpins, barrettes, fabric flowers and fabric hair ties",
+              "cosmetic act of keeping hair clean by washing it"
+            ],
+            "answer": "a wide variety of accessories, including long, rigid hairpins, barrettes, fabric flowers and fabric hair ties",
+            "source_url": "https://en.wikipedia.org/wiki/Kanzashi"
+          },
+          {
+            "question": "What is Another less common theme?",
+            "options": [
+              "pinwheel and the flowerball (kusudama) that is worn for Setsubun",
+              "colleague of prominent Russian Soviet hairdresser and designer Dolores Kondrashova",
+              "recommended evidence-based care for LBW infants by the World Health Organization (WHO) since 2003",
+              "a sequence of digits, but historically letters were also used in connection with telephone exchange names"
+            ],
+            "answer": "pinwheel and the flowerball (kusudama) that is worn for Setsubun",
+            "source_url": "https://en.wikipedia.org/wiki/Kanzashi"
+          },
+          {
+            "question": "Which term is best described as rainy season in Japan, and therefore willow (a water-loving tree) and blue hydrangeas are appropriate?",
+            "options": [
+              "This month",
+              "Another less common theme",
+              "Salicylic acid",
+              "Foundation"
+            ],
+            "answer": "This month",
+            "source_url": "https://en.wikipedia.org/wiki/Kanzashi"
+          },
+          {
+            "question": "Which of the following best describes Maple viewing?",
+            "options": [
+              "fluid used to flush out the inside of the vagina",
+              "a sequence of digits, but historically letters were also used in connection with telephone exchange names",
+              "autumnal equivalent of cherry blossom viewing in Japan",
+              "cosmetic act of keeping hair clean by washing it"
+            ],
+            "answer": "autumnal equivalent of cherry blossom viewing in Japan",
+            "source_url": "https://en.wikipedia.org/wiki/Kanzashi"
+          },
+          {
+            "question": "What is This also?",
+            "options": [
+              "they can no longer enter in that same category",
+              "Indian multinational consumer goods company headquartered in Ghaziabad, Delhi NCR",
+              "a sequence of digits, but historically letters were also used in connection with telephone exchange names",
+              "class of consumer products associated with hygiene and personal grooming"
+            ],
+            "answer": "they can no longer enter in that same category",
+            "source_url": "https://en.wikipedia.org/wiki/Hairdressers_Journal_International"
+          },
+          {
+            "question": "Which term is best described as cosmetic act of keeping hair clean by washing it?",
+            "options": [
+              "The mail",
+              "Hair",
+              "Skin care or skincare",
+              "Hair washing"
+            ],
+            "answer": "Hair washing",
+            "source_url": "https://en.wikipedia.org/wiki/Hair_washing"
+          },
+          {
+            "question": "Which of the following best describes A telephone number typically?",
+            "options": [
+              "cream, liquid, mousse, or powder product applied to the entirety of the face to create a smooth and even base for the user's skin tone",
+              "British reality television series to find Britain's best amateur hair stylist that was first broadcast on BBC Three on 25 February 2014",
+              "autumnal equivalent of cherry blossom viewing in Japan",
+              "a sequence of digits, but historically letters were also used in connection with telephone exchange names"
+            ],
+            "answer": "a sequence of digits, but historically letters were also used in connection with telephone exchange names",
+            "source_url": "https://en.wikipedia.org/wiki/Telephone_number"
+          }
+        ]
       }
     },
     {
@@ -247,7 +336,184 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as film's narrator and also plays a supporting role as Angel Dupree?",
+            "options": [
+              "Salicylic acid",
+              "Eyeshadow",
+              "Isaac Hayes",
+              "Another less common theme"
+            ],
+            "answer": "Isaac Hayes",
+            "source_url": "https://en.wikipedia.org/wiki/It_Could_Happen_to_You_(1994_film)"
+          },
+          {
+            "question": "Which of the following best describes The mail?",
+            "options": [
+              "liquid, cream, or powder product applied to the high points of the face, such as the eyebrows, nose, and cheekbones",
+              "liquid used to colour the fingernails and toenails",
+              "a sequence of digits, but historically letters were also used in connection with telephone exchange names",
+              "encouraging letters, along with \"tips for the cop and the waitress\" totaling about $600,000, which pays the couple's debts"
+            ],
+            "answer": "encouraging letters, along with \"tips for the cop and the waitress\" totaling about $600,000, which pays the couple's debts",
+            "source_url": "https://en.wikipedia.org/wiki/It_Could_Happen_to_You_(1994_film)"
+          },
+          {
+            "question": "What is Hair?",
+            "options": [
+              "powder, cream, or liquid pigmented product used to draw attention to, accentuate, and change the shape of the area around the eyes, the eyelids, and the space below the eyebrows",
+              "they can no longer enter in that same category",
+              "British reality television series to find Britain's best amateur hair stylist that was first broadcast on BBC Three on 25 February 2014",
+              "cream or liquid product used to conceal marks or blemishes on the skin"
+            ],
+            "answer": "British reality television series to find Britain's best amateur hair stylist that was first broadcast on BBC Three on 25 February 2014",
+            "source_url": "https://en.wikipedia.org/wiki/Hair_(TV_series)"
+          },
+          {
+            "question": "Which term is best described as colleague of prominent Russian Soviet hairdresser and designer Dolores Kondrashova?",
+            "options": [
+              "Foundation",
+              "France",
+              "Douches",
+              "Zverev"
+            ],
+            "answer": "Zverev",
+            "source_url": "https://en.wikipedia.org/wiki/Sergey_Zverev"
+          },
+          {
+            "question": "Which of the following best describes Skin care or skincare?",
+            "options": [
+              "more permanent way to achieve this look",
+              "Indian multinational consumer goods company headquartered in Ghaziabad, Delhi NCR",
+              "practice and process of maintaining and improving the health and appearance of the skin",
+              "pinwheel and the flowerball (kusudama) that is worn for Setsubun"
+            ],
+            "answer": "practice and process of maintaining and improving the health and appearance of the skin",
+            "source_url": "https://en.wikipedia.org/wiki/Skin_care"
+          },
+          {
+            "question": "What is Toners?",
+            "options": [
+              "Indian multinational consumer goods company headquartered in Ghaziabad, Delhi NCR",
+              "class of facial cleansers formulated as low viscosity liquids, typically water, alcohol, and humectants",
+              "a wide variety of accessories, including long, rigid hairpins, barrettes, fabric flowers and fabric hair ties",
+              "most commonly used beta hydroxy acid best for exfoliating into the deeper layers of the skin"
+            ],
+            "answer": "class of facial cleansers formulated as low viscosity liquids, typically water, alcohol, and humectants",
+            "source_url": "https://en.wikipedia.org/wiki/Skin_care"
+          },
+          {
+            "question": "Which term is best described as drying agent and is typically found in concentrations of 2.5 - 10%?",
+            "options": [
+              "Benzoyl peroxide",
+              "Nail polish",
+              "Orange flower water",
+              "This month"
+            ],
+            "answer": "Benzoyl peroxide",
+            "source_url": "https://en.wikipedia.org/wiki/Skin_care"
+          },
+          {
+            "question": "Which of the following best describes Concealer?",
+            "options": [
+              "pinwheel and the flowerball (kusudama) that is worn for Setsubun",
+              "liquid, cream, or powder product applied to the high points of the face, such as the eyebrows, nose, and cheekbones",
+              "cream or liquid product used to conceal marks or blemishes on the skin",
+              "liquid used to colour the fingernails and toenails"
+            ],
+            "answer": "cream or liquid product used to conceal marks or blemishes on the skin",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetics"
+          },
+          {
+            "question": "What is Foundation?",
+            "options": [
+              "rainy season in Japan, and therefore willow (a water-loving tree) and blue hydrangeas are appropriate",
+              "cosmetic act of keeping hair clean by washing it",
+              "Indian multinational consumer goods company headquartered in Ghaziabad, Delhi NCR",
+              "cream, liquid, mousse, or powder product applied to the entirety of the face to create a smooth and even base for the user's skin tone"
+            ],
+            "answer": "cream, liquid, mousse, or powder product applied to the entirety of the face to create a smooth and even base for the user's skin tone",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetics"
+          },
+          {
+            "question": "Which term is best described as powder, cream, or liquid product that adds colour to the skin, typically in bronze or tan shades, intended to give the skin a tanned appearance and enhance the colour of the face?",
+            "options": [
+              "Bronzer",
+              "Toners",
+              "Salicylic acid",
+              "Aveeno"
+            ],
+            "answer": "Bronzer",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetics"
+          },
+          {
+            "question": "Which of the following best describes Highlighter?",
+            "options": [
+              "liquid, cream, or powder product applied to the high points of the face, such as the eyebrows, nose, and cheekbones",
+              "fluid used to flush out the inside of the vagina",
+              "a wide variety of accessories, including long, rigid hairpins, barrettes, fabric flowers and fabric hair ties",
+              "liquid used to colour the fingernails and toenails"
+            ],
+            "answer": "liquid, cream, or powder product applied to the high points of the face, such as the eyebrows, nose, and cheekbones",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetics"
+          },
+          {
+            "question": "What is Eyeshadow?",
+            "options": [
+              "human skin tone, roughly corresponding to Types III, IV, and V on the Fitzpatrick scale of pigmentation",
+              "liquid, cream, or powder product applied to the high points of the face, such as the eyebrows, nose, and cheekbones",
+              "recommended evidence-based care for LBW infants by the World Health Organization (WHO) since 2003",
+              "powder, cream, or liquid pigmented product used to draw attention to, accentuate, and change the shape of the area around the eyes, the eyelids, and the space below the eyebrows"
+            ],
+            "answer": "powder, cream, or liquid pigmented product used to draw attention to, accentuate, and change the shape of the area around the eyes, the eyelids, and the space below the eyebrows",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetics"
+          },
+          {
+            "question": "Which term is best described as more permanent way to achieve this look?",
+            "options": [
+              "Highlighter",
+              "Eyelash extensions",
+              "Orange flower water",
+              "This month"
+            ],
+            "answer": "Eyelash extensions",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetics"
+          },
+          {
+            "question": "Which of the following best describes Nail polish?",
+            "options": [
+              "autumnal equivalent of cherry blossom viewing in Japan",
+              "liquid used to colour the fingernails and toenails",
+              "moist, sometimes scented cloth used to wipe the vulva",
+              "cosmetic act of keeping hair clean by washing it"
+            ],
+            "answer": "liquid used to colour the fingernails and toenails",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetics"
+          },
+          {
+            "question": "What is Orange flower water?",
+            "options": [
+              "film's narrator and also plays a supporting role as Angel Dupree",
+              "left-wing Green Party and the indigenous rights-based Te Pāti Māori",
+              "example of a skin tonic",
+              "class of facial cleansers formulated as low viscosity liquids, typically water, alcohol, and humectants"
+            ],
+            "answer": "example of a skin tonic",
+            "source_url": "https://en.wikipedia.org/wiki/Toner_(skin_care)"
+          },
+          {
+            "question": "Which term is best described as most commonly used beta hydroxy acid best for exfoliating into the deeper layers of the skin?",
+            "options": [
+              "This also",
+              "Salicylic acid",
+              "Foundation",
+              "Concealer"
+            ],
+            "answer": "Salicylic acid",
+            "source_url": "https://en.wikipedia.org/wiki/Toner_(skin_care)"
+          }
+        ]
       }
     },
     {
@@ -368,7 +634,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as recommended evidence-based care for LBW infants by the World Health Organization (WHO) since 2003?",
+            "options": [
+              "The technique and intervention",
+              "Toners",
+              "The term kanzashi",
+              "Foundation"
+            ],
+            "answer": "The technique and intervention",
+            "source_url": "https://en.wikipedia.org/wiki/Kangaroo_care"
+          },
+          {
+            "question": "Which of the following best describes Dabur India Limited?",
+            "options": [
+              "Indian multinational consumer goods company headquartered in Ghaziabad, Delhi NCR",
+              "more permanent way to achieve this look",
+              "cosmetic act of keeping hair clean by washing it",
+              "rainy season in Japan, and therefore willow (a water-loving tree) and blue hydrangeas are appropriate"
+            ],
+            "answer": "Indian multinational consumer goods company headquartered in Ghaziabad, Delhi NCR",
+            "source_url": "https://en.wikipedia.org/wiki/Dabur"
+          },
+          {
+            "question": "What is Aveeno?",
+            "options": [
+              "fluid used to flush out the inside of the vagina",
+              "American brand of skin care and hair care products owned by American consumer health company Kenvue",
+              "human skin tone, roughly corresponding to Types III, IV, and V on the Fitzpatrick scale of pigmentation",
+              "liquid, cream, or powder product applied to the high points of the face, such as the eyebrows, nose, and cheekbones"
+            ],
+            "answer": "American brand of skin care and hair care products owned by American consumer health company Kenvue",
+            "source_url": "https://en.wikipedia.org/wiki/Aveeno"
+          },
+          {
+            "question": "Which term is best described as company's biggest market, followed by China?",
+            "options": [
+              "Orange flower water",
+              "France",
+              "Aveeno",
+              "Nail polish"
+            ],
+            "answer": "France",
+            "source_url": "https://en.wikipedia.org/wiki/Sisley_(company)"
+          },
+          {
+            "question": "Which of the following best describes Olive skin?",
+            "options": [
+              "they can no longer enter in that same category",
+              "most commonly used beta hydroxy acid best for exfoliating into the deeper layers of the skin",
+              "rainy season in Japan, and therefore willow (a water-loving tree) and blue hydrangeas are appropriate",
+              "human skin tone, roughly corresponding to Types III, IV, and V on the Fitzpatrick scale of pigmentation"
+            ],
+            "answer": "human skin tone, roughly corresponding to Types III, IV, and V on the Fitzpatrick scale of pigmentation",
+            "source_url": "https://en.wikipedia.org/wiki/Olive_skin"
+          },
+          {
+            "question": "What is Personal care products?",
+            "options": [
+              "they can no longer enter in that same category",
+              "a wide variety of accessories, including long, rigid hairpins, barrettes, fabric flowers and fabric hair ties",
+              "drying agent and is typically found in concentrations of 2.5 - 10%",
+              "class of consumer products associated with hygiene and personal grooming"
+            ],
+            "answer": "class of consumer products associated with hygiene and personal grooming",
+            "source_url": "https://en.wikipedia.org/wiki/Personal_care_products"
+          },
+          {
+            "question": "Which term is best described as fluid used to flush out the inside of the vagina?",
+            "options": [
+              "Salicylic acid",
+              "The mail",
+              "Isaac Hayes",
+              "Douches"
+            ],
+            "answer": "Douches",
+            "source_url": "https://en.wikipedia.org/wiki/Personal_care_products"
+          },
+          {
+            "question": "Which of the following best describes Feminine wipes?",
+            "options": [
+              "rainy season in Japan, and therefore willow (a water-loving tree) and blue hydrangeas are appropriate",
+              "liquid used to colour the fingernails and toenails",
+              "a sequence of digits, but historically letters were also used in connection with telephone exchange names",
+              "moist, sometimes scented cloth used to wipe the vulva"
+            ],
+            "answer": "moist, sometimes scented cloth used to wipe the vulva",
+            "source_url": "https://en.wikipedia.org/wiki/Personal_care_products"
+          }
+        ]
       }
     }
   ],

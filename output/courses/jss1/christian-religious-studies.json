@@ -126,7 +126,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as systematic view of the doctrines of the Bible?",
+            "options": [
+              "The essence of Christianity",
+              "God the father",
+              "Islam",
+              "Christian Theology"
+            ],
+            "answer": "Christian Theology",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Christian_Theology"
+          },
+          {
+            "question": "Which of the following best describes The Christian God?",
+            "options": [
+              "spirit resident in the Godhead as the third person by whose indwelling the Christian is enabled to live a godly life",
+              "infinite and absolute being; a perfect spirit—eternal, immutable, omniscient, omnipotent and perfectly good, the true and righteous Almighty Creator God the Father",
+              "sacred book of Christianity",
+              "systematic view of the doctrines of the Bible"
+            ],
+            "answer": "infinite and absolute being; a perfect spirit—eternal, immutable, omniscient, omnipotent and perfectly good, the true and righteous Almighty Creator God the Father",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/God_the_father"
+          },
+          {
+            "question": "What is The Holy Spirit?",
+            "options": [
+              "spirit resident in the Godhead as the third person by whose indwelling the Christian is enabled to live a godly life",
+              "systematic view of the doctrines of the Bible",
+              "infinite and absolute being; a perfect spirit—eternal, immutable, omniscient, omnipotent and perfectly good, the true and righteous Almighty Creator God the Father",
+              "most translated book of all time, the first book ever printed on a press with movable type, and the best selling book of all time"
+            ],
+            "answer": "spirit resident in the Godhead as the third person by whose indwelling the Christian is enabled to live a godly life",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Holy_Spirit"
+          }
+        ]
       }
     },
     {
@@ -247,7 +281,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as sacred book of Christianity?",
+            "options": [
+              "Christianity and the world's religions",
+              "God the father",
+              "Islam",
+              "The Bible"
+            ],
+            "answer": "The Bible",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/The_Bible"
+          },
+          {
+            "question": "Which of the following best describes The Bible?",
+            "options": [
+              "spirit resident in the Godhead as the third person by whose indwelling the Christian is enabled to live a godly life",
+              "most translated book of all time, the first book ever printed on a press with movable type, and the best selling book of all time",
+              "systematic view of the doctrines of the Bible",
+              "infinite and absolute being; a perfect spirit—eternal, immutable, omniscient, omnipotent and perfectly good, the true and righteous Almighty Creator God the Father"
+            ],
+            "answer": "most translated book of all time, the first book ever printed on a press with movable type, and the best selling book of all time",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/The_Bible"
+          }
+        ]
       }
     },
     {

@@ -80,7 +80,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as title of Arabic origin for Islamic rulers who are monarchs?",
+            "options": [
+              "Levantine",
+              "Sultan",
+              "Dinka and Nuer",
+              "The word Allah"
+            ],
+            "answer": "Sultan",
+            "source_url": "https://simple.wikipedia.org/wiki/Sultan"
+          },
+          {
+            "question": "Which of the following best describes Alexandria Port?",
+            "options": [
+              "variety of Arabic, a Semitic language",
+              "language of literature, official documents, and formal written media (newspapers, instruction leaflets, school books)",
+              "main Nilo-Saharan languages spoken in Sudan",
+              "main port of Egypt, and the city is an important industrial centre, containing the Alexandria Shipyard"
+            ],
+            "answer": "main port of Egypt, and the city is an important industrial centre, containing the Alexandria Shipyard",
+            "source_url": "https://simple.wikipedia.org/wiki/Alexandria"
+          },
+          {
+            "question": "What is Levantine?",
+            "options": [
+              "consonantal alphabet; vowels are not fully represented",
+              "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+              "Turkic language that is mostly spoken in Kazakhstan, a country in Central Asia",
+              "variety of Arabic, a Semitic language"
+            ],
+            "answer": "variety of Arabic, a Semitic language",
+            "source_url": "https://en.wikipedia.org/wiki/Levantine_Arabic"
+          },
+          {
+            "question": "Which term is best described as second language of Dom people across the Levant, Circassians in Israel, Armenians in Lebanon, Chechens in Jordan, Assyrians in Syria and Lebanon, and most Kurds in Syria?",
+            "options": [
+              "The Basrawi dialect",
+              "Islam and Christianity",
+              "Sultan",
+              "Levantine"
+            ],
+            "answer": "Levantine",
+            "source_url": "https://en.wikipedia.org/wiki/Levantine_Arabic"
+          },
+          {
+            "question": "Which of the following best describes MSA?",
+            "options": [
+              "main port of Egypt, and the city is an important industrial centre, containing the Alexandria Shipyard",
+              "most widely practiced religions",
+              "sole official language in Jordan, Lebanon, Palestine, and Syria; it has a \"special status\" in Israel under the Basic Law",
+              "main Nilo-Saharan languages spoken in Sudan"
+            ],
+            "answer": "sole official language in Jordan, Lebanon, Palestine, and Syria; it has a \"special status\" in Israel under the Basic Law",
+            "source_url": "https://en.wikipedia.org/wiki/Levantine_Arabic"
+          },
+          {
+            "question": "What is MSA?",
+            "options": [
+              "main port of Egypt, and the city is an important industrial centre, containing the Alexandria Shipyard",
+              "sole official language in Jordan, Lebanon, Palestine, and Syria; it has a \"special status\" in Israel under the Basic Law",
+              "language of literature, official documents, and formal written media (newspapers, instruction leaflets, school books)",
+              "usual medium of communication in all other domains"
+            ],
+            "answer": "language of literature, official documents, and formal written media (newspapers, instruction leaflets, school books)",
+            "source_url": "https://en.wikipedia.org/wiki/Levantine_Arabic"
+          },
+          {
+            "question": "Which term is best described as usual medium of communication in all other domains?",
+            "options": [
+              "Sultan",
+              "Levantine",
+              "Gelet Arabic",
+              "Below"
+            ],
+            "answer": "Levantine",
+            "source_url": "https://en.wikipedia.org/wiki/Levantine_Arabic"
+          }
+        ]
       }
     },
     {
@@ -160,7 +238,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as ones used after a structure finishing by a vowel?",
+            "options": [
+              "Kazakh",
+              "The ones between parenthesis",
+              "Qeltu Arabic",
+              "These suffixes"
+            ],
+            "answer": "The ones between parenthesis",
+            "source_url": "https://en.wikiversity.org/wiki/WikiJournal_Preprints/Tunisian_Arabic:_Normalized_Orthography_and_Morphology"
+          },
+          {
+            "question": "Which of the following best describes When there?",
+            "options": [
+              "list of the 23 regions as of 2012",
+              "second language of Dom people across the Levant, Circassians in Israel, Armenians in Lebanon, Chechens in Jordan, Assyrians in Syria and Lebanon, and most Kurds in Syria",
+              "combination of direct and indirect object pronouns, indirect object pronouns are always written in the end",
+              "Iraqi dialect most closely related to the Gulf dialect"
+            ],
+            "answer": "combination of direct and indirect object pronouns, indirect object pronouns are always written in the end",
+            "source_url": "https://en.wikiversity.org/wiki/WikiJournal_Preprints/Tunisian_Arabic:_Normalized_Orthography_and_Morphology"
+          },
+          {
+            "question": "What is These suffixes?",
+            "options": [
+              "combination of direct and indirect object pronouns, indirect object pronouns are always written in the end",
+              "same as the ones used for conjugation of some verbs, and represent the ending sound of the possessive articles",
+              "language of literature, official documents, and formal written media (newspapers, instruction leaflets, school books)",
+              "main Nilo-Saharan languages spoken in Sudan"
+            ],
+            "answer": "same as the ones used for conjugation of some verbs, and represent the ending sound of the possessive articles",
+            "source_url": "https://en.wikiversity.org/wiki/WikiJournal_Preprints/Tunisian_Arabic:_Normalized_Orthography_and_Morphology"
+          },
+          {
+            "question": "Which term is best described as the One and only God in Arabic?",
+            "options": [
+              "The ones between parenthesis",
+              "Kazakh",
+              "The word Allah",
+              "Lake Chad"
+            ],
+            "answer": "The word Allah",
+            "source_url": "https://simple.wikipedia.org/wiki/Names_of_God_in_Islam"
+          },
+          {
+            "question": "Which of the following best describes Gelet Arabic?",
+            "options": [
+              "language of literature, official documents, and formal written media (newspapers, instruction leaflets, school books)",
+              "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+              "ones used after a structure finishing by a vowel",
+              "Bedouin variety spoken by Muslims (both sedentary and non-sedentary) in central and Lower Mesopotamia and by nomads in the rest of Iraq"
+            ],
+            "answer": "Bedouin variety spoken by Muslims (both sedentary and non-sedentary) in central and Lower Mesopotamia and by nomads in the rest of Iraq",
+            "source_url": "https://en.wikipedia.org/wiki/Mesopotamian_Arabic"
+          },
+          {
+            "question": "What is Qeltu Arabic?",
+            "options": [
+              "sole official language in Jordan, Lebanon, Palestine, and Syria; it has a \"special status\" in Israel under the Basic Law",
+              "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+              "urban dialect spoken by non-Muslims in this same region, including Baghdad, and by the sedentary population (both Muslims and non-Muslims) in Upper Mesopotamia",
+              "second language of Dom people across the Levant, Circassians in Israel, Armenians in Lebanon, Chechens in Jordan, Assyrians in Syria and Lebanon, and most Kurds in Syria"
+            ],
+            "answer": "urban dialect spoken by non-Muslims in this same region, including Baghdad, and by the sedentary population (both Muslims and non-Muslims) in Upper Mesopotamia",
+            "source_url": "https://en.wikipedia.org/wiki/Mesopotamian_Arabic"
+          },
+          {
+            "question": "Which term is best described as Iraqi dialect most closely related to the Gulf dialect?",
+            "options": [
+              "The Basrawi dialect",
+              "The Arabic alphabet",
+              "Lake Chad",
+              "Alexandria Port"
+            ],
+            "answer": "The Basrawi dialect",
+            "source_url": "https://en.wikipedia.org/wiki/Mesopotamian_Arabic"
+          },
+          {
+            "question": "Which of the following best describes The Arabic alphabet?",
+            "options": [
+              "most widely practiced religions",
+              "consonantal alphabet; vowels are not fully represented",
+              "the One and only God in Arabic",
+              "title of Arabic origin for Islamic rulers who are monarchs"
+            ],
+            "answer": "consonantal alphabet; vowels are not fully represented",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/Arabic_alphabet_step-by-step"
+          },
+          {
+            "question": "What is Kazakh?",
+            "options": [
+              "largest wetland in Chad and the second largest in Africa",
+              "Turkic language that is mostly spoken in Kazakhstan, a country in Central Asia",
+              "consonantal alphabet; vowels are not fully represented",
+              "combination of direct and indirect object pronouns, indirect object pronouns are always written in the end"
+            ],
+            "answer": "Turkic language that is mostly spoken in Kazakhstan, a country in Central Asia",
+            "source_url": "https://simple.wikipedia.org/wiki/Kazakh_language"
+          }
+        ]
       }
     },
     {
@@ -237,7 +415,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as main Nilo-Saharan languages spoken in Sudan?",
+            "options": [
+              "The romanization of Arabic",
+              "The ones between parenthesis",
+              "Dinka and Nuer",
+              "Qeltu Arabic"
+            ],
+            "answer": "Dinka and Nuer",
+            "source_url": "https://simple.wikipedia.org/wiki/Sudan"
+          },
+          {
+            "question": "Which of the following best describes Islam?",
+            "options": [
+              "main port of Egypt, and the city is an important industrial centre, containing the Alexandria Shipyard",
+              "Iraqi dialect most closely related to the Gulf dialect",
+              "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+              "usual medium of communication in all other domains"
+            ],
+            "answer": "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+            "source_url": "https://simple.wikipedia.org/wiki/Sudan"
+          },
+          {
+            "question": "What is The romanization of Arabic?",
+            "options": [
+              "systematic rendering of written and spoken Arabic in the Latin script",
+              "most widely practiced religions",
+              "Turkic language that is mostly spoken in Kazakhstan, a country in Central Asia",
+              "variety of Arabic, a Semitic language"
+            ],
+            "answer": "systematic rendering of written and spoken Arabic in the Latin script",
+            "source_url": "https://en.wikipedia.org/wiki/Romanization_of_Arabic"
+          },
+          {
+            "question": "Which term is best described as most widely practiced religions?",
+            "options": [
+              "Islam and Christianity",
+              "Gelet Arabic",
+              "Levantine",
+              "Sultan"
+            ],
+            "answer": "Islam and Christianity",
+            "source_url": "https://simple.wikipedia.org/wiki/Chad"
+          },
+          {
+            "question": "Which of the following best describes Lake Chad?",
+            "options": [
+              "same as the ones used for conjugation of some verbs, and represent the ending sound of the possessive articles",
+              "most widely practiced religions",
+              "largest wetland in Chad and the second largest in Africa",
+              "Turkic language that is mostly spoken in Kazakhstan, a country in Central Asia"
+            ],
+            "answer": "largest wetland in Chad and the second largest in Africa",
+            "source_url": "https://simple.wikipedia.org/wiki/Chad"
+          },
+          {
+            "question": "What is Below?",
+            "options": [
+              "same as the ones used for conjugation of some verbs, and represent the ending sound of the possessive articles",
+              "Turkic language that is mostly spoken in Kazakhstan, a country in Central Asia",
+              "list of the 23 regions as of 2012",
+              "usual medium of communication in all other domains"
+            ],
+            "answer": "list of the 23 regions as of 2012",
+            "source_url": "https://simple.wikipedia.org/wiki/Chad"
+          }
+        ]
       }
     }
   ],

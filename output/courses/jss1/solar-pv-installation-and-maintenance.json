@@ -124,7 +124,272 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as dishwasher and big air conditioner which use too much power?",
+            "options": [
+              "The degradation rate",
+              "Agrisolar co-location",
+              "Another kind of panel",
+              "The only losses"
+            ],
+            "answer": "The only losses",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "most efficient uses Maximum power point tracking (MPPT), such as those made by Midnite Solar, Xantrex, Outback Power, Morningstar and others",
+              "good source of very pure silicon dioxide, which can be smelted into elemental silicon in a furnace",
+              "details much of which is from Wikipedia's excellent article on solar energy",
+              "weak spot in the solar system it is usually the battery"
+            ],
+            "answer": "details much of which is from Wikipedia's excellent article on solar energy",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "What is Another kind of panel?",
+            "options": [
+              "much more mobile and compact design",
+              "substance that does not get used up in a reaction and will continue to act repeatedly over and over again in a reaction",
+              "photovoltaic which directly converts light into electricity",
+              "idea for solar cells that are designed and engineered to be made from 200 mm, 300 mm, or 450 mm silicon wafers"
+            ],
+            "answer": "photovoltaic which directly converts light into electricity",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "Which term is best described as few percent less than the Monocrystalline silicon panel?",
+            "options": [
+              "Latitude",
+              "Their efficiency",
+              "Sheep",
+              "If there"
+            ],
+            "answer": "Their efficiency",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "What is Then there?",
+            "options": [
+              "issue of how to join wires",
+              "good source of very pure silicon dioxide, which can be smelted into elemental silicon in a furnace",
+              "much thicker Chromosphere, where the temperature is around 5,778 Kelvin",
+              "measure of how far north or south you are, and varies from -90° (90° south) to +90° (90° north)"
+            ],
+            "answer": "issue of how to join wires",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "Which term is best described as weak spot in the solar system it is usually the battery?",
+            "options": [
+              "If there",
+              "Below the Chromosphere",
+              "Open-circuit voltage or VOC",
+              "Amp-hours"
+            ],
+            "answer": "If there",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "Which of the following best describes Lead Acid?",
+            "options": [
+              "good old reliable standby Golf Cart either 6 Volt or 12 Volt sometimes offer better value and ruggedness for the money",
+              "integration and co-management of solar and agricultural production",
+              "same type of land on which solar panels are the most efficient",
+              "type of technology similar to a microinverter"
+            ],
+            "answer": "good old reliable standby Golf Cart either 6 Volt or 12 Volt sometimes offer better value and ruggedness for the money",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "What is The third type which?",
+            "options": [
+              "single curve, which can be made simply by bending a flat sheet of metal",
+              "statistics for a 100 watt Polycrystalline Solar Panel made by the same company as the Mono above",
+              "most efficient uses Maximum power point tracking (MPPT), such as those made by Midnite Solar, Xantrex, Outback Power, Morningstar and others",
+              "weak spot in the solar system it is usually the battery"
+            ],
+            "answer": "most efficient uses Maximum power point tracking (MPPT), such as those made by Midnite Solar, Xantrex, Outback Power, Morningstar and others",
+            "source_url": "https://en.wikiversity.org/wiki/Practical_Solar_Power"
+          },
+          {
+            "question": "Which term is best described as first state to implement a takeback program?",
+            "options": [
+              "The shunt resistor",
+              "Cropland",
+              "Washington",
+              "The charging station"
+            ],
+            "answer": "Washington",
+            "source_url": "https://en.wikibooks.org/wiki/Lentis/Solar_Panel_Recycling_in_the_United_States"
+          },
+          {
+            "question": "Which of the following best describes Solar heating and cooling?",
+            "options": [
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+              "less glamorous side of solar energy compared to the more high tech solar photovoltaics",
+              "movement of energy along with matter which can effectively transport energy from the inner portion of the Sun upward",
+              "relatively common feature of most inverter designs, allowing you to connect three identical inverters together, each across a pair of wires in a three-phase circuit"
+            ],
+            "answer": "less glamorous side of solar energy compared to the more high tech solar photovoltaics",
+            "source_url": "https://en.wikiversity.org/wiki/Solar_energy"
+          },
+          {
+            "question": "What is At present there?",
+            "options": [
+              "integration and co-management of solar and agricultural production",
+              "idea for solar cells that are designed and engineered to be made from 200 mm, 300 mm, or 450 mm silicon wafers",
+              "general categories that guide project design",
+              "huge range of panel designs and manufacturers"
+            ],
+            "answer": "huge range of panel designs and manufacturers",
+            "source_url": "https://en.wikiversity.org/wiki/Solar_energy"
+          },
+          {
+            "question": "Which term is best described as ultimate for the do it yourself (DIY) enthusiast because anyone with basic plumbing skills should be able to put together a relatively simple system?",
+            "options": [
+              "Solar panels",
+              "Another kind of panel",
+              "At present there",
+              "Below the Transition Zone"
+            ],
+            "answer": "Solar panels",
+            "source_url": "https://en.wikiversity.org/wiki/Solar_energy"
+          },
+          {
+            "question": "Which of the following best describes Photovoltaic solar panels?",
+            "options": [
+              "power source for almost all spacecraft ever launched",
+              "few percent less than the Monocrystalline silicon panel",
+              "most common choice for grazers",
+              "type of technology similar to a microinverter"
+            ],
+            "answer": "power source for almost all spacecraft ever launched",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_panels_on_spacecraft"
+          },
+          {
+            "question": "What is More exposed surface area?",
+            "options": [
+              "dishwasher and big air conditioner which use too much power",
+              "most common choice for grazers",
+              "more electricity can be converted from light energy from the Sun",
+              "rather smaller Star, and as such contains a smaller amount of energy generated through the CNO-Cycle"
+            ],
+            "answer": "more electricity can be converted from light energy from the Sun",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_panels_on_spacecraft"
+          },
+          {
+            "question": "Which term is best described as function of the differential flux spectrum and the total ionizing dose?",
+            "options": [
+              "The degradation rate",
+              "This belt",
+              "Here",
+              "Hexagon solar cells"
+            ],
+            "answer": "The degradation rate",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_panels_on_spacecraft"
+          },
+          {
+            "question": "Which of the following best describes Solar cells?",
+            "options": [
+              "most common choice for grazers",
+              "most expensive part of solar arrays, and arrays are often a very expensive part of the spacecraft",
+              "more electricity can be converted from light energy from the Sun",
+              "extensive swathes of land in Northern Africa, Southern Africa, Southwest Asia, Middle East, and Australia, as well as the much smaller deserts of North and South America"
+            ],
+            "answer": "most expensive part of solar arrays, and arrays are often a very expensive part of the spacecraft",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_panels_on_spacecraft"
+          },
+          {
+            "question": "What is The Corona?",
+            "options": [
+              "German association of industrial energy consumers and self-generators",
+              "most expensive part of solar arrays, and arrays are often a very expensive part of the spacecraft",
+              "extensive swathes of land in Northern Africa, Southern Africa, Southwest Asia, Middle East, and Australia, as well as the much smaller deserts of North and South America",
+              "aura of plasma (composed of highly charged free electrons) much like lightning bolts, which reach far into the space around the Sun"
+            ],
+            "answer": "aura of plasma (composed of highly charged free electrons) much like lightning bolts, which reach far into the space around the Sun",
+            "source_url": "https://en.wikibooks.org/wiki/Planet_Earth/2b._Solar_Energy"
+          },
+          {
+            "question": "Which term is best described as movement of energy along with matter which can effectively transport energy from the inner portion of the Sun upward?",
+            "options": [
+              "A power optimizer",
+              "The Chromosphere",
+              "Convection",
+              "Below the Chromosphere"
+            ],
+            "answer": "Convection",
+            "source_url": "https://en.wikibooks.org/wiki/Planet_Earth/2b._Solar_Energy"
+          },
+          {
+            "question": "Which of the following best describes Below the Transition Zone?",
+            "options": [
+              "red color seen only during Solar eclipses",
+              "statistics for a 100 watt Polycrystalline Solar Panel made by the same company as the Mono above",
+              "much thicker Chromosphere, where the temperature is around 5,778 Kelvin",
+              "most common choice for grazers"
+            ],
+            "answer": "much thicker Chromosphere, where the temperature is around 5,778 Kelvin",
+            "source_url": "https://en.wikibooks.org/wiki/Planet_Earth/2b._Solar_Energy"
+          },
+          {
+            "question": "What is The Chromosphere?",
+            "options": [
+              "power source for almost all spacecraft ever launched",
+              "red color seen only during Solar eclipses",
+              "more electricity can be converted from light energy from the Sun",
+              "function of the differential flux spectrum and the total ionizing dose"
+            ],
+            "answer": "red color seen only during Solar eclipses",
+            "source_url": "https://en.wikibooks.org/wiki/Planet_Earth/2b._Solar_Energy"
+          },
+          {
+            "question": "Which term is best described as Photosphere, which unlike the upper atmospheric layers of the Sun is held by Sun’s gravity and represents more dense matter?",
+            "options": [
+              "The most common design",
+              "The design",
+              "The result",
+              "Below the Chromosphere"
+            ],
+            "answer": "Below the Chromosphere",
+            "source_url": "https://en.wikibooks.org/wiki/Planet_Earth/2b._Solar_Energy"
+          },
+          {
+            "question": "Which of the following best describes A catalyst?",
+            "options": [
+              "display for functions such as: automatic lighting control, timers, test mode and controller mode",
+              "substance that does not get used up in a reaction and will continue to act repeatedly over and over again in a reaction",
+              "statistics for a 100 watt Polycrystalline Solar Panel made by the same company as the Mono above",
+              "good old reliable standby Golf Cart either 6 Volt or 12 Volt sometimes offer better value and ruggedness for the money"
+            ],
+            "answer": "substance that does not get used up in a reaction and will continue to act repeatedly over and over again in a reaction",
+            "source_url": "https://en.wikibooks.org/wiki/Planet_Earth/2b._Solar_Energy"
+          },
+          {
+            "question": "What is Our own Sun?",
+            "options": [
+              "rather smaller Star, and as such contains a smaller amount of energy generated through the CNO-Cycle",
+              "dishwasher and big air conditioner which use too much power",
+              "weak spot in the solar system it is usually the battery",
+              "idea for solar cells that are designed and engineered to be made from 200 mm, 300 mm, or 450 mm silicon wafers"
+            ],
+            "answer": "rather smaller Star, and as such contains a smaller amount of energy generated through the CNO-Cycle",
+            "source_url": "https://en.wikibooks.org/wiki/Planet_Earth/2b._Solar_Energy"
+          },
+          {
+            "question": "Which term is best described as flat plate single pass PVT?",
+            "options": [
+              "The sleek design",
+              "The charging station",
+              "The most common design",
+              "Coped with Moura"
+            ],
+            "answer": "The most common design",
+            "source_url": "https://www.appropedia.org/Photovoltaic_solar_thermal"
+          }
+        ]
       }
     },
     {
@@ -245,7 +510,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as square-wave that is close enough to AC power for many devices?",
+            "options": [
+              "Quartz",
+              "A catalyst",
+              "The Chromosphere",
+              "The result"
+            ],
+            "answer": "The result",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_inverter"
+          },
+          {
+            "question": "Which of the following best describes The latter?",
+            "options": [
+              "relatively common feature of most inverter designs, allowing you to connect three identical inverters together, each across a pair of wires in a three-phase circuit",
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+              "movement of energy along with matter which can effectively transport energy from the inner portion of the Sun upward",
+              "solar installations intended to co-prioritize energy production and ecosystem services"
+            ],
+            "answer": "relatively common feature of most inverter designs, allowing you to connect three identical inverters together, each across a pair of wires in a three-phase circuit",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_inverter"
+          },
+          {
+            "question": "What is A power optimizer?",
+            "options": [
+              "dishwasher and big air conditioner which use too much power",
+              "solar installations intended to co-prioritize energy production and ecosystem services",
+              "type of technology similar to a microinverter",
+              "details much of which is from Wikipedia's excellent article on solar energy"
+            ],
+            "answer": "type of technology similar to a microinverter",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_inverter"
+          },
+          {
+            "question": "Which term is best described as maximum voltage the module can produce when not connected to an electrical circuit or system?",
+            "options": [
+              "Solar heating and cooling",
+              "Open-circuit voltage or VOC",
+              "Photovoltaic solar panels",
+              "Lead Acid"
+            ],
+            "answer": "Open-circuit voltage or VOC",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaics"
+          },
+          {
+            "question": "Which of the following best describes VIK?",
+            "options": [
+              "substance that does not get used up in a reaction and will continue to act repeatedly over and over again in a reaction",
+              "German association of industrial energy consumers and self-generators",
+              "dishwasher and big air conditioner which use too much power",
+              "measure of how far north or south you are, and varies from -90° (90° south) to +90° (90° north)"
+            ],
+            "answer": "German association of industrial energy consumers and self-generators",
+            "source_url": "https://en.wikibooks.org/wiki/Lentis/Solar_Energy_Policy_in_Germany"
+          },
+          {
+            "question": "What is The design?",
+            "options": [
+              "a Raspberry Pi 3b+, 9W fold-able solar panel, lithium-ion rechargeable battery, and container to house it all",
+              "issue of how to join wires",
+              "rather smaller Star, and as such contains a smaller amount of energy generated through the CNO-Cycle",
+              "photovoltaic which directly converts light into electricity"
+            ],
+            "answer": "a Raspberry Pi 3b+, 9W fold-able solar panel, lithium-ion rechargeable battery, and container to house it all",
+            "source_url": "https://www.appropedia.org/215_Cassiopeia_solar_apocalypse_computer"
+          },
+          {
+            "question": "Which term is best described as general categories that guide project design?",
+            "options": [
+              "Photovoltaic solar panels",
+              "Convection",
+              "Cropland",
+              "Criteria"
+            ],
+            "answer": "Criteria",
+            "source_url": "https://www.appropedia.org/215_Cassiopeia_solar_apocalypse_computer"
+          },
+          {
+            "question": "Which of the following best describes The sleek design?",
+            "options": [
+              "much more mobile and compact design",
+              "type of technology similar to a microinverter",
+              "issue of how to join wires",
+              "substance that does not get used up in a reaction and will continue to act repeatedly over and over again in a reaction"
+            ],
+            "answer": "much more mobile and compact design",
+            "source_url": "https://www.appropedia.org/215_Cassiopeia_solar_apocalypse_computer"
+          },
+          {
+            "question": "What is The final product?",
+            "options": [
+              "details much of which is from Wikipedia's excellent article on solar energy",
+              "configuration consisting of a durable container, 9W solar panel, Raspberry Pi 3B+, 20,000mah power bank, and connection cables",
+              "world's fastest growing solar power market, aided mostly by China",
+              "display for functions such as: automatic lighting control, timers, test mode and controller mode"
+            ],
+            "answer": "configuration consisting of a durable container, 9W solar panel, Raspberry Pi 3B+, 20,000mah power bank, and connection cables",
+            "source_url": "https://www.appropedia.org/215_Cassiopeia_solar_apocalypse_computer"
+          }
+        ]
       }
     },
     {
@@ -366,7 +731,184 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as idea for solar cells that are designed and engineered to be made from 200 mm, 300 mm, or 450 mm silicon wafers?",
+            "options": [
+              "Their efficiency",
+              "The degradation rate",
+              "Hexagon solar cells",
+              "Lead Acid"
+            ],
+            "answer": "Hexagon solar cells",
+            "source_url": "https://simple.wikipedia.org/wiki/Hexagon_solar_cells"
+          },
+          {
+            "question": "Which of the following best describes Africa?",
+            "options": [
+              "red color seen only during Solar eclipses",
+              "maximum voltage the module can produce when not connected to an electrical circuit or system",
+              "same type of land on which solar panels are the most efficient",
+              "world's fastest growing solar power market, aided mostly by China"
+            ],
+            "answer": "world's fastest growing solar power market, aided mostly by China",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_power"
+          },
+          {
+            "question": "What is This belt?",
+            "options": [
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+              "measure of how far north or south you are, and varies from -90° (90° south) to +90° (90° north)",
+              "extensive swathes of land in Northern Africa, Southern Africa, Southwest Asia, Middle East, and Australia, as well as the much smaller deserts of North and South America",
+              "substance that does not get used up in a reaction and will continue to act repeatedly over and over again in a reaction"
+            ],
+            "answer": "extensive swathes of land in Northern Africa, Southern Africa, Southwest Asia, Middle East, and Australia, as well as the much smaller deserts of North and South America",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_power"
+          },
+          {
+            "question": "Which term is best described as measurement of the length of time it takes to discharge a battery at a certain amperage?",
+            "options": [
+              "A power optimizer",
+              "More exposed surface area",
+              "Amp-hours",
+              "Hexagon solar cells"
+            ],
+            "answer": "Amp-hours",
+            "source_url": "https://www.appropedia.org/Solar-charged_lawnmower"
+          },
+          {
+            "question": "Which of the following best describes Coped with Moura?",
+            "options": [
+              "display for functions such as: automatic lighting control, timers, test mode and controller mode",
+              "Sunflower Sustainability Project, as in integrated package of the paradigm of sustainability and Zero-Carbon Communities (www.sunflower-project.net)",
+              "ultimate for the do it yourself (DIY) enthusiast because anyone with basic plumbing skills should be able to put together a relatively simple system",
+              "measure of how far north or south you are, and varies from -90° (90° south) to +90° (90° north)"
+            ],
+            "answer": "Sunflower Sustainability Project, as in integrated package of the paradigm of sustainability and Zero-Carbon Communities (www.sunflower-project.net)",
+            "source_url": "https://simple.wikipedia.org/wiki/Moura_Photovoltaic_Power_Station"
+          },
+          {
+            "question": "What is Agrisolar co-location?",
+            "options": [
+              "integration and co-management of solar and agricultural production",
+              "substance that does not get used up in a reaction and will continue to act repeatedly over and over again in a reaction",
+              "a Raspberry Pi 3b+, 9W fold-able solar panel, lithium-ion rechargeable battery, and container to house it all",
+              "measurement of the length of time it takes to discharge a battery at a certain amperage"
+            ],
+            "answer": "integration and co-management of solar and agricultural production",
+            "source_url": "https://en.wikipedia.org/wiki/Agrivoltaics"
+          },
+          {
+            "question": "Which term is best described as solar installations intended to co-prioritize energy production and ecosystem services?",
+            "options": [
+              "Ecovoltaics",
+              "The charging station",
+              "At present there",
+              "The design"
+            ],
+            "answer": "Ecovoltaics",
+            "source_url": "https://en.wikipedia.org/wiki/Agrivoltaics"
+          },
+          {
+            "question": "Which of the following best describes Sheep?",
+            "options": [
+              "a Raspberry Pi 3b+, 9W fold-able solar panel, lithium-ion rechargeable battery, and container to house it all",
+              "maximum voltage the module can produce when not connected to an electrical circuit or system",
+              "same type of land on which solar panels are the most efficient",
+              "most common choice for grazers"
+            ],
+            "answer": "most common choice for grazers",
+            "source_url": "https://en.wikipedia.org/wiki/Agrivoltaics"
+          },
+          {
+            "question": "What is Cropland?",
+            "options": [
+              "much more mobile and compact design",
+              "same type of land on which solar panels are the most efficient",
+              "statistics for a 100 watt Polycrystalline Solar Panel made by the same company as the Mono above",
+              "Photosphere, which unlike the upper atmospheric layers of the Sun is held by Sun’s gravity and represents more dense matter"
+            ],
+            "answer": "same type of land on which solar panels are the most efficient",
+            "source_url": "https://en.wikipedia.org/wiki/Agrivoltaics"
+          },
+          {
+            "question": "Which term is best described as measure of how far north or south you are, and varies from -90° (90° south) to +90° (90° north)?",
+            "options": [
+              "Below the Chromosphere",
+              "Latitude",
+              "Our own Sun",
+              "Each trough"
+            ],
+            "answer": "Latitude",
+            "source_url": "https://en.wikiversity.org/wiki/Introduction_to_solar_energy/Solar_resources_and_availability"
+          },
+          {
+            "question": "Which of the following best describes The longitude?",
+            "options": [
+              "German association of industrial energy consumers and self-generators",
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+              "solar installations intended to co-prioritize energy production and ecosystem services",
+              "first state to implement a takeback program"
+            ],
+            "answer": "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+            "source_url": "https://en.wikiversity.org/wiki/Introduction_to_solar_energy/Solar_resources_and_availability"
+          },
+          {
+            "question": "What is The shunt resistor?",
+            "options": [
+              "most common choice for grazers",
+              "coil of wire which converts electrical energy into thermal energy, producing a greater load on the wind turbine",
+              "idea for solar cells that are designed and engineered to be made from 200 mm, 300 mm, or 450 mm silicon wafers",
+              "a Raspberry Pi 3b+, 9W fold-able solar panel, lithium-ion rechargeable battery, and container to house it all"
+            ],
+            "answer": "coil of wire which converts electrical energy into thermal energy, producing a greater load on the wind turbine",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2011"
+          },
+          {
+            "question": "Which term is best described as display for functions such as: automatic lighting control, timers, test mode and controller mode?",
+            "options": [
+              "Attached to the controller",
+              "Below the Chromosphere",
+              "Then there",
+              "The only losses"
+            ],
+            "answer": "Attached to the controller",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2011"
+          },
+          {
+            "question": "Which of the following best describes The charging station?",
+            "options": [
+              "power source for almost all spacecraft ever launched",
+              "measure of how far north or south you are, and varies from -90° (90° south) to +90° (90° north)",
+              "coil of wire which converts electrical energy into thermal energy, producing a greater load on the wind turbine",
+              "a wall-mounted box and is easily accessible"
+            ],
+            "answer": "a wall-mounted box and is easily accessible",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2011"
+          },
+          {
+            "question": "What is Quartz?",
+            "options": [
+              "good source of very pure silicon dioxide, which can be smelted into elemental silicon in a furnace",
+              "a Raspberry Pi 3b+, 9W fold-able solar panel, lithium-ion rechargeable battery, and container to house it all",
+              "general categories that guide project design",
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)"
+            ],
+            "answer": "good source of very pure silicon dioxide, which can be smelted into elemental silicon in a furnace",
+            "source_url": "https://simple.wikipedia.org/wiki/Heterojunction_solar_cell"
+          },
+          {
+            "question": "Which term is best described as single curve, which can be made simply by bending a flat sheet of metal?",
+            "options": [
+              "Washington",
+              "Our own Sun",
+              "Each trough",
+              "Photovoltaic solar panels"
+            ],
+            "answer": "Each trough",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_cooker"
+          }
+        ]
       }
     }
   ],

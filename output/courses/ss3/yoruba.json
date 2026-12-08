@@ -115,7 +115,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as case, then the child will undergo an orisa initiation during adulthood, during which the person's ori inu becomes the spiritual vessel for that òrìṣà's àṣẹ?",
+            "options": [
+              "Yoruba iconoclasm",
+              "Yoruba Andabo",
+              "Oba (ruler)",
+              "If the latter"
+            ],
+            "answer": "If the latter",
+            "source_url": "https://en.wikipedia.org/wiki/A%E1%B9%A3%E1%BA%B9"
+          }
+        ]
       }
     },
     {
@@ -170,7 +182,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Cuban rumba ensemble founded in 1981 by conga drummer Pancho Quinto?",
+            "options": [
+              "Yoruba Andabo",
+              "Yoruba Pinto",
+              "Of note",
+              "Yoruba Sign Language"
+            ],
+            "answer": "Yoruba Andabo",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_Andabo"
+          }
+        ]
       }
     }
   ],

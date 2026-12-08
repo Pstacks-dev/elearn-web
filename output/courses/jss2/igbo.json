@@ -58,7 +58,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as pantheistic and polytheistic faith, having a strong central deity at its head?",
+            "options": [
+              "The Iyi-uwa",
+              "In many communities this",
+              "Odinani",
+              "The Alom Chi"
+            ],
+            "answer": "Odinani",
+            "source_url": "https://en.wikipedia.org/wiki/Odinani"
+          },
+          {
+            "question": "Which of the following best describes The other ontological category?",
+            "options": [
+              "number of Igbo who have illegally immigrated to Israel by simultaneously claiming to be Jews and Christians",
+              "symbol of morality who sanctioned omenala Igbo customs from which these moral and ethical behaviours are upheld in Igbo society",
+              "ndi mmadu, 'visible beings', which include ánụ́ animals, ósísí plants, and the final class ùrò which consists of elements, minerals and inanimate beings",
+              "month of the Ekeleke dance festival which emphasizes optimism, sustaining your belief in God through hardships and the coming of better days"
+            ],
+            "answer": "ndi mmadu, 'visible beings', which include ánụ́ animals, ósísí plants, and the final class ùrò which consists of elements, minerals and inanimate beings",
+            "source_url": "https://en.wikipedia.org/wiki/Odinani"
+          },
+          {
+            "question": "What is Okike?",
+            "options": [
+              "symbol of morality who sanctioned omenala Igbo customs from which these moral and ethical behaviours are upheld in Igbo society",
+              "event of \"Creation\", the Alusi are the lesser deities, Mmụọ are the spirits of the Ancestors and all other beings, and Uwa is the World",
+              "shrine or memorial a woman builds in honor of her ancestors",
+              "pantheistic and polytheistic faith, having a strong central deity at its head"
+            ],
+            "answer": "event of \"Creation\", the Alusi are the lesser deities, Mmụọ are the spirits of the Ancestors and all other beings, and Uwa is the World",
+            "source_url": "https://en.wikipedia.org/wiki/Odinani"
+          },
+          {
+            "question": "Which term is best described as stone that the ọgbanje's way of coming back to the human world and is also a way of finding its targeted family?",
+            "options": [
+              "The Iyi-uwa",
+              "In many communities this",
+              "Odinani",
+              "The other ontological category"
+            ],
+            "answer": "The Iyi-uwa",
+            "source_url": "https://en.wikipedia.org/wiki/Odinani"
+          },
+          {
+            "question": "Which of the following best describes Ala?",
+            "options": [
+              "symbol of morality who sanctioned omenala Igbo customs from which these moral and ethical behaviours are upheld in Igbo society",
+              "shrine or memorial a woman builds in honor of her ancestors",
+              "month of the Ekeleke dance festival which emphasizes optimism, sustaining your belief in God through hardships and the coming of better days",
+              "most prominent and worshipped Arusi, almost every Igbo village has a shrine dedicated to her called íhú Ala where large decisions are taken"
+            ],
+            "answer": "most prominent and worshipped Arusi, almost every Igbo village has a shrine dedicated to her called íhú Ala where large decisions are taken",
+            "source_url": "https://en.wikipedia.org/wiki/Odinani"
+          },
+          {
+            "question": "What is She?",
+            "options": [
+              "ndi mmadu, 'visible beings', which include ánụ́ animals, ósísí plants, and the final class ùrò which consists of elements, minerals and inanimate beings",
+              "symbol of morality who sanctioned omenala Igbo customs from which these moral and ethical behaviours are upheld in Igbo society",
+              "most prominent and worshipped Arusi, almost every Igbo village has a shrine dedicated to her called íhú Ala where large decisions are taken",
+              "shrine or memorial a woman builds in honor of her ancestors"
+            ],
+            "answer": "symbol of morality who sanctioned omenala Igbo customs from which these moral and ethical behaviours are upheld in Igbo society",
+            "source_url": "https://en.wikipedia.org/wiki/Odinani"
+          },
+          {
+            "question": "Which term is best described as number of Igbo who have illegally immigrated to Israel by simultaneously claiming to be Jews and Christians?",
+            "options": [
+              "Among them",
+              "She",
+              "Odinani",
+              "The Alom Chi"
+            ],
+            "answer": "Among them",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_Jews"
+          }
+        ]
       }
     },
     {
@@ -113,7 +191,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as month of the Ekeleke dance festival which emphasizes optimism, sustaining your belief in God through hardships and the coming of better days?",
+            "options": [
+              "Odinani",
+              "The other ontological category",
+              "In many communities this",
+              "The Iyi-uwa"
+            ],
+            "answer": "In many communities this",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_calendar"
+          },
+          {
+            "question": "Which of the following best describes The Alom Chi?",
+            "options": [
+              "number of Igbo who have illegally immigrated to Israel by simultaneously claiming to be Jews and Christians",
+              "event of \"Creation\", the Alusi are the lesser deities, Mmụọ are the spirits of the Ancestors and all other beings, and Uwa is the World",
+              "shrine or memorial a woman builds in honor of her ancestors",
+              "month of the Ekeleke dance festival which emphasizes optimism, sustaining your belief in God through hardships and the coming of better days"
+            ],
+            "answer": "shrine or memorial a woman builds in honor of her ancestors",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_calendar"
+          },
+          {
+            "question": "What is Things Fall Apart?",
+            "options": [
+              "novel written by Chinua Achebe",
+              "shrine or memorial a woman builds in honor of her ancestors",
+              "number of Igbo who have illegally immigrated to Israel by simultaneously claiming to be Jews and Christians",
+              "stone that the ọgbanje's way of coming back to the human world and is also a way of finding its targeted family"
+            ],
+            "answer": "novel written by Chinua Achebe",
+            "source_url": "https://simple.wikipedia.org/wiki/Things_Fall_Apart"
+          }
+        ]
       }
     },
     {

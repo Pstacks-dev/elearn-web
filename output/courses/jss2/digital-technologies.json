@@ -127,7 +127,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as language via which societies transact goods and services and coordinates?",
+            "options": [
+              "He explains that Money",
+              "Whereas social networking site",
+              "Since surveillance capitalism",
+              "Though this"
+            ],
+            "answer": "He explains that Money",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Finance"
+          },
+          {
+            "question": "Which of the following best describes The content that follows?",
+            "options": [
+              "any available source code program in the public domain that can be shared, used, or modified by anyone",
+              "public entity——people can access it anytime——and misrepresenting your experience, education or simply being inconsistent can damage your online credibility",
+              "synopsis of the subjects that will be explored in relation to privacy in information technology",
+              "prime example of a company that uses competitive intelligence"
+            ],
+            "answer": "synopsis of the subjects that will be explored in relation to privacy in information technology",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/The_Privacy_Chapter_:_Completed"
+          },
+          {
+            "question": "What is Below?",
+            "options": [
+              "machine learning algorithms that have recently become common in today’s business world as well as our daily lives",
+              "Privacy policy created by FTC in USA",
+              "that it is an enticing way to launder money or finance terrorist organizations",
+              "synopsis of the subjects that will be explored in relation to privacy in information technology"
+            ],
+            "answer": "Privacy policy created by FTC in USA",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/The_Privacy_Chapter_:_Completed"
+          },
+          {
+            "question": "Which term is best described as the content that one posts online?",
+            "options": [
+              "E-health",
+              "Below",
+              "All it needs",
+              "Social media"
+            ],
+            "answer": "Social media",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/The_Privacy_Chapter_:_Completed"
+          },
+          {
+            "question": "Which of the following best describes Whereas social networking site?",
+            "options": [
+              "violation of the rights secured by the owner of a patent, when someone makes an unauthorized use of anthers patent",
+              "medium via which a person can create relationships, communities, followers etc",
+              "very specific case, it is still one that dives deep into the ethics behind using automation",
+              "software that is not a subject if copyright"
+            ],
+            "answer": "medium via which a person can create relationships, communities, followers etc",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/The_Privacy_Chapter_:_Completed"
+          },
+          {
+            "question": "What is Social networking sites which?",
+            "options": [
+              "public entity——people can access it anytime——and misrepresenting your experience, education or simply being inconsistent can damage your online credibility",
+              "the collection and selling of personal data, a lot of sensitive information is abused by different corporations",
+              "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok",
+              "DAO attack that occurred in 2016, in which more than $50 million worth of Ether was stolen due to a flaw in smart contracts on the network of Ethereum"
+            ],
+            "answer": "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/The_Privacy_Chapter_:_Completed"
+          },
+          {
+            "question": "Which term is best described as the collection and selling of personal data, a lot of sensitive information is abused by different corporations?",
+            "options": [
+              "Since surveillance capitalism",
+              "Because IoT",
+              "Airlines",
+              "He explains that Money"
+            ],
+            "answer": "Since surveillance capitalism",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Surveillance_Capitalism"
+          },
+          {
+            "question": "Which of the following best describes Public Domain Software?",
+            "options": [
+              "the electronic health records EHR",
+              "medium via which a person can create relationships, communities, followers etc",
+              "software that is not a subject if copyright",
+              "value they create for human lives"
+            ],
+            "answer": "software that is not a subject if copyright",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Intellectual_Property"
+          },
+          {
+            "question": "What is Patent infringement?",
+            "options": [
+              "trustworthiness of the server performing biometric processes",
+              "the creation of fraudulent websites and emails by hackers who use social engineering tactics to make them seem genuine",
+              "violation of the rights secured by the owner of a patent, when someone makes an unauthorized use of anthers patent",
+              "machine learning algorithms that have recently become common in today’s business world as well as our daily lives"
+            ],
+            "answer": "violation of the rights secured by the owner of a patent, when someone makes an unauthorized use of anthers patent",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Intellectual_Property"
+          },
+          {
+            "question": "Which term is best described as any available source code program in the public domain that can be shared, used, or modified by anyone?",
+            "options": [
+              "Since surveillance capitalism",
+              "Phishing",
+              "Open source code",
+              "Telehealthcare"
+            ],
+            "answer": "Open source code",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Intellectual_Property_Issues"
+          },
+          {
+            "question": "Which of the following best describes Airlines?",
+            "options": [
+              "medium via which a person can create relationships, communities, followers etc",
+              "most prominent reason role in the increase in productivity",
+              "first federal safeguard for the patients’ health information",
+              "prime example of a company that uses competitive intelligence"
+            ],
+            "answer": "prime example of a company that uses competitive intelligence",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Intellectual_Property_Issues"
+          },
+          {
+            "question": "What is Business information systems?",
+            "options": [
+              "combination of hardware, software databases, networks, people and procedures",
+              "monitoring patients remotely",
+              "value they create for human lives",
+              "prime example of a company that uses competitive intelligence"
+            ],
+            "answer": "combination of hardware, software databases, networks, people and procedures",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Software_Quality"
+          }
+        ]
       }
     },
     {
@@ -248,7 +381,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as very specific case, it is still one that dives deep into the ethics behind using automation?",
+            "options": [
+              "Productivity",
+              "Social networking sites which",
+              "Though this",
+              "Social media"
+            ],
+            "answer": "Though this",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Automation_in_Software_Development"
+          },
+          {
+            "question": "Which of the following best describes Productivity?",
+            "options": [
+              "prime example of a company that uses competitive intelligence",
+              "the creation of fraudulent websites and emails by hackers who use social engineering tactics to make them seem genuine",
+              "amount of output produced per unit of input",
+              "any available source code program in the public domain that can be shared, used, or modified by anyone"
+            ],
+            "answer": "amount of output produced per unit of input",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Does_IT_Affect_Performance_In_The_Workplace%3F"
+          },
+          {
+            "question": "What is Innovation?",
+            "options": [
+              "real-time remote procedures of Telehealth such as cardiology, pathology, dermatology, surgery, and rehabilitation",
+              "amount of output produced per unit of input",
+              "most prominent reason role in the increase in productivity",
+              "machine learning algorithms that have recently become common in today’s business world as well as our daily lives"
+            ],
+            "answer": "most prominent reason role in the increase in productivity",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Does_IT_Affect_Performance_In_The_Workplace%3F"
+          },
+          {
+            "question": "Which term is best described as first federal safeguard for the patients’ health information?",
+            "options": [
+              "Open source code",
+              "The security standards",
+              "Remember your online presence",
+              "The measure"
+            ],
+            "answer": "The security standards",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/IT_and_Healthcare"
+          },
+          {
+            "question": "Which of the following best describes Telemedicine?",
+            "options": [
+              "real-time remote procedures of Telehealth such as cardiology, pathology, dermatology, surgery, and rehabilitation",
+              "prime example of a company that uses competitive intelligence",
+              "medium via which a person can create relationships, communities, followers etc",
+              "synopsis of the subjects that will be explored in relation to privacy in information technology"
+            ],
+            "answer": "real-time remote procedures of Telehealth such as cardiology, pathology, dermatology, surgery, and rehabilitation",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/IT_and_Healthcare"
+          },
+          {
+            "question": "What is Telehealthcare?",
+            "options": [
+              "violation of the rights secured by the owner of a patent, when someone makes an unauthorized use of anthers patent",
+              "prime example of a company that uses competitive intelligence",
+              "monitoring patients remotely",
+              "trustworthiness of the server performing biometric processes"
+            ],
+            "answer": "monitoring patients remotely",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/IT_and_Healthcare"
+          },
+          {
+            "question": "Which term is best described as the electronic health records EHR?",
+            "options": [
+              "E-health",
+              "Here",
+              "This also",
+              "Since surveillance capitalism"
+            ],
+            "answer": "E-health",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/IT_and_Healthcare"
+          },
+          {
+            "question": "Which of the following best describes All it needs?",
+            "options": [
+              "rules of the game and it is good to go",
+              "any available source code program in the public domain that can be shared, used, or modified by anyone",
+              "the content that one posts online",
+              "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok"
+            ],
+            "answer": "rules of the game and it is good to go",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Consumer_AI"
+          },
+          {
+            "question": "What is This really?",
+            "options": [
+              "the content that one posts online",
+              "type of virus that encrypts the victim's files and demands money in exchange for the decryption key",
+              "synopsis of the subjects that will be explored in relation to privacy in information technology",
+              "anything that talks or moves"
+            ],
+            "answer": "anything that talks or moves",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/AI_Dilemma_and_Taxation"
+          },
+          {
+            "question": "Which term is best described as machine learning algorithms that have recently become common in today’s business world as well as our daily lives?",
+            "options": [
+              "One notorious instance",
+              "Innovation",
+              "Telehealthcare",
+              "This work"
+            ],
+            "answer": "This work",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/AI_Dilemma_and_Taxation"
+          },
+          {
+            "question": "Which of the following best describes The measure?",
+            "options": [
+              "value they create for human lives",
+              "very specific case, it is still one that dives deep into the ethics behind using automation",
+              "the creation of fraudulent websites and emails by hackers who use social engineering tactics to make them seem genuine",
+              "monitoring patients remotely"
+            ],
+            "answer": "value they create for human lives",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/100_Year_Study"
+          },
+          {
+            "question": "What is Another risk factor?",
+            "options": [
+              "trustworthiness of the server performing biometric processes",
+              "that it is an enticing way to launder money or finance terrorist organizations",
+              "the offline storage of cryptocurrencies in order to prevent unauthorized access or hacking attempts",
+              "synopsis of the subjects that will be explored in relation to privacy in information technology"
+            ],
+            "answer": "trustworthiness of the server performing biometric processes",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Artificial_Intelligence"
+          },
+          {
+            "question": "Which term is best described as relatively new concept with a large array of manufacturers, consumers have a great deal of choice when purchasing internet-capable electronics?",
+            "options": [
+              "Patent infringement",
+              "The content that follows",
+              "Because IoT",
+              "He explains that Money"
+            ],
+            "answer": "Because IoT",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Internet_of_Things_%28IoT%29"
+          }
+        ]
       }
     },
     {
@@ -369,7 +646,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as that it is an enticing way to launder money or finance terrorist organizations?",
+            "options": [
+              "All it needs",
+              "This approach",
+              "This also",
+              "One notorious instance"
+            ],
+            "answer": "This also",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cryptocurrency_Overview"
+          },
+          {
+            "question": "Which of the following best describes Phishing?",
+            "options": [
+              "the creation of fraudulent websites and emails by hackers who use social engineering tactics to make them seem genuine",
+              "value they create for human lives",
+              "trustworthiness of the server performing biometric processes",
+              "machine learning algorithms that have recently become common in today’s business world as well as our daily lives"
+            ],
+            "answer": "the creation of fraudulent websites and emails by hackers who use social engineering tactics to make them seem genuine",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cryptocurrency_Overview"
+          },
+          {
+            "question": "What is One notorious instance?",
+            "options": [
+              "that it is an enticing way to launder money or finance terrorist organizations",
+              "synopsis of the subjects that will be explored in relation to privacy in information technology",
+              "type of virus that encrypts the victim's files and demands money in exchange for the decryption key",
+              "DAO attack that occurred in 2016, in which more than $50 million worth of Ether was stolen due to a flaw in smart contracts on the network of Ethereum"
+            ],
+            "answer": "DAO attack that occurred in 2016, in which more than $50 million worth of Ether was stolen due to a flaw in smart contracts on the network of Ethereum",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Blockchain"
+          },
+          {
+            "question": "Which term is best described as type of virus that encrypts the victim's files and demands money in exchange for the decryption key?",
+            "options": [
+              "Ransomware Ransomware",
+              "Social media",
+              "Phishing",
+              "Patent infringement"
+            ],
+            "answer": "Ransomware Ransomware",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Usage_of_Cryptocurrency_in_Illegal_Transactions"
+          },
+          {
+            "question": "Which of the following best describes This also?",
+            "options": [
+              "Privacy policy created by FTC in USA",
+              "that it is an enticing way to launder money or finance terrorist organizations",
+              "value they create for human lives",
+              "language via which societies transact goods and services and coordinates"
+            ],
+            "answer": "that it is an enticing way to launder money or finance terrorist organizations",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Usage_of_Cryptocurrency_in_Illegal_Transactions"
+          },
+          {
+            "question": "What is Phishing?",
+            "options": [
+              "most prominent reason role in the increase in productivity",
+              "amount of output produced per unit of input",
+              "the creation of fraudulent websites and emails by hackers who use social engineering tactics to make them seem genuine",
+              "real-time remote procedures of Telehealth such as cardiology, pathology, dermatology, surgery, and rehabilitation"
+            ],
+            "answer": "the creation of fraudulent websites and emails by hackers who use social engineering tactics to make them seem genuine",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Security_Risks_and_Precautions"
+          },
+          {
+            "question": "Which term is best described as the offline storage of cryptocurrencies in order to prevent unauthorized access or hacking attempts?",
+            "options": [
+              "The content that follows",
+              "This approach",
+              "The security standards",
+              "He explains that Money"
+            ],
+            "answer": "This approach",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Security_Risks_and_Precautions"
+          },
+          {
+            "question": "Which of the following best describes Remember your online presence?",
+            "options": [
+              "DAO attack that occurred in 2016, in which more than $50 million worth of Ether was stolen due to a flaw in smart contracts on the network of Ethereum",
+              "public entity——people can access it anytime——and misrepresenting your experience, education or simply being inconsistent can damage your online credibility",
+              "language via which societies transact goods and services and coordinates",
+              "that it is an enticing way to launder money or finance terrorist organizations"
+            ],
+            "answer": "public entity——people can access it anytime——and misrepresenting your experience, education or simply being inconsistent can damage your online credibility",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Social_Networking_and_Business"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "machine learning algorithms that have recently become common in today’s business world as well as our daily lives",
+              "trustworthiness of the server performing biometric processes",
+              "public entity——people can access it anytime——and misrepresenting your experience, education or simply being inconsistent can damage your online credibility",
+              "few of the major ones and their differences in relation to the workplace: ## The difference in the Various Social Media Platforms"
+            ],
+            "answer": "few of the major ones and their differences in relation to the workplace: ## The difference in the Various Social Media Platforms",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Social_Networking_and_Business"
+          }
+        ]
       }
     }
   ],

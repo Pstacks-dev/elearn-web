@@ -128,7 +128,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as organisation which sets the maximum size of membership as one?",
+            "options": [
+              "Here",
+              "Shading",
+              "A single person association",
+              "A life drawing"
+            ],
+            "answer": "A single person association",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Single_person_association"
+          },
+          {
+            "question": "Which of the following best describes One example?",
+            "options": [
+              "organisation which sets the maximum size of membership as one",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "Corporation sole which has often been used as regards church property",
+              "art of adding surface textures and shadows to show the visual qualities of a building more realistically"
+            ],
+            "answer": "Corporation sole which has often been used as regards church property",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Single_person_association"
+          },
+          {
+            "question": "What is Following?",
+            "options": [
+              "designs made on the back of an envelope or on a napkin",
+              "two dimensionial x/y vector editor, there is no 'z' axis within Inkscape",
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+              "application of Graphics code to draw a circle just to whet your appetite"
+            ],
+            "answer": "application of Graphics code to draw a circle just to whet your appetite",
+            "source_url": "https://en.wikibooks.org/wiki/Java_Programming/Graphics/Drawing_shapes"
+          },
+          {
+            "question": "Which term is best described as information that adheres to a single instance of the Graphics class?",
+            "options": [
+              "A popular modern technique",
+              "A national emblem",
+              "An engineering drawing",
+              "The graphics context"
+            ],
+            "answer": "The graphics context",
+            "source_url": "https://en.wikibooks.org/wiki/Java_Programming/Graphics/Drawing_shapes"
+          },
+          {
+            "question": "Which of the following best describes Shading?",
+            "options": [
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+              "process of adding value to create an illusion of form, most importantly the light in a drawing",
+              "little misleading, since while it is able to render bezier paths, it can also handle a variety of shapes including rectangles, circles, lines and polygons",
+              "type of visual art that is usually drawn based on real things"
+            ],
+            "answer": "process of adding value to create an illusion of form, most importantly the light in a drawing",
+            "source_url": "https://simple.wikipedia.org/wiki/Drawing"
+          },
+          {
+            "question": "What is An engineering drawing?",
+            "options": [
+              "point where the eye is located",
+              "type of axonometric projection",
+              "information that adheres to a single instance of the Graphics class",
+              "type of technical drawing"
+            ],
+            "answer": "type of technical drawing",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which term is best described as requirement is typically specified?",
+            "options": [
+              "First-angle projection",
+              "Only the information that",
+              "A cartoon",
+              "Because it"
+            ],
+            "answer": "Only the information that",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which of the following best describes Producing drawings usually?",
+            "options": [
+              "creating an original that is then reproduced, generating multiple copies to be distributed to the shop floor, vendors, company archives, and so on",
+              "outline of the object, and fill is the area inside the object",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "type of \"cartoon\" that is published in newspapers, but they are usually just called \"comic strips\""
+            ],
+            "answer": "creating an original that is then reproduced, generating multiple copies to be distributed to the shop floor, vendors, company archives, and so on",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "What is Coordinate dimensioning?",
+            "options": [
+              "designs made on the back of an envelope or on a napkin",
+              "defining all points, lines, planes, and profiles in terms of Cartesian coordinates, with a common origin",
+              "outline of the object, and fill is the area inside the object",
+              "process of adding value to create an illusion of form, most importantly the light in a drawing"
+            ],
+            "answer": "defining all points, lines, planes, and profiles in terms of Cartesian coordinates, with a common origin",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which term is best described as ISO standard and is primarily used in Europe?",
+            "options": [
+              "First-angle projection",
+              "One example",
+              "The graphics context",
+              "Technical drawings"
+            ],
+            "answer": "First-angle projection",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which of the following best describes Isometric projection?",
+            "options": [
+              "art of adding surface textures and shadows to show the visual qualities of a building more realistically",
+              "type of axonometric projection",
+              "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward",
+              "organisation which sets the maximum size of membership as one"
+            ],
+            "answer": "type of axonometric projection",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "What is Scale?",
+            "options": [
+              "nuanced subject in the use of engineering drawings",
+              "drawing, shape, or an object that represents an idea, object, or amount of something",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "ISO standard and is primarily used in Europe"
+            ],
+            "answer": "nuanced subject in the use of engineering drawings",
+            "source_url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+          },
+          {
+            "question": "Which term is best described as two dimensionial x/y vector editor, there is no 'z' axis within Inkscape?",
+            "options": [
+              "A sectional elevation",
+              "Wire drawing",
+              "Inkscape",
+              "Google drawings"
+            ],
+            "answer": "Inkscape",
+            "source_url": "https://en.wikibooks.org/wiki/A_Guide_to_Inkscape/Shape_Tools"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "use of a charcoal stick, prepared from special vines, and a rougher form of paper",
+              "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward",
+              "combination of keys to support the outer handle edits: Ctrl+Drag the outer handle to roll/unroll spiral and snap angle",
+              "type of visual art that is usually drawn based on real things"
+            ],
+            "answer": "combination of keys to support the outer handle edits: Ctrl+Drag the outer handle to roll/unroll spiral and snap angle",
+            "source_url": "https://en.wikibooks.org/wiki/A_Guide_to_Inkscape/Shape_Tools"
+          },
+          {
+            "question": "What is The stroke?",
+            "options": [
+              "free website with a lot of web pages",
+              "process of adding value to create an illusion of form, most importantly the light in a drawing",
+              "outline of the object, and fill is the area inside the object",
+              "type of \"cartoon\" that is published in newspapers, but they are usually just called \"comic strips\""
+            ],
+            "answer": "outline of the object, and fill is the area inside the object",
+            "source_url": "https://en.wikibooks.org/wiki/A_Guide_to_Inkscape/Shape_Tools"
+          }
+        ]
       }
     },
     {
@@ -251,7 +417,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as universal way of communicating complex mechanical concepts?",
+            "options": [
+              "Aerial perspective",
+              "Comic strips",
+              "A popular modern technique",
+              "Technical drawings"
+            ],
+            "answer": "Technical drawings",
+            "source_url": "https://simple.wikipedia.org/wiki/Technical_drawing"
+          },
+          {
+            "question": "Which of the following best describes A sectional elevation?",
+            "options": [
+              "designs made on the back of an envelope or on a napkin",
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+              "art of adding surface textures and shadows to show the visual qualities of a building more realistically"
+            ],
+            "answer": "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          },
+          {
+            "question": "What is Aerial perspective?",
+            "options": [
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "type of visual art that is usually drawn based on real things",
+              "creating an original that is then reproduced, generating multiple copies to be distributed to the shop floor, vendors, company archives, and so on",
+              "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward"
+            ],
+            "answer": "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          },
+          {
+            "question": "Which term is best described as designs made on the back of an envelope or on a napkin?",
+            "options": [
+              "Architectural legend often",
+              "Here",
+              "Wire drawing",
+              "Rendering"
+            ],
+            "answer": "Architectural legend often",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          },
+          {
+            "question": "Which of the following best describes Rendering?",
+            "options": [
+              "art of adding surface textures and shadows to show the visual qualities of a building more realistically",
+              "parable about the end of the age, a modern interpretation can be considered, with the net representing the Internet",
+              "drawing of the human figure, traditionally nude, from observation of a live model",
+              "defining all points, lines, planes, and profiles in terms of Cartesian coordinates, with a common origin"
+            ],
+            "answer": "art of adding surface textures and shadows to show the visual qualities of a building more realistically",
+            "source_url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+          },
+          {
+            "question": "What is Its name?",
+            "options": [
+              "technique in painting that indicates distance by approximating the effect of the atmosphere on distant objects",
+              "metalworking process used to reduce the cross-section of a wire by pulling the wire through one or more dies",
+              "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward",
+              "little misleading, since while it is able to render bezier paths, it can also handle a variety of shapes including rectangles, circles, lines and polygons"
+            ],
+            "answer": "little misleading, since while it is able to render bezier paths, it can also handle a variety of shapes including rectangles, circles, lines and polygons",
+            "source_url": "https://en.wikibooks.org/wiki/Programming_Mac_OS_X_with_Cocoa_for_Beginners/Graphics_-_Drawing_with_Quartz"
+          },
+          {
+            "question": "Which term is best described as point where the eye is located?",
+            "options": [
+              "Architectural legend often",
+              "Google drawings",
+              "Only the information that",
+              "The point Z"
+            ],
+            "answer": "The point Z",
+            "source_url": "https://en.wikiversity.org/wiki/GeoGebra/Perspective_Drawing_on_Mirror"
+          },
+          {
+            "question": "Which of the following best describes Because it?",
+            "options": [
+              "organisation which sets the maximum size of membership as one",
+              "Corporation sole which has often been used as regards church property",
+              "parable about the end of the age, a modern interpretation can be considered, with the net representing the Internet",
+              "creating an original that is then reproduced, generating multiple copies to be distributed to the shop floor, vendors, company archives, and so on"
+            ],
+            "answer": "parable about the end of the age, a modern interpretation can be considered, with the net representing the Internet",
+            "source_url": "https://simple.wikipedia.org/wiki/Parable_of_Drawing_in_the_Net"
+          },
+          {
+            "question": "What is A life drawing?",
+            "options": [
+              "symbol for a certain country",
+              "art of adding surface textures and shadows to show the visual qualities of a building more realistically",
+              "drawing of the human figure, traditionally nude, from observation of a live model",
+              "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward"
+            ],
+            "answer": "drawing of the human figure, traditionally nude, from observation of a live model",
+            "source_url": "https://en.wikipedia.org/wiki/Figure_drawing"
+          },
+          {
+            "question": "Which term is best described as use of a charcoal stick, prepared from special vines, and a rougher form of paper?",
+            "options": [
+              "Comic strips",
+              "An engineering drawing",
+              "Here",
+              "A popular modern technique"
+            ],
+            "answer": "A popular modern technique",
+            "source_url": "https://en.wikipedia.org/wiki/Figure_drawing"
+          },
+          {
+            "question": "Which of the following best describes Matisse?",
+            "options": [
+              "parable about the end of the age, a modern interpretation can be considered, with the net representing the Internet",
+              "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward",
+              "artist known to have worked in this way",
+              "requirement is typically specified"
+            ],
+            "answer": "artist known to have worked in this way",
+            "source_url": "https://en.wikipedia.org/wiki/Figure_drawing"
+          },
+          {
+            "question": "What is A classic example?",
+            "options": [
+              "requirement is typically specified",
+              "metalworking process used to reduce the cross-section of a wire by pulling the wire through one or more dies",
+              "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward",
+              "organisation which sets the maximum size of membership as one"
+            ],
+            "answer": "character's eye being omitted behind glasses or hair to symbolise that the character is shy or socially awkward",
+            "source_url": "https://en.wikiversity.org/wiki/Stylized_drawing"
+          },
+          {
+            "question": "Which term is best described as free website with a lot of web pages?",
+            "options": [
+              "Coordinate dimensioning",
+              "A symbol",
+              "Google drawings",
+              "Aerial perspective"
+            ],
+            "answer": "Google drawings",
+            "source_url": "https://simple.wikipedia.org/wiki/Google_Drawings"
+          }
+        ]
       }
     },
     {
@@ -377,7 +687,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as type of visual art that is usually drawn based on real things?",
+            "options": [
+              "Comic strips",
+              "First-angle projection",
+              "A cartoon",
+              "The point Z"
+            ],
+            "answer": "A cartoon",
+            "source_url": "https://simple.wikipedia.org/wiki/Cartoon"
+          },
+          {
+            "question": "Which of the following best describes Comic strips?",
+            "options": [
+              "type of \"cartoon\" that is published in newspapers, but they are usually just called \"comic strips\"",
+              "designs made on the back of an envelope or on a napkin",
+              "two dimensionial x/y vector editor, there is no 'z' axis within Inkscape",
+              "use of a charcoal stick, prepared from special vines, and a rougher form of paper"
+            ],
+            "answer": "type of \"cartoon\" that is published in newspapers, but they are usually just called \"comic strips\"",
+            "source_url": "https://simple.wikipedia.org/wiki/Cartoon"
+          },
+          {
+            "question": "What is Wire drawing?",
+            "options": [
+              "nuanced subject in the use of engineering drawings",
+              "point where the eye is located",
+              "information that adheres to a single instance of the Graphics class",
+              "metalworking process used to reduce the cross-section of a wire by pulling the wire through one or more dies"
+            ],
+            "answer": "metalworking process used to reduce the cross-section of a wire by pulling the wire through one or more dies",
+            "source_url": "https://en.wikipedia.org/wiki/Wire_drawing"
+          },
+          {
+            "question": "Which term is best described as drawing, shape, or an object that represents an idea, object, or amount of something?",
+            "options": [
+              "Architectural legend often",
+              "A national emblem",
+              "A symbol",
+              "Aerial perspective"
+            ],
+            "answer": "A symbol",
+            "source_url": "https://simple.wikipedia.org/wiki/Symbol"
+          },
+          {
+            "question": "Which of the following best describes A national emblem?",
+            "options": [
+              "combination of a cross section and elevations of other parts of a building seen beyond the section plane",
+              "outline of the object, and fill is the area inside the object",
+              "symbol for a certain country",
+              "parable about the end of the age, a modern interpretation can be considered, with the net representing the Internet"
+            ],
+            "answer": "symbol for a certain country",
+            "source_url": "https://simple.wikipedia.org/wiki/Symbol"
+          }
+        ]
       }
     }
   ],

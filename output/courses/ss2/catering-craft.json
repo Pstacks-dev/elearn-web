@@ -124,7 +124,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as nice golden brown you'll get your brilliant peanut butter colour?",
+            "options": [
+              "Since our frame",
+              "Once the flour",
+              "It also",
+              "Improved cook stoves"
+            ],
+            "answer": "Once the flour",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Roux"
+          },
+          {
+            "question": "Which of the following best describes The process?",
+            "options": [
+              "the heating, cooling, freezing, blending, etc",
+              "that we started the test when there was already wood burning",
+              "same for the oil, get it hot, then add in the flour in equal amounts",
+              "complex procedure which needs a broad understanding of many issues"
+            ],
+            "answer": "same for the oil, get it hot, then add in the flour in equal amounts",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Roux"
+          },
+          {
+            "question": "What is Remember that cooking?",
+            "options": [
+              "only one which suits this dish",
+              "lot like playing, but you get to eat the mud pies ..",
+              "complex procedure which needs a broad understanding of many issues",
+              "major part of the cuisine, playing different roles regionally and nationally"
+            ],
+            "answer": "lot like playing, but you get to eat the mud pies ..",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Roux"
+          },
+          {
+            "question": "Which term is best described as stoves using a fuel, usually solid?",
+            "options": [
+              "Remember that cooking",
+              "This page",
+              "A cartouche",
+              "One such resource"
+            ],
+            "answer": "This page",
+            "source_url": "https://www.appropedia.org/Improved_solid_biofuel_stoves"
+          },
+          {
+            "question": "Which of the following best describes Improving a stove design?",
+            "options": [
+              "heating oil so that it polymerizes and binds to the pan",
+              "complex procedure which needs a broad understanding of many issues",
+              "interesting shape with some amazing qualities",
+              "same for the oil, get it hot, then add in the flour in equal amounts"
+            ],
+            "answer": "complex procedure which needs a broad understanding of many issues",
+            "source_url": "https://www.appropedia.org/Improved_solid_biofuel_stoves"
+          },
+          {
+            "question": "What is Cheese and wine?",
+            "options": [
+              "attempt to address the negative environmental and social effects of the three rock fire",
+              "list of instructions that shows how to prepare or make something such as a food dish",
+              "major part of the cuisine, playing different roles regionally and nationally",
+              "umbrella, we searched far and wide for one that had the right size, shape, and shaft"
+            ],
+            "answer": "major part of the cuisine, playing different roles regionally and nationally",
+            "source_url": "https://simple.wikipedia.org/wiki/French_food"
+          },
+          {
+            "question": "Which term is best described as common kitchen appliance in households and kitchens and are popular for reheating previously cooked foods and cooking a variety of different foods?",
+            "options": [
+              "This process",
+              "Microwave ovens",
+              "A recipe",
+              "The kitchen"
+            ],
+            "answer": "Microwave ovens",
+            "source_url": "https://en.wikipedia.org/wiki/Microwave_oven"
+          },
+          {
+            "question": "Which of the following best describes Microwaves?",
+            "options": [
+              "stoves using a fuel, usually solid",
+              "room in the house where food is cooked",
+              "umbrella, we searched far and wide for one that had the right size, shape, and shaft",
+              "form of non-ionizing electromagnetic radiation with a frequency between 300 MHz and 300 GHz"
+            ],
+            "answer": "form of non-ionizing electromagnetic radiation with a frequency between 300 MHz and 300 GHz",
+            "source_url": "https://en.wikipedia.org/wiki/Microwave_oven"
+          },
+          {
+            "question": "What is This process?",
+            "options": [
+              "only one which suits this dish",
+              "major part of the cuisine, playing different roles regionally and nationally",
+              "form of non-ionizing electromagnetic radiation with a frequency between 300 MHz and 300 GHz",
+              "heating oil so that it polymerizes and binds to the pan"
+            ],
+            "answer": "heating oil so that it polymerizes and binds to the pan",
+            "source_url": "https://en.wikibooks.org/wiki/Backpack_Camping_and_Woodland_Survival/Skills/Cooking/Cast_Iron"
+          },
+          {
+            "question": "Which term is best described as room in the house where food is cooked?",
+            "options": [
+              "Since our frame",
+              "This process",
+              "The kitchen",
+              "Improving a stove design"
+            ],
+            "answer": "The kitchen",
+            "source_url": "https://simple.wikipedia.org/wiki/Kitchen"
+          }
+        ]
       }
     },
     {
@@ -245,7 +356,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as best article for frying, but it is very expensive, and bad oil spoils every thing that is dressed with it?",
+            "options": [
+              "Microwave ovens",
+              "Kosher",
+              "Olive oil",
+              "Microwaves"
+            ],
+            "answer": "Olive oil",
+            "source_url": "https://en.wikibooks.org/wiki/Backpack_Camping_and_Woodland_Survival/Skills/Cooking/Best_Practices"
+          },
+          {
+            "question": "Which of the following best describes Apple-sauce?",
+            "options": [
+              "only one which suits this dish",
+              "umbrella, we searched far and wide for one that had the right size, shape, and shaft",
+              "nice golden brown you'll get your brilliant peanut butter colour",
+              "that we started the test when there was already wood burning"
+            ],
+            "answer": "only one which suits this dish",
+            "source_url": "https://en.wikibooks.org/wiki/Backpack_Camping_and_Woodland_Survival/Skills/Cooking/Best_Practices"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "appropriate technology visionary who, among many other things, converts commonly found items into solar cookers",
+              "the heating, cooling, freezing, blending, etc",
+              "complex procedure which needs a broad understanding of many issues",
+              "piece of parchment paper cut into a disk that is used to cover food during cooking"
+            ],
+            "answer": "the heating, cooling, freezing, blending, etc",
+            "source_url": "https://en.wikiversity.org/wiki/Student_Projects/Chemistry_in_cooking"
+          },
+          {
+            "question": "Which term is best described as cooking pineapple, the fruits are larger and they give a better yield of juice?",
+            "options": [
+              "A recipe",
+              "Kewpine",
+              "Microwaves",
+              "The process"
+            ],
+            "answer": "Kewpine",
+            "source_url": "https://www.appropedia.org/Practical_Action/Pineapple_jam"
+          },
+          {
+            "question": "Which of the following best describes Improved cook stoves?",
+            "options": [
+              "restaurant listings on (easy.co.il/en/list/Restaurants-and-Fast-Food) which allows searches in English or Hebrew across various cities",
+              "attempt to address the negative environmental and social effects of the three rock fire",
+              "only one which suits this dish",
+              "same for the oil, get it hot, then add in the flour in equal amounts"
+            ],
+            "answer": "attempt to address the negative environmental and social effects of the three rock fire",
+            "source_url": "https://www.appropedia.org/CCAT_rocket_stove"
+          },
+          {
+            "question": "What is Hot start?",
+            "options": [
+              "that we started the test when there was already wood burning",
+              "same for the oil, get it hot, then add in the flour in equal amounts",
+              "complex procedure which needs a broad understanding of many issues",
+              "depth of the dish, and x measures the distance from the center axis to the maximum circumference of the dish"
+            ],
+            "answer": "that we started the test when there was already wood burning",
+            "source_url": "https://www.appropedia.org/CCAT_rocket_stove"
+          }
+        ]
       }
     },
     {
@@ -368,7 +546,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as that which is prepared in accordance with Jewish Law?",
+            "options": [
+              "The paraboloid",
+              "This process",
+              "Kosher",
+              "One such resource"
+            ],
+            "answer": "Kosher",
+            "source_url": "https://en.wikibooks.org/wiki/Judaism/Jewish_Cooking"
+          },
+          {
+            "question": "Which of the following best describes One such resource?",
+            "options": [
+              "restaurant listings on (easy.co.il/en/list/Restaurants-and-Fast-Food) which allows searches in English or Hebrew across various cities",
+              "the heating, cooling, freezing, blending, etc",
+              "piece of parchment paper cut into a disk that is used to cover food during cooking",
+              "interesting shape with some amazing qualities"
+            ],
+            "answer": "restaurant listings on (easy.co.il/en/list/Restaurants-and-Fast-Food) which allows searches in English or Hebrew across various cities",
+            "source_url": "https://en.wikibooks.org/wiki/Judaism/Jewish_Cooking"
+          },
+          {
+            "question": "What is The paraboloid?",
+            "options": [
+              "interesting shape with some amazing qualities",
+              "list of instructions that shows how to prepare or make something such as a food dish",
+              "attempt to address the negative environmental and social effects of the three rock fire",
+              "same for the oil, get it hot, then add in the flour in equal amounts"
+            ],
+            "answer": "interesting shape with some amazing qualities",
+            "source_url": "https://www.appropedia.org/Aleiha%27s_parabolic_solar_cooker"
+          },
+          {
+            "question": "Which term is best described as depth of the dish, and x measures the distance from the center axis to the maximum circumference of the dish?",
+            "options": [
+              "The variable y",
+              "Kewpine",
+              "Once the flour",
+              "Since our frame"
+            ],
+            "answer": "The variable y",
+            "source_url": "https://www.appropedia.org/Aleiha%27s_parabolic_solar_cooker"
+          },
+          {
+            "question": "Which of the following best describes A recipe?",
+            "options": [
+              "list of instructions that shows how to prepare or make something such as a food dish",
+              "piece of parchment paper cut into a disk that is used to cover food during cooking",
+              "only one which suits this dish",
+              "major part of the cuisine, playing different roles regionally and nationally"
+            ],
+            "answer": "list of instructions that shows how to prepare or make something such as a food dish",
+            "source_url": "https://simple.wikipedia.org/wiki/Recipe"
+          },
+          {
+            "question": "What is A cartouche?",
+            "options": [
+              "piece of parchment paper cut into a disk that is used to cover food during cooking",
+              "best article for frying, but it is very expensive, and bad oil spoils every thing that is dressed with it",
+              "heating oil so that it polymerizes and binds to the pan",
+              "lot like playing, but you get to eat the mud pies .."
+            ],
+            "answer": "piece of parchment paper cut into a disk that is used to cover food during cooking",
+            "source_url": "https://en.wikipedia.org/wiki/Cartouche_(cooking)"
+          },
+          {
+            "question": "Which term is best described as appropriate technology visionary who, among many other things, converts commonly found items into solar cookers?",
+            "options": [
+              "Olive oil",
+              "Once the flour",
+              "Bart",
+              "The variable y"
+            ],
+            "answer": "Bart",
+            "source_url": "https://www.appropedia.org/How_to_make_a_%22Sunbrella%22_solar_cooker"
+          },
+          {
+            "question": "Which of the following best describes Since our frame?",
+            "options": [
+              "cooking pineapple, the fruits are larger and they give a better yield of juice",
+              "major part of the cuisine, playing different roles regionally and nationally",
+              "interesting shape with some amazing qualities",
+              "umbrella, we searched far and wide for one that had the right size, shape, and shaft"
+            ],
+            "answer": "umbrella, we searched far and wide for one that had the right size, shape, and shaft",
+            "source_url": "https://www.appropedia.org/How_to_make_a_%22Sunbrella%22_solar_cooker"
+          }
+        ]
       }
     }
   ],

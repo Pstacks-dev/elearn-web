@@ -124,7 +124,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as agricultural practice of breeding and raising livestock?",
+            "options": [
+              "Greenhouse cultivation",
+              "Agriculture",
+              "DOI Although this paper",
+              "Animal science"
+            ],
+            "answer": "Animal science",
+            "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry"
+          },
+          {
+            "question": "Which of the following best describes Their meat?",
+            "options": [
+              "cultivation of animals, plants, fungi and other life forms for food, fiber, and other products used to sustain life",
+              "rich source of dietary protein",
+              "method to reduce these problems and will be discussed later",
+              "rain-fed rice production, its central idea also applies to maize production in KZN; i.e"
+            ],
+            "answer": "rich source of dietary protein",
+            "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry"
+          },
+          {
+            "question": "What is Their meat?",
+            "options": [
+              "Department of Water and Sanitation regulations regarding use of surface water",
+              "rich source of dietary protein",
+              "cultivation of animals, plants, fungi and other life forms for food, fiber, and other products used to sustain life",
+              "method to reduce these problems and will be discussed later"
+            ],
+            "answer": "rich source of dietary protein",
+            "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry"
+          }
+        ]
       }
     },
     {
@@ -245,7 +279,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as rain-fed rice production, its central idea also applies to maize production in KZN; i.e?",
+            "options": [
+              "The following",
+              "DOI Although this paper",
+              "Their meat",
+              "The frost-free period"
+            ],
+            "answer": "DOI Although this paper",
+            "source_url": "https://en.wikiversity.org/wiki/Crop_production_in_KwaZulu-Natal/Climate-smart_Agriculture"
+          },
+          {
+            "question": "Which of the following best describes This document?",
+            "options": [
+              "method to reduce these problems and will be discussed later",
+              "Department of Water and Sanitation regulations regarding use of surface water",
+              "important example, and served as the cradle of the Ancient Egyptian civilisation",
+              "guide to sources of information that may help smallholders in KwaZulu-Natal (South Africa) to produce crops and vegetables without expensive inputs"
+            ],
+            "answer": "guide to sources of information that may help smallholders in KwaZulu-Natal (South Africa) to produce crops and vegetables without expensive inputs",
+            "source_url": "https://en.wikiversity.org/wiki/Crop_production_in_KwaZulu-Natal/Information_for_smallholders"
+          },
+          {
+            "question": "What is This document?",
+            "options": [
+              "attempt to show what locally relevant information is available, and where it can be found (mostly on the world-wide web)",
+              "example of intensive commercial farming",
+              "environment friendly methods of farming that allow the production of crops or livestock without causing damage to human or natural systems",
+              "method to reduce these problems and will be discussed later"
+            ],
+            "answer": "attempt to show what locally relevant information is available, and where it can be found (mostly on the world-wide web)",
+            "source_url": "https://en.wikiversity.org/wiki/Crop_production_in_KwaZulu-Natal/Information_for_smallholders"
+          },
+          {
+            "question": "Which term is best described as Department of Water and Sanitation regulations regarding use of surface water?",
+            "options": [
+              "The following",
+              "PDF These",
+              "Growing fruit",
+              "The yield"
+            ],
+            "answer": "PDF These",
+            "source_url": "https://en.wikiversity.org/wiki/Crop_production_in_KwaZulu-Natal/Information_for_smallholders"
+          },
+          {
+            "question": "Which of the following best describes The STM?",
+            "options": [
+              "collection of locally relevant, and easy to use, soil analyses procedures that would be selected by each area where the program is implemented",
+              "list of secretaries of agriculture, since the creation of the office in 1889",
+              "method to reduce these problems and will be discussed later",
+              "amount of food grown on a given amount of land, and it is often low"
+            ],
+            "answer": "collection of locally relevant, and easy to use, soil analyses procedures that would be selected by each area where the program is implemented",
+            "source_url": "https://en.wikiversity.org/wiki/Crop_production_in_KwaZulu-Natal/Information_for_smallholders"
+          },
+          {
+            "question": "What is Greenhouse cultivation?",
+            "options": [
+              "cultivation of animals, plants, fungi and other life forms for food, fiber, and other products used to sustain life",
+              "example of intensive commercial farming",
+              "significant part of agriculture",
+              "range of days between the last frost of spring and the first frost of autumn"
+            ],
+            "answer": "example of intensive commercial farming",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Types_of_Agriculture"
+          }
+        ]
       }
     },
     {
@@ -366,7 +467,184 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as cultivation of animals, plants, fungi and other life forms for food, fiber, and other products used to sustain life?",
+            "options": [
+              "Farming",
+              "This document",
+              "The following",
+              "Greenhouse cultivation"
+            ],
+            "answer": "Farming",
+            "source_url": "https://www.appropedia.org/Agriculture"
+          },
+          {
+            "question": "Which of the following best describes Agriculture?",
+            "options": [
+              "home to 38% of the developing countries’ poor, 75% of whom live in rural areas",
+              "form of farming that reduces environmental harm, aids and expands natural resources and ensures that non-renewable resources are harnessed for productive purposes",
+              "important example, and served as the cradle of the Ancient Egyptian civilisation",
+              "field within food production encompassing the cultivation of these animals, plants, fungi and other life forms for food, fiber, and other products used to sustain life"
+            ],
+            "answer": "field within food production encompassing the cultivation of these animals, plants, fungi and other life forms for food, fiber, and other products used to sustain life",
+            "source_url": "https://www.appropedia.org/Agriculture"
+          },
+          {
+            "question": "What is Aeroponics?",
+            "options": [
+              "amount of food grown on a given amount of land, and it is often low",
+              "rain-fed rice production, its central idea also applies to maize production in KZN; i.e",
+              "use of misted water for agriculture",
+              "list of secretaries of agriculture, since the creation of the office in 1889"
+            ],
+            "answer": "use of misted water for agriculture",
+            "source_url": "https://www.appropedia.org/Agriculture"
+          },
+          {
+            "question": "Which term is best described as list of secretaries of agriculture, since the creation of the office in 1889?",
+            "options": [
+              "The STM",
+              "Rainfed agriculture",
+              "Farming",
+              "The following"
+            ],
+            "answer": "The following",
+            "source_url": "https://simple.wikipedia.org/wiki/United_States_Secretary_of_Agriculture"
+          },
+          {
+            "question": "Which of the following best describes Sustainable agriculture?",
+            "options": [
+              "home to 38% of the developing countries’ poor, 75% of whom live in rural areas",
+              "Department of Water and Sanitation regulations regarding use of surface water",
+              "form of farming that reduces environmental harm, aids and expands natural resources and ensures that non-renewable resources are harnessed for productive purposes",
+              "attempt to show what locally relevant information is available, and where it can be found (mostly on the world-wide web)"
+            ],
+            "answer": "form of farming that reduces environmental harm, aids and expands natural resources and ensures that non-renewable resources are harnessed for productive purposes",
+            "source_url": "https://en.wikipedia.org/wiki/Sustainable_agriculture"
+          },
+          {
+            "question": "What is Sustainable agriculture?",
+            "options": [
+              "form of farming that reduces environmental harm, aids and expands natural resources and ensures that non-renewable resources are harnessed for productive purposes",
+              "list of secretaries of agriculture, since the creation of the office in 1889",
+              "home to 38% of the developing countries’ poor, 75% of whom live in rural areas",
+              "environment friendly methods of farming that allow the production of crops or livestock without causing damage to human or natural systems"
+            ],
+            "answer": "environment friendly methods of farming that allow the production of crops or livestock without causing damage to human or natural systems",
+            "source_url": "https://en.wikipedia.org/wiki/Sustainable_agriculture"
+          },
+          {
+            "question": "Which term is best described as main input of inorganic phosphorus in agricultural soils and approximately 70%–80% of phosphorus in cultivated soils is inorganic?",
+            "options": [
+              "Rainfed agriculture",
+              "Aeroponics",
+              "Phosphorus fertilizers",
+              "Animal science"
+            ],
+            "answer": "Phosphorus fertilizers",
+            "source_url": "https://en.wikipedia.org/wiki/Sustainable_agriculture"
+          },
+          {
+            "question": "Which of the following best describes Farming?",
+            "options": [
+              "use of misted water for agriculture",
+              "significant part of agriculture",
+              "amount of food grown on a given amount of land, and it is often low",
+              "type of farming that relies on rainfall for water"
+            ],
+            "answer": "significant part of agriculture",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "What is Growing fruit?",
+            "options": [
+              "having orchards devoted to fruit",
+              "rich source of dietary protein",
+              "use of misted water for agriculture",
+              "type of farming that relies on rainfall for water"
+            ],
+            "answer": "having orchards devoted to fruit",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "Which term is best described as amount of food grown on a given amount of land, and it is often low?",
+            "options": [
+              "Sustainable agriculture",
+              "The yield",
+              "Aeroponics",
+              "Agriculture"
+            ],
+            "answer": "The yield",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "Which of the following best describes Agricultural policy?",
+            "options": [
+              "the goals and methods of agricultural production",
+              "important example, and served as the cradle of the Ancient Egyptian civilisation",
+              "method to reduce these problems and will be discussed later",
+              "rain-fed rice production, its central idea also applies to maize production in KZN; i.e"
+            ],
+            "answer": "the goals and methods of agricultural production",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "What is Rainfed agriculture?",
+            "options": [
+              "the goals and methods of agricultural production",
+              "type of farming that relies on rainfall for water",
+              "example of intensive commercial farming",
+              "agricultural practice of breeding and raising livestock"
+            ],
+            "answer": "type of farming that relies on rainfall for water",
+            "source_url": "https://en.wikipedia.org/wiki/Rainfed_agriculture"
+          },
+          {
+            "question": "Which term is best described as home to 38% of the developing countries’ poor, 75% of whom live in rural areas?",
+            "options": [
+              "The SAT",
+              "Agriculture",
+              "This document",
+              "Aeroponics"
+            ],
+            "answer": "The SAT",
+            "source_url": "https://en.wikipedia.org/wiki/Rainfed_agriculture"
+          },
+          {
+            "question": "Which of the following best describes The frost-free period?",
+            "options": [
+              "range of days between the last frost of spring and the first frost of autumn",
+              "attempt to show what locally relevant information is available, and where it can be found (mostly on the world-wide web)",
+              "method to reduce these problems and will be discussed later",
+              "list of secretaries of agriculture, since the creation of the office in 1889"
+            ],
+            "answer": "range of days between the last frost of spring and the first frost of autumn",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Physical_Factors_in_Agriculture"
+          },
+          {
+            "question": "What is Terracing?",
+            "options": [
+              "environment friendly methods of farming that allow the production of crops or livestock without causing damage to human or natural systems",
+              "example of intensive commercial farming",
+              "important example, and served as the cradle of the Ancient Egyptian civilisation",
+              "method to reduce these problems and will be discussed later"
+            ],
+            "answer": "method to reduce these problems and will be discussed later",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Physical_Factors_in_Agriculture"
+          },
+          {
+            "question": "Which term is best described as important example, and served as the cradle of the Ancient Egyptian civilisation?",
+            "options": [
+              "Terracing",
+              "Rainfed agriculture",
+              "The Nile",
+              "This document"
+            ],
+            "answer": "The Nile",
+            "source_url": "https://en.wikibooks.org/wiki/HKDSE_Geography/M5/Physical_Factors_in_Agriculture"
+          }
+        ]
       }
     }
   ],

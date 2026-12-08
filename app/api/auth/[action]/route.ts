@@ -1,6 +1,6 @@
 import { nodeApiUrl } from "@/lib/node-api";
 
-const supportedActions = new Set(["login", "signup", "verify-2fa", "resend-2fa"]);
+const supportedActions = new Set(["login", "signup", "verify-2fa", "resend-2fa", "logout"]);
 
 export async function GET(
   request: Request,
@@ -36,11 +36,13 @@ export async function POST(
     return Response.json({ message: "Unsupported authentication action" }, { status: 404 });
   }
 
-  let payload: unknown;
-  try {
-    payload = await request.json();
-  } catch {
-    return Response.json({ message: "A valid JSON request is required" }, { status: 400 });
+  let payload: unknown = {};
+  if (action !== "logout") {
+    try {
+      payload = await request.json();
+    } catch {
+      return Response.json({ message: "A valid JSON request is required" }, { status: 400 });
+    }
   }
 
   try {

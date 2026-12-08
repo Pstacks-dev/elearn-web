@@ -80,7 +80,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as twenty 'Sectional Editors' and five 'Executive Editors' (i.e?",
+            "options": [
+              "The editorial team",
+              "The parliament currently",
+              "His most important work",
+              "PIJ"
+            ],
+            "answer": "The editorial team",
+            "source_url": "https://en.wikipedia.org/wiki/Encyclopaedia_of_Islam"
+          }
+        ]
       }
     },
     {
@@ -157,7 +169,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as offshoot of the Muslim Brotherhood?",
+            "options": [
+              "PIJ",
+              "The editorial team",
+              "His most important work",
+              "The Mellat Polling Center"
+            ],
+            "answer": "PIJ",
+            "source_url": "https://simple.wikipedia.org/wiki/Palestinian_Islamic_Jihad"
+          },
+          {
+            "question": "Which of the following best describes Feminism?",
+            "options": [
+              "important religion are often run by a single ruler, or a small group of people",
+              "twenty 'Sectional Editors' and five 'Executive Editors' (i.e",
+              "two-volume Muhammedanische Studien (Mohammedan Studies), especially its second volume, which addresses questions of the origins, evolution, and development of hadith",
+              "idea that different sexes and genders are equal in society, that no sex or gender is better or worse than another"
+            ],
+            "answer": "idea that different sexes and genders are equal in society, that no sex or gender is better or worse than another",
+            "source_url": "https://simple.wikipedia.org/wiki/Islamic_feminism"
+          },
+          {
+            "question": "What is States where Islam?",
+            "options": [
+              "product of objective historical conditions",
+              "idea that different sexes and genders are equal in society, that no sex or gender is better or worse than another",
+              "290 representatives, an increase from the previous 270 seats since the 18 February 2000 election",
+              "important religion are often run by a single ruler, or a small group of people"
+            ],
+            "answer": "important religion are often run by a single ruler, or a small group of people",
+            "source_url": "https://simple.wikipedia.org/wiki/Islamic_feminism"
+          },
+          {
+            "question": "Which term is best described as two-volume Muhammedanische Studien (Mohammedan Studies), especially its second volume, which addresses questions of the origins, evolution, and development of hadith?",
+            "options": [
+              "Man",
+              "His most important work",
+              "The parliament currently",
+              "The editorial team"
+            ],
+            "answer": "His most important work",
+            "source_url": "https://en.wikipedia.org/wiki/Ign%C3%A1c_Goldziher"
+          },
+          {
+            "question": "Which of the following best describes Man?",
+            "options": [
+              "product of objective historical conditions",
+              "leader of the home, a man’s main place is the world outside the home",
+              "idea that different sexes and genders are equal in society, that no sex or gender is better or worse than another",
+              "290 representatives, an increase from the previous 270 seats since the 18 February 2000 election"
+            ],
+            "answer": "product of objective historical conditions",
+            "source_url": "https://en.wikipedia.org/wiki/Ign%C3%A1c_Goldziher"
+          },
+          {
+            "question": "What is She?",
+            "options": [
+              "leader of the home, a man’s main place is the world outside the home",
+              "idea that different sexes and genders are equal in society, that no sex or gender is better or worse than another",
+              "affiliated institution of the Research Center of the Islamic Consultative Assembly",
+              "product of objective historical conditions"
+            ],
+            "answer": "leader of the home, a man’s main place is the world outside the home",
+            "source_url": "https://simple.wikipedia.org/wiki/Women_in_Islam"
+          }
+        ]
       }
     },
     {
@@ -234,7 +313,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 290 representatives, an increase from the previous 270 seats since the 18 February 2000 election?",
+            "options": [
+              "The Mellat Polling Center",
+              "Feminism",
+              "PIJ",
+              "The parliament currently"
+            ],
+            "answer": "The parliament currently",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+          },
+          {
+            "question": "Which of the following best describes The Mellat Polling Center?",
+            "options": [
+              "affiliated institution of the Research Center of the Islamic Consultative Assembly",
+              "idea that different sexes and genders are equal in society, that no sex or gender is better or worse than another",
+              "offshoot of the Muslim Brotherhood",
+              "important religion are often run by a single ruler, or a small group of people"
+            ],
+            "answer": "affiliated institution of the Research Center of the Islamic Consultative Assembly",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+          }
+        ]
       }
     }
   ],

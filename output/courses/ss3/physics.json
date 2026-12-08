@@ -649,7 +649,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which of the following is not an example of an object undergoing a torque? A car is rounding a bend at a constant speed. A merry-go-round increases from rest to a constant rotational speed. A pendulum swings back and forth. A bowling ball rolls down a bowling alley.",
+            "answer": "(a)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42171/index.cnxml"
+          },
+          {
+            "question": "(a) When opening a door, you push on it perpendicularly with a force of 55.0 N at a distance of 0.850m from the hinges. What torque are you exerting relative to the hinges? (b) Does it matter if you push at the same height as the hinges?",
+            "answer": "a) 46.8 N·mb) It does not matter at what height you push. The torque depends on only the magnitude of the force applied and the perpendicular distance of the force’s application from the hinges. (Children don’t have a tougher time opening a door because they push lower than adults, they have a tougher time because they don’t push far enough from the hinges.)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42171/index.cnxml"
+          },
+          {
+            "question": "Two children push on opposite sides of a door during play. Both push horizontally and perpendicular to the door. One child pushes with a force of 17.5 N at a distance of 0.600 m from the hinges, and the second child pushes at a distance of 0.450 m. What force must the second child exert to keep the door from moving? Assume friction is negligible.",
+            "answer": "23.3 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42171/index.cnxml"
+          },
+          {
+            "question": "Repeat the seesaw problem in with the center of mass of the seesaw 0.160 m to the left of the pivot (on the side of the lighter child) and assuming a mass of 12.0 kg for the seesaw. The other data given in the example remain unchanged. Explicitly show how you follow the steps in the Problem-Solving Strategy for static equilibrium.",
+            "answer": "Given: m1 = 26.0 kg, m2= 32.0 kg, ms= 12.0 kg, r1 = 1.60 m, rs= 0.160 m, find (a) r2, (b) Fp a) Since children are balancing: net τ cw = – net τ ccw ⇒ w 1 r 1 + m s gr s = w 2 r 2 So, solving for r2 gives: r2 = w1r1+msgrs w2 = m1 gr1 + ms grs m2 g = m1r1+msrs m2 = (26.0 kg) (1.60 m) + (12.0 kg) (0.160 m) 32.0 kg = 1.36 mb) Since the children are not moving: net F = 0 = F p – w 1 – w 2 – w s ⇒ F p = w 1 + w 2 + w s So that Fp = ( 26.0 kg+ 32.0 kg+ 12.0 kg ) ( 9.80 m/ s2 ) = 686 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42171/index.cnxml"
+          },
+          {
+            "question": "Using the concept of torque, explain why a traffic cone placed on its base is in stable equilibrium, while a traffic cone placed on its tip is in unstable equilibrium.",
+            "answer": "Both objects are in equilibrium. However, they will respond differently if a force is applied to their sides. If the cone placed on its base is displaced to the side, its center of gravity will remain over its base and it will return to its original position. When the traffic cone placed on its tip is displaced to the side, its center of gravity will drift from its base, causing a torque that will accelerate it to the ground.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42172/index.cnxml"
+          },
+          {
+            "question": "Suppose a horse leans against a wall as in , emulating a scene in the comedy movie Cat Ballou. Calculate the force exerted on the wall assuming that force is horizontal while using the data in the schematic representation of the situation. Note that the force exerted on the wall is equal in magnitude and opposite in direction to the force exerted on the horse, keeping it in equilibrium. The total mass of the horse and rider is 500 kg. Take the data to be accurate to three digits.",
+            "answer": "F wall = 1.43 × 10 3 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42172/index.cnxml"
+          },
+          {
+            "question": "(a) Calculate the magnitude and direction of the force on each foot of the horse in (two are on the ground), assuming the center of mass of the horse is midway between the feet. The total mass of the horse and rider is 500kg. (b) What is the minimum coefficient of friction between the hooves and ground? Note that the force exerted by the wall is horizontal.",
+            "answer": "a) 2.55×103 N, 16.3º to the left of vertical (i.e., toward the wall)b) 0.292",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42172/index.cnxml"
+          },
+          {
+            "question": "A 17.0-m-high and 11.0-m-long wall under construction and its bracing are shown in . The wall is in stable equilibrium without the bracing but can pivot at its base. Calculate the force exerted by each of the 10 braces if a strong wind exerts a horizontal force of 650 N on each square meter of the wall. Assume that the net force from the wind acts at a height halfway up the wall and that all braces exert equal forces parallel to their lengths. Neglect the thickness of the wall.",
+            "answer": "F B = 2.12 × 10 4 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42172/index.cnxml"
+          },
+          {
+            "question": "Suppose the weight of the drawbridge in is supported entirely by its hinges and the opposite shore, so that its cables are slack. The mass of the bridge is 2500 kg. (a) What fraction of the weight is supported by the opposite shore if the point of support is directly beneath the cable attachments? (b) What is the direction and magnitude of the force the hinges exert on the bridge under these circumstances? A small drawbridge, showing the forces on the hinges (F), its weight (w), and the tension in its wires (T).",
+            "answer": "a) 0.167, or about one-sixth of the weight is supported by the opposite shore.b) F=2.0×104N, straight up.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42172/index.cnxml"
+          },
+          {
+            "question": "A sandwich board advertising sign is constructed as shown in . The sign’s mass is 8.00 kg. (a) Calculate the tension in the chain assuming no friction between the legs and the sidewalk. (b) What force is exerted by each side on the hinge? A sandwich board advertising sign demonstrates tension.",
+            "answer": "a) 21.6 Nb) 21.6 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42172/index.cnxml"
+          },
+          {
+            "question": "An athlete is attempting to perform splits. From the information given in , calculate the magnitude and direction of the force exerted on each foot by the floor. An athlete performs full split. The center of gravity and the various distances from it are shown.",
+            "answer": "350 N directly upwards",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42172/index.cnxml"
+          },
+          {
+            "question": "A group of students is stacking a set of identical books, each one overhanging the one below it by 1 inch. They would like to estimate how many books they could place on top of each other before the stack tipped. What information below would they need to know to make this calculation? 3 overlapping stacked books.The mass of each book The width of each book The depth of each book I only I and II only I and III only II only I, II, and III",
+            "answer": "(d)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42173/index.cnxml"
+          },
+          {
+            "question": "A bridge is supported by two piers located 20 meters apart. Both the left and right piers provide an upward force on the bridge, labeled FL and FR respectively. If a 1000 kg car comes to rest at a point 5 meters from the left pier, how much force will the bridge provide to the left and right piers? How will FL and FR change as the car drives to the right side of the bridge?",
+            "answer": "FL = 7350 N, FR = 2450 N As the car moves to the right side of the bridge, FL will decrease and FR will increase. (At exactly halfway across the bridge, FL and FR will both be 4900 N.)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42173/index.cnxml"
+          },
+          {
+            "question": "As a young student, you likely learned that simple machines are capable of increasing the ability to lift and move objects. Now, as an educated AP Physics student, you are aware that this capability is governed by the relationship between force and torque. In the space below, explain why torque is integral to the increase in force created by a simple machine. You may use an example or diagram to assist in your explanation. Be sure to cite the mechanical advantage in your explanation as well.",
+            "answer": "The student should mention that the guiding principle behind simple machines is the second condition of equilibrium. Though the torque leaving a machine must be equivalent to torque entering a machine, the same requirement does not exist for forces. As a result, by decreasing the lever arm to the existing force, the size of the existing force will be increased. The mechanical advantage will be equivalent to the ratio of the forces exiting and entering the machine.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42174/index.cnxml"
+          },
+          {
+            "question": "What is the mechanical advantage of a nail puller—similar to the one shown in —where you exert a force 45 cm from the pivot and the nail is 1.8 cm on the other side? What minimum force must you exert to apply a force of 1250 N to the nail?",
+            "answer": "2550 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42174/index.cnxml"
+          },
+          {
+            "question": "a) What is the mechanical advantage of a wheelbarrow, such as the one in , if the center of gravity of the wheelbarrow and its load has a perpendicular lever arm of 5.50 cm, while the hands have a perpendicular lever arm of 1.02 m? (b) What upward force should you exert to support the wheelbarrow and its load if their combined mass is 55.0 kg? (c) What force does the wheel exert on the ground?",
+            "answer": "a) MA=18.5 b) Fi=29.1 Nc) 510 N downward",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42174/index.cnxml"
+          },
+          {
+            "question": "What force does the nail puller in exert on the supporting surface? The nail puller has a mass of 2.10 kg.",
+            "answer": "1 . 3 × 10 3 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42174/index.cnxml"
+          },
+          {
+            "question": "Repeat for the pulley shown in (c), assuming you pull straight up on the rope. The pulley system’s mass is 7.00 kg.",
+            "answer": "a) T=299 Nb) 897 N upward",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42174/index.cnxml"
+          },
+          {
+            "question": "When you use your hand to raise a 20 lb dumbbell in a curling motion, the force on your bicep muscle is not equal to 20 lb. Compare the size of the force placed on your bicep muscle to the force of the 20 lb dumbbell lifted by your hand. Using the concept of torque, which force is greater and explain why the two forces are not identical. Does the force placed on your bicep muscle change as you curl the weight closer toward your body? (In other words, is the force on your muscle different when your forearm is 90° to your upper arm than when it is 45° to your upper arm?) Explain your answer using torque.",
+            "answer": "The force placed on your bicep muscle will be greater than the force placed on the dumbbell. The bicep muscle is closer to your elbow than the downward force placed on your hand from the dumbbell. Because the elbow is the pivot point of the system, this results in a decreased lever arm for the bicep. As a result, the force on the bicep must be greater than that placed on the dumbbell. (How much greater? The ratio between the bicep and dumbbell forces is equal to the inverted ratio of their distances from the elbow. If the dumbbell is ten times further from the elbow than the bicep, the force on the bicep will be 200 pounds!) The force placed on your bicep muscle will decrease. As the forearm lifts the dumbbell, it will get closer to the elbow. As a result, the torque placed on the arm from the weight will decrease and the countering torque created by the bicep muscle will do so as well.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+          },
+          {
+            "question": "Verify that the force in the elbow joint in is 407 N, as stated in the text.",
+            "answer": "F B = 470 N; r 1 = 4.00 cm; w a = 2.50 kg; r 2 = 16.0 cm; w b = 4.00 kg; r 3 = 38.0 cm F E = w a r 2 r 1 − 1 + w b r 3 r 1 − 1 = 2.50 kg 9.80 m / s 2 16.0 cm 4.0 cm – 1 + 4.00 kg 9.80 m / s 2 38.0 cm 4.00 cm – 1 = 407 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+          },
+          {
+            "question": "The upper leg muscle (quadriceps) exerts a force of 1250 N, which is carried by a tendon over the kneecap (the patella) at the angles shown in . Find the direction and magnitude of the force exerted by the kneecap on the upper leg bone (the femur). The knee joint works like a hinge to bend and straighten the lower leg. It permits a person to sit, stand, and pivot.",
+            "answer": "1.1 × 10 3 N θ = 190 º ccw from positive x axis",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+          },
+          {
+            "question": "A person working at a drafting board may hold her head as shown in , requiring muscle action to support the head. The three major acting forces are shown. Calculate the direction and magnitude of the force supplied by the upper vertebrae FV to hold the head stationary, assuming that this force acts along a line through the center of mass as do the weight and muscle force.",
+            "answer": "F V = 97 N, θ = 59º",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+          },
+          {
+            "question": "Even when the head is held erect, as in , its center of mass is not directly over the principal point of support (the atlanto-occipital joint). The muscles at the back of the neck should therefore exert a force to keep the head erect. That is why your head falls forward when you fall asleep in the class. (a) Calculate the force exerted by these muscles using the information in the figure. (b) What is the force exerted by the pivot on the head? The center of mass of the head lies in front of its major point of support, requiring muscle action to hold the head erect. A simplified lever system is shown.",
+            "answer": "(a) 25 N downward(b) 75 N upward",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+          },
+          {
+            "question": "A 75-kg man stands on his toes by exerting an upward force through the Achilles tendon, as in . (a) What is the force in the Achilles tendon if he stands on one foot? (b) Calculate the force at the pivot of the simplified lever system shown—that force is representative of forces in the ankle joint. The muscles in the back of the leg pull the Achilles tendon when one stands on one’s toes. A simplified lever system is shown.",
+            "answer": "(a) FA=2.21×103N upward(b) FB=2.94×103N downward",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+          },
+          {
+            "question": "Unlike most of the other muscles in our bodies, the masseter muscle in the jaw, as illustrated in , is attached relatively far from the joint, enabling large forces to be exerted by the back teeth. (a) Using the information in the figure, calculate the force exerted by the lower teeth on the bullet. (b) Calculate the force on the joint. A person clenching a bullet between his teeth.",
+            "answer": "(a) Fteeth on bullet=1.2×102N upward(b) FJ=84 N downward",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1352,7 +1503,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Is angular momentum completely analogous to linear momentum? What, if any, are their differences?",
+            "answer": "Yes, angular and linear momentums are completely analogous. While they are exact analogs they have different units and are not directly inter-convertible like forms of energy are.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "Which rotational system would be best to use as a model to measure how angular momentum changes when forces on the system are changed? a fishing reel a planet and its moon a figure skater spinning a person's lower leg",
+            "answer": "(a)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "Which torque applied to a disk with radius 7.0 cm for 3.5 s will produce an angular momentum of 25 N•m•s? 7.1 N•m 357.1 N•m 3.6 N•m 612.5 N•m",
+            "answer": "(a)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "A curved arrow lies at the side of a gray disk. There is a point at the center of the disk, and around the point there is a dashed circle. There is a point labeled “Child” on the dashed circle. Below the disc is a label saying “Top View”. The diagram above shows a top view of a child of mass M on a circular platform of mass 2M that is rotating counterclockwise. Assume the platform rotates without friction. Which of the following describes an action by the child that will increase the angular speed of the platform-child system and why? The child moves toward the center of the platform, increasing the total angular momentum of the system. The child moves toward the center of the platform, decreasing the rotational inertia of the system. The child moves away from the center of the platform, increasing the total angular momentum of the system. The child moves away from the center of the platform, decreasing the rotational inertia of the system.",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "A hamster sits 0.10 m from the center of a lazy Susan of negligible mass. The wheel spins with a frequency of 1.0 rev/s. How will the frequency of the lazy Susan change if the hamster walks to 0.30 m from the center of rotation? Assume zero friction and no external torque.It will speed up to 2.0 rev/s. It will speed up to 9.0 rev/s. It will slow to 0.11 rev/s. It will slow to 0.22 rev/s.",
+            "answer": "(c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "Consider system A, consisting of two disks of radius R, with both rotating clockwise. Now consider system B, consisting of one disk of radius R rotating counterclockwise and another disk of radius 2R rotating clockwise. All of the disks have the same mass, and all have the same magnitude of angular velocity. Which system has the greatest angular momentum? A B They're equal. Not enough information",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "(a) Calculate the angular momentum of the Earth in its orbit around the Sun. (b) Compare this angular momentum with the angular momentum of Earth on its axis.",
+            "answer": "(a) 2.66×1040kg⋅m2/s(b) 7.07×1033kg⋅m2/sThe angular momentum of the Earth in its orbit around the Sun is 3.77×106 times larger than the angular momentum of the Earth around its axis.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "Suppose you start an antique car by exerting a force of 300 N on its crank for 0.250 s. What angular momentum is given to the engine if the handle of the crank is 0.300 m from the pivot and the force is exerted to create maximum torque the entire time?",
+            "answer": "22 . 5 kg ⋅ m 2 /s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "Three children are riding on the edge of a merry-go-round that is 100 kg, has a 1.60-m radius, and is spinning at 20.0 rpm. The children have masses of 22.0, 28.0, and 33.0 kg. If the child who has a mass of 28.0 kg moves to the center of the merry-go-round, what is the new angular velocity in rpm?",
+            "answer": "25.3 rpm",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42182/index.cnxml"
+          },
+          {
+            "question": "Is rotational kinetic energy a vector? Justify your answer.",
+            "answer": "No, energy is always scalar whether motion is involved or not. No form of energy has a direction in space and you can see that rotational kinetic energy does not depend on the direction of motion just as linear kinetic energy is independent of the direction of motion.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "A box with a mass of 2.0 kg rests on one end of a seesaw. The seesaw is 6.0 m long, and we can assume it has negligible mass. Approximately what angular momentum will the box have if someone with a mass of 65 kg sits on the other end of the seesaw quickly, with a velocity of 1.2 m/s?702 kg•m2/s 39 kg•m2/s 18 kg•m2/s 1.2 kg•m2/s",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "A cyclist pedals to exert a torque on the rear wheel of the bicycle. When the cyclist changes to a higher gear, the torque increases. Which of the following would be the most effective strategy to help you determine the change in angular momentum of the bicycle wheel? multiplying the ratio between the two torques by the mass of the bicycle and rider adding the two torques together, and multiplying by the time for which both torques are applied multiplying the difference in the two torques by the time for which the new torque is applied multiplying both torques by the mass of the bicycle and rider",
+            "answer": "(c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "Why is it important to consider the shape of an object when determining the object's angular momentum? The shape determines the location of the center of mass. The location of the center of mass in turn determines the angular velocity of the object. The shape helps you determine the location of the object's outer edge, where rotational velocity will be greatest. The shape helps you determine the location of the center of rotation. The shape determines the location of the center of mass. The location of the center of mass contributes to the object's rotational inertia, which contributes to its angular momentum.",
+            "answer": "(d)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "Describe a rotational system you could use to demonstrate the effect on the system's angular momentum of applying different amounts of external torque.",
+            "answer": "A door on hinges is a rotational system. When you push or pull on the door handle, the angular momentum of the system changes. If a weight is hung on the door handle, then pushing on the door with the same force will cause a different increase in angular momentum. If you push or pull near the hinges with the same force, the resulting angular momentum of the system will also be different.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "Repeat in which the disk strikes and adheres to the stick 0.100 m from the nail.",
+            "answer": "(a) 0.156 rad/s(b) 1.17×10−2 J(c) 0.188 kg⋅m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "Twin skaters approach one another as shown in and lock hands. (a) Calculate their final angular velocity, given each had an initial speed of 2.50 m/s relative to the ice. Each has a mass of 70.0 kg, and each has a center of mass located 0.800 m from their locked hands. You may approximate their moments of inertia to be that of point masses at this radius. (b) Compare the initial kinetic energy and final kinetic energy. Twin skaters approach each other with identical speeds. Then, the skaters lock hands and spin.",
+            "answer": "(a) 3.13 rad/s(b) Initial KE = 438 J, final KE = 438 J",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "Repeat in which the stick is free to have translational motion as well as rotational motion.",
+            "answer": "(a) 1.70 rad/s(b) Initial KE = 22.5 J, final KE = 2.04 J (c) 1.50 kg⋅m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42183/index.cnxml"
+          },
+          {
+            "question": "Rotational kinetic energy is associated with angular momentum? Does that mean that rotational kinetic energy is a vector?",
+            "answer": "No, energy is always a scalar whether motion is involved or not. No form of energy has a direction in space and you can see that rotational kinetic energy does not depend on the direction of motion just as linear kinetic energy is independent of the direction of motion.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42184/index.cnxml"
+          },
+          {
+            "question": "A globe (model of the Earth) is a hollow sphere with a radius of 16 cm. By wrapping a cord around the equator of a globe and pulling on it, a person exerts a torque on the globe of 120 N • m for 1.2 s. What angular momentum does the globe have after 1.2 s?",
+            "answer": "Since the globe is stationary to start with, τ = ΔL Δt τ⋅Δt = ΔL By substituting, 120 N•m • 1.2 s = 144 N•m•s. The angular momentum of the globe after 1.2 s is 144 N•m•s.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42184/index.cnxml"
+          },
+          {
+            "question": "Integrated Concepts The axis of Earth makes a 23.5° angle with a direction perpendicular to the plane of Earth’s orbit. As shown in , this axis precesses, making one complete rotation in 25,780 y. (a) Calculate the change in angular momentum in half this time. (b) What is the average torque producing this change in angular momentum? (c) If this torque were created by a single force (it is not) acting at the most effective point on the equator, what would its magnitude be? The Earth’s axis slowly precesses, always making an angle of 23.5° with the direction perpendicular to the plane of Earth’s orbit. The change in angular momentum for the two shown positions is quite large, although the magnitude L is unchanged.",
+            "answer": "(a) 5.64×1033kg⋅m2/s(b) 1.39×1022N⋅m(c) 2.17×1015N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42184/index.cnxml"
+          },
+          {
+            "question": "An under-inflated volleyball is pumped full of air so that its radius increases by 10%. Ignoring the mass of the air inserted into the ball, what will happen to the volleyball's density? The density of the volleyball will increase by approximately 25%. The density of the volleyball will increase by approximately 10%. The density of the volleyball will decrease by approximately 10%. The density of the volleyball will decrease by approximately 17%. The density of the volleyball will decrease by approximately 25%.",
+            "answer": "(e)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+          },
+          {
+            "question": "A cube of polystyrene measuring 10 cm per side lies partially submerged in a large container of water. If 90% of the polystyrene floats above the surface of the water, what is the density of the polystyrene? (Note: The density of water is 1000 kg/m3.) A 0.5 kg mass is placed on the block of polystyrene. What percentage of the block now remains above water? The water is poured out of the container and replaced with ethyl alcohol (density = 790 kg/m3). Will the block be able to remain partially submerged in this new fluid? Explain. Will the block be able to remain partially submerged in this new fluid with the 0.5 kg mass placed on top? Explain. Without using a container of water, explain how you could determine the density of the polystyrene mentioned above if the material instead were spherical.",
+            "answer": "(a) 100 kg/m3 (b) 60% (c) yes; yes (76% will be submerged) (d) answers vary",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+          },
+          {
+            "question": "Gold is sold by the troy ounce (31.103 g). What is the volume of 1 troy ounce of pure gold?",
+            "answer": "1 . 610 cm 3",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+          },
+          {
+            "question": "(a) What is the mass of a deep breath of air having a volume of 2.00 L? (b) Discuss the effect taking such a breath has on your body’s volume and density.",
+            "answer": "(a) 2.58 g (b) The volume of your body increases by the volume of air you inhale. The average density of your body decreases when you take a deep breath, because the density of air is substantially smaller than the average density of the body before you took the deep breath.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+          },
+          {
+            "question": "A straightforward method of finding the density of an object is to measure its mass and then measure its volume by submerging it in a graduated cylinder. What is the density of a 240-g rock that displaces 89.0cm3 of water? (Note that the accuracy and practical applications of this technique are more limited than a variety of others that are based on Archimedes’ principle.)",
+            "answer": "2 . 70 g/cm 3",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -2086,12 +2388,464 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "What is the pressure inside an alveolus having a radius of 2.50×10−4m if the surface tension of the fluid-lined wall is the same as for soapy water? You may assume the pressure is the same as that created by a spherical bubble.",
+            "answer": "592 N/m 2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42197/index.cnxml"
+          },
+          {
+            "question": "What is the gauge pressure in millimeters of mercury inside a soap bubble 0.100 m in diameter?",
+            "answer": "2 . 23 × 10 − 2 mm Hg",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42197/index.cnxml"
+          },
+          {
+            "question": "(a) shows the effect of tube radius on the height to which capillary action can raise a fluid. (a) Calculate the height h for water in a glass tube with a radius of 0.900 cm—a rather large tube like the one on the left. (b) What is the radius of the glass tube on the right if it raises water to 4.00 cm?",
+            "answer": "(a) 1.65×10−3m(b) 3.71×10–4m",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42197/index.cnxml"
+          },
+          {
+            "question": "What fluid is in the device shown in if the force is 3.16×10−3N and the length of the wire is 2.50 cm? Calculate the surface tension γ and find a likely match from .",
+            "answer": "6 . 32 × 10 − 2 N/m Based on the values in table, the fluid is probably glycerin.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42197/index.cnxml"
+          },
+          {
+            "question": "Calculate the gauge pressures inside 2.00-cm-radius bubbles of water, alcohol, and soapy water. Which liquid forms the most stable bubbles, neglecting any effects of evaporation?",
+            "answer": "P w = 14 . 6 N/m 2 , P a = 4.46 N/m 2 , P sw = 7.40 N/m 2 . Alcohol forms the most stable bubble, since the absolute pressure inside is closest to atmospheric pressure.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42197/index.cnxml"
+          },
+          {
+            "question": "Calculate the contact angle θ for olive oil if capillary action raises it to a height of 7.07 cm in a glass tube with a radius of 0.100 mm. Is this value consistent with that for most organic liquids?",
+            "answer": "5.1º This is near the value of θ=0º for most organic liquids.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42197/index.cnxml"
+          },
+          {
+            "question": "Calculate the ratio of the heights to which water and mercury are raised by capillary action in the same glass tube.",
+            "answer": "− 2 . 78 The ratio is negative because water is raised whereas mercury is lowered.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42197/index.cnxml"
+          },
+          {
+            "question": "During forced exhalation, such as when blowing up a balloon, the diaphragm and chest muscles create a pressure of 60.0 mm Hg between the lungs and chest wall. What force in newtons does this pressure create on the 600cm2 surface area of the diaphragm?",
+            "answer": "479 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "One way to force air into an unconscious person’s lungs is to squeeze on a balloon appropriately connected to the subject. What force must you exert on the balloon with your hands to create a gauge pressure of 4.00 cm water, assuming you squeeze on an effective area of 50.0cm2?",
+            "answer": "1.96 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "Heroes in movies hide beneath water and breathe through a hollow reed (villains never catch on to this trick). In practice, you cannot inhale in this manner if your lungs are more than 60.0 cm below the surface. What is the maximum negative gauge pressure you can create in your lungs on dry land, assuming you can achieve −3.00 cm water pressure with your lungs 60.0 cm below the surface?",
+            "answer": "− 63.0 cm H 2 O",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "A full-term fetus typically has a mass of 3.50 kg. (a) What pressure does the weight of such a fetus create if it rests on the mother’s bladder, supported on an area of 90.0cm2? (b) Convert this pressure to millimeters of mercury and determine if it alone is great enough to trigger the micturition reflex (it will add to any pressure already existing in the bladder).",
+            "answer": "(a) 3.81×103N/m2(b) 28.7 mm Hg, which is sufficient to trigger micturition reflex",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "Pressure in the spinal fluid is measured as shown in . If the pressure in the spinal fluid is 10.0 mm Hg: (a) What is the reading of the water manometer in cm water? (b) What is the reading if the person sits up, placing the top of the fluid 60 cm above the tap? The fluid density is 1.05 g/mL. A water manometer used to measure pressure in the spinal fluid. The height of the fluid in the manometer is measured relative to the spinal column, and the manometer is open to the atmosphere. The measured pressure will be considerably greater if the person sits up.",
+            "answer": "(a) 13.6 m water(b) 76.5 cm water",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "During heavy lifting, a disk between spinal vertebrae is subjected to a 5000-N compressional force. (a) What pressure is created, assuming that the disk has a uniform circular cross section 2.00 cm in radius? (b) What deformation is produced if the disk is 0.800 cm thick and has a Young’s modulus of 1.5×109N/m2?",
+            "answer": "(a) 3.98×106Pa(b) 2.1×10−3cm",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "(a) How high will water rise in a glass capillary tube with a 0.500-mm radius? (b) How much gravitational potential energy does the water gain? (c) Discuss possible sources of this energy.",
+            "answer": "(a) 2.97 cm (b) 3.39×10−6J(c) Work is done by the surface tension force through an effective distance h/2 to raise the column of water.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "Suppose you hit a steel nail with a 0.500-kg hammer, initially moving at 15.0 m/s and brought to rest in 2.80 mm. (a) What average force is exerted on the nail? (b) How much is the nail compressed if it is 2.50 mm in diameter and 6.00-cm long? (c) What pressure is created on the 1.00-mm-diameter tip of the nail?",
+            "answer": "(a) 2.01×104N(b) 1.17×10−3m(c) 2.56×1010N/m2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "The hydraulic system of a backhoe is used to lift a load as shown in . (a) Calculate the force F the secondary cylinder must exert to support the 400-kg load and the 150-kg brace and shovel. (b) What is the pressure in the hydraulic fluid if the secondary cylinder is 2.50 cm in diameter? (c) What force would you have to exert on a lever with a mechanical advantage of 5.00 acting on a primary cylinder 0.800 cm in diameter to create this pressure? Hydraulic and mechanical lever systems are used in heavy machinery such as this back hoe.",
+            "answer": "(a) 1.38×104N(b) 2.81×107N/m2(c) 283 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "You are pumping up a bicycle tire with a hand pump, the piston of which has a 2.00-cm radius. (a) What force in newtons must you exert to create a pressure of 6.90×105Pa (b) What is unreasonable about this (a) result? (c) Which premises are unreasonable or inconsistent?",
+            "answer": "(a) 867 N(b) This is too much force to exert with a hand pump. (c) The assumed radius of the pump is too large; it would be nearly two inches in diameter—too large for a pump or even a master cylinder. The pressure is reasonable for bicycle tires.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42199/index.cnxml"
+          },
+          {
+            "question": "Water flows through a small horizontal pipe with a speed of 12 m/s into a larger part of the pipe for which the diameter of the pipe is doubled. What is the speed of the water in the larger part of the pipe? 0.75 m/s 3.0 m/s 6.0 m/s 12 m/s",
+            "answer": "(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          },
+          {
+            "question": "What is the average flow rate in cm3/s of gasoline to the engine of a car traveling at 100 km/h if it averages 10.0 km/L?",
+            "answer": "2.78cm3/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          },
+          {
+            "question": "Blood is pumped from the heart at a rate of 5.0 L/min into the aorta (of radius 1.0 cm). Determine the speed of blood through the aorta.",
+            "answer": "27 cm/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          },
+          {
+            "question": "The Huka Falls on the Waikato River is one of New Zealand’s most visited natural tourist attractions (see ). On average the river has a flow rate of about 300,000 L/s. At the gorge, the river narrows to 20 m wide and averages 20 m deep. (a) What is the average speed of the river in the gorge? (b) What is the average speed of the water in the river downstream of the falls when it widens to 60 m and its depth increases to an average of 40 m? The Huka Falls in Taupo, New Zealand, demonstrate flow rate. (credit: RaviGogna, Flickr)",
+            "answer": "(a) 0.75 m/s(b) 0.13 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          },
+          {
+            "question": "(a) As blood passes through the capillary bed in an organ, the capillaries join to form venules (small veins). If the blood speed increases by a factor of 4.00 and the total cross-sectional area of the venules is 10.0cm2, what is the total cross-sectional area of the capillaries feeding these venules? (b) How many capillaries are involved if their average diameter is 10.0μm?",
+            "answer": "(a) 40.0cm2(b) 5.09×107",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          },
+          {
+            "question": "(a) Estimate the time it would take to fill a private swimming pool with a capacity of 80,000 L using a garden hose delivering 60 L/min. (b) How long would it take to fill if you could divert a moderate size river, flowing at 5000m3/s, into it?",
+            "answer": "(a) 22 h(b) 0.016 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          },
+          {
+            "question": "(a) What is the fluid speed in a fire hose with a 9.00-cm diameter carrying 80.0 L of water per second? (b) What is the flow rate in cubic meters per second? (c) Would your answers be different if salt water replaced the fresh water in the fire hose?",
+            "answer": "(a) 12.6 m/s (b) 0.0800m3/s(c) No, independent of density.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          },
+          {
+            "question": "Water is moving at a velocity of 2.00 m/s through a hose with an internal diameter of 1.60 cm. (a) What is the flow rate in liters per second? (b) The fluid velocity in this hose’s nozzle is 15.0 m/s. What is the nozzle’s inside diameter?",
+            "answer": "(a) 0.402 L/s (b) 0.584 cm",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "(a) What force should the woman in exert on the floor with each hand to do a push-up? Assume that she moves up at a constant speed. (b) The triceps muscle at the back of her upper arm has an effective lever arm of 1.75 cm, and she exerts force on the floor at a horizontal distance of 20.0 cm from the elbow joint. Calculate the magnitude of the force in each triceps muscle, and compare it to her weight. (c) How much work does she do if her center of mass rises 0.240 m? (d) What is her useful power output if she does 25 pushups in one minute? A woman doing pushups.",
+        "answer": "(a) 147 N downward (b) 1680 N, 3.4 times her weight (c) 118 J(d) 49.0 W",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+      },
+      {
+        "question": "(a) A rectangular gasoline tank can hold 50.0 kg of gasoline when full. What is the depth of the tank if it is 0.500-m wide by 0.900-m long? (b) Discuss whether this gas tank has a reasonable volume for a passenger car.",
+        "answer": "(a) 0.163 m (b) Equivalent to 19.4 gallons, which is reasonable",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+      },
+      {
+        "question": "Water emerges straight down from a faucet with a 1.80-cm diameter at a speed of 0.500 m/s. (Because of the construction of the faucet, there is no variation in speed across the stream.) (a) What is the flow rate in cm3/s? (b) What is the diameter of the stream 0.200 m below the faucet? Neglect any effects due to surface tension.",
+        "answer": "(a) 127 cm 3 /s (b) 0.890 cm",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42205/index.cnxml"
+      },
+      {
+        "question": "Unreasonable Results Suppose two children are using a uniform seesaw that is 3.00 m long and has its center of mass over the pivot. The first child has a mass of 30.0 kg and sits 1.40 m from the pivot. (a) Calculate where the second 18.0 kg child must sit to balance the seesaw. (b) What is unreasonable about the result? (c) Which premise is unreasonable, or which premises are inconsistent?",
+        "answer": "a) x-2=2.33 mb) The seesaw is 3.0 m long, and hence, there is only 1.50 m of board on the other side of the pivot. The second child is off the board. c) The position of the first child must be shortened, i.e. brought closer to the pivot.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42175/index.cnxml"
+      },
+      {
+        "question": "A 2.50-kg steel gasoline can holds 20.0 L of gasoline when full. What is the average density of the full gas can, taking into account the volume occupied by steel as well as by gasoline?",
+        "answer": "7 . 9 × 10 2 kg/m 3",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+      },
+      {
+        "question": "At what depth beneath the surface of the lake is the pressure in the water equal to twice atmospheric pressure? 10 m 100 m 1000 m 10,000 m",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42206/index.cnxml"
+      },
+      {
+        "question": "Angular acceleration is a vector, having both magnitude and direction. How do we denote its magnitude and direction? Illustrate with an example.",
+        "answer": "The magnitude of angular acceleration is α and its most common units are rad/s2. The direction of angular acceleration along a fixed axis is denoted by a + or a – sign, just as the direction of linear acceleration in one dimension is denoted by a + or a – sign. For example, consider a gymnast doing a forward flip. Her angular momentum would be parallel to the mat and to her left. The magnitude of her angular acceleration would be proportional to her angular velocity (spin rate) and her moment of inertia about her spin axis.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42177/index.cnxml"
+      },
+      {
+        "question": "What is the density of 18.0-karat gold that is a mixture of 18 parts gold, 5 parts silver, and 1 part copper? (These values are parts by mass, not volume.) Assume that this is a simple mixture having an average density equal to the weighted densities of its constituents.",
+        "answer": "15.8 g/cm 3",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+      },
+      {
+        "question": "According to Bernoulli's equation, if the pressure in a given fluid is constant and the kinetic energy per unit volume of a fluid increases, which of the following is true? The potential energy per unit volume of the fluid decreases. The potential energy per unit volume of the fluid increases. The fluid must no longer be considered incompressible. The flow rate of the fluid increases.",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42206/index.cnxml"
+      },
+      {
+        "question": "At its peak, a tornado is 60.0 m in diameter and carries 500 km/h winds. What is its angular velocity in revolutions per second?",
+        "answer": "ω = 0 . 737 rev/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42177/index.cnxml"
+      },
+      {
+        "question": "There is relatively little empty space between atoms in solids and liquids, so that the average density of an atom is about the same as matter on a macroscopic scale—approximately 103kg/m3. The nucleus of an atom has a radius about 10−5 that of the atom and contains nearly all the mass of the entire atom. (a) What is the approximate density of a nucleus? (b) One remnant of a supernova, called a neutron star, can have the density of a nucleus. What would be the radius of a neutron star with a mass 10 times that of our Sun (the radius of the Sun is 7×108m)?",
+        "answer": "(a) 1018kg/m3(b) 2×104m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42187/index.cnxml"
+      },
+      {
+        "question": "Verify that pressure has units of energy per unit volume.",
+        "answer": "P = Force Area , ( P ) units = N/m 2 = N ⋅ m/m 3 = J/m 3 = energy/volume",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42206/index.cnxml"
+      },
+      {
+        "question": "Integrated Concepts You have a grindstone (a disk) that is 90.0 kg, has a 0.340-m radius, and is turning at 90.0 rpm, and you press a steel axe against it with a radial force of 20.0 N. (a) Assuming the kinetic coefficient of friction between steel and stone is 0.20, calculate the angular acceleration of the grindstone. (b) How many turns will the stone make before coming to rest?",
+        "answer": "(a) −0.26 rad/s2(b) 27rev",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42177/index.cnxml"
+      },
+      {
+        "question": "As a woman walks, her entire weight is momentarily placed on one heel of her high-heeled shoes. Calculate the pressure exerted on the floor by the heel if it has an area of 1.50cm2 and the woman’s mass is 55.0 kg. Express the pressure in Pa. (In the early days of commercial flight, women were not allowed to wear high-heeled shoes because aircraft floors were too thin to withstand such large pressures.)",
+        "answer": "3.59×106Pa; or 521 lb/in 2",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42189/index.cnxml"
+      },
+      {
+        "question": "If the pressure reading of your pitot tube is 15.0 mm Hg at a speed of 200 km/h, what will it be at 700 km/h at the same altitude?",
+        "answer": "184 mm Hg",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42206/index.cnxml"
+      },
+      {
+        "question": "Rotational kinematics has many useful relationships, often expressed in equation form. Are these relationships laws of physics or are they simply descriptive? (Hint: the same question applies to linear kinematics.)",
+        "answer": "Rotational kinematics (just like linear kinematics) is descriptive and does not represent laws of nature. With kinematics, we can describe many things to great precision but kinematics does not consider causes. For example, a large angular acceleration describes a very rapid change in angular velocity without any consideration of its cause.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42178/index.cnxml"
+      },
+      {
+        "question": "Nail tips exert tremendous pressures when they are hit by hammers because they exert a large force over a small area. What force must be exerted on a nail with a circular tip of 1.00 mm diameter to create a pressure of 3.00×109N/m2?(This high pressure is possible because the hammer striking the nail is brought to rest in such a short distance.)",
+        "answer": "2.36 × 10 3 N",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42189/index.cnxml"
+      },
+      {
+        "question": "Every few years, winds in Boulder, Colorado, attain sustained speeds of 45.0 m/s (about 100 mi/h) when the jet stream descends during early spring. Approximately what is the force due to the Bernoulli effect on a roof having an area of 220m2? Typical air density in Boulder is 1.14kg/m3, and the corresponding atmospheric pressure is 8.89×104N/m2. (Bernoulli’s principle as stated in the text assumes laminar flow. Using the principle here produces only an approximate result, because there is significant turbulence.)",
+        "answer": "2 . 54 × 10 5 N",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42206/index.cnxml"
+      },
+      {
+        "question": "With the aid of a string, a gyroscope is accelerated from rest to 32 rad/s in 0.40 s.(a) What is its angular acceleration in rad/s2?(b) How many revolutions does it go through in the process?",
+        "answer": "(a) 80 rad/s2(b) 1.0 rev",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42178/index.cnxml"
+      },
+      {
+        "question": "What depth of mercury creates a pressure of 1.00 atm?",
+        "answer": "0.760 m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42192/index.cnxml"
+      },
+      {
+        "question": "(a) What is the pressure drop due to the Bernoulli effect as water goes into a 3.00-cm-diameter nozzle from a 9.00-cm-diameter fire hose while carrying a flow of 40.0 L/s? (b) To what maximum height above the nozzle can this water rise? (The actual height will be significantly smaller due to air resistance.)",
+        "answer": "(a) 1.58×106 N/m2(b) 163 m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42206/index.cnxml"
+      },
+      {
+        "question": "A gyroscope slows from an initial rate of 32.0 rad/s at a rate of 0.700 rad/s2.(a) How long does it take to come to rest? (b) How many revolutions does it make before stopping?",
+        "answer": "(a) 45.7 s (b) 116 rev",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42178/index.cnxml"
+      },
+      {
+        "question": "Verify that the SI unit of hρg is N/m2.",
+        "answer": "hρ g units = ( m ) kg/m 3 m/s 2 = kg ⋅ m 2 / m 3 ⋅ s 2 = kg ⋅ m/s 2 1/m 2 = N/m 2",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42192/index.cnxml"
+      },
+      {
+        "question": "A horizontally oriented pipe has a diameter of 5.6 cm and is filled with water. The pipe draws water from a reservoir that is initially at rest. A manually operated plunger provides a force of 440 N in the pipe. Assuming that the other end of the pipe is open to the air, with what speed does the water emerge from the pipe? 12 m/s 19 m/s 150 m/s 190 m/s",
+        "answer": "(a)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42208/index.cnxml"
+      },
+      {
+        "question": "Everyday application: Suppose a yo-yo has a center shaft that has a 0.250 cm radius and that its string is being pulled.(a) If the string is stationary and the yo-yo accelerates away from it at a rate of 1.50 m/s2, what is the angular acceleration of the yo-yo? (b) What is the angular velocity after 0.750 s if it starts from rest? (c) The outside radius of the yo-yo is 3.50 cm. What is the tangential acceleration of a point on its edge?",
+        "answer": "a) 600 rad/s2 b) 450 rad/ss c) 21.0 m/ss",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42178/index.cnxml"
+      },
+      {
+        "question": "The aqueous humor in a person’s eye is exerting a force of 0.300 N on the 1.10-cm2 area of the cornea. (a) What pressure is this in mm Hg? (b) Is this value within the normal range for pressures in the eye?",
+        "answer": "(a) 20.5 mm Hg (b) The range of pressures in the eye is 12–24 mm Hg, so the result in part (a) is within that range",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42192/index.cnxml"
+      },
+      {
+        "question": "A large container of water is open to the air, and it develops a hole of area 10 cm2 at a point 5 m below the surface of the water. What is the flow rate (m3⁄s) of the water emerging from this hole? 99 m3⁄s 9.9 m3⁄s 0.099 m3⁄s 0.0099 m3⁄s",
+        "answer": "(d)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42208/index.cnxml"
+      },
+      {
+        "question": "Torque is the analog of force and moment of inertia is the analog of mass. Force and mass are physical quantities that depend on only one factor. For example, mass is related solely to the numbers of atoms of various types in an object. Are torque and moment of inertia similarly simple?",
+        "answer": "No. Torque depends on three factors: force magnitude, force direction, and point of application. Moment of inertia depends on both mass and its distribution relative to the axis of rotation. So, while the analogies are precise, these rotational quantities depend on more factors.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "What pressure is exerted on the bottom of a 0.500-m-wide by 0.900-m-long gas tank that can hold 50.0 kg of gasoline by the weight of the gasoline in it when it is full?",
+        "answer": "1 . 09 × 10 3 N/m 2",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42192/index.cnxml"
+      },
+      {
+        "question": "Hoover Dam on the Colorado River is the highest dam in the United States at 221 m, with a maximum output of 1300 MW. The dam generates electricity with water taken from a depth of 150 m and an average flow rate of 650m3/s. (a) Calculate the power in this flow. (b) What is the ratio of this power to the facility’s average of 680 MW?",
+        "answer": "(a) 9.56×108W(b) 1.41",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42208/index.cnxml"
+      },
+      {
+        "question": "A piece of wood can be carved by spinning it on a motorized lathe and holding a sharp chisel to the edge of the wood as it spins. How does the angular velocity of a piece of wood with a radius of 0.2 m spinning on a lathe change when a chisel is held to the wood's edge with a force of 50 N? It increases by 10 N•m multiplied by the moment of inertia of the wood. It decreases by 10 N•m divided by the moment of inertia of the wood-and-lathe system. It decreases by 10 N•m multiplied by the moment of inertia of the wood. It decreases by 10 m/s2.",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "The left side of the heart creates a pressure of 120 mm Hg by exerting a force directly on the blood over an effective area of 15.0 cm2. What force does it exert to accomplish this?",
+        "answer": "24.0 N",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42192/index.cnxml"
+      },
+      {
+        "question": "The left ventricle of a resting adult’s heart pumps blood at a flow rate of 83.0cm3/s, increasing its pressure by 110 mm Hg, its speed from zero to 30.0 cm/s, and its height by 5.00 cm. (All numbers are averaged over the entire heartbeat.) Calculate the total power output of the left ventricle. Note that most of the power is used to increase blood pressure.",
+        "answer": "1.26 W",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42208/index.cnxml"
+      },
+      {
+        "question": "A lever is placed on a fulcrum. A rock is placed on the left end of the lever and a downward (clockwise) force is applied to the right end of the lever. What measurements would be most effective to help you determine the angular momentum of the system? (Assume the lever itself has negligible mass.) the angular velocity and mass of the rock the angular velocity and mass of the rock, and the radius of the lever the velocity of the force, the radius of the lever, and the mass of the rock the mass of the rock, the length of the lever on both sides of the fulcrum, and the force applied on the right side of the lever",
+        "answer": "(d)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "How much pressure is transmitted in the hydraulic system considered in ? Express your answer in pascals and in atmospheres.",
+        "answer": "2.55×107Pa; or 251 atm",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42193/index.cnxml"
+      },
+      {
+        "question": "(a) Calculate the retarding force due to the viscosity of the air layer between a cart and a level air track given the following information—air temperature is 20º C, the cart is moving at 0.400 m/s, its surface area is 2.50×10−2m2, and the thickness of the air layer is 6.00×10−5m. (b) What is the ratio of this force to the weight of the 0.300-kg cart?",
+        "answer": "(a) 3.02×10−3 N(b) 1.03×10−3",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42209/index.cnxml"
+      },
+      {
+        "question": "Consider two sizes of disk, both of mass M. One size of disk has radius R; the other has radius 2R. System A consists of two of the larger disks rigidly connected to each other with a common axis of rotation. System B consists of one of the larger disks and a number of the smaller disks rigidly connected with a common axis of rotation. If the moment of inertia for system A equals the moment of inertia for system B, how many of the smaller disks are in system B? 1 2 3 4",
+        "answer": "(d)You are given a thin rod of length 1.0 m and mass 2.0 kg, a small lead weight of 0.50 kg, and a not-so-small lead weight of 1.0 kg. The rod has three holes, one in each end and one through the middle, which may either hold a pivot point or one of the small lead weights.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "A crass host pours the remnants of several bottles of wine into a jug after a party. He then inserts a cork with a 2.00-cm diameter into the bottle, placing it in direct contact with the wine. He is amazed when he pounds the cork into place and the bottom of the jug (with a 14.0-cm diameter) breaks away. Calculate the extra force exerted against the bottom if he pounded the cork with a 120-N force.",
+        "answer": "5.76×103N extra force",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42193/index.cnxml"
+      },
+      {
+        "question": "A glucose solution being administered with an IV has a flow rate of 4.00cm3/min. What will the new flow rate be if the glucose is replaced by whole blood having the same density but a viscosity 2.50 times that of the glucose? All other factors remain constant.",
+        "answer": "1 . 60 cm 3 /min",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42209/index.cnxml"
+      },
+      {
+        "question": "This problem considers additional aspects of example Calculating the Effect of Mass Distribution on a Merry-Go-Round. (a) Consider part b of that example, when the child is sitting on the merry-go-round. How long does it take the father to give the merry-go-round an angular velocity of 1.50 rad/s? (b) How many revolutions must he go through to generate this velocity? (c) If he exerts a slowing force of 300 N at a radius of 1.35 m, how long would it take him to stop them?",
+        "answer": "(a) 0.338 s(b) 0.0403 rev(c) 0.313 s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "(a) Verify that work input equals work output for a hydraulic system assuming no losses to friction. Do this by showing that the distance the output force moves is reduced by the same factor that the output force is increased. Assume the volume of the fluid is constant. (b) What effect would friction within the fluid and between components in the system have on the output force? How would this depend on whether or not the fluid is moving?",
+        "answer": "(a) V = d i A i = d o A o ⇒ d o = d i A i A o . Now, using equation: F 1 A 1 = F 2 A 2 ⇒ F o = F i A o A i . Finally, Wo=Fodo=FiAoAidiAiAo=Fidi=Wi.In other words, the work output equals the work input. (b) If the system is not moving, friction would not play a role. With friction, we know there are losses, so that Wout=Win−Wf; therefore, the work output is less than the work input. In other words, with friction, you need to push harder on the input piston than was calculated for the nonfriction case.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42193/index.cnxml"
+      },
+      {
+        "question": "A small artery has a length of 1.1×10−3m and a radius of 2.5×10−5m. If the pressure drop across the artery is 1.3 kPa, what is the flow rate through the artery? (Assume that the temperature is 37º C .)",
+        "answer": "8.7 × 10 − 11 m 3 /s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42209/index.cnxml"
+      },
+      {
+        "question": "The triceps muscle in the back of the upper arm extends the forearm. This muscle in a professional boxer exerts a force of 2.00×103 N with an effective perpendicular lever arm of 3.00 cm, producing an angular acceleration of the forearm of 120rad/s2. What is the moment of inertia of the boxer’s forearm?",
+        "answer": "0.50 kg ⋅ m 2",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "Find the gauge and absolute pressures in the balloon and peanut jar shown in , assuming the manometer connected to the balloon uses water whereas the manometer connected to the jar contains mercury. Express in units of centimeters of water for the balloon and millimeters of mercury for the jar, taking h=0.0500 m for each.",
+        "answer": "Balloon: P g = 5.00 cm H 2 O, P abs = 1.035 × 10 3 cm H 2 O. Jar: P g = − 50.0 mm Hg , P abs = 710 mm Hg.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42195/index.cnxml"
+      },
+      {
+        "question": "The arterioles (small arteries) leading to an organ, constrict in order to decrease flow to the organ. To shut down an organ, blood flow is reduced naturally to 1.00% of its original value. By what factor did the radii of the arterioles constrict? Penguins do this when they stand on ice to reduce the blood flow to their feet.",
+        "answer": "0.316",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42209/index.cnxml"
+      },
+      {
+        "question": "Suppose you exert a force of 180 N tangential to a 0.280-m-radius 75.0-kg grindstone (a solid disk).(a)What torque is exerted? (b) What is the angular acceleration assuming negligible opposing friction? (c) What is the angular acceleration if there is an opposing frictional force of 20.0 N exerted 1.50 cm from the axis?",
+        "answer": "(a) 50.4 N⋅m(b) 17.1 rad/s2(c) 17.0 rad/s2",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "How tall must a water-filled manometer be to measure blood pressures as high as 300 mm Hg?",
+        "answer": "4.08 m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42195/index.cnxml"
+      },
+      {
+        "question": "(a) Suppose a blood vessel’s radius is decreased to 90.0% of its original value by plaque deposits and the body compensates by increasing the pressure difference along the vessel to keep the flow rate constant. By what factor must the pressure difference increase? (b) If turbulence is created by the obstruction, what additional effect would it have on the flow rate?",
+        "answer": "(a) 1.52 (b) Turbulence will decrease the flow rate of the blood, which would require an even larger increase in the pressure difference, leading to higher blood pressure.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42209/index.cnxml"
+      },
+      {
+        "question": "Zorch, an archenemy of Superman, decides to slow Earth’s rotation to once per 28.0 h by exerting an opposing force at and parallel to the equator. Superman is not immediately concerned, because he knows Zorch can only exert a force of 4.00×107 N (a little greater than a Saturn V rocket’s thrust). How long must Zorch push with this force to accomplish his goal? (This period gives Superman time to devote to other villains.) Explicitly show how you follow the steps found in Problem-Solving Strategy for Rotational Dynamics.",
+        "answer": "3 . 96 × 10 18 s or 1.26 × 10 11 y",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42179/index.cnxml"
+      },
+      {
+        "question": "Suppose you measure a standing person’s blood pressure by placing the cuff on his leg 0.500 m below the heart. Calculate the pressure you would observe (in units of mm Hg) if the pressure at the heart were 120 over 80 mm Hg. Assume that there is no loss of pressure due to resistance in the circulatory system (a reasonable assumption, since major arteries are large).",
+        "answer": "ΔP = 38.7 mm Hg, Leg blood pressure = 159 119 .",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42195/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Physics (SS3)"

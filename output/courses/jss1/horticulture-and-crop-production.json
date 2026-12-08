@@ -128,7 +128,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as few more guiding ideas to keep in mind?",
+            "options": [
+              "But here",
+              "Note that this",
+              "Irrigation",
+              "Glyphosate"
+            ],
+            "answer": "But here",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Container_Gardening/Flowers"
+          },
+          {
+            "question": "Which of the following best describes A herb?",
+            "options": [
+              "systemic EPSPS inhibitor but inactivated by soil contact",
+              "study of the relationship between plants and the urban environment",
+              "extremely competitive plant, so much so that it can steal nutrients and water away from crops",
+              "herbaceous plant that does not have a woody stem and dies every winter"
+            ],
+            "answer": "herbaceous plant that does not have a woody stem and dies every winter",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Herb_Gardens"
+          },
+          {
+            "question": "What is A flower garden?",
+            "options": [
+              "few more guiding ideas to keep in mind",
+              "garden where flowers are grown for decorative purposes",
+              "process of \"putting the garden to bed\" for the winter",
+              "slatering the soil pH, but in some cases certain nutrients can be used to control specific species of plants"
+            ],
+            "answer": "garden where flowers are grown for decorative purposes",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Flower_Gardens"
+          },
+          {
+            "question": "Which term is best described as garden specifically planted in a certain order to display a certain design?",
+            "options": [
+              "Irrigation",
+              "This most commonly",
+              "A flower garden",
+              "A color garden"
+            ],
+            "answer": "A color garden",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Color_Gardens"
+          },
+          {
+            "question": "Which of the following best describes Urban horticulture specifically?",
+            "options": [
+              "few more guiding ideas to keep in mind",
+              "study of the relationship between plants and the urban environment",
+              "bit more difficult for administrators (several steps are involved), but it accomplishes the purpose just as well",
+              "garden where flowers are grown for decorative purposes"
+            ],
+            "answer": "study of the relationship between plants and the urban environment",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Urban_Gardens"
+          },
+          {
+            "question": "What is Growing a garden?",
+            "options": [
+              "ancient practice we have perfected over thousands of years",
+              "process of casting handfuls of seed over prepared ground: broadcasting",
+              "collection of runoff water from roofs or unused land and the concentration of this water on cultivated land",
+              "bit more difficult for administrators (several steps are involved), but it accomplishes the purpose just as well"
+            ],
+            "answer": "ancient practice we have perfected over thousands of years",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/First_Steps_in_Planning_a_Garden"
+          }
+        ]
       }
     },
     {
@@ -249,7 +316,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as artificial application of water to the soil in order ensure an adequate supply of water for plants?",
+            "options": [
+              "Irrigation",
+              "Growing a garden",
+              "Open-field",
+              "Fall cleanup"
+            ],
+            "answer": "Irrigation",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Irrigation"
+          },
+          {
+            "question": "Which of the following best describes Rainwater harvesting?",
+            "options": [
+              "process of \"putting the garden to bed\" for the winter",
+              "process of casting handfuls of seed over prepared ground: broadcasting",
+              "extremely competitive plant, so much so that it can steal nutrients and water away from crops",
+              "collection of runoff water from roofs or unused land and the concentration of this water on cultivated land"
+            ],
+            "answer": "collection of runoff water from roofs or unused land and the concentration of this water on cultivated land",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Irrigation"
+          },
+          {
+            "question": "What is A zone?",
+            "options": [
+              "few more guiding ideas to keep in mind",
+              "most common form of pest barrier according to www.suburbanpest.com.au",
+              "collection of runoff water from roofs or unused land and the concentration of this water on cultivated land",
+              "single Irrigation Valve and one or a group of sprinklers that are connected by pipes"
+            ],
+            "answer": "single Irrigation Valve and one or a group of sprinklers that are connected by pipes",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Irrigation"
+          },
+          {
+            "question": "Which term is best described as simplest (and often the least expensive) way to bring introduce new plants into the garden?",
+            "options": [
+              "This most commonly",
+              "A herb",
+              "Sowing",
+              "Hand sowing"
+            ],
+            "answer": "Sowing",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Sowing"
+          },
+          {
+            "question": "Which of the following best describes Hand sowing?",
+            "options": [
+              "process of casting handfuls of seed over prepared ground: broadcasting",
+              "few more guiding ideas to keep in mind",
+              "single Irrigation Valve and one or a group of sprinklers that are connected by pipes",
+              "collection of runoff water from roofs or unused land and the concentration of this water on cultivated land"
+            ],
+            "answer": "process of casting handfuls of seed over prepared ground: broadcasting",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Sowing"
+          },
+          {
+            "question": "What is Open-field?",
+            "options": [
+              "collection of runoff water from roofs or unused land and the concentration of this water on cultivated land",
+              "the form of sowing used historically in the agricultural context whereby fields are prepared generically and left open, as the name suggests, before being sown directly with seed",
+              "simplest (and often the least expensive) way to bring introduce new plants into the garden",
+              "artificial application of water to the soil in order ensure an adequate supply of water for plants"
+            ],
+            "answer": "the form of sowing used historically in the agricultural context whereby fields are prepared generically and left open, as the name suggests, before being sown directly with seed",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Sowing"
+          },
+          {
+            "question": "Which term is best described as slatering the soil pH, but in some cases certain nutrients can be used to control specific species of plants?",
+            "options": [
+              "This most commonly",
+              "Growing a garden",
+              "Note that this",
+              "Urban horticulture specifically"
+            ],
+            "answer": "This most commonly",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Herbicides"
+          },
+          {
+            "question": "Which of the following best describes Glyphosate?",
+            "options": [
+              "systemic EPSPS inhibitor but inactivated by soil contact",
+              "garden specifically planted in a certain order to display a certain design",
+              "artificial application of water to the soil in order ensure an adequate supply of water for plants",
+              "garden where flowers are grown for decorative purposes"
+            ],
+            "answer": "systemic EPSPS inhibitor but inactivated by soil contact",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Herbicides"
+          },
+          {
+            "question": "What is Fall cleanup?",
+            "options": [
+              "process of casting handfuls of seed over prepared ground: broadcasting",
+              "extremely competitive plant, so much so that it can steal nutrients and water away from crops",
+              "process of \"putting the garden to bed\" for the winter",
+              "most common form of pest barrier according to www.suburbanpest.com.au"
+            ],
+            "answer": "process of \"putting the garden to bed\" for the winter",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Fall_Cleanup"
+          }
+        ]
       }
     },
     {
@@ -370,7 +537,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as most common form of pest barrier according to www.suburbanpest.com.au?",
+            "options": [
+              "Glyphosate",
+              "Open-field",
+              "Termite treatment barrier",
+              "Sowing"
+            ],
+            "answer": "Termite treatment barrier",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Pest_Control_Methods"
+          },
+          {
+            "question": "Which of the following best describes Note that this?",
+            "options": [
+              "extremely competitive plant, so much so that it can steal nutrients and water away from crops",
+              "bit more difficult for administrators (several steps are involved), but it accomplishes the purpose just as well",
+              "process of casting handfuls of seed over prepared ground: broadcasting",
+              "study of the relationship between plants and the urban environment"
+            ],
+            "answer": "bit more difficult for administrators (several steps are involved), but it accomplishes the purpose just as well",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Modifying_Wikipedia_Articles_for_Use_in_Horticulture"
+          },
+          {
+            "question": "What is Velvetleaf?",
+            "options": [
+              "garden where flowers are grown for decorative purposes",
+              "ancient practice we have perfected over thousands of years",
+              "extremely competitive plant, so much so that it can steal nutrients and water away from crops",
+              "garden specifically planted in a certain order to display a certain design"
+            ],
+            "answer": "extremely competitive plant, so much so that it can steal nutrients and water away from crops",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Abutilon_theophrasti"
+          }
+        ]
       }
     }
   ],

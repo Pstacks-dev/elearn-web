@@ -80,7 +80,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as branch of the McGill University Libraries system?",
+            "options": [
+              "The manuscript collection",
+              "The Islamic Studies Library",
+              "Although they",
+              "The Druze"
+            ],
+            "answer": "The Islamic Studies Library",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_Studies_Library"
+          },
+          {
+            "question": "Which of the following best describes The manuscript collection?",
+            "options": [
+              "conservative reform branch and/or revivalist movement within Sunnī Islam whose followers do not believe in strictly following one particular madhhab",
+              "independent higher education institution in Cambridge, United Kingdom",
+              "set of personal hygiene rules in Islam that concerns going to the toilet",
+              "approximately 640 volumes of literature in Arabic, Persian, Turkish (including Ottoman Turkish) and Urdu"
+            ],
+            "answer": "approximately 640 volumes of literature in Arabic, Persian, Turkish (including Ottoman Turkish) and Urdu",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_Studies_Library"
+          },
+          {
+            "question": "What is Although they?",
+            "options": [
+              "Canadian academic in the field of religious studies and history",
+              "approximately 640 volumes of literature in Arabic, Persian, Turkish (including Ottoman Turkish) and Urdu",
+              "Shīʿa sect, \"in modern times\" they have \"shown a strong tendency to move towards the Sunni mainstream\"",
+              "distinct monotheistic Abrahamic religion and ethno-religious group that developed in the 11th century CE, originally as an offshoot of Ismāʿīlīsm"
+            ],
+            "answer": "Shīʿa sect, \"in modern times\" they have \"shown a strong tendency to move towards the Sunni mainstream\"",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_schools_and_branches"
+          },
+          {
+            "question": "Which term is best described as distinct monotheistic Abrahamic religion and ethno-religious group that developed in the 11th century CE, originally as an offshoot of Ismāʿīlīsm?",
+            "options": [
+              "Hughes",
+              "The Salafi movement",
+              "Cambridge Muslim College",
+              "The Druze"
+            ],
+            "answer": "The Druze",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_schools_and_branches"
+          },
+          {
+            "question": "Which of the following best describes The Salafi movement?",
+            "options": [
+              "set of personal hygiene rules in Islam that concerns going to the toilet",
+              "conservative reform branch and/or revivalist movement within Sunnī Islam whose followers do not believe in strictly following one particular madhhab",
+              "Shīʿa sect, \"in modern times\" they have \"shown a strong tendency to move towards the Sunni mainstream\"",
+              "independent higher education institution in Cambridge, United Kingdom"
+            ],
+            "answer": "conservative reform branch and/or revivalist movement within Sunnī Islam whose followers do not believe in strictly following one particular madhhab",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_schools_and_branches"
+          },
+          {
+            "question": "What is Points which differ?",
+            "options": [
+              "nature of belief and the place of human reason",
+              "Shīʿa sect, \"in modern times\" they have \"shown a strong tendency to move towards the Sunni mainstream\"",
+              "public use institution and publishes books and hosts conferences",
+              "approximately 640 volumes of literature in Arabic, Persian, Turkish (including Ottoman Turkish) and Urdu"
+            ],
+            "answer": "nature of belief and the place of human reason",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_schools_and_branches"
+          }
+        ]
       }
     },
     {
@@ -146,7 +213,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as set of personal hygiene rules in Islam that concerns going to the toilet?",
+            "options": [
+              "Points which differ",
+              "Islamic toilet etiquette",
+              "The Salafi movement",
+              "Cambridge Muslim College"
+            ],
+            "answer": "Islamic toilet etiquette",
+            "source_url": "https://en.wikipedia.org/wiki/Islamic_toilet_etiquette"
+          }
+        ]
       }
     },
     {
@@ -212,7 +291,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as independent higher education institution in Cambridge, United Kingdom?",
+            "options": [
+              "The Druze",
+              "Cambridge Muslim College",
+              "The Salafi movement",
+              "The foundation"
+            ],
+            "answer": "Cambridge Muslim College",
+            "source_url": "https://en.wikipedia.org/wiki/Cambridge_Muslim_College"
+          },
+          {
+            "question": "Which of the following best describes Hughes?",
+            "options": [
+              "branch of the McGill University Libraries system",
+              "Canadian academic in the field of religious studies and history",
+              "Shīʿa sect, \"in modern times\" they have \"shown a strong tendency to move towards the Sunni mainstream\"",
+              "set of personal hygiene rules in Islam that concerns going to the toilet"
+            ],
+            "answer": "Canadian academic in the field of religious studies and history",
+            "source_url": "https://en.wikipedia.org/wiki/Aaron_W._Hughes"
+          },
+          {
+            "question": "What is The foundation?",
+            "options": [
+              "independent higher education institution in Cambridge, United Kingdom",
+              "branch of the McGill University Libraries system",
+              "public use institution and publishes books and hosts conferences",
+              "Canadian academic in the field of religious studies and history"
+            ],
+            "answer": "public use institution and publishes books and hosts conferences",
+            "source_url": "https://en.wikipedia.org/wiki/King_Abdul_Aziz_Foundation_for_Human_Sciences_and_Islamic_Studies"
+          }
+        ]
       }
     }
   ],

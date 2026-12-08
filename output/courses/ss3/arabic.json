@@ -80,7 +80,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as SVO language and it is most of the time a Null-subject language?",
+            "options": [
+              "Another feature",
+              "Tunisian Arabic",
+              "The Arabic script",
+              "Kufic"
+            ],
+            "answer": "Tunisian Arabic",
+            "source_url": "https://en.wikipedia.org/wiki/Tunisian_Arabic"
+          },
+          {
+            "question": "Which of the following best describes Its range?",
+            "options": [
+              "east-to-west oval in the Sahel",
+              "few distinguishing features of the Kufic script",
+              "palatal click used exclusively by women having a meaning close to that of the English word 'alas'",
+              "28 letters written from right to left"
+            ],
+            "answer": "east-to-west oval in the Sahel",
+            "source_url": "https://en.wikipedia.org/wiki/Chadian_Arabic"
+          },
+          {
+            "question": "What is These differences?",
+            "options": [
+              "result, in part, of natural linguistic changes over time",
+              "prestige or standard dialect of vernacular Arabic, speakers of standard colloquial dialects code-switch between these particular dialects and MSA",
+              "oldest form of the Arabic script",
+              "modified abjad, where all letters are consonants, leaving it up to the reader to fill in the vowel sounds"
+            ],
+            "answer": "result, in part, of natural linguistic changes over time",
+            "source_url": "https://en.wikipedia.org/wiki/Gulf_Arabic"
+          },
+          {
+            "question": "Which term is best described as artistic practice of handwriting and calligraphy based on the Arabic alphabet?",
+            "options": [
+              "An example",
+              "Arabic calligraphy",
+              "Central Semitic",
+              "As there"
+            ],
+            "answer": "Arabic calligraphy",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_calligraphy"
+          },
+          {
+            "question": "Which of the following best describes Kufic?",
+            "options": [
+              "SVO language and it is most of the time a Null-subject language",
+              "Intangible Cultural Heritage of Arab states, confirmed by UNESCO",
+              "modified abjad, where all letters are consonants, leaving it up to the reader to fill in the vowel sounds",
+              "oldest form of the Arabic script"
+            ],
+            "answer": "oldest form of the Arabic script",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_calligraphy"
+          },
+          {
+            "question": "What is The alphabet?",
+            "options": [
+              "few distinguishing features of the Kufic script",
+              "28 letters written from right to left",
+              "often-added spice, but it can also be served plain or with sugar",
+              "result, in part, of natural linguistic changes over time"
+            ],
+            "answer": "28 letters written from right to left",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_calligraphy"
+          },
+          {
+            "question": "Which term is best described as few distinguishing features of the Kufic script?",
+            "options": [
+              "Sumayya",
+              "As MSA",
+              "Khaldun",
+              "This also means there"
+            ],
+            "answer": "This also means there",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_calligraphy"
+          }
+        ]
       }
     },
     {
@@ -157,7 +235,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as often-added spice, but it can also be served plain or with sugar?",
+            "options": [
+              "MSA",
+              "The second",
+              "Cardamom",
+              "The word"
+            ],
+            "answer": "Cardamom",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_coffee"
+          },
+          {
+            "question": "Which of the following best describes Arabic coffee?",
+            "options": [
+              "Intangible Cultural Heritage of Arab states, confirmed by UNESCO",
+              "the Arabs in the Sinai, southern Palestine, and the frankincense region (Southern Arabia)",
+              "oldest form of the Arabic script",
+              "palatal click used exclusively by women having a meaning close to that of the English word 'alas'"
+            ],
+            "answer": "Intangible Cultural Heritage of Arab states, confirmed by UNESCO",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_coffee"
+          },
+          {
+            "question": "What is Arabic coffee?",
+            "options": [
+              "often-added spice, but it can also be served plain or with sugar",
+              "father's personal name or, in this particular case, the name of a remote male ancestor",
+              "alif + ligature of doubled lām with a shaddah and a dagger alif above lām, followed by hāʼ",
+              "very small amount of dark coffee boiled in a pot and presented in a demitasse cup"
+            ],
+            "answer": "very small amount of dark coffee boiled in a pot and presented in a demitasse cup",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_coffee"
+          },
+          {
+            "question": "Which term is best described as modified abjad, where all letters are consonants, leaving it up to the reader to fill in the vowel sounds?",
+            "options": [
+              "The Arabic script",
+              "An example",
+              "Its range",
+              "Khaldun"
+            ],
+            "answer": "The Arabic script",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_diacritics"
+          },
+          {
+            "question": "Which of the following best describes The word?",
+            "options": [
+              "often-added spice, but it can also be served plain or with sugar",
+              "name of the Abbasid caliph Harun al-Rashid, which uses the Arabic definite article",
+              "SVO language and it is most of the time a Null-subject language",
+              "alif + ligature of doubled lām with a shaddah and a dagger alif above lām, followed by hāʼ"
+            ],
+            "answer": "alif + ligature of doubled lām with a shaddah and a dagger alif above lām, followed by hāʼ",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_diacritics"
+          },
+          {
+            "question": "What is Khaldun?",
+            "options": [
+              "28 letters written from right to left",
+              "revised and simplified form of Classical Arabic, MSA in terms of lexicon omitted the obsolete words used in Classical Arabic",
+              "father's personal name or, in this particular case, the name of a remote male ancestor",
+              "modified abjad, where all letters are consonants, leaving it up to the reader to fill in the vowel sounds"
+            ],
+            "answer": "father's personal name or, in this particular case, the name of a remote male ancestor",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_name"
+          },
+          {
+            "question": "Which term is best described as personal name of ʿAmmār's mother; the same person can also be identified by his father's personal name, \"ʿAmmār ibn Yasir\"?",
+            "options": [
+              "Khaldun",
+              "These differences",
+              "Central Semitic",
+              "Sumayya"
+            ],
+            "answer": "Sumayya",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_name"
+          },
+          {
+            "question": "Which of the following best describes An example?",
+            "options": [
+              "name of the Abbasid caliph Harun al-Rashid, which uses the Arabic definite article",
+              "insertion of a parasitic but phonemic schwa after the second consonant in many triliteral nouns to break up the cluster",
+              "revised and simplified form of Classical Arabic, MSA in terms of lexicon omitted the obsolete words used in Classical Arabic",
+              "often-added spice, but it can also be served plain or with sugar"
+            ],
+            "answer": "name of the Abbasid caliph Harun al-Rashid, which uses the Arabic definite article",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_name"
+          }
+        ]
       }
     },
     {
@@ -223,7 +390,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as language used in literature, academia, print, mass media, and law and legislation, though it is generally not spoken as a first language, similar to Contemporary Latin?",
+            "options": [
+              "This also means there",
+              "Central Semitic",
+              "As MSA",
+              "MSA"
+            ],
+            "answer": "MSA",
+            "source_url": "https://en.wikipedia.org/wiki/Modern_Standard_Arabic"
+          },
+          {
+            "question": "Which of the following best describes As there?",
+            "options": [
+              "palatal click used exclusively by women having a meaning close to that of the English word 'alas'",
+              "modified abjad, where all letters are consonants, leaving it up to the reader to fill in the vowel sounds",
+              "prestige or standard dialect of vernacular Arabic, speakers of standard colloquial dialects code-switch between these particular dialects and MSA",
+              "SVO language and it is most of the time a Null-subject language"
+            ],
+            "answer": "prestige or standard dialect of vernacular Arabic, speakers of standard colloquial dialects code-switch between these particular dialects and MSA",
+            "source_url": "https://en.wikipedia.org/wiki/Modern_Standard_Arabic"
+          },
+          {
+            "question": "What is As MSA?",
+            "options": [
+              "alif + ligature of doubled lām with a shaddah and a dagger alif above lām, followed by hāʼ",
+              "revised and simplified form of Classical Arabic, MSA in terms of lexicon omitted the obsolete words used in Classical Arabic",
+              "artistic practice of handwriting and calligraphy based on the Arabic alphabet",
+              "name of the Abbasid caliph Harun al-Rashid, which uses the Arabic definite article"
+            ],
+            "answer": "revised and simplified form of Classical Arabic, MSA in terms of lexicon omitted the obsolete words used in Classical Arabic",
+            "source_url": "https://en.wikipedia.org/wiki/Modern_Standard_Arabic"
+          },
+          {
+            "question": "Which term is best described as dental click and used for negative responses and is similar to the English 'tut'?",
+            "options": [
+              "Kufic",
+              "Sumayya",
+              "The second",
+              "As there"
+            ],
+            "answer": "The second",
+            "source_url": "https://en.wikipedia.org/wiki/Libyan_Arabic"
+          },
+          {
+            "question": "Which of the following best describes The third?",
+            "options": [
+              "insertion of a parasitic but phonemic schwa after the second consonant in many triliteral nouns to break up the cluster",
+              "palatal click used exclusively by women having a meaning close to that of the English word 'alas'",
+              "prestige or standard dialect of vernacular Arabic, speakers of standard colloquial dialects code-switch between these particular dialects and MSA",
+              "alif + ligature of doubled lām with a shaddah and a dagger alif above lām, followed by hāʼ"
+            ],
+            "answer": "palatal click used exclusively by women having a meaning close to that of the English word 'alas'",
+            "source_url": "https://en.wikipedia.org/wiki/Libyan_Arabic"
+          },
+          {
+            "question": "What is Herodotus?",
+            "options": [
+              "revised and simplified form of Classical Arabic, MSA in terms of lexicon omitted the obsolete words used in Classical Arabic",
+              "the Arabs in the Sinai, southern Palestine, and the frankincense region (Southern Arabia)",
+              "prestige or standard dialect of vernacular Arabic, speakers of standard colloquial dialects code-switch between these particular dialects and MSA",
+              "palatal click used exclusively by women having a meaning close to that of the English word 'alas'"
+            ],
+            "answer": "the Arabs in the Sinai, southern Palestine, and the frankincense region (Southern Arabia)",
+            "source_url": "https://en.wikipedia.org/wiki/Arabs"
+          },
+          {
+            "question": "Which term is best described as branch of the Semitic language that includes Arabic, Aramaic, the Canaanite languages (Ammonite, Hebrew, Moabite, Philistine, Phoenician, etc.) and others?",
+            "options": [
+              "As there",
+              "Central Semitic",
+              "Another feature",
+              "As MSA"
+            ],
+            "answer": "Central Semitic",
+            "source_url": "https://en.wikipedia.org/wiki/Arabs"
+          },
+          {
+            "question": "Which of the following best describes Another feature?",
+            "options": [
+              "insertion of a parasitic but phonemic schwa after the second consonant in many triliteral nouns to break up the cluster",
+              "revised and simplified form of Classical Arabic, MSA in terms of lexicon omitted the obsolete words used in Classical Arabic",
+              "28 letters written from right to left",
+              "language used in literature, academia, print, mass media, and law and legislation, though it is generally not spoken as a first language, similar to Contemporary Latin"
+            ],
+            "answer": "insertion of a parasitic but phonemic schwa after the second consonant in many triliteral nouns to break up the cluster",
+            "source_url": "https://en.wikipedia.org/wiki/Lebanese_Arabic"
+          }
+        ]
       }
     }
   ],

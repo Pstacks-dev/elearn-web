@@ -69,7 +69,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as member of the Afroasiatic language family and is the most widely spoken language within the Chadic branch of that family?",
+            "options": [
+              "Hafs tradition",
+              "Daura",
+              "Hausa",
+              "The legend of Bayajidda"
+            ],
+            "answer": "Hausa",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_language"
+          },
+          {
+            "question": "Which of the following best describes Zazzaganci in Zazzau?",
+            "options": [
+              "these as inferior to the Hausa Bakwai",
+              "major Southern dialect",
+              "ethnic group native to West Africa",
+              "main language in the state and in most parts of northern Nigeria"
+            ],
+            "answer": "major Southern dialect",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_language"
+          },
+          {
+            "question": "What is Hafs tradition?",
+            "options": [
+              "industrial center of northern Nigeria",
+              "these as inferior to the Hausa Bakwai",
+              "member of the Afroasiatic language family and is the most widely spoken language within the Chadic branch of that family",
+              "most popular across the Muslim world, and especially in Egypt, the Levant, and the Arabian Peninsula"
+            ],
+            "answer": "most popular across the Muslim world, and especially in Egypt, the Levant, and the Arabian Peninsula",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_language"
+          },
+          {
+            "question": "Which term is best described as second most popular tradition across the Muslim world, and has been especially popular in North Africa, West Africa, and Andalusia?",
+            "options": [
+              "The legend of Bayajidda",
+              "Warsh tradition",
+              "Ajami",
+              "Zazzaganci in Zazzau"
+            ],
+            "answer": "Warsh tradition",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_language"
+          },
+          {
+            "question": "Which of the following best describes Below?",
+            "options": [
+              "Arabic script derivative for writing the Hausa language",
+              "\"mother city\" of the Hausa states",
+              "list of letters of Hausa Ajami, in both Warsh and Hafs traditions",
+              "major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chili peppers"
+            ],
+            "answer": "list of letters of Hausa Ajami, in both Warsh and Hafs traditions",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_language"
+          }
+        ]
       }
     },
     {
@@ -135,7 +191,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as ethnic group native to West Africa?",
+            "options": [
+              "Kano State",
+              "The Hausa people",
+              "Warsh tradition",
+              "The legend of Bayajidda"
+            ],
+            "answer": "The Hausa people",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_people"
+          },
+          {
+            "question": "Which of the following best describes Daura?",
+            "options": [
+              "cultural center of the Hausa people",
+              "major Southern dialect",
+              "main language in the state and in most parts of northern Nigeria",
+              "most popular across the Muslim world, and especially in Egypt, the Levant, and the Arabian Peninsula"
+            ],
+            "answer": "cultural center of the Hausa people",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_people"
+          },
+          {
+            "question": "What is The legend of Bayajidda?",
+            "options": [
+              "successor of what was called the 'Northern Region of Nigeria'",
+              "relatively new concept in the history of the Hausa people and is generally disregarded as myth by scholars",
+              "second most popular tradition across the Muslim world, and has been especially popular in North Africa, West Africa, and Andalusia",
+              "\"mother city\" of the Hausa states"
+            ],
+            "answer": "relatively new concept in the history of the Hausa people and is generally disregarded as myth by scholars",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_people"
+          },
+          {
+            "question": "Which term is best described as Latin alphabet used to write the Hausa language?",
+            "options": [
+              "Hausa",
+              "Boko",
+              "The Hausa language",
+              "Hausa ajami"
+            ],
+            "answer": "Boko",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_people"
+          },
+          {
+            "question": "Which of the following best describes This new state?",
+            "options": [
+              "cultural center of the Hausa people",
+              "list of letters of Hausa Ajami, in both Warsh and Hafs traditions",
+              "major Southern dialect",
+              "successor of what was called the 'Northern Region of Nigeria'"
+            ],
+            "answer": "successor of what was called the 'Northern Region of Nigeria'",
+            "source_url": "https://simple.wikipedia.org/wiki/Kaduna_State"
+          },
+          {
+            "question": "What is The major Muslim festivals?",
+            "options": [
+              "successor of what was called the 'Northern Region of Nigeria'",
+              "\"Salah\", celebrations of \"Id EI Fitri\" and \"Id EI Kabir\"",
+              "member of the Afroasiatic language family and is the most widely spoken language within the Chadic branch of that family",
+              "alphabet where vowel sounds are written using a mixture of combining marks and letters"
+            ],
+            "answer": "\"Salah\", celebrations of \"Id EI Fitri\" and \"Id EI Kabir\"",
+            "source_url": "https://simple.wikipedia.org/wiki/Kaduna_State"
+          },
+          {
+            "question": "Which term is best described as industrial center of northern Nigeria?",
+            "options": [
+              "Kaduna State",
+              "Zazzaganci in Zazzau",
+              "Hausa tradition often",
+              "Hausa ajami"
+            ],
+            "answer": "Kaduna State",
+            "source_url": "https://simple.wikipedia.org/wiki/Kaduna_State"
+          },
+          {
+            "question": "Which of the following best describes BBC Hausa?",
+            "options": [
+              "Hausa-language service of the BBC World Service meant primarily for Hausa-speaking communities in Nigeria, Ghana, Niger and other Hausa speakers across West Africa",
+              "major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chili peppers",
+              "relatively new concept in the history of the Hausa people and is generally disregarded as myth by scholars",
+              "alphabet where vowel sounds are written using a mixture of combining marks and letters"
+            ],
+            "answer": "Hausa-language service of the BBC World Service meant primarily for Hausa-speaking communities in Nigeria, Ghana, Niger and other Hausa speakers across West Africa",
+            "source_url": "https://en.wikipedia.org/wiki/BBC_Hausa"
+          }
+        ]
       }
     },
     {
@@ -201,7 +346,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Hausa word for \"king\", this may have been a metaphor for a powerful figure?",
+            "options": [
+              "Hausa Ajami script",
+              "Since sarki",
+              "Below",
+              "Hafs tradition"
+            ],
+            "answer": "Since sarki",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_Kingdoms"
+          },
+          {
+            "question": "What is Hausa tradition often?",
+            "options": [
+              "these as inferior to the Hausa Bakwai",
+              "Arabic script derivative for writing the Hausa language",
+              "successor of what was called the 'Northern Region of Nigeria'",
+              "Latin alphabet used to write the Hausa language"
+            ],
+            "answer": "these as inferior to the Hausa Bakwai",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_Kingdoms"
+          },
+          {
+            "question": "Which term is best described as main language in the state and in most parts of northern Nigeria?",
+            "options": [
+              "Boko",
+              "The Hausa people",
+              "The legend of Bayajidda",
+              "The Hausa language"
+            ],
+            "answer": "The Hausa language",
+            "source_url": "https://simple.wikipedia.org/wiki/Kano_State"
+          },
+          {
+            "question": "Which of the following best describes Kano State?",
+            "options": [
+              "relatively new concept in the history of the Hausa people and is generally disregarded as myth by scholars",
+              "major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chili peppers",
+              "list of letters of Hausa Ajami, in both Warsh and Hafs traditions",
+              "Hausa word for \"king\", this may have been a metaphor for a powerful figure"
+            ],
+            "answer": "major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chili peppers",
+            "source_url": "https://simple.wikipedia.org/wiki/Kano_State"
+          },
+          {
+            "question": "What is Hausa Ajami script?",
+            "options": [
+              "Arabic script derivative for writing the Hausa language",
+              "\"mother city\" of the Hausa states",
+              "Hausa word for \"king\", this may have been a metaphor for a powerful figure",
+              "Latin alphabet used to write the Hausa language"
+            ],
+            "answer": "Arabic script derivative for writing the Hausa language",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_Ajami"
+          },
+          {
+            "question": "Which term is best described as name commonly given to alphabets derived from Arabic script for the use of various African languages, from Swahili to Hausa, Fulfulde, and Wolof?",
+            "options": [
+              "Hausa Ajami script",
+              "Kano State",
+              "The legend of Bayajidda",
+              "Ajami"
+            ],
+            "answer": "Ajami",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_Ajami"
+          },
+          {
+            "question": "Which of the following best describes Hausa ajami?",
+            "options": [
+              "ethnic group native to West Africa",
+              "cultural center of the Hausa people",
+              "member of the Afroasiatic language family and is the most widely spoken language within the Chadic branch of that family",
+              "alphabet where vowel sounds are written using a mixture of combining marks and letters"
+            ],
+            "answer": "alphabet where vowel sounds are written using a mixture of combining marks and letters",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_Ajami"
+          }
+        ]
       }
     }
   ],

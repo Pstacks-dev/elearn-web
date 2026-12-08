@@ -69,7 +69,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as traditional West African religion, mainly from Nigeria?",
+            "options": [
+              "Yoruba religion",
+              "Dada",
+              "A Babalawo",
+              "Money spraying"
+            ],
+            "answer": "Yoruba religion",
+            "source_url": "https://simple.wikipedia.org/wiki/Yoruba_religion"
+          },
+          {
+            "question": "Which of the following best describes To the east?",
+            "options": [
+              "Edo, Ẹsan, and Afemai groups in Mid-Western Nigeria",
+              "traditional West African religion, mainly from Nigeria",
+              "way Americans behave towards pets",
+              "most biggest group among those people who ask for Diversity Immigrant Visas since 2013"
+            ],
+            "answer": "Edo, Ẹsan, and Afemai groups in Mid-Western Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_people"
+          },
+          {
+            "question": "What is Literary Yoruba?",
+            "options": [
+              "child born with the legs coming out first instead of the head; and Ojo (male) or Aina (female) is the one born with the umbilical cord around his or her neck",
+              "way Americans behave towards pets",
+              "standard variety taught in schools and spoken by newsreaders on the radio",
+              "spirit that appears in several African religions"
+            ],
+            "answer": "standard variety taught in schools and spoken by newsreaders on the radio",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_people"
+          }
+        ]
       }
     },
     {
@@ -139,7 +173,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as spirit that appears in several African religions?",
+            "options": [
+              "The second epoch",
+              "Ogun or Ogoun",
+              "Literary Yoruba",
+              "To the east"
+            ],
+            "answer": "Ogun or Ogoun",
+            "source_url": "https://simple.wikipedia.org/wiki/Ogun"
+          }
+        ]
       }
     },
     {
@@ -205,7 +251,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as biggest in the United States of America?",
+            "options": [
+              "The next level",
+              "African born persons also",
+              "Money spraying",
+              "Paul"
+            ],
+            "answer": "Paul",
+            "source_url": "https://simple.wikipedia.org/wiki/African_immigration_to_the_United_States"
+          },
+          {
+            "question": "Which of the following best describes The Diversity Immigrant Visa?",
+            "options": [
+              "traditional West African religion, mainly from Nigeria",
+              "program made by the Immigration Act of 1990",
+              "child born with locked hair; and Ajayi (nicknamed Ogidi Olu) is the one born face-downwards",
+              "climax of a process that starts with courtship"
+            ],
+            "answer": "program made by the Immigration Act of 1990",
+            "source_url": "https://simple.wikipedia.org/wiki/African_immigration_to_the_United_States"
+          },
+          {
+            "question": "What is African born persons also?",
+            "options": [
+              "most biggest group among those people who ask for Diversity Immigrant Visas since 2013",
+              "way Americans behave towards pets",
+              "biggest in the United States of America",
+              "day of celebration, eating, drinking and dancing for parents, relations, the new husband and wife and their friends and, often, even foes"
+            ],
+            "answer": "most biggest group among those people who ask for Diversity Immigrant Visas since 2013",
+            "source_url": "https://simple.wikipedia.org/wiki/African_immigration_to_the_United_States"
+          },
+          {
+            "question": "Which term is best described as way Americans behave towards pets?",
+            "options": [
+              "To the east",
+              "The first epoch",
+              "That thing",
+              "Ige"
+            ],
+            "answer": "That thing",
+            "source_url": "https://simple.wikipedia.org/wiki/African_immigration_to_the_United_States"
+          },
+          {
+            "question": "Which of the following best describes A Babalawo?",
+            "options": [
+              "integral part of the Yoruba culture in Southwest Nigeria",
+              "way Americans behave towards pets",
+              "spirit that appears in several African religions",
+              "person who does Yoruba divination"
+            ],
+            "answer": "person who does Yoruba divination",
+            "source_url": "https://simple.wikipedia.org/wiki/Murphy_Afolabi"
+          },
+          {
+            "question": "What is The next level?",
+            "options": [
+              "integral part of the Yoruba culture in Southwest Nigeria",
+              "clan, or extended family, with its own head known as a Baálé",
+              "day of celebration, eating, drinking and dancing for parents, relations, the new husband and wife and their friends and, often, even foes",
+              "epoch of metaphysical discourse"
+            ],
+            "answer": "clan, or extended family, with its own head known as a Baálé",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          },
+          {
+            "question": "Which term is best described as period according to oral culture during which the legendary divine philosopher Ọrunmila was the head and a pre-eminent diviner?",
+            "options": [
+              "The wedding ceremony",
+              "Money spraying",
+              "The first epoch",
+              "Dada"
+            ],
+            "answer": "The first epoch",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          },
+          {
+            "question": "Which of the following best describes The second epoch?",
+            "options": [
+              "most biggest group among those people who ask for Diversity Immigrant Visas since 2013",
+              "standard variety taught in schools and spoken by newsreaders on the radio",
+              "Edo, Ẹsan, and Afemai groups in Mid-Western Nigeria",
+              "epoch of metaphysical discourse"
+            ],
+            "answer": "epoch of metaphysical discourse",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          },
+          {
+            "question": "What is Ige?",
+            "options": [
+              "child born with the legs coming out first instead of the head; and Ojo (male) or Aina (female) is the one born with the umbilical cord around his or her neck",
+              "child born with locked hair; and Ajayi (nicknamed Ogidi Olu) is the one born face-downwards",
+              "period according to oral culture during which the legendary divine philosopher Ọrunmila was the head and a pre-eminent diviner",
+              "day of celebration, eating, drinking and dancing for parents, relations, the new husband and wife and their friends and, often, even foes"
+            ],
+            "answer": "child born with the legs coming out first instead of the head; and Ojo (male) or Aina (female) is the one born with the umbilical cord around his or her neck",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          },
+          {
+            "question": "Which term is best described as child born with locked hair; and Ajayi (nicknamed Ogidi Olu) is the one born face-downwards?",
+            "options": [
+              "Dada",
+              "African born persons also",
+              "The first epoch",
+              "Ogun or Ogoun"
+            ],
+            "answer": "Dada",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          },
+          {
+            "question": "Which of the following best describes The wedding ceremony?",
+            "options": [
+              "child born with locked hair; and Ajayi (nicknamed Ogidi Olu) is the one born face-downwards",
+              "epoch of metaphysical discourse",
+              "traditional West African religion, mainly from Nigeria",
+              "climax of a process that starts with courtship"
+            ],
+            "answer": "climax of a process that starts with courtship",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          },
+          {
+            "question": "What is The wedding day?",
+            "options": [
+              "day of celebration, eating, drinking and dancing for parents, relations, the new husband and wife and their friends and, often, even foes",
+              "child born with the legs coming out first instead of the head; and Ojo (male) or Aina (female) is the one born with the umbilical cord around his or her neck",
+              "spirit that appears in several African religions",
+              "standard variety taught in schools and spoken by newsreaders on the radio"
+            ],
+            "answer": "day of celebration, eating, drinking and dancing for parents, relations, the new husband and wife and their friends and, often, even foes",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          },
+          {
+            "question": "Which term is best described as integral part of the Yoruba culture in Southwest Nigeria?",
+            "options": [
+              "The wedding ceremony",
+              "Money spraying",
+              "Literary Yoruba",
+              "The next level"
+            ],
+            "answer": "Money spraying",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_culture"
+          }
+        ]
       }
     }
   ],

@@ -144,7 +144,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as rise of the ethical consumer?",
+            "options": [
+              "Viral marketing",
+              "An emerging trend",
+              "Business marketing",
+              "A vision statement"
+            ],
+            "answer": "An emerging trend",
+            "source_url": "https://en.wikibooks.org/wiki/Sustainable_Business/Marketing_your_business"
+          },
+          {
+            "question": "Which of the following best describes The following?",
+            "options": [
+              "checklist for a successful pricing strategy",
+              "business strategy that uses existing social networks to promote a product or service on social media platforms",
+              "application of marketing principles in more than one country, by companies overseas or across national borders",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats"
+            ],
+            "answer": "checklist for a successful pricing strategy",
+            "source_url": "https://en.wikibooks.org/wiki/Development_Cooperation_Handbook/Designing_and_Managing_Programmes/Programme_Fund_Raising_and_Marketing"
+          },
+          {
+            "question": "What is A lead?",
+            "options": [
+              "contact information and, in some cases, demographic information of a customer who is interested in a specific product or service",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "designing a new product and then persuading people to buy it",
+              "application of marketing principles in more than one country, by companies overseas or across national borders"
+            ],
+            "answer": "contact information and, in some cases, demographic information of a customer who is interested in a specific product or service",
+            "source_url": "https://en.wikipedia.org/wiki/Lead_generation"
+          },
+          {
+            "question": "Which term is best described as that the product is more likely to be useful, and so it is more likely to be successful?",
+            "options": [
+              "This usually",
+              "Marketing strategy",
+              "Facebook",
+              "Viral marketing"
+            ],
+            "answer": "This usually",
+            "source_url": "https://en.wikibooks.org/wiki/GCSE_Business_Studies/What_is_Marketing%3F"
+          },
+          {
+            "question": "Which of the following best describes Product orientation?",
+            "options": [
+              "how consumers spread information about a product with other people, much in the same way that a virus spreads from one person to another",
+              "realistic, long-term future scenario for the organization",
+              "famous application because of its way of sharing photos",
+              "designing a new product and then persuading people to buy it"
+            ],
+            "answer": "designing a new product and then persuading people to buy it",
+            "source_url": "https://en.wikibooks.org/wiki/GCSE_Business_Studies/What_is_Marketing%3F"
+          }
+        ]
       }
     },
     {
@@ -271,7 +327,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as amount of other shoppers are in a store at a given time?",
+            "options": [
+              "This usually",
+              "Another influence",
+              "Product orientation",
+              "The following"
+            ],
+            "answer": "Another influence",
+            "source_url": "https://en.wikipedia.org/wiki/Shopper_marketing"
+          },
+          {
+            "question": "Which of the following best describes Utilizing email marketing?",
+            "options": [
+              "how consumers spread information about a product with other people, much in the same way that a virus spreads from one person to another",
+              "marketing practice of individuals or organizations (including commercial businesses, governments, and institutions)",
+              "important ingredient required for building effective digital marketing strategies",
+              "realistic, long-term future scenario for the organization"
+            ],
+            "answer": "important ingredient required for building effective digital marketing strategies",
+            "source_url": "https://en.wikiversity.org/wiki/Digital_Marketing"
+          },
+          {
+            "question": "What is Business marketing?",
+            "options": [
+              "great place for conversation and quick updates to the millennial generation, and Instagram is fun to use and give visuals about your business",
+              "famous application because of its way of sharing photos",
+              "marketing practice of individuals or organizations (including commercial businesses, governments, and institutions)",
+              "structured process of analyzing \"soft\" assets and \"hard\" assets of a firm's resources"
+            ],
+            "answer": "marketing practice of individuals or organizations (including commercial businesses, governments, and institutions)",
+            "source_url": "https://en.wikipedia.org/wiki/Business_marketing"
+          },
+          {
+            "question": "Which term is best described as application of marketing principles in more than one country, by companies overseas or across national borders?",
+            "options": [
+              "Business marketing",
+              "Marketing Management",
+              "An emerging trend",
+              "International marketing"
+            ],
+            "answer": "International marketing",
+            "source_url": "https://en.wikipedia.org/wiki/Global_marketing"
+          },
+          {
+            "question": "Which of the following best describes Branding?",
+            "options": [
+              "structured process of analyzing \"soft\" assets and \"hard\" assets of a firm's resources",
+              "entity that offers the product to the market",
+              "application of marketing principles in more than one country, by companies overseas or across national borders",
+              "amount of other shoppers are in a store at a given time"
+            ],
+            "answer": "structured process of analyzing \"soft\" assets and \"hard\" assets of a firm's resources",
+            "source_url": "https://en.wikipedia.org/wiki/Global_marketing"
+          }
+        ]
       }
     },
     {
@@ -405,7 +517,206 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as process of an advertisement spreading from consumer to consumer, rather than from company to consumer?",
+            "options": [
+              "Viral Marketing",
+              "A lead",
+              "Promotion",
+              "An emerging trend"
+            ],
+            "answer": "Viral Marketing",
+            "source_url": "https://en.wikibooks.org/wiki/Lentis/Viral_Marketing"
+          },
+          {
+            "question": "Which of the following best describes The stagger effect?",
+            "options": [
+              "application of marketing principles in more than one country, by companies overseas or across national borders",
+              "great place to create a brand for your coffee shop and attract older audiences",
+              "application or website that we can share our thoughts or feelings",
+              "more long-term viral campaign, that still gains a large viewership, but does so over a longer period of time, such as a music video on YouTube"
+            ],
+            "answer": "more long-term viral campaign, that still gains a large viewership, but does so over a longer period of time, such as a music video on YouTube",
+            "source_url": "https://en.wikibooks.org/wiki/Lentis/Viral_Marketing"
+          },
+          {
+            "question": "What is Viral marketing?",
+            "options": [
+              "good start for anybody interested in understanding social marketing",
+              "business strategy that uses existing social networks to promote a product or service on social media platforms",
+              "powerful tool in the modern advertising landscape",
+              "entity that offers the product to the market"
+            ],
+            "answer": "powerful tool in the modern advertising landscape",
+            "source_url": "https://en.wikibooks.org/wiki/Lentis/Viral_Marketing"
+          },
+          {
+            "question": "Which term is best described as great place to create a brand for your coffee shop and attract older audiences?",
+            "options": [
+              "Facebook",
+              "Consumer behaviour",
+              "The following",
+              "Toyota"
+            ],
+            "answer": "Facebook",
+            "source_url": "https://en.wikiversity.org/wiki/Social_Media/Marketing"
+          },
+          {
+            "question": "Which of the following best describes Twitter?",
+            "options": [
+              "designing a new product and then persuading people to buy it",
+              "great place for conversation and quick updates to the millennial generation, and Instagram is fun to use and give visuals about your business",
+              "great place to create a brand for your coffee shop and attract older audiences",
+              "how consumers spread information about a product with other people, much in the same way that a virus spreads from one person to another"
+            ],
+            "answer": "great place for conversation and quick updates to the millennial generation, and Instagram is fun to use and give visuals about your business",
+            "source_url": "https://en.wikiversity.org/wiki/Social_Media/Marketing"
+          },
+          {
+            "question": "What is Facebook?",
+            "options": [
+              "useful application because it allows us to communicate with others by chatting or with the help use of video call",
+              "structured process of analyzing \"soft\" assets and \"hard\" assets of a firm's resources",
+              "more long-term viral campaign, that still gains a large viewership, but does so over a longer period of time, such as a music video on YouTube",
+              "classic example of this hybrid approach"
+            ],
+            "answer": "useful application because it allows us to communicate with others by chatting or with the help use of video call",
+            "source_url": "https://en.wikiversity.org/wiki/Social_Media/Marketing"
+          },
+          {
+            "question": "Which term is best described as application or website that we can share our thoughts or feelings?",
+            "options": [
+              "Twitter",
+              "Business marketing",
+              "Viral marketing",
+              "Facebook"
+            ],
+            "answer": "Twitter",
+            "source_url": "https://en.wikiversity.org/wiki/Social_Media/Marketing"
+          },
+          {
+            "question": "Which of the following best describes Instagram?",
+            "options": [
+              "famous application because of its way of sharing photos",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "checklist for a successful pricing strategy",
+              "business strategy that uses existing social networks to promote a product or service on social media platforms"
+            ],
+            "answer": "famous application because of its way of sharing photos",
+            "source_url": "https://en.wikiversity.org/wiki/Social_Media/Marketing"
+          },
+          {
+            "question": "Which term is best described as how consumers spread information about a product with other people, much in the same way that a virus spreads from one person to another?",
+            "options": [
+              "A lead",
+              "Marketing strategy",
+              "Facebook",
+              "Its name"
+            ],
+            "answer": "Its name",
+            "source_url": "https://en.wikipedia.org/wiki/Viral_marketing"
+          },
+          {
+            "question": "Which of the following best describes This article?",
+            "options": [
+              "great place for conversation and quick updates to the millennial generation, and Instagram is fun to use and give visuals about your business",
+              "good start for anybody interested in understanding social marketing",
+              "providing information about a product, product line, brand, or company",
+              "checklist for a successful pricing strategy"
+            ],
+            "answer": "good start for anybody interested in understanding social marketing",
+            "source_url": "https://en.wikiversity.org/wiki/Conservation_Entrepreneurship/Annotated_Bibliography/Social_Marketing_Annotated_bibliography_posted_by_Ana_Lima"
+          },
+          {
+            "question": "What is Marketing strategy?",
+            "options": [
+              "useful application because it allows us to communicate with others by chatting or with the help use of video call",
+              "contact information and, in some cases, demographic information of a customer who is interested in a specific product or service",
+              "set of coordinated actions used by an organization to increase sales, to strengthen market presence, and to achieve sustainable competitive advantage for its brand",
+              "that the product is more likely to be useful, and so it is more likely to be successful"
+            ],
+            "answer": "set of coordinated actions used by an organization to increase sales, to strengthen market presence, and to achieve sustainable competitive advantage for its brand",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_strategy"
+          },
+          {
+            "question": "Which term is best described as process of planning how a business will introduce its products or services?",
+            "options": [
+              "An emerging trend",
+              "Marketing Management",
+              "Facebook",
+              "The stagger effect"
+            ],
+            "answer": "Marketing Management",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_strategy"
+          },
+          {
+            "question": "Which of the following best describes A vision statement?",
+            "options": [
+              "great place for conversation and quick updates to the millennial generation, and Instagram is fun to use and give visuals about your business",
+              "realistic, long-term future scenario for the organization",
+              "designing a new product and then persuading people to buy it",
+              "process of planning how a business will introduce its products or services"
+            ],
+            "answer": "realistic, long-term future scenario for the organization",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_strategy"
+          },
+          {
+            "question": "What is Toyota?",
+            "options": [
+              "classic example of this hybrid approach",
+              "process of an advertisement spreading from consumer to consumer, rather than from company to consumer",
+              "powerful tool in the modern advertising landscape",
+              "realistic, long-term future scenario for the organization"
+            ],
+            "answer": "classic example of this hybrid approach",
+            "source_url": "https://en.wikipedia.org/wiki/Marketing_strategy"
+          },
+          {
+            "question": "Which term is best described as entity that offers the product to the market?",
+            "options": [
+              "Marketing strategy",
+              "Twitter",
+              "Viral Marketing",
+              "The producer"
+            ],
+            "answer": "The producer",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Print"
+          },
+          {
+            "question": "Which of the following best describes Promotion?",
+            "options": [
+              "structured process of analyzing \"soft\" assets and \"hard\" assets of a firm's resources",
+              "great place to create a brand for your coffee shop and attract older audiences",
+              "providing information about a product, product line, brand, or company",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats"
+            ],
+            "answer": "providing information about a product, product line, brand, or company",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Print"
+          },
+          {
+            "question": "What is SWOT?",
+            "options": [
+              "powerful tool in the modern advertising landscape",
+              "process of planning how a business will introduce its products or services",
+              "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+              "great place to create a brand for your coffee shop and attract older audiences"
+            ],
+            "answer": "acronym for Strengths, Weaknesses, Opportunities, and Threats",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Print"
+          },
+          {
+            "question": "Which term is best described as study of when, why, how, and where people do or do not buy a product?",
+            "options": [
+              "Consumer behaviour",
+              "A lead",
+              "The stagger effect",
+              "Promotion"
+            ],
+            "answer": "Consumer behaviour",
+            "source_url": "https://en.wikibooks.org/wiki/Marketing/Print"
+          }
+        ]
       }
     }
   ],

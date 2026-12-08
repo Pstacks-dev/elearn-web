@@ -124,7 +124,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as study of music from different areas and times?",
+            "options": [
+              "Asymmetric meters",
+              "The Finnish band Nightwish",
+              "Ethnomusicology",
+              "Technical death metal"
+            ],
+            "answer": "Ethnomusicology",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Exam/Investigation"
+          },
+          {
+            "question": "Which of the following best describes The Listening Paper?",
+            "options": [
+              "way of dealing with sorrow, rather than wallowing in it",
+              "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively",
+              "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished",
+              "the use of pitches, chords, and keys not associated with diatonic collections"
+            ],
+            "answer": "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Exam/Listening_Paper"
+          },
+          {
+            "question": "What is The bass clef?",
+            "options": [
+              "down-beat and the arsis is the up-beat",
+              "example of this style",
+              "F-clef, so the line between the two dots is the note F",
+              "type of compound meter where beats are divided into duples and triples"
+            ],
+            "answer": "F-clef, so the line between the two dots is the note F",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/How_to_read_Music"
+          },
+          {
+            "question": "Which term is best described as down-beat and the arsis is the up-beat?",
+            "options": [
+              "Deathcore",
+              "Clean vocalists",
+              "A Hymn",
+              "Traditionally the thesis"
+            ],
+            "answer": "Traditionally the thesis",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Rhythm"
+          },
+          {
+            "question": "Which of the following best describes Asymmetric meters?",
+            "options": [
+              "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished",
+              "style of music that corresponds with the New Age movement",
+              "type of compound meter where beats are divided into duples and triples",
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added"
+            ],
+            "answer": "type of compound meter where beats are divided into duples and triples",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Rhythm"
+          },
+          {
+            "question": "What is A musical scale?",
+            "options": [
+              "study of music from different areas and times",
+              "French word for \"rebirth\"",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "F-clef, so the line between the two dots is the note F"
+            ],
+            "answer": "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          },
+          {
+            "question": "Which term is best described as French word for \"rebirth\"?",
+            "options": [
+              "Clean vocalists",
+              "Deathcore",
+              "Technical death metal",
+              "Renaissance"
+            ],
+            "answer": "Renaissance",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          },
+          {
+            "question": "Which of the following best describes The minor scale?",
+            "options": [
+              "down-beat and the arsis is the up-beat",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+              "same as the major scale with the 4 and 7 notes removed, while the minor pentatonic has the 2 and 6 notes removed, that is, the minor pentatonic is relative to the major pentatonic",
+              "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished"
+            ],
+            "answer": "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          },
+          {
+            "question": "What is The major pentatonic?",
+            "options": [
+              "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively",
+              "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "same as the major scale with the 4 and 7 notes removed, while the minor pentatonic has the 2 and 6 notes removed, that is, the minor pentatonic is relative to the major pentatonic"
+            ],
+            "answer": "same as the major scale with the 4 and 7 notes removed, while the minor pentatonic has the 2 and 6 notes removed, that is, the minor pentatonic is relative to the major pentatonic",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          }
+        ]
       }
     },
     {
@@ -247,7 +347,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as consonance insofar as it can be considered an interval at all (many say it cannot)?",
+            "options": [
+              "The C13",
+              "The C11",
+              "The C9",
+              "The unison"
+            ],
+            "answer": "The unison",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Consonance_and_Dissonance"
+          },
+          {
+            "question": "Which of the following best describes Learning this skill?",
+            "options": [
+              "form of music originating in the UK and USA rock and jazz scenes in the very late 1960s",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "learning to play, and more importantly, hear the different intervals between notes: unison, minor 2nd, major 2nd, minor 3rd, major 3rd, perfect 4th, and so on",
+              "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums"
+            ],
+            "answer": "learning to play, and more importantly, hear the different intervals between notes: unison, minor 2nd, major 2nd, minor 3rd, major 3rd, perfect 4th, and so on",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Playing_by_Ear"
+          },
+          {
+            "question": "What is Upper case?",
+            "options": [
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+              "type of compound meter where beats are divided into duples and triples",
+              "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished",
+              "way of dealing with sorrow, rather than wallowing in it"
+            ],
+            "answer": "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          },
+          {
+            "question": "Which term is best described as C7 with a major ninth (or second) added?",
+            "options": [
+              "The major pentatonic",
+              "The blues",
+              "Some other groups",
+              "The C9"
+            ],
+            "answer": "The C9",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          },
+          {
+            "question": "Which of the following best describes The C11?",
+            "options": [
+              "complicated brand of the genre",
+              "consonance insofar as it can be considered an interval at all (many say it cannot)",
+              "broad category, generally associated with the club and rave scene",
+              "C7 with an eleventh (or perfect fourth) added as well as the major ninth"
+            ],
+            "answer": "C7 with an eleventh (or perfect fourth) added as well as the major ninth",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          },
+          {
+            "question": "What is The C13?",
+            "options": [
+              "consonance insofar as it can be considered an interval at all (many say it cannot)",
+              "the use of pitches, chords, and keys not associated with diatonic collections",
+              "mix of the genres death metal and power metal with an occasional elements of NWOBHM (New Wave Of British Heavy metal) and even Black Metal",
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added"
+            ],
+            "answer": "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Complete_List_of_Chord_Patterns"
+          }
+        ]
       }
     },
     {
@@ -368,7 +535,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as process of changing key center?",
+            "options": [
+              "New Age music",
+              "Doom Metal",
+              "Traditionally the thesis",
+              "Modulation"
+            ],
+            "answer": "Modulation",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Modulation"
+          },
+          {
+            "question": "Which of the following best describes Chromaticism?",
+            "options": [
+              "the use of pitches, chords, and keys not associated with diatonic collections",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "most common within the sub-genre but power metal bands with backup or even lead harsh vocalists are not uncommon",
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added"
+            ],
+            "answer": "the use of pitches, chords, and keys not associated with diatonic collections",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Chromaticism"
+          },
+          {
+            "question": "What is The blues?",
+            "options": [
+              "most common within the sub-genre but power metal bands with backup or even lead harsh vocalists are not uncommon",
+              "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished",
+              "way of dealing with sorrow, rather than wallowing in it",
+              "broad category, generally associated with the club and rave scene"
+            ],
+            "answer": "way of dealing with sorrow, rather than wallowing in it",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Blues"
+          },
+          {
+            "question": "Which term is best described as broad category, generally associated with the club and rave scene?",
+            "options": [
+              "Chromaticism",
+              "Modulation",
+              "Deathcore",
+              "Dance music"
+            ],
+            "answer": "Dance music",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Dance"
+          },
+          {
+            "question": "Which of the following best describes A Hymn?",
+            "options": [
+              "stylized poem or from the Greek a paeon, which, traditionally is sung in either in unison or parts, by a group or a congregation, in praise to a God or to a deity",
+              "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums",
+              "the use of pitches, chords, and keys not associated with diatonic collections",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale"
+            ],
+            "answer": "stylized poem or from the Greek a paeon, which, traditionally is sung in either in unison or parts, by a group or a congregation, in praise to a God or to a deity",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Hymn"
+          },
+          {
+            "question": "What is Jazz?",
+            "options": [
+              "matter of constant genre debate, such as Slipknot and System of a Down",
+              "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen"
+            ],
+            "answer": "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Jazz"
+          },
+          {
+            "question": "Which term is best described as form of music originating in the UK and USA rock and jazz scenes in the very late 1960s?",
+            "options": [
+              "Renaissance",
+              "Metal",
+              "The unison",
+              "Technical death metal"
+            ],
+            "answer": "Metal",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which of the following best describes Some other groups?",
+            "options": [
+              "matter of constant genre debate, such as Slipknot and System of a Down",
+              "way of dealing with sorrow, rather than wallowing in it",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "style of music that corresponds with the New Age movement"
+            ],
+            "answer": "matter of constant genre debate, such as Slipknot and System of a Down",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "What is Technical death metal?",
+            "options": [
+              "process of changing key center",
+              "French word for \"rebirth\"",
+              "F-clef, so the line between the two dots is the note F",
+              "complicated brand of the genre"
+            ],
+            "answer": "complicated brand of the genre",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which term is best described as fusion of death metal and hardcore that is much harsher variation and an offshoot of Metalcore, often dealing with typical death metal gore topics?",
+            "options": [
+              "The minor scale",
+              "Some other groups",
+              "Deathcore",
+              "New Age music"
+            ],
+            "answer": "Deathcore",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which of the following best describes Melodic death metal?",
+            "options": [
+              "consonance insofar as it can be considered an interval at all (many say it cannot)",
+              "mix of the genres death metal and power metal with an occasional elements of NWOBHM (New Wave Of British Heavy metal) and even Black Metal",
+              "stylized poem or from the Greek a paeon, which, traditionally is sung in either in unison or parts, by a group or a congregation, in praise to a God or to a deity",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen"
+            ],
+            "answer": "mix of the genres death metal and power metal with an occasional elements of NWOBHM (New Wave Of British Heavy metal) and even Black Metal",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "What is Doom Metal?",
+            "options": [
+              "learning to play, and more importantly, hear the different intervals between notes: unison, minor 2nd, major 2nd, minor 3rd, major 3rd, perfect 4th, and so on",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+              "same as the major scale with the 4 and 7 notes removed, while the minor pentatonic has the 2 and 6 notes removed, that is, the minor pentatonic is relative to the major pentatonic",
+              "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums"
+            ],
+            "answer": "down-tuned guitars and has a slow, heavy sound with both picked and slap bass with hard rock drum beats, sometimes with two bass drums",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which term is best described as most common within the sub-genre but power metal bands with backup or even lead harsh vocalists are not uncommon?",
+            "options": [
+              "The bass clef",
+              "Clean vocalists",
+              "Ethnomusicology",
+              "Some other groups"
+            ],
+            "answer": "Clean vocalists",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "Which of the following best describes The Finnish band Nightwish?",
+            "options": [
+              "C7 with a major ninth (or second) added",
+              "example of this style",
+              "label that encompasses many aspects of an internationally loved art form and the culture that surrounds it",
+              "way of dealing with sorrow, rather than wallowing in it"
+            ],
+            "answer": "example of this style",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Metal"
+          },
+          {
+            "question": "What is New Age music?",
+            "options": [
+              "a Major chord, lower case are minor chords, and lower case with a little circle in the upper righthand corner of the Roman numeral is diminished",
+              "way of dealing with sorrow, rather than wallowing in it",
+              "C7 with a major thirteenth (or sixth) added as well as the major eleventh and major ninth added",
+              "style of music that corresponds with the New Age movement"
+            ],
+            "answer": "style of music that corresponds with the New Age movement",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/New_Age"
+          }
+        ]
       }
     }
   ],

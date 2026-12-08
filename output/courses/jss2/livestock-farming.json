@@ -129,7 +129,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as ethnic group in the Horn of Africa?",
+            "options": [
+              "Parasites",
+              "The word Saho",
+              "The Saho",
+              "Growing fruit"
+            ],
+            "answer": "The Saho",
+            "source_url": "https://simple.wikipedia.org/wiki/Saho_people"
+          },
+          {
+            "question": "Which of the following best describes The word Saho?",
+            "options": [
+              "seagoing vessel for the transportation of live animals",
+              "key factor in the transport of live animals",
+              "\"nomad\" in the Saho language",
+              "variant of chattel (a unit of personal property) and closely related to capital in the economic sense"
+            ],
+            "answer": "\"nomad\" in the Saho language",
+            "source_url": "https://simple.wikipedia.org/wiki/Saho_people"
+          },
+          {
+            "question": "What is The word?",
+            "options": [
+              "modified Beckmann, also known as the Torgrimsby method",
+              "seagoing vessel for the transportation of live animals",
+              "largest compartment and it harbours the most important parts of the microbiome",
+              "variant of chattel (a unit of personal property) and closely related to capital in the economic sense"
+            ],
+            "answer": "variant of chattel (a unit of personal property) and closely related to capital in the economic sense",
+            "source_url": "https://en.wikipedia.org/wiki/Cattle"
+          },
+          {
+            "question": "Which term is best described as largest compartment and it harbours the most important parts of the microbiome?",
+            "options": [
+              "The word Saho",
+              "Poultry",
+              "The yield",
+              "The rumen"
+            ],
+            "answer": "The rumen",
+            "source_url": "https://en.wikipedia.org/wiki/Cattle"
+          },
+          {
+            "question": "Which of the following best describes Mounting?",
+            "options": [
+              "playful behavior shown by calves of both sexes and by bulls and sometimes by cows in estrus, however, this is not a dominance related behavior as has been found in other species",
+              "the use of writing, building cities, a class-based society, agriculture, animal husbandry, public buildings, metallurgy, and monumental architecture",
+              "variant of chattel (a unit of personal property) and closely related to capital in the economic sense",
+              "permanent fixture in slaughterhouses, because the animal is carried on a conveyor restrainer under its belly, with its legs dangling in a slot on either side"
+            ],
+            "answer": "playful behavior shown by calves of both sexes and by bulls and sometimes by cows in estrus, however, this is not a dominance related behavior as has been found in other species",
+            "source_url": "https://en.wikipedia.org/wiki/Cattle"
+          },
+          {
+            "question": "What is Complicating the matter?",
+            "options": [
+              "typical species of this type; it infests the air-sacs of birds",
+              "having orchards devoted to fruit",
+              "place from where civilization emerged",
+              "ability of cattle to interbreed with other closely related species"
+            ],
+            "answer": "ability of cattle to interbreed with other closely related species",
+            "source_url": "https://en.wikipedia.org/wiki/Cattle"
+          },
+          {
+            "question": "Which term is best described as way to build up reserves of food and money?",
+            "options": [
+              "Poultry",
+              "Small livestock farming",
+              "Such coupled mites",
+              "Megninia ginglymura"
+            ],
+            "answer": "Small livestock farming",
+            "source_url": "https://www.appropedia.org/Keeping_Chickens/Small_livestock_farming_in_the_villages"
+          },
+          {
+            "question": "Which of the following best describes A cradle of civilization?",
+            "options": [
+              "significant part of agriculture",
+              "typical species of this type; it infests the air-sacs of birds",
+              "distinct change of body shape",
+              "place from where civilization emerged"
+            ],
+            "answer": "place from where civilization emerged",
+            "source_url": "https://simple.wikipedia.org/wiki/Cradle_of_civilization"
+          },
+          {
+            "question": "What is Civilization?",
+            "options": [
+              "the intramuscular fat of the meat which creates a marble-like appearance",
+              "group of domesticated birds kept by humans for their eggs, their meat or their feathers",
+              "the use of writing, building cities, a class-based society, agriculture, animal husbandry, public buildings, metallurgy, and monumental architecture",
+              "largest compartment and it harbours the most important parts of the microbiome"
+            ],
+            "answer": "the use of writing, building cities, a class-based society, agriculture, animal husbandry, public buildings, metallurgy, and monumental architecture",
+            "source_url": "https://simple.wikipedia.org/wiki/Cradle_of_civilization"
+          },
+          {
+            "question": "Which term is best described as subclass of the class Arachnida?",
+            "options": [
+              "This process",
+              "The Acari",
+              "One",
+              "Growing fruit"
+            ],
+            "answer": "The Acari",
+            "source_url": "https://en.wikipedia.org/wiki/Mites_of_livestock"
+          },
+          {
+            "question": "Which of the following best describes Such coupled mites?",
+            "options": [
+              "the development of the embryo in the egg under good environmental conditions",
+              "natural occurrence in skin-scrape samples of mites for diagnosis",
+              "place from where civilization emerged",
+              "group of domesticated birds kept by humans for their eggs, their meat or their feathers"
+            ],
+            "answer": "natural occurrence in skin-scrape samples of mites for diagnosis",
+            "source_url": "https://en.wikipedia.org/wiki/Mites_of_livestock"
+          },
+          {
+            "question": "What is A metamorphosis?",
+            "options": [
+              "worst problem in sheep and goat breeding",
+              "distinct change of body shape",
+              "significant part of agriculture",
+              "typical species of this type; it infests the air-sacs of birds"
+            ],
+            "answer": "distinct change of body shape",
+            "source_url": "https://en.wikipedia.org/wiki/Mites_of_livestock"
+          },
+          {
+            "question": "Which term is best described as typical species of this type; it infests the air-sacs of birds?",
+            "options": [
+              "Agricultural policy",
+              "Meat marbling",
+              "Cytodites nudus",
+              "Small livestock farming"
+            ],
+            "answer": "Cytodites nudus",
+            "source_url": "https://en.wikipedia.org/wiki/Mites_of_livestock"
+          },
+          {
+            "question": "Which of the following best describes Megninia ginglymura?",
+            "options": [
+              "variant of chattel (a unit of personal property) and closely related to capital in the economic sense",
+              "the goals and methods of agricultural production",
+              "distinct change of body shape",
+              "typical species of feather mite"
+            ],
+            "answer": "typical species of feather mite",
+            "source_url": "https://en.wikipedia.org/wiki/Mites_of_livestock"
+          },
+          {
+            "question": "What is Poultry?",
+            "options": [
+              "first step toward a completely modular snaffle set for both horses and reindeer",
+              "variant of chattel (a unit of personal property) and closely related to capital in the economic sense",
+              "largest compartment and it harbours the most important parts of the microbiome",
+              "group of domesticated birds kept by humans for their eggs, their meat or their feathers"
+            ],
+            "answer": "group of domesticated birds kept by humans for their eggs, their meat or their feathers",
+            "source_url": "https://simple.wikipedia.org/wiki/Poultry"
+          }
+        ]
       }
     },
     {
@@ -250,7 +416,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as the intramuscular fat of the meat which creates a marble-like appearance?",
+            "options": [
+              "Some early examples",
+              "Growing fruit",
+              "A crush",
+              "Meat marbling"
+            ],
+            "answer": "Meat marbling",
+            "source_url": "https://en.wikipedia.org/wiki/Meat_%26_Livestock_Australia"
+          },
+          {
+            "question": "Which of the following best describes An example?",
+            "options": [
+              "distinct change of body shape",
+              "place from where civilization emerged",
+              "Idylls of Theocritus, and the Eclogues of Virgil",
+              "fujara from Slovakia and southern Poland"
+            ],
+            "answer": "fujara from Slovakia and southern Poland",
+            "source_url": "https://simple.wikipedia.org/wiki/Shepherd"
+          },
+          {
+            "question": "What is Some early examples?",
+            "options": [
+              "Idylls of Theocritus, and the Eclogues of Virgil",
+              "variant of chattel (a unit of personal property) and closely related to capital in the economic sense",
+              "ability of cattle to interbreed with other closely related species",
+              "way to build up reserves of food and money"
+            ],
+            "answer": "Idylls of Theocritus, and the Eclogues of Virgil",
+            "source_url": "https://simple.wikipedia.org/wiki/Shepherd"
+          },
+          {
+            "question": "Which term is best described as worst problem in sheep and goat breeding?",
+            "options": [
+              "Parasites",
+              "Complicating the matter",
+              "Some early examples",
+              "One"
+            ],
+            "answer": "Parasites",
+            "source_url": "https://www.appropedia.org/Sheep_and_Goat_Breeding/Diseases_of_sheep_and_goats"
+          },
+          {
+            "question": "Which of the following best describes Farming?",
+            "options": [
+              "the development of the embryo in the egg under good environmental conditions",
+              "ethnic group in the Horn of Africa",
+              "first step toward a completely modular snaffle set for both horses and reindeer",
+              "significant part of agriculture"
+            ],
+            "answer": "significant part of agriculture",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "What is Growing fruit?",
+            "options": [
+              "the goals and methods of agricultural production",
+              "\"nomad\" in the Saho language",
+              "having orchards devoted to fruit",
+              "subclass of the class Arachnida"
+            ],
+            "answer": "having orchards devoted to fruit",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "Which term is best described as amount of food grown on a given amount of land, and it is often low?",
+            "options": [
+              "Such coupled mites",
+              "The yield",
+              "This design",
+              "Meat marbling"
+            ],
+            "answer": "The yield",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "Which of the following best describes Agricultural policy?",
+            "options": [
+              "natural occurrence in skin-scrape samples of mites for diagnosis",
+              "small mountain horse or pony from Ladakh, named after the Zanskar region in Kargil",
+              "the goals and methods of agricultural production",
+              "annual Gopastami festival, dedicated to Krishna and cows"
+            ],
+            "answer": "the goals and methods of agricultural production",
+            "source_url": "https://simple.wikipedia.org/wiki/Farming"
+          },
+          {
+            "question": "What is A livestock carrier?",
+            "options": [
+              "annual Gopastami festival, dedicated to Krishna and cows",
+              "typical species of this type; it infests the air-sacs of birds",
+              "seagoing vessel for the transportation of live animals",
+              "largest compartment and it harbours the most important parts of the microbiome"
+            ],
+            "answer": "seagoing vessel for the transportation of live animals",
+            "source_url": "https://en.wikipedia.org/wiki/Livestock_carrier"
+          },
+          {
+            "question": "Which term is best described as key factor in the transport of live animals?",
+            "options": [
+              "Civilization",
+              "The word",
+              "Ventilation",
+              "A metamorphosis"
+            ],
+            "answer": "Ventilation",
+            "source_url": "https://en.wikipedia.org/wiki/Livestock_carrier"
+          }
+        ]
       }
     },
     {
@@ -371,7 +648,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as annual Gopastami festival, dedicated to Krishna and cows?",
+            "options": [
+              "Complicating the matter",
+              "An example",
+              "One",
+              "This design"
+            ],
+            "answer": "One",
+            "source_url": "https://simple.wikipedia.org/wiki/Sacred_cow"
+          },
+          {
+            "question": "Which of the following best describes This process?",
+            "options": [
+              "ability of cattle to interbreed with other closely related species",
+              "natural occurrence in skin-scrape samples of mites for diagnosis",
+              "the goals and methods of agricultural production",
+              "feeding the straw to livestock and then using the dung as fuel"
+            ],
+            "answer": "feeding the straw to livestock and then using the dung as fuel",
+            "source_url": "https://www.appropedia.org/Bioconversion_of_Organic_Residues_for_Rural_Communities/Indian_experience_with_treated_straw_as_feed"
+          },
+          {
+            "question": "What is One?",
+            "options": [
+              "modified Beckmann, also known as the Torgrimsby method",
+              "the goals and methods of agricultural production",
+              "worst problem in sheep and goat breeding",
+              "place from where civilization emerged"
+            ],
+            "answer": "modified Beckmann, also known as the Torgrimsby method",
+            "source_url": "https://www.appropedia.org/Bioconversion_of_Organic_Residues_for_Rural_Communities/Indian_experience_with_treated_straw_as_feed"
+          },
+          {
+            "question": "Which term is best described as small mountain horse or pony from Ladakh, named after the Zanskar region in Kargil?",
+            "options": [
+              "The Zaniskari",
+              "Poultry",
+              "Meat marbling",
+              "One"
+            ],
+            "answer": "The Zaniskari",
+            "source_url": "https://simple.wikipedia.org/wiki/Zanskari"
+          },
+          {
+            "question": "Which of the following best describes A crush?",
+            "options": [
+              "the intramuscular fat of the meat which creates a marble-like appearance",
+              "permanent fixture in slaughterhouses, because the animal is carried on a conveyor restrainer under its belly, with its legs dangling in a slot on either side",
+              "largest compartment and it harbours the most important parts of the microbiome",
+              "playful behavior shown by calves of both sexes and by bulls and sometimes by cows in estrus, however, this is not a dominance related behavior as has been found in other species"
+            ],
+            "answer": "permanent fixture in slaughterhouses, because the animal is carried on a conveyor restrainer under its belly, with its legs dangling in a slot on either side",
+            "source_url": "https://en.wikipedia.org/wiki/Livestock_crush"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "variant of chattel (a unit of personal property) and closely related to capital in the economic sense",
+              "way to build up reserves of food and money",
+              "modified Beckmann, also known as the Torgrimsby method",
+              "the development of the embryo in the egg under good environmental conditions"
+            ],
+            "answer": "the development of the embryo in the egg under good environmental conditions",
+            "source_url": "https://simple.wikipedia.org/wiki/Incubation"
+          },
+          {
+            "question": "Which term is best described as first step toward a completely modular snaffle set for both horses and reindeer?",
+            "options": [
+              "Some early examples",
+              "Such coupled mites",
+              "A livestock carrier",
+              "This design"
+            ],
+            "answer": "This design",
+            "source_url": "https://www.appropedia.org/Reindeer_Snaffle"
+          }
+        ]
       }
     }
   ],

@@ -160,7 +160,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as stoning of adulterers, in particular those where there is no breech of wedlock (e.g?",
+            "options": [
+              "Examples",
+              "Real believer",
+              "This charter",
+              "Righteous and Criminal"
+            ],
+            "answer": "Examples",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_In_The_World/USA"
+          },
+          {
+            "question": "Which of the following best describes This also?",
+            "options": [
+              "Koran, two hadith books and two history books",
+              "that good works will always get rewards",
+              "best pray to happy our Allah ### The purpose of life A Muslim believes that the purpose of life is to worship Allah",
+              "Faith (Aqidah), Law (Sharia) and Attitude (Akhlaq)"
+            ],
+            "answer": "that good works will always get rewards",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Straight_Path"
+          },
+          {
+            "question": "What is This charter?",
+            "options": [
+              "most severe of crimes, such as murder, theft, and adultery",
+              "believer, while a believer is not always the true believer",
+              "that good works will always get rewards",
+              "well-kept secret in the Islamic circles"
+            ],
+            "answer": "well-kept secret in the Islamic circles",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Straight_Path"
+          },
+          {
+            "question": "Which term is best described as violating His prohibitions?",
+            "options": [
+              "Forgetting Him",
+              "Real believer",
+              "While it",
+              "The effective visit"
+            ],
+            "answer": "Forgetting Him",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Straight_Path"
+          }
+        ]
       }
     },
     {
@@ -249,7 +294,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as believer, while a believer is not always the true believer?",
+            "options": [
+              "Remembering God",
+              "Fasting of Ramadan",
+              "Sajda",
+              "A true believer"
+            ],
+            "answer": "A true believer",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Spirituality"
+          },
+          {
+            "question": "Which of the following best describes Righteous and Criminal?",
+            "options": [
+              "most severe of crimes, such as murder, theft, and adultery",
+              "well-kept secret in the Islamic circles",
+              "highest rank possible for Moslem, while dissenter, a false believer, is the lowest rank possible",
+              "general classification mentioned in Koran 19:85"
+            ],
+            "answer": "general classification mentioned in Koran 19:85",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Spirituality"
+          },
+          {
+            "question": "What is Real believer?",
+            "options": [
+              "stoning of adulterers, in particular those where there is no breech of wedlock (e.g",
+              "law verses, clearly marked with imperative words, the later is a mere statement of facts",
+              "violating His prohibitions",
+              "highest rank possible for Moslem, while dissenter, a false believer, is the lowest rank possible"
+            ],
+            "answer": "highest rank possible for Moslem, while dissenter, a false believer, is the lowest rank possible",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Spirituality"
+          },
+          {
+            "question": "Which term is best described as last defense against the devil?",
+            "options": [
+              "Fasting of Ramadan",
+              "The effective visit",
+              "This charter",
+              "Remembering God"
+            ],
+            "answer": "Remembering God",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Spirituality"
+          },
+          {
+            "question": "Which of the following best describes The effective visit?",
+            "options": [
+              "one that allow people to observe their benefits",
+              "Koran, two hadith books and two history books",
+              "well-kept secret in the Islamic circles",
+              "Faith (Aqidah), Law (Sharia) and Attitude (Akhlaq)"
+            ],
+            "answer": "one that allow people to observe their benefits",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Spirituality"
+          },
+          {
+            "question": "What is While it?",
+            "options": [
+              "useful feature, it can be abused to justify or rally supports for malicious agenda",
+              "last defense against the devil",
+              "Faith (Aqidah), Law (Sharia) and Attitude (Akhlaq)",
+              "worship act which is obligatory on every adult Muslim, male or female if he/she is mentally and physically fit and not on a journey"
+            ],
+            "answer": "useful feature, it can be abused to justify or rally supports for malicious agenda",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Guidance"
+          },
+          {
+            "question": "Which term is best described as Koran, two hadith books and two history books?",
+            "options": [
+              "This charter",
+              "How terrible",
+              "Fasting of Ramadan",
+              "One"
+            ],
+            "answer": "One",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Guidance"
+          },
+          {
+            "question": "Which of the following best describes While first?",
+            "options": [
+              "law verses, clearly marked with imperative words, the later is a mere statement of facts",
+              "that good works will always get rewards",
+              "stoning of adulterers, in particular those where there is no breech of wedlock (e.g",
+              "best pray to happy our Allah ### The purpose of life A Muslim believes that the purpose of life is to worship Allah"
+            ],
+            "answer": "law verses, clearly marked with imperative words, the later is a mere statement of facts",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Guidance"
+          },
+          {
+            "question": "What is How terrible?",
+            "options": [
+              "that good works will always get rewards",
+              "believer, while a believer is not always the true believer",
+              "defamation after having true faith",
+              "last defense against the devil"
+            ],
+            "answer": "defamation after having true faith",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Success"
+          },
+          {
+            "question": "Which term is best described as Faith (Aqidah), Law (Sharia) and Attitude (Akhlaq)?",
+            "options": [
+              "Righteous and Criminal",
+              "This charter",
+              "This also",
+              "Islam as a religion"
+            ],
+            "answer": "Islam as a religion",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Practising_Islam"
+          },
+          {
+            "question": "Which of the following best describes Fasting of Ramadan?",
+            "options": [
+              "most severe of crimes, such as murder, theft, and adultery",
+              "worship act which is obligatory on every adult Muslim, male or female if he/she is mentally and physically fit and not on a journey",
+              "useful feature, it can be abused to justify or rally supports for malicious agenda",
+              "general classification mentioned in Koran 19:85"
+            ],
+            "answer": "worship act which is obligatory on every adult Muslim, male or female if he/she is mentally and physically fit and not on a journey",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Practising_Islam"
+          },
+          {
+            "question": "What is Sajda?",
+            "options": [
+              "general classification mentioned in Koran 19:85",
+              "that good works will always get rewards",
+              "well-kept secret in the Islamic circles",
+              "best pray to happy our Allah ### The purpose of life A Muslim believes that the purpose of life is to worship Allah"
+            ],
+            "answer": "best pray to happy our Allah ### The purpose of life A Muslim believes that the purpose of life is to worship Allah",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Practising_Islam"
+          },
+          {
+            "question": "Which term is best described as most severe of crimes, such as murder, theft, and adultery?",
+            "options": [
+              "A true believer",
+              "Righteous and Criminal",
+              "Forgetting Him",
+              "Crimes classified under Hudud"
+            ],
+            "answer": "Crimes classified under Hudud",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Legislation"
+          },
+          {
+            "question": "Which of the following best describes Instability?",
+            "options": [
+              "stoning of adulterers, in particular those where there is no breech of wedlock (e.g",
+              "Koran, two hadith books and two history books",
+              "that the law is frequently changing or is under threat of change because of differences of opinion among the ruling factions",
+              "best pray to happy our Allah ### The purpose of life A Muslim believes that the purpose of life is to worship Allah"
+            ],
+            "answer": "that the law is frequently changing or is under threat of change because of differences of opinion among the ruling factions",
+            "source_url": "https://en.wikibooks.org/wiki/Islam_Way_of_Life/Legislation"
+          }
+        ]
       }
     }
   ],

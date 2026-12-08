@@ -126,7 +126,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as documentary film producer?",
+            "options": [
+              "Her brother Jeremy",
+              "Green",
+              "Permaculture",
+              "Alexander McQueen"
+            ],
+            "answer": "Her brother Jeremy",
+            "source_url": "https://en.wikipedia.org/wiki/Esme_Young"
+          },
+          {
+            "question": "Which of the following best describes This article?",
+            "options": [
+              "New Black: How to Change the World with Style, Tamsin Blanchard, 2007",
+              "informal designation, which is not specifically defined in Mollison's book",
+              "importance of 'hand-me-downs,' receiving used clothing",
+              "offshoot of London community action focusing on community resources and assets"
+            ],
+            "answer": "offshoot of London community action focusing on community resources and assets",
+            "source_url": "https://www.appropedia.org/Community_action/London/Community_resources"
+          },
+          {
+            "question": "What is Also resources?",
+            "options": [
+              "offshoot of London community action focusing on community resources and assets",
+              "activism and physical assets (or what citizens value), such as green spaces and biodiversity, cycle lanes, etc, from other London community pages",
+              "Lulzbot Taz6 printing the swedish design face shields with multiple shields stacked up with a grid type support layer between each face shield",
+              "informal designation, which is not specifically defined in Mollison's book"
+            ],
+            "answer": "activism and physical assets (or what citizens value), such as green spaces and biodiversity, cycle lanes, etc, from other London community pages",
+            "source_url": "https://www.appropedia.org/Community_action/London/Community_resources"
+          },
+          {
+            "question": "Which term is best described as post-secondary institute that operates for profit in Toronto, the capital of Canada?",
+            "options": [
+              "Toronto Film School",
+              "Vogue",
+              "The Hexayurt",
+              "Style"
+            ],
+            "answer": "Toronto Film School",
+            "source_url": "https://simple.wikipedia.org/wiki/Toronto_Film_School"
+          },
+          {
+            "question": "Which of the following best describes Below?",
+            "options": [
+              "Lulzbot Taz6 printing the swedish design face shields with multiple shields stacked up with a grid type support layer between each face shield",
+              "linear system: resources are taken out of the ground, made into something and later thrown away",
+              "refugee shelter system based on work done at the Rocky Mountain Institute",
+              "Italian-American who was raised Catholic, and her father is Jewish; she has said that she grew up in a \"Chrismukkah household\""
+            ],
+            "answer": "Lulzbot Taz6 printing the swedish design face shields with multiple shields stacked up with a grid type support layer between each face shield",
+            "source_url": "https://www.appropedia.org/MTU_3-D_printing_PPE"
+          },
+          {
+            "question": "What is A costume?",
+            "options": [
+              "New Black: How to Change the World with Style, Tamsin Blanchard, 2007",
+              "List Center Library which is home to collections based in humanities and social sciences",
+              "set of clothes that someone wears to look different from what they normally wear",
+              "fashion house founded by Alexander McQueen in 1992"
+            ],
+            "answer": "set of clothes that someone wears to look different from what they normally wear",
+            "source_url": "https://simple.wikipedia.org/wiki/Costume"
+          }
+        ]
       }
     },
     {
@@ -247,7 +314,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as importance of 'hand-me-downs,' receiving used clothing?",
+            "options": [
+              "The Hexayurt",
+              "Green",
+              "Alexander McQueen",
+              "Another"
+            ],
+            "answer": "Another",
+            "source_url": "https://en.wikipedia.org/wiki/History_of_fashion_design"
+          },
+          {
+            "question": "Which of the following best describes Green?",
+            "options": [
+              "New Black: How to Change the World with Style, Tamsin Blanchard, 2007",
+              "set of clothes that someone wears to look different from what they normally wear",
+              "refugee shelter system based on work done at the Rocky Mountain Institute",
+              "informal designation, which is not specifically defined in Mollison's book"
+            ],
+            "answer": "New Black: How to Change the World with Style, Tamsin Blanchard, 2007",
+            "source_url": "https://www.appropedia.org/Fashion_Revolution_Encyclopedia/Recomend%C3%A1_bibliograf%C3%ADa"
+          },
+          {
+            "question": "What is Style?",
+            "options": [
+              "expression that lasts over many seasons and is often connected to cultural movements and social markers, symbols, class, and culture (such as Baroque and Rococo)",
+              "informal designation, which is not specifically defined in Mollison's book",
+              "set of clothes that someone wears to look different from what they normally wear",
+              "List Center Library which is home to collections based in humanities and social sciences"
+            ],
+            "answer": "expression that lasts over many seasons and is often connected to cultural movements and social markers, symbols, class, and culture (such as Baroque and Rococo)",
+            "source_url": "https://en.wikipedia.org/wiki/Fashion"
+          },
+          {
+            "question": "Which term is best described as List Center Library which is home to collections based in humanities and social sciences?",
+            "options": [
+              "A costume",
+              "Below",
+              "Also resources",
+              "The 8th floor"
+            ],
+            "answer": "The 8th floor",
+            "source_url": "https://en.wikipedia.org/wiki/Parsons_School_of_Design"
+          }
+        ]
       }
     },
     {
@@ -368,7 +480,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as example of open source appropriate technology?",
+            "options": [
+              "Toronto Film School",
+              "Vogue",
+              "ECOALF",
+              "Appropedia"
+            ],
+            "answer": "Appropedia",
+            "source_url": "https://www.appropedia.org/Open_Source_Appropriate_Technology"
+          },
+          {
+            "question": "Which of the following best describes Alexander McQueen?",
+            "options": [
+              "offshoot of London community action focusing on community resources and assets",
+              "fashion house founded by Alexander McQueen in 1992",
+              "linear system: resources are taken out of the ground, made into something and later thrown away",
+              "example of open source appropriate technology"
+            ],
+            "answer": "fashion house founded by Alexander McQueen in 1992",
+            "source_url": "https://simple.wikipedia.org/wiki/Alexander_McQueen_(fashion_house)"
+          },
+          {
+            "question": "What is The Hexayurt?",
+            "options": [
+              "offshoot of London community action focusing on community resources and assets",
+              "refugee shelter system based on work done at the Rocky Mountain Institute",
+              "expression that lasts over many seasons and is often connected to cultural movements and social markers, symbols, class, and culture (such as Baroque and Rococo)",
+              "informal designation, which is not specifically defined in Mollison's book"
+            ],
+            "answer": "refugee shelter system based on work done at the Rocky Mountain Institute",
+            "source_url": "https://www.appropedia.org/Hexayurt_project"
+          },
+          {
+            "question": "Which term is best described as fashion and lifestyle magazine published in nine countries by a company called Condé Nast Publications?",
+            "options": [
+              "Also resources",
+              "The Hexayurt",
+              "Vogue",
+              "Appropedia"
+            ],
+            "answer": "Vogue",
+            "source_url": "https://simple.wikipedia.org/wiki/Vogue_(magazine)"
+          },
+          {
+            "question": "Which of the following best describes The current economy?",
+            "options": [
+              "example of open source appropriate technology",
+              "List Center Library which is home to collections based in humanities and social sciences",
+              "documentary film producer",
+              "linear system: resources are taken out of the ground, made into something and later thrown away"
+            ],
+            "answer": "linear system: resources are taken out of the ground, made into something and later thrown away",
+            "source_url": "https://www.appropedia.org/Circular_economy"
+          },
+          {
+            "question": "What is ECOALF?",
+            "options": [
+              "Lulzbot Taz6 printing the swedish design face shields with multiple shields stacked up with a grid type support layer between each face shield",
+              "activism and physical assets (or what citizens value), such as green spaces and biodiversity, cycle lanes, etc, from other London community pages",
+              "form of whole systems design based on the sustainability of natural systems, seeking to reproduce that sustainability in our living environment",
+              "eco-friendly fashion label that today produces more than 100 different fabrics made from recycled materials such as fishing nets, plastic bottles, used tires, and coffee grounds"
+            ],
+            "answer": "eco-friendly fashion label that today produces more than 100 different fabrics made from recycled materials such as fishing nets, plastic bottles, used tires, and coffee grounds",
+            "source_url": "https://www.appropedia.org/Circular_economy"
+          },
+          {
+            "question": "Which term is best described as Italian-American who was raised Catholic, and her father is Jewish; she has said that she grew up in a \"Chrismukkah household\"?",
+            "options": [
+              "Her mother",
+              "Appropedia",
+              "The 8th floor",
+              "The current economy"
+            ],
+            "answer": "Her mother",
+            "source_url": "https://en.wikipedia.org/wiki/Rachel_Bilson"
+          },
+          {
+            "question": "Which of the following best describes Permaculture?",
+            "options": [
+              "refugee shelter system based on work done at the Rocky Mountain Institute",
+              "List Center Library which is home to collections based in humanities and social sciences",
+              "Lulzbot Taz6 printing the swedish design face shields with multiple shields stacked up with a grid type support layer between each face shield",
+              "form of whole systems design based on the sustainability of natural systems, seeking to reproduce that sustainability in our living environment"
+            ],
+            "answer": "form of whole systems design based on the sustainability of natural systems, seeking to reproduce that sustainability in our living environment",
+            "source_url": "https://www.appropedia.org/Permaculture"
+          },
+          {
+            "question": "What is Zone 0?",
+            "options": [
+              "linear system: resources are taken out of the ground, made into something and later thrown away",
+              "form of whole systems design based on the sustainability of natural systems, seeking to reproduce that sustainability in our living environment",
+              "informal designation, which is not specifically defined in Mollison's book",
+              "Lulzbot Taz6 printing the swedish design face shields with multiple shields stacked up with a grid type support layer between each face shield"
+            ],
+            "answer": "informal designation, which is not specifically defined in Mollison's book",
+            "source_url": "https://www.appropedia.org/Permaculture"
+          }
+        ]
       }
     }
   ],

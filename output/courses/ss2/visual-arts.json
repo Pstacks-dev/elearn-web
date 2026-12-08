@@ -148,7 +148,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as must see for any fan of the visually simple but the expressively complex style of minimalist sculpture?",
+            "options": [
+              "This exhibition",
+              "A collage",
+              "Richard Serra",
+              "Art Strike Papers"
+            ],
+            "answer": "This exhibition",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Assignments/28_August_2007"
+          },
+          {
+            "question": "Which of the following best describes Richard Serra?",
+            "options": [
+              "name that refers to an animist depths of personhood individual human which enables any individual human or non-human being to be anyone or anything",
+              "name plant that calls another plant and refers to the inner materiality vibrations leading to resonance",
+              "famous sculptor whose work is on permanent display at one of the greatest modern art museums in the country, The Museum of Modern Art",
+              "double whammy against the twin monsters of Eurocentricity and Patriarchy"
+            ],
+            "answer": "famous sculptor whose work is on permanent display at one of the greatest modern art museums in the country, The Museum of Modern Art",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Assignments/28_August_2007"
+          },
+          {
+            "question": "What is Though he?",
+            "options": [
+              "famous sculptor now, he didn’t begin as one",
+              "that you are strolling around the same streets generation after generation without ever making the same combination of streets twice",
+              "picture made by sticking other pictures onto a surface",
+              "must see for any fan of the visually simple but the expressively complex style of minimalist sculpture"
+            ],
+            "answer": "famous sculptor now, he didn’t begin as one",
+            "source_url": "https://en.wikiversity.org/wiki/Art_History/Assignments/28_August_2007"
+          },
+          {
+            "question": "Which term is best described as collection of discussions around the 1993 Art Strike?",
+            "options": [
+              "Though he",
+              "This exhibition",
+              "Art Strike Papers",
+              "A more dubious problem"
+            ],
+            "answer": "Art Strike Papers",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Art_Strike"
+          },
+          {
+            "question": "Which of the following best describes A collage?",
+            "options": [
+              "collection of discussions around the 1993 Art Strike",
+              "picture made by sticking other pictures onto a surface",
+              "form of experimental situgraph",
+              "name plant that calls another plant and refers to the inner materiality vibrations leading to resonance"
+            ],
+            "answer": "picture made by sticking other pictures onto a surface",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Collage"
+          }
+        ]
       }
     },
     {
@@ -276,7 +332,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as form of experimental situgraph?",
+            "options": [
+              "Richard Serra",
+              "As such it",
+              "This exhibition",
+              "A more dubious problem"
+            ],
+            "answer": "As such it",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/DesaKalaPatraGraph"
+          }
+        ]
       }
     },
     {
@@ -399,7 +467,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as double whammy against the twin monsters of Eurocentricity and Patriarchy?",
+            "options": [
+              "A collage",
+              "Tae Ateh",
+              "Spiralling",
+              "As such it"
+            ],
+            "answer": "As such it",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Multiple-use_name/Tae_Ateh/Become_Tae_Ateh"
+          },
+          {
+            "question": "Which of the following best describes Tae Ateh?",
+            "options": [
+              "must see for any fan of the visually simple but the expressively complex style of minimalist sculpture",
+              "vagueness about what exactly is the next 'right' turn & whether something is a turn at all",
+              "name plant that calls another plant and refers to the inner materiality vibrations leading to resonance",
+              "name that refers to an animist depths of personhood individual human which enables any individual human or non-human being to be anyone or anything"
+            ],
+            "answer": "name plant that calls another plant and refers to the inner materiality vibrations leading to resonance",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Multiple-use_name/Tae_Ateh/Become_Tae_Ateh"
+          },
+          {
+            "question": "What is Tae Ateh?",
+            "options": [
+              "collection of discussions around the 1993 Art Strike",
+              "famous sculptor now, he didn’t begin as one",
+              "vagueness about what exactly is the next 'right' turn & whether something is a turn at all",
+              "name for butterfly‘s wings effect"
+            ],
+            "answer": "name for butterfly‘s wings effect",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Multiple-use_name/Tae_Ateh/Become_Tae_Ateh"
+          },
+          {
+            "question": "Which term is best described as name that refers to an animist depths of personhood individual human which enables any individual human or non-human being to be anyone or anything?",
+            "options": [
+              "As such it",
+              "Art Strike Papers",
+              "Tae Ateh",
+              "This exhibition"
+            ],
+            "answer": "Tae Ateh",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Multiple-use_name/Tae_Ateh/Become_Tae_Ateh"
+          },
+          {
+            "question": "What is A more dubious problem?",
+            "options": [
+              "must see for any fan of the visually simple but the expressively complex style of minimalist sculpture",
+              "vagueness about what exactly is the next 'right' turn & whether something is a turn at all",
+              "double whammy against the twin monsters of Eurocentricity and Patriarchy",
+              "famous sculptor whose work is on permanent display at one of the greatest modern art museums in the country, The Museum of Modern Art"
+            ],
+            "answer": "vagueness about what exactly is the next 'right' turn & whether something is a turn at all",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Psychogeography/Algorithmic_Psychogeography"
+          },
+          {
+            "question": "Which term is best described as that you are strolling around the same streets generation after generation without ever making the same combination of streets twice?",
+            "options": [
+              "Richard Serra",
+              "A more dubious problem",
+              "As such it",
+              "Spiralling"
+            ],
+            "answer": "Spiralling",
+            "source_url": "https://en.wikiversity.org/wiki/Art_practices/Psychogeography/Algorithmic_Psychogeography"
+          }
+        ]
       }
     }
   ],

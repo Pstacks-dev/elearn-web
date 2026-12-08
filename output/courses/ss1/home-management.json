@@ -126,7 +126,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Dauphin’s “beast for Perseus” in Henry V?",
+            "options": [
+              "Jimmy Tatro",
+              "One",
+              "All this masterful nonsense",
+              "Government College of Applied Human Science"
+            ],
+            "answer": "One",
+            "source_url": "https://en.wikibooks.org/wiki/Essays_in_Early_Modern_Literary_Studies,_1995-2000/Petruchio%27s_Horse:_Equine_and_Household_Management_in_The_Taming_of_the_Shrew"
+          },
+          {
+            "question": "Which of the following best describes Essential to these studies?",
+            "options": [
+              "world (forcibly) refashioned by Petruchio: “This gallant will command the sun,” remarks Hortensio to himself (IV.iv.188)",
+              "representation of women and their role within marriage, together with advice to husbands on the organisation of their households, and the management of their wives",
+              "graduate of Wagner College with a bachelor's degree in Theatre Performance and Speech",
+              "American television sitcom created by Michael Colton and John Aboud that aired on ABC from April 7, 2021 to January 18, 2023"
+            ],
+            "answer": "representation of women and their role within marriage, together with advice to husbands on the organisation of their households, and the management of their wives",
+            "source_url": "https://en.wikibooks.org/wiki/Essays_in_Early_Modern_Literary_Studies,_1995-2000/Petruchio%27s_Horse:_Equine_and_Household_Management_in_The_Taming_of_the_Shrew"
+          },
+          {
+            "question": "What is All this masterful nonsense?",
+            "options": [
+              "graduate of Wagner College with a bachelor's degree in Theatre Performance and Speech",
+              "American television sitcom created by Michael Colton and John Aboud that aired on ABC from April 7, 2021 to January 18, 2023",
+              "world (forcibly) refashioned by Petruchio: “This gallant will command the sun,” remarks Hortensio to himself (IV.iv.188)",
+              "Bald Cypress and the other a southern magnolia"
+            ],
+            "answer": "world (forcibly) refashioned by Petruchio: “This gallant will command the sun,” remarks Hortensio to himself (IV.iv.188)",
+            "source_url": "https://en.wikibooks.org/wiki/Essays_in_Early_Modern_Literary_Studies,_1995-2000/Petruchio%27s_Horse:_Equine_and_Household_Management_in_The_Taming_of_the_Shrew"
+          },
+          {
+            "question": "Which term is best described as American television sitcom created by Michael Colton and John Aboud that aired on ABC from April 7, 2021 to January 18, 2023?",
+            "options": [
+              "Dale T. Mortensen",
+              "Subjects",
+              "Home Economics",
+              "Robert Solow"
+            ],
+            "answer": "Home Economics",
+            "source_url": "https://en.wikipedia.org/wiki/Home_Economics_(TV_series)"
+          }
+        ]
       }
     },
     {
@@ -247,7 +292,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as parts into which learning can be divided?",
+            "options": [
+              "Subjects",
+              "Gary Becker",
+              "University of Home Economics",
+              "Eric Maskin"
+            ],
+            "answer": "Subjects",
+            "source_url": "https://simple.wikipedia.org/wiki/Subject_(school)"
+          }
+        ]
       }
     },
     {
@@ -368,7 +425,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Bald Cypress and the other a southern magnolia?",
+            "options": [
+              "Eric Maskin",
+              "One",
+              "The Secret History of Home Economics",
+              "Dani Rodrik"
+            ],
+            "answer": "One",
+            "source_url": "https://en.wikipedia.org/wiki/University_of_Arkansas_Campus_Historic_District"
+          },
+          {
+            "question": "Which of the following best describes She?",
+            "options": [
+              "graduate of Wagner College with a bachelor's degree in Theatre Performance and Speech",
+              "value of the next best thing you give up whenever you make a decision",
+              "representation of women and their role within marriage, together with advice to husbands on the organisation of their households, and the management of their wives",
+              "world (forcibly) refashioned by Petruchio: “This gallant will command the sun,” remarks Hortensio to himself (IV.iv.188)"
+            ],
+            "answer": "graduate of Wagner College with a bachelor's degree in Theatre Performance and Speech",
+            "source_url": "https://en.wikipedia.org/wiki/Caitlin_McGee"
+          },
+          {
+            "question": "What is Opportunity cost?",
+            "options": [
+              "parts into which learning can be divided",
+              "Dauphin’s “beast for Perseus” in Henry V",
+              "value of the next best thing you give up whenever you make a decision",
+              "graduate of Wagner College with a bachelor's degree in Theatre Performance and Speech"
+            ],
+            "answer": "value of the next best thing you give up whenever you make a decision",
+            "source_url": "https://simple.wikipedia.org/wiki/Opportunity_cost"
+          }
+        ]
       }
     }
   ],

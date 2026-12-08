@@ -131,7 +131,195 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as link showing a Map of \"North\" and \"South\" Galatia with further commentary on the book of Galatians?",
+            "options": [
+              "The word millennium simply",
+              "Below",
+              "The Lord",
+              "The sharp sword"
+            ],
+            "answer": "Below",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_2"
+          },
+          {
+            "question": "Which of the following best describes We believe this?",
+            "options": [
+              "metaphor for the Word of God, the power of which is sharp and certain",
+              "very dangerous because it is filled with acts derived by Satan",
+              "reason for this letter",
+              "link showing a Map of \"North\" and \"South\" Galatia with further commentary on the book of Galatians"
+            ],
+            "answer": "reason for this letter",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_3"
+          },
+          {
+            "question": "What is Some of the means?",
+            "options": [
+              "Greek god of the underworld, the land of the dead",
+              "common Old Testament term to apply to cities, including Jerusalem when the people were idolatrous",
+              "message of faith, the hearing of faith or hearing called faith(Williams 83)",
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable"
+            ],
+            "answer": "message of faith, the hearing of faith or hearing called faith(Williams 83)",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_3"
+          },
+          {
+            "question": "Which term is best described as fourth letter in the New Testament, following the four Gospels and Acts, this sequence does not reflect the actual order in which they were written?",
+            "options": [
+              "The word kirma likely",
+              "Although Galatians",
+              "Perhaps it",
+              "The mystery of God"
+            ],
+            "answer": "Although Galatians",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_4"
+          },
+          {
+            "question": "Which of the following best describes Because we?",
+            "options": [
+              "messenger, however, and it is translated both as angel or messenger, and refers to both heavenly and earthly beings",
+              "mother of prostitutes as her offspring has the same characterization of her",
+              "Greek god of the underworld, the land of the dead",
+              "children of God, we are also His heirs and we receive the inheritance that He gives us"
+            ],
+            "answer": "children of God, we are also His heirs and we receive the inheritance that He gives us",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_4"
+          },
+          {
+            "question": "What is Verse 1?",
+            "options": [
+              "common aftermath of earthquakes, though this passage suggests something out of the ordinary",
+              "“ringing declaration of Christian freedom” as well as a statement warning the Galatians against falling into the trap of Jewish law (Longenecker 235)",
+              "all that has previously been revealed and is leading up to the end",
+              "very dangerous because it is filled with acts derived by Satan"
+            ],
+            "answer": "“ringing declaration of Christian freedom” as well as a statement warning the Galatians against falling into the trap of Jewish law (Longenecker 235)",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_5"
+          },
+          {
+            "question": "Which term is best described as life in this passage, where the evil desires of our flesh also mentioned in this verse refer to the things of humanity, materialism, sin and all lead to corruption?",
+            "options": [
+              "In each story there",
+              "Verse 1",
+              "Spirit",
+              "The word kirma likely"
+            ],
+            "answer": "Spirit",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_6"
+          },
+          {
+            "question": "Which of the following best describes Revelation?",
+            "options": [
+              "very dangerous because it is filled with acts derived by Satan",
+              "last document (\"book\") of the New Testament, and therefore of the Bible as a whole",
+              "people who overcame the beast and are true followers of God",
+              "the destruction and fall of evil"
+            ],
+            "answer": "last document (\"book\") of the New Testament, and therefore of the Bible as a whole",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation"
+          },
+          {
+            "question": "What is The Revelation Commentary?",
+            "options": [
+              "the present sufferings of believers, not the end times",
+              "the text of Revelation divided into short passages, with each passage being accompanied by historical and/or interpretive notes",
+              "only element of a dead body which cannot be harvested",
+              "comforter of hurt servants, and each of his servants blood is valued in his eyes"
+            ],
+            "answer": "the text of Revelation divided into short passages, with each passage being accompanied by historical and/or interpretive notes",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation"
+          },
+          {
+            "question": "Which term is best described as the Godhead, which is eternal in existence?",
+            "options": [
+              "The twelve gates",
+              "Amen usually",
+              "The benediction",
+              "Because we"
+            ],
+            "answer": "The benediction",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_1"
+          },
+          {
+            "question": "Which of the following best describes Tribulation here?",
+            "options": [
+              "group of the faithful that is oppressed and outnumbered by the ruling forces, yet through belief in God they overcame their oppressors",
+              "that they will drink blood until they are satisfied, symbolizing a great number of deaths",
+              "\"things that are\" division of Revelation",
+              "the present sufferings of believers, not the end times"
+            ],
+            "answer": "the present sufferings of believers, not the end times",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_1"
+          },
+          {
+            "question": "What is Son of Man?",
+            "options": [
+              "multitude, most likely referring to the inhabitants of earth",
+              "blood-red stone that symbolizes the sacrifice of blood (the first-coming of Christ and his death on the cross)",
+              "messianic title that Jesus Himself frequently used",
+              "message of faith, the hearing of faith or hearing called faith(Williams 83)"
+            ],
+            "answer": "messianic title that Jesus Himself frequently used",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_1"
+          },
+          {
+            "question": "Which term is best described as metaphor for the Word of God, the power of which is sharp and certain?",
+            "options": [
+              "The sharp sword",
+              "God",
+              "The number seven",
+              "Revelation"
+            ],
+            "answer": "The sharp sword",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_1"
+          },
+          {
+            "question": "Which of the following best describes God?",
+            "options": [
+              "patience and the faith of the saints",
+              "beginning and end of time, and the first and the last of all creation",
+              "blood-red stone that symbolizes the sacrifice of blood (the first-coming of Christ and his death on the cross)",
+              "concluding statement in prayer or praise"
+            ],
+            "answer": "beginning and end of time, and the first and the last of all creation",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_1"
+          },
+          {
+            "question": "What is The voice?",
+            "options": [
+              "example that John is to only record what he is instructed, and not what he is experiencing",
+              "common aftermath of earthquakes, though this passage suggests something out of the ordinary",
+              "beginning and end of time, and the first and the last of all creation",
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable"
+            ],
+            "answer": "example that John is to only record what he is instructed, and not what he is experiencing",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_10"
+          },
+          {
+            "question": "Which term is best described as all that has previously been revealed and is leading up to the end?",
+            "options": [
+              "Here",
+              "Patience here",
+              "Some believe that this",
+              "The mystery of God"
+            ],
+            "answer": "The mystery of God",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_10"
+          },
+          {
+            "question": "Which of the following best describes As the woman?",
+            "options": [
+              "beginning and end of time, and the first and the last of all creation",
+              "metaphor for the Word of God, the power of which is sharp and certain",
+              "group of the faithful that is oppressed and outnumbered by the ruling forces, yet through belief in God they overcame their oppressors",
+              "first of Satan’s persecution, this mirrors that the woman is the first of creation to fall into sin in the Garden of Eden"
+            ],
+            "answer": "first of Satan’s persecution, this mirrors that the woman is the first of creation to fall into sin in the Garden of Eden",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_12"
+          }
+        ]
       }
     },
     {
@@ -252,7 +440,261 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as often repeated formula originating in Isaiah 6:9-10 used in the Gospel of John to emphasize the importance of a concept?",
+            "options": [
+              "Amen usually",
+              "The sharp sword",
+              "Sardius",
+              "Verse 9"
+            ],
+            "answer": "Verse 9",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_13"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "place of residence of Satan and following demons, which are expected to deceive and destroy",
+              "perfection, thus showing the perfection of God’s pronouncements",
+              "patience and the faith of the saints",
+              "representatives of the church holding the vials that are the prayers of the saints"
+            ],
+            "answer": "patience and the faith of the saints",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_13"
+          },
+          {
+            "question": "What is Patience here?",
+            "options": [
+              "Greek hupomonē, meaning \"endurance\"",
+              "concluding statement in prayer or praise",
+              "person that is chosen by God to represent Him and minister to the saints",
+              "\"great city\" that was split into three parts"
+            ],
+            "answer": "Greek hupomonē, meaning \"endurance\"",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_13"
+          },
+          {
+            "question": "Which term is best described as pointer to the only other place in scripture where this number is given in exactly the same way: I Kings 10:14?",
+            "options": [
+              "The Greek angelos literally",
+              "Perhaps it",
+              "Blood",
+              "The abyss"
+            ],
+            "answer": "Perhaps it",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_13"
+          },
+          {
+            "question": "Which of the following best describes The Greek angelos literally?",
+            "options": [
+              "large tree that is somehow straddling the river",
+              "white stone that symbolizes total power",
+              "perfection, thus showing the perfection of God’s pronouncements",
+              "messenger, however, and it is translated both as angel or messenger, and refers to both heavenly and earthly beings"
+            ],
+            "answer": "messenger, however, and it is translated both as angel or messenger, and refers to both heavenly and earthly beings",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_14"
+          },
+          {
+            "question": "What is The eternal punishment that?",
+            "options": [
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable",
+              "common Old Testament term to apply to cities, including Jerusalem when the people were idolatrous",
+              "mother of prostitutes as her offspring has the same characterization of her",
+              "\"one thousand years\" and could refer to any thousand-year period, but through common usage, the Millennium has come to be understood as referring to the age of peace of Revelation"
+            ],
+            "answer": "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_14"
+          },
+          {
+            "question": "Which term is best described as issue of permanence or consequence?",
+            "options": [
+              "The difference",
+              "The word kirma likely",
+              "Revelation",
+              "But the saints"
+            ],
+            "answer": "The difference",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_14"
+          },
+          {
+            "question": "Which of the following best describes Those standing here?",
+            "options": [
+              "people who overcame the beast and are true followers of God",
+              "Greek god of the underworld, the land of the dead",
+              "first of Satan’s persecution, this mirrors that the woman is the first of creation to fall into sin in the Garden of Eden",
+              "fourth letter in the New Testament, following the four Gospels and Acts, this sequence does not reflect the actual order in which they were written"
+            ],
+            "answer": "people who overcame the beast and are true followers of God",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_15"
+          },
+          {
+            "question": "What is In each story there?",
+            "options": [
+              "group of the faithful that is oppressed and outnumbered by the ruling forces, yet through belief in God they overcame their oppressors",
+              "place of residence of Satan and following demons, which are expected to deceive and destroy",
+              "perfection, thus showing the perfection of God’s pronouncements",
+              "beginning and end of time, and the first and the last of all creation"
+            ],
+            "answer": "group of the faithful that is oppressed and outnumbered by the ruling forces, yet through belief in God they overcame their oppressors",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_15"
+          },
+          {
+            "question": "Which term is best described as common Old Testament term to apply to cities, including Jerusalem when the people were idolatrous?",
+            "options": [
+              "The Revelation Commentary",
+              "Harlot",
+              "Such movement",
+              "The number seven"
+            ],
+            "answer": "Harlot",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_17"
+          },
+          {
+            "question": "Which of the following best describes Babylon?",
+            "options": [
+              "\"great city\" that was split into three parts",
+              "large tree that is somehow straddling the river",
+              "only element of a dead body which cannot be harvested",
+              "comforter of hurt servants, and each of his servants blood is valued in his eyes"
+            ],
+            "answer": "\"great city\" that was split into three parts",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_17"
+          },
+          {
+            "question": "What is She?",
+            "options": [
+              "concluding statement in prayer or praise",
+              "mother of prostitutes as her offspring has the same characterization of her",
+              "message of faith, the hearing of faith or hearing called faith(Williams 83)",
+              "son of the light and God is light"
+            ],
+            "answer": "mother of prostitutes as her offspring has the same characterization of her",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_17"
+          },
+          {
+            "question": "Which term is best described as very dangerous because it is filled with acts derived by Satan?",
+            "options": [
+              "This cup",
+              "Some of the means",
+              "Revelation",
+              "The trumpet"
+            ],
+            "answer": "This cup",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_17"
+          },
+          {
+            "question": "Which of the following best describes It actually?",
+            "options": [
+              "messenger, however, and it is translated both as angel or messenger, and refers to both heavenly and earthly beings",
+              "multitude, most likely referring to the inhabitants of earth",
+              "that they will drink blood until they are satisfied, symbolizing a great number of deaths",
+              "reason for this letter"
+            ],
+            "answer": "that they will drink blood until they are satisfied, symbolizing a great number of deaths",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_17"
+          },
+          {
+            "question": "What is This in turn?",
+            "options": [
+              "perfection, thus showing the perfection of God’s pronouncements",
+              "issue of permanence or consequence",
+              "the destruction and fall of evil",
+              "people who overcame the beast and are true followers of God"
+            ],
+            "answer": "the destruction and fall of evil",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_18"
+          },
+          {
+            "question": "Which term is best described as judgment as passed by a judge?",
+            "options": [
+              "Tribulation here",
+              "But the saints",
+              "The sharp sword",
+              "The word kirma likely"
+            ],
+            "answer": "The word kirma likely",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_18"
+          },
+          {
+            "question": "Which of the following best describes Beyond this inner group?",
+            "options": [
+              "multitude, most likely referring to the inhabitants of earth",
+              "white stone that symbolizes total power",
+              "Greek hupomonē, meaning \"endurance\"",
+              "concluding statement in prayer or praise"
+            ],
+            "answer": "multitude, most likely referring to the inhabitants of earth",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_19"
+          },
+          {
+            "question": "What is The celebration?",
+            "options": [
+              "joyous occasion of all those who have placed their faith in Christ",
+              "a \"dead orthodoxy\", a church that follows the form of religion without making any real contribution",
+              "people who overcame the beast and are true followers of God",
+              "the text of Revelation divided into short passages, with each passage being accompanied by historical and/or interpretive notes"
+            ],
+            "answer": "joyous occasion of all those who have placed their faith in Christ",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_19"
+          },
+          {
+            "question": "Which term is best described as \"things that are\" division of Revelation?",
+            "options": [
+              "Spirit",
+              "Chapters 2 and 3",
+              "This cup",
+              "Verse 9"
+            ],
+            "answer": "Chapters 2 and 3",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_2"
+          },
+          {
+            "question": "Which of the following best describes Those who?",
+            "options": [
+              "that they will drink blood until they are satisfied, symbolizing a great number of deaths",
+              "last document (\"book\") of the New Testament, and therefore of the Bible as a whole",
+              "part of the first resurrection will not have to worry about the \"second death\" and the \"lake of fire” associated with the Last Judgment (see below)",
+              "place of residence of Satan and following demons, which are expected to deceive and destroy"
+            ],
+            "answer": "part of the first resurrection will not have to worry about the \"second death\" and the \"lake of fire” associated with the Last Judgment (see below)",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_20"
+          },
+          {
+            "question": "What is The word millennium simply?",
+            "options": [
+              "often repeated formula originating in Isaiah 6:9-10 used in the Gospel of John to emphasize the importance of a concept",
+              "\"one thousand years\" and could refer to any thousand-year period, but through common usage, the Millennium has come to be understood as referring to the age of peace of Revelation",
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable",
+              "common aftermath of earthquakes, though this passage suggests something out of the ordinary"
+            ],
+            "answer": "\"one thousand years\" and could refer to any thousand-year period, but through common usage, the Millennium has come to be understood as referring to the age of peace of Revelation",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_20"
+          },
+          {
+            "question": "Which term is best described as the righteous and holy ways that the judgment will convey?",
+            "options": [
+              "The white throne",
+              "The word kirma likely",
+              "Sardius",
+              "The word millennium simply"
+            ],
+            "answer": "The white throne",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_20"
+          },
+          {
+            "question": "Which of the following best describes The twelve gates?",
+            "options": [
+              "large tree that is somehow straddling the river",
+              "comparison to the twelve tribes of Israel suggesting a continuity of the twelve tribes of old and the new people of God",
+              "“ringing declaration of Christian freedom” as well as a statement warning the Galatians against falling into the trap of Jewish law (Longenecker 235)",
+              "a \"dead orthodoxy\", a church that follows the form of religion without making any real contribution"
+            ],
+            "answer": "comparison to the twelve tribes of Israel suggesting a continuity of the twelve tribes of old and the new people of God",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_21"
+          }
+        ]
       }
     },
     {
@@ -373,7 +815,239 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as healing water because it comes from the Throne of God?",
+            "options": [
+              "The abyss",
+              "The celebration",
+              "The water that flows",
+              "The key of David"
+            ],
+            "answer": "The water that flows",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_22"
+          },
+          {
+            "question": "Which of the following best describes Perhaps it?",
+            "options": [
+              "large tree that is somehow straddling the river",
+              "a \"dead orthodoxy\", a church that follows the form of religion without making any real contribution",
+              "Greek god of the underworld, the land of the dead",
+              "son of the light and God is light"
+            ],
+            "answer": "large tree that is somehow straddling the river",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_22"
+          },
+          {
+            "question": "What is But the saints?",
+            "options": [
+              "son of the light and God is light",
+              "blood-red stone that symbolizes the sacrifice of blood (the first-coming of Christ and his death on the cross)",
+              "messianic title that Jesus Himself frequently used",
+              "fitting conclusion to the Biblical saga"
+            ],
+            "answer": "son of the light and God is light",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_22"
+          },
+          {
+            "question": "Which of the following best describes Sardis?",
+            "options": [
+              "fitting conclusion to the Biblical saga",
+              "a \"dead orthodoxy\", a church that follows the form of religion without making any real contribution",
+              "children of God, we are also His heirs and we receive the inheritance that He gives us",
+              "the righteous and holy ways that the judgment will convey"
+            ],
+            "answer": "a \"dead orthodoxy\", a church that follows the form of religion without making any real contribution",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_3"
+          },
+          {
+            "question": "What is The key of David?",
+            "options": [
+              "messianic title from Isaiah 22:22",
+              "fitting conclusion to the Biblical saga",
+              "first of Satan’s persecution, this mirrors that the woman is the first of creation to fall into sin in the Garden of Eden",
+              "messianic title that Jesus Himself frequently used"
+            ],
+            "answer": "messianic title from Isaiah 22:22",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_3"
+          },
+          {
+            "question": "Which term is best described as spiritual experience and cannot be written or spoken, only the one who receives it can know it?",
+            "options": [
+              "Below",
+              "The twelve gates",
+              "Beyond this inner group",
+              "Since the name"
+            ],
+            "answer": "Since the name",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_3"
+          },
+          {
+            "question": "Which of the following best describes Sardius?",
+            "options": [
+              "representatives of the church holding the vials that are the prayers of the saints",
+              "mother of prostitutes as her offspring has the same characterization of her",
+              "blood-red stone that symbolizes the sacrifice of blood (the first-coming of Christ and his death on the cross)",
+              "person that is chosen by God to represent Him and minister to the saints"
+            ],
+            "answer": "blood-red stone that symbolizes the sacrifice of blood (the first-coming of Christ and his death on the cross)",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_4"
+          },
+          {
+            "question": "What is Jasper?",
+            "options": [
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable",
+              "white stone that symbolizes total power",
+              "example that John is to only record what he is instructed, and not what he is experiencing",
+              "healing water because it comes from the Throne of God"
+            ],
+            "answer": "white stone that symbolizes total power",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_4"
+          },
+          {
+            "question": "Which term is best described as person that is chosen by God to represent Him and minister to the saints?",
+            "options": [
+              "Revelation",
+              "Some believe that this",
+              "An elder",
+              "The number seven"
+            ],
+            "answer": "An elder",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_4"
+          },
+          {
+            "question": "Which of the following best describes The root of David?",
+            "options": [
+              "the ties that Christ has with the family of David",
+              "first of Satan’s persecution, this mirrors that the woman is the first of creation to fall into sin in the Garden of Eden",
+              "spiritual experience and cannot be written or spoken, only the one who receives it can know it",
+              "pointer to the only other place in scripture where this number is given in exactly the same way: I Kings 10:14"
+            ],
+            "answer": "the ties that Christ has with the family of David",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_5"
+          },
+          {
+            "question": "What is The number seven?",
+            "options": [
+              "perfection, thus showing the perfection of God’s pronouncements",
+              "group of the faithful that is oppressed and outnumbered by the ruling forces, yet through belief in God they overcame their oppressors",
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable",
+              "multitude, most likely referring to the inhabitants of earth"
+            ],
+            "answer": "perfection, thus showing the perfection of God’s pronouncements",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_5"
+          },
+          {
+            "question": "Which term is best described as representatives of the church holding the vials that are the prayers of the saints?",
+            "options": [
+              "This in turn",
+              "The celebration",
+              "The elders",
+              "The sharp sword"
+            ],
+            "answer": "The elders",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_5"
+          },
+          {
+            "question": "Which of the following best describes Hades?",
+            "options": [
+              "messenger, however, and it is translated both as angel or messenger, and refers to both heavenly and earthly beings",
+              "Greek god of the underworld, the land of the dead",
+              "the text of Revelation divided into short passages, with each passage being accompanied by historical and/or interpretive notes",
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable"
+            ],
+            "answer": "Greek god of the underworld, the land of the dead",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_6"
+          },
+          {
+            "question": "What is The Lord?",
+            "options": [
+              "comforter of hurt servants, and each of his servants blood is valued in his eyes",
+              "judgment as passed by a judge",
+              "pointer to the only other place in scripture where this number is given in exactly the same way: I Kings 10:14",
+              "the present sufferings of believers, not the end times"
+            ],
+            "answer": "comforter of hurt servants, and each of his servants blood is valued in his eyes",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_6"
+          },
+          {
+            "question": "Which term is best described as common aftermath of earthquakes, though this passage suggests something out of the ordinary?",
+            "options": [
+              "Revelation",
+              "Such movement",
+              "We believe this",
+              "The benediction"
+            ],
+            "answer": "Such movement",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_6"
+          },
+          {
+            "question": "Which of the following best describes Amen usually?",
+            "options": [
+              "first of Satan’s persecution, this mirrors that the woman is the first of creation to fall into sin in the Garden of Eden",
+              "perfection, thus showing the perfection of God’s pronouncements",
+              "son of the light and God is light",
+              "concluding statement in prayer or praise"
+            ],
+            "answer": "concluding statement in prayer or praise",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_7"
+          },
+          {
+            "question": "What is The trumpet?",
+            "options": [
+              "instrument used to announce the presence of God and was also used it battle",
+              "the text of Revelation divided into short passages, with each passage being accompanied by historical and/or interpretive notes",
+              "first of Satan’s persecution, this mirrors that the woman is the first of creation to fall into sin in the Garden of Eden",
+              "beginning and end of time, and the first and the last of all creation"
+            ],
+            "answer": "instrument used to announce the presence of God and was also used it battle",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_8"
+          },
+          {
+            "question": "Which term is best described as only element of a dead body which cannot be harvested?",
+            "options": [
+              "Blood",
+              "The Lord",
+              "The white throne",
+              "Hades"
+            ],
+            "answer": "Blood",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_8"
+          },
+          {
+            "question": "Which of the following best describes The abyss?",
+            "options": [
+              "price for bearing the mark of the beast is just the beginning of the divine justice that is inevitable",
+              "place of residence of Satan and following demons, which are expected to deceive and destroy",
+              "perfection, thus showing the perfection of God’s pronouncements",
+              "last document (\"book\") of the New Testament, and therefore of the Bible as a whole"
+            ],
+            "answer": "place of residence of Satan and following demons, which are expected to deceive and destroy",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_9"
+          },
+          {
+            "question": "What is Some believe that this?",
+            "options": [
+              "messianic title from Isaiah 22:22",
+              "fitting conclusion to the Biblical saga",
+              "that one third of mankind will be slain",
+              "representatives of the church holding the vials that are the prayers of the saints"
+            ],
+            "answer": "that one third of mankind will be slain",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_9"
+          },
+          {
+            "question": "Which term is best described as the battle of all the countries?",
+            "options": [
+              "Here",
+              "The battle",
+              "The celebration",
+              "The twelve gates"
+            ],
+            "answer": "The battle",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Revelation/Chapter_9"
+          }
+        ]
       }
     }
   ],

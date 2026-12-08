@@ -124,7 +124,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as agricultural practice of breeding and raising livestock?",
+            "options": [
+              "Cages",
+              "Animal science",
+              "Appropriate Technology Sourcebook",
+              "Cock distribution"
+            ],
+            "answer": "Animal science",
+            "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry"
+          },
+          {
+            "question": "Which of the following best describes Their meat?",
+            "options": [
+              "state in the Northern Region of Brazil",
+              "animal's ability to convert feed into meat",
+              "enzyme which acts on lactose, breaking it down so it can be digested",
+              "rich source of dietary protein"
+            ],
+            "answer": "rich source of dietary protein",
+            "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry"
+          },
+          {
+            "question": "What is Their meat?",
+            "options": [
+              "rich source of dietary protein",
+              "primary source of nutrition for infant mammals before they are able to digest other types of food",
+              "animal resource whose potential seems to have been barely recognized or examined outside of Asia",
+              "significant contributor to greenhouse gas emissions"
+            ],
+            "answer": "rich source of dietary protein",
+            "source_url": "https://en.wikiversity.org/wiki/Animal_Husbandry"
+          },
+          {
+            "question": "Which term is best described as primary source of nutrition for infant mammals before they are able to digest other types of food?",
+            "options": [
+              "Lactase",
+              "Acre",
+              "The term",
+              "Milk"
+            ],
+            "answer": "Milk",
+            "source_url": "https://en.wikiversity.org/wiki/English-Chinese/Milk"
+          },
+          {
+            "question": "Which of the following best describes Instant milk tea powder?",
+            "options": [
+              "work, costs a little money, but can yield a lot",
+              "agricultural practice of breeding and raising livestock",
+              "mass-produced product",
+              "Juruá, Purus River, Acre River, Tarauacá, Muru, Embirá, and Xapuri"
+            ],
+            "answer": "mass-produced product",
+            "source_url": "https://en.wikiversity.org/wiki/English-Chinese/Milk"
+          },
+          {
+            "question": "What is Animal husbandry?",
+            "options": [
+              "book published by Village Earth that reviews over 1,150 of the best books on Appropriate technology",
+              "primary source of nutrition for infant mammals before they are able to digest other types of food",
+              "technique for marking livestock so as to identify the owner",
+              "science or a branch of agriculture that is concerned with the production, taking care of, and breeding of farm animals"
+            ],
+            "answer": "science or a branch of agriculture that is concerned with the production, taking care of, and breeding of farm animals",
+            "source_url": "https://www.appropedia.org/Animal_husbandry"
+          },
+          {
+            "question": "Which term is best described as rich source of dietary protein?",
+            "options": [
+              "The term",
+              "Fertilization",
+              "Their meat",
+              "The poll"
+            ],
+            "answer": "Their meat",
+            "source_url": "https://www.appropedia.org/Animal_husbandry"
+          },
+          {
+            "question": "Which of the following best describes Aquaculture Fish farming?",
+            "options": [
+              "process of raising fish in closed tanks or ponds for commercial purposes",
+              "animal resource whose potential seems to have been barely recognized or examined outside of Asia",
+              "little work, costs nothing, but yields little",
+              "enzyme which acts on lactose, breaking it down so it can be digested"
+            ],
+            "answer": "process of raising fish in closed tanks or ponds for commercial purposes",
+            "source_url": "https://www.appropedia.org/Animal_husbandry"
+          },
+          {
+            "question": "What is The term?",
+            "options": [
+              "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded",
+              "martial art of capoeira and African-derived music such as samba, afoxé, and axé",
+              "concern in some areas because of sustainability issues (and in some cases, land subsidence and/or saltwater intrusion)",
+              "process of raising fish in closed tanks or ponds for commercial purposes"
+            ],
+            "answer": "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded",
+            "source_url": "https://en.wikipedia.org/wiki/Polled_livestock"
+          },
+          {
+            "question": "Which term is best described as state in the Northern Region of Brazil?",
+            "options": [
+              "Acre",
+              "Groundwater depletion",
+              "Bahia",
+              "Lactase"
+            ],
+            "answer": "Acre",
+            "source_url": "https://simple.wikipedia.org/wiki/Acre_(state)"
+          },
+          {
+            "question": "Which of the following best describes Some of the rivers?",
+            "options": [
+              "case, then it is clear that many countries should begin water buffalo research",
+              "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded",
+              "Juruá, Purus River, Acre River, Tarauacá, Muru, Embirá, and Xapuri",
+              "problem with reindeer husbandry"
+            ],
+            "answer": "Juruá, Purus River, Acre River, Tarauacá, Muru, Embirá, and Xapuri",
+            "source_url": "https://simple.wikipedia.org/wiki/Acre_(state)"
+          }
+        ]
       }
     },
     {
@@ -245,7 +367,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as technique for marking livestock so as to identify the owner?",
+            "options": [
+              "Milk",
+              "Some of these",
+              "Instant milk tea powder",
+              "Livestock branding"
+            ],
+            "answer": "Livestock branding",
+            "source_url": "https://en.wikipedia.org/wiki/Livestock_branding"
+          },
+          {
+            "question": "Which of the following best describes Bronco branding?",
+            "options": [
+              "work, costs a little money, but can yield a lot",
+              "quick way to get a better product for eating and selling",
+              "old method of catching cleanskin (unbranded) cattle on Top End cattle stations for branding in Australia",
+              "animal's ability to convert feed into meat"
+            ],
+            "answer": "old method of catching cleanskin (unbranded) cattle on Top End cattle stations for branding in Australia",
+            "source_url": "https://en.wikipedia.org/wiki/Livestock_branding"
+          },
+          {
+            "question": "What is Wolves?",
+            "options": [
+              "animal resource whose potential seems to have been barely recognized or examined outside of Asia",
+              "concern in some areas because of sustainability issues (and in some cases, land subsidence and/or saltwater intrusion)",
+              "Juruá, Purus River, Acre River, Tarauacá, Muru, Embirá, and Xapuri",
+              "problem with reindeer husbandry"
+            ],
+            "answer": "problem with reindeer husbandry",
+            "source_url": "https://www.appropedia.org/Open_Source_Ultrasonic_Whistle"
+          },
+          {
+            "question": "Which term is best described as cheap method to be used as a wolf preventative?",
+            "options": [
+              "Animal science",
+              "The term",
+              "This 3D-printed ultrasonic whistle",
+              "Bronco branding"
+            ],
+            "answer": "This 3D-printed ultrasonic whistle",
+            "source_url": "https://www.appropedia.org/Open_Source_Ultrasonic_Whistle"
+          },
+          {
+            "question": "Which of the following best describes Mating?",
+            "options": [
+              "pairing of opposite-sex or hermaphrodite organisms",
+              "animal resource whose potential seems to have been barely recognized or examined outside of Asia",
+              "agricultural practice of breeding and raising livestock",
+              "concern in some areas because of sustainability issues (and in some cases, land subsidence and/or saltwater intrusion)"
+            ],
+            "answer": "pairing of opposite-sex or hermaphrodite organisms",
+            "source_url": "https://simple.wikipedia.org/wiki/Mating"
+          },
+          {
+            "question": "What is Copulation?",
+            "options": [
+              "pairing of opposite-sex or hermaphrodite organisms",
+              "union of the sex organs of two sexually reproducing animals for internal fertilization",
+              "little work, costs nothing, but yields little",
+              "work, costs a little money, but can yield a lot"
+            ],
+            "answer": "union of the sex organs of two sexually reproducing animals for internal fertilization",
+            "source_url": "https://simple.wikipedia.org/wiki/Mating"
+          },
+          {
+            "question": "Which term is best described as actual fusion of gametes?",
+            "options": [
+              "The term",
+              "Feed Conversion Ratio",
+              "Fertilization",
+              "The poll"
+            ],
+            "answer": "Fertilization",
+            "source_url": "https://simple.wikipedia.org/wiki/Mating"
+          },
+          {
+            "question": "Which of the following best describes Appropriate Technology Sourcebook?",
+            "options": [
+              "science or a branch of agriculture that is concerned with the production, taking care of, and breeding of farm animals",
+              "book published by Village Earth that reviews over 1,150 of the best books on Appropriate technology",
+              "primary source of nutrition for infant mammals before they are able to digest other types of food",
+              "animal resource whose potential seems to have been barely recognized or examined outside of Asia"
+            ],
+            "answer": "book published by Village Earth that reviews over 1,150 of the best books on Appropriate technology",
+            "source_url": "https://www.appropedia.org/Appropriate_Technology_Sourcebook"
+          },
+          {
+            "question": "What is The poll?",
+            "options": [
+              "technique for marking livestock so as to identify the owner",
+              "martial art of capoeira and African-derived music such as samba, afoxé, and axé",
+              "name of the part of an animal's head, alternatively referencing a point immediately behind or right between the ears",
+              "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded"
+            ],
+            "answer": "name of the part of an animal's head, alternatively referencing a point immediately behind or right between the ears",
+            "source_url": "https://en.wikipedia.org/wiki/Poll_(livestock)"
+          }
+        ]
       }
     },
     {
@@ -366,7 +588,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as animal resource whose potential seems to have been barely recognized or examined outside of Asia?",
+            "options": [
+              "Fertilization",
+              "Cock distribution",
+              "Copulation",
+              "The water buffalo"
+            ],
+            "answer": "The water buffalo",
+            "source_url": "https://www.appropedia.org/The_Water_Buffalo"
+          },
+          {
+            "question": "Which of the following best describes If this?",
+            "options": [
+              "mass-produced product",
+              "technique for marking livestock so as to identify the owner",
+              "case, then it is clear that many countries should begin water buffalo research",
+              "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded"
+            ],
+            "answer": "case, then it is clear that many countries should begin water buffalo research",
+            "source_url": "https://www.appropedia.org/The_Water_Buffalo"
+          },
+          {
+            "question": "What is Bahia?",
+            "options": [
+              "work, costs a little money, but can yield a lot",
+              "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded",
+              "primary source of nutrition for infant mammals before they are able to digest other types of food",
+              "state in the northeast area of Brazil on the Atlantic Ocean coast"
+            ],
+            "answer": "state in the northeast area of Brazil on the Atlantic Ocean coast",
+            "source_url": "https://simple.wikipedia.org/wiki/Bahia"
+          },
+          {
+            "question": "Which term is best described as martial art of capoeira and African-derived music such as samba, afoxé, and axé?",
+            "options": [
+              "Instant milk tea powder",
+              "Some of these",
+              "This 3D-printed ultrasonic whistle",
+              "Modem poultry raising"
+            ],
+            "answer": "Some of these",
+            "source_url": "https://simple.wikipedia.org/wiki/Bahia"
+          },
+          {
+            "question": "Which of the following best describes Livestock transportation?",
+            "options": [
+              "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded",
+              "union of the sex organs of two sexually reproducing animals for internal fertilization",
+              "Juruá, Purus River, Acre River, Tarauacá, Muru, Embirá, and Xapuri",
+              "movement of livestock, by road, rail, ship, or air"
+            ],
+            "answer": "movement of livestock, by road, rail, ship, or air",
+            "source_url": "https://en.wikipedia.org/wiki/Livestock_transportation"
+          },
+          {
+            "question": "What is The usual route?",
+            "options": [
+              "animal resource whose potential seems to have been barely recognized or examined outside of Asia",
+              "old method of catching cleanskin (unbranded) cattle on Top End cattle stations for branding in Australia",
+              "concern in some areas because of sustainability issues (and in some cases, land subsidence and/or saltwater intrusion)",
+              "19-hour voyage by ship from Dublin to Cherbourg (France), and then a journey over land by truck (lorry) to the Netherlands, amounting from 50 to 80 hours per voyage"
+            ],
+            "answer": "19-hour voyage by ship from Dublin to Cherbourg (France), and then a journey over land by truck (lorry) to the Netherlands, amounting from 50 to 80 hours per voyage",
+            "source_url": "https://en.wikipedia.org/wiki/Livestock_transportation"
+          },
+          {
+            "question": "Which term is best described as enzyme which acts on lactose, breaking it down so it can be digested?",
+            "options": [
+              "Groundwater depletion",
+              "Modem poultry raising",
+              "Lactase",
+              "Animal husbandry"
+            ],
+            "answer": "Lactase",
+            "source_url": "https://simple.wikipedia.org/wiki/Lactase"
+          },
+          {
+            "question": "Which of the following best describes Animal agriculture?",
+            "options": [
+              "significant contributor to greenhouse gas emissions",
+              "martial art of capoeira and African-derived music such as samba, afoxé, and axé",
+              "work, costs a little money, but can yield a lot",
+              "movement of livestock, by road, rail, ship, or air"
+            ],
+            "answer": "significant contributor to greenhouse gas emissions",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impacts_of_animal_agriculture"
+          },
+          {
+            "question": "What is Groundwater depletion?",
+            "options": [
+              "state in the northeast area of Brazil on the Atlantic Ocean coast",
+              "concern in some areas because of sustainability issues (and in some cases, land subsidence and/or saltwater intrusion)",
+              "problem with reindeer husbandry",
+              "technique for marking livestock so as to identify the owner"
+            ],
+            "answer": "concern in some areas because of sustainability issues (and in some cases, land subsidence and/or saltwater intrusion)",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impacts_of_animal_agriculture"
+          },
+          {
+            "question": "Which term is best described as animal's ability to convert feed into meat?",
+            "options": [
+              "Subjects",
+              "Feed Conversion Ratio",
+              "This 3D-printed ultrasonic whistle",
+              "Bahia"
+            ],
+            "answer": "Feed Conversion Ratio",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impacts_of_animal_agriculture"
+          },
+          {
+            "question": "Which of the following best describes Cock distribution?",
+            "options": [
+              "agricultural practice of breeding and raising livestock",
+              "both breeds and strains that are naturally polled through selective breeding and also to naturally horned animals that have been disbudded",
+              "technique for marking livestock so as to identify the owner",
+              "quick way to get a better product for eating and selling"
+            ],
+            "answer": "quick way to get a better product for eating and selling",
+            "source_url": "https://www.appropedia.org/Keeping_Chickens/To_improve_poultry"
+          },
+          {
+            "question": "What is Traditional poultry raising?",
+            "options": [
+              "enzyme which acts on lactose, breaking it down so it can be digested",
+              "little work, costs nothing, but yields little",
+              "movement of livestock, by road, rail, ship, or air",
+              "problem with reindeer husbandry"
+            ],
+            "answer": "little work, costs nothing, but yields little",
+            "source_url": "https://www.appropedia.org/Keeping_Chickens/To_improve_poultry"
+          },
+          {
+            "question": "Which term is best described as work, costs a little money, but can yield a lot?",
+            "options": [
+              "Cages",
+              "Animal husbandry",
+              "Feed Conversion Ratio",
+              "Modem poultry raising"
+            ],
+            "answer": "Modem poultry raising",
+            "source_url": "https://www.appropedia.org/Keeping_Chickens/To_improve_poultry"
+          },
+          {
+            "question": "Which of the following best describes Subjects?",
+            "options": [
+              "parts into which learning can be divided",
+              "movement of livestock, by road, rail, ship, or air",
+              "cheap method to be used as a wolf preventative",
+              "little work, costs nothing, but yields little"
+            ],
+            "answer": "parts into which learning can be divided",
+            "source_url": "https://simple.wikipedia.org/wiki/Subject_(school)"
+          },
+          {
+            "question": "What is Cages?",
+            "options": [
+              "state in the Northern Region of Brazil",
+              "quick way to get a better product for eating and selling",
+              "aquatic counterpart to high-density terrestrial husbandry systems, including cattle feedlots, chicken batteries, and so forth",
+              "primary source of nutrition for infant mammals before they are able to digest other types of food"
+            ],
+            "answer": "aquatic counterpart to high-density terrestrial husbandry systems, including cattle feedlots, chicken batteries, and so forth",
+            "source_url": "https://www.appropedia.org/Bioconversion_of_Organic_Residues_for_Rural_Communities/Organic_residues_in_aquaculture"
+          }
+        ]
       }
     }
   ],

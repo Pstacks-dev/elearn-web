@@ -251,7 +251,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as kingdom and the power and the glory forever?",
+            "options": [
+              "Baptism",
+              "It also",
+              "For Yours",
+              "This gift"
+            ],
+            "answer": "For Yours",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Prayer"
+          },
+          {
+            "question": "Which of the following best describes Presbyterianism?",
+            "options": [
+              "form of Protestant Christianity, primarily in the Reformed branch of Christendom, as well as a particular form of church government",
+              "body of Christ, a community of faith of which Christ Himself is the Head",
+              "new creation; distinctions of race, culture, learning, and nationality, and differences between high and low, rich and poor, male and female, must not be divisive among us",
+              "privilege given to us by God for nurture in love and the victory over selfishness and covetousness"
+            ],
+            "answer": "form of Protestant Christianity, primarily in the Reformed branch of Christendom, as well as a particular form of church government",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Presbyterian"
+          },
+          {
+            "question": "What is The term angel broadly?",
+            "options": [
+              "form of Protestant Christianity, primarily in the Reformed branch of Christendom, as well as a particular form of church government",
+              "day of delightful communion with God and one another",
+              "body of Christ, a community of faith of which Christ Himself is the Head",
+              "any creature possessing an angelic nature, but specifically refers to the ninth choir"
+            ],
+            "answer": "any creature possessing an angelic nature, but specifically refers to the ninth choir",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Roman_Catholicism/Doctrines"
+          }
+        ]
       }
     },
     {
@@ -372,7 +406,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Gospel Acclamation, followed by an excerpt from one of the four Gospels?",
+            "options": [
+              "These precepts",
+              "The Sabbath",
+              "Stewardship",
+              "Then there"
+            ],
+            "answer": "Then there",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Roman_Catholicism/Liturgies"
+          },
+          {
+            "question": "Which of the following best describes The Enchiridion?",
+            "options": [
+              "current book of indulgences",
+              "kingdom and the power and the glory forever",
+              "Gospel Acclamation, followed by an excerpt from one of the four Gospels",
+              "symbol of our union with Christ, the forgiveness of our sins, and our reception of the Holy Spirit"
+            ],
+            "answer": "current book of indulgences",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Roman_Catholicism/Morals"
+          },
+          {
+            "question": "What is The Holy Scriptures?",
+            "options": [
+              "infallible revelation of His will",
+              "Gospel Acclamation, followed by an excerpt from one of the four Gospels",
+              "current book of indulgences",
+              "any creature possessing an angelic nature, but specifically refers to the ninth choir"
+            ],
+            "answer": "infallible revelation of His will",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "Which term is best described as body of Christ, a community of faith of which Christ Himself is the Head?",
+            "options": [
+              "The church",
+              "The Enchiridion",
+              "Baptism",
+              "Then there"
+            ],
+            "answer": "The church",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "Which of the following best describes The church?",
+            "options": [
+              "any creature possessing an angelic nature, but specifically refers to the ninth choir",
+              "that because our bodies are the temples of the Holy Spirit, we are to care for them intelligently",
+              "privilege given to us by God for nurture in love and the victory over selfishness and covetousness",
+              "bride for whom Christ died that He might sanctify and cleanse her"
+            ],
+            "answer": "bride for whom Christ died that He might sanctify and cleanse her",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "What is In Christ we?",
+            "options": [
+              "new creation; distinctions of race, culture, learning, and nationality, and differences between high and low, rich and poor, male and female, must not be divisive among us",
+              "symbol of our union with Christ, the forgiveness of our sins, and our reception of the Holy Spirit",
+              "privilege given to us by God for nurture in love and the victory over selfishness and covetousness",
+              "any creature possessing an angelic nature, but specifically refers to the ninth choir"
+            ],
+            "answer": "new creation; distinctions of race, culture, learning, and nationality, and differences between high and low, rich and poor, male and female, must not be divisive among us",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "Which term is best described as symbol of our union with Christ, the forgiveness of our sins, and our reception of the Holy Spirit?",
+            "options": [
+              "The Holy Scriptures",
+              "The term angel broadly",
+              "Baptism",
+              "These precepts"
+            ],
+            "answer": "Baptism",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "Which of the following best describes This gift?",
+            "options": [
+              "identifying mark of the remnant church and was manifested in the ministry of Ellen",
+              "that because our bodies are the temples of the Holy Spirit, we are to care for them intelligently",
+              "privilege given to us by God for nurture in love and the victory over selfishness and covetousness",
+              "kingdom and the power and the glory forever"
+            ],
+            "answer": "identifying mark of the remnant church and was manifested in the ministry of Ellen",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "What is These precepts?",
+            "options": [
+              "that because our bodies are the temples of the Holy Spirit, we are to care for them intelligently",
+              "current book of indulgences",
+              "Gospel Acclamation, followed by an excerpt from one of the four Gospels",
+              "basis of God's covenant with His people and the standard in God's judgment"
+            ],
+            "answer": "basis of God's covenant with His people and the standard in God's judgment",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "Which term is best described as day of delightful communion with God and one another?",
+            "options": [
+              "Baptism",
+              "The Sabbath",
+              "Presbyterianism",
+              "In Christ we"
+            ],
+            "answer": "The Sabbath",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "Which of the following best describes Stewardship?",
+            "options": [
+              "privilege given to us by God for nurture in love and the victory over selfishness and covetousness",
+              "infallible revelation of His will",
+              "body of Christ, a community of faith of which Christ Himself is the Head",
+              "form of Protestant Christianity, primarily in the Reformed branch of Christendom, as well as a particular form of church government"
+            ],
+            "answer": "privilege given to us by God for nurture in love and the victory over selfishness and covetousness",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "current book of indulgences",
+              "that because our bodies are the temples of the Holy Spirit, we are to care for them intelligently",
+              "bride for whom Christ died that He might sanctify and cleanse her",
+              "form of Protestant Christianity, primarily in the Reformed branch of Christendom, as well as a particular form of church government"
+            ],
+            "answer": "that because our bodies are the temples of the Holy Spirit, we are to care for them intelligently",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/Seventh-day_Adventist"
+          }
+        ]
       }
     }
   ],

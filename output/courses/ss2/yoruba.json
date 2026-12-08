@@ -58,7 +58,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as loose fitting, brightly coloured garment associated with African culture?",
+            "options": [
+              "A Dashiki",
+              "The Eru Iyawo",
+              "A common form",
+              "Its official name"
+            ],
+            "answer": "A Dashiki",
+            "source_url": "https://simple.wikipedia.org/wiki/Dashiki"
+          },
+          {
+            "question": "Which of the following best describes A common form?",
+            "options": [
+              "star of the show and celebrate their newly wedded married life",
+              "part of Yoruba wedding traditions",
+              "loose-fitting pullover garment, with an ornate V-shaped collar",
+              "omoba (or prince) of the Yoruba people in the Nigerian chieftaincy system, his grandfather having been king of \"a part of Oyo State called Awe\""
+            ],
+            "answer": "loose-fitting pullover garment, with an ornate V-shaped collar",
+            "source_url": "https://simple.wikipedia.org/wiki/Dashiki"
+          },
+          {
+            "question": "What is Oyelowo?",
+            "options": [
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages, all identifying with a wide variety of cultures",
+              "dynamic list with different items while core items are found in most",
+              "omoba (or prince) of the Yoruba people in the Nigerian chieftaincy system, his grandfather having been king of \"a part of Oyo State called Awe\""
+            ],
+            "answer": "omoba (or prince) of the Yoruba people in the Nigerian chieftaincy system, his grandfather having been king of \"a part of Oyo State called Awe\"",
+            "source_url": "https://en.wikipedia.org/wiki/David_Oyelowo"
+          },
+          {
+            "question": "Which term is best described as Republic of Panama, and it's most famous for the Panama Canal?",
+            "options": [
+              "The Abaja style also",
+              "The alaga",
+              "The Eru Iyawo",
+              "Its official name"
+            ],
+            "answer": "Its official name",
+            "source_url": "https://simple.wikipedia.org/wiki/Panama"
+          }
+        ]
       }
     },
     {
@@ -113,7 +158,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as multitude of Oriṣa, each with their physical qualities and herbal attributes and sometimes interwoven into one another?",
+            "options": [
+              "The Eru Iyawo",
+              "Oyelowo",
+              "The alternative",
+              "As said before there"
+            ],
+            "answer": "As said before there",
+            "source_url": "https://en.wikipedia.org/wiki/Yor%C3%B9b%C3%A1_medicine"
+          },
+          {
+            "question": "Which of the following best describes The Abaja style also?",
+            "options": [
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "twelve horizontal lines, six lines per cheek",
+              "star of the show and celebrate their newly wedded married life",
+              "part of Yoruba wedding traditions"
+            ],
+            "answer": "twelve horizontal lines, six lines per cheek",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_tribal_marks"
+          },
+          {
+            "question": "What is Nigeria?",
+            "options": [
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "variant of the belief, popular amongst some Muslims, that held that Oduduwa was a prince originating from Mecca",
+              "part of Yoruba wedding traditions",
+              "regional power in Africa and a middle power in international affairs"
+            ],
+            "answer": "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "Which term is best described as multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages, all identifying with a wide variety of cultures?",
+            "options": [
+              "The Eru Iyawo",
+              "Nigeria",
+              "Yoruba music",
+              "As said before there"
+            ],
+            "answer": "Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Nigeria?",
+            "options": [
+              "dynamic list with different items while core items are found in most",
+              "regional power in Africa and a middle power in international affairs",
+              "star of the show and celebrate their newly wedded married life",
+              "multitude of Oriṣa, each with their physical qualities and herbal attributes and sometimes interwoven into one another"
+            ],
+            "answer": "regional power in Africa and a middle power in international affairs",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria"
+          }
+        ]
       }
     },
     {
@@ -168,7 +269,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as variant of the belief, popular amongst some Muslims, that held that Oduduwa was a prince originating from Mecca?",
+            "options": [
+              "Yoruba music",
+              "The alternative",
+              "This tradition",
+              "A common form"
+            ],
+            "answer": "This tradition",
+            "source_url": "https://en.wikipedia.org/wiki/Oduduwa"
+          },
+          {
+            "question": "Which of the following best describes The Eru Iyawo?",
+            "options": [
+              "regional power in Africa and a middle power in international affairs",
+              "groom not wearing the fila until then, or the Bride replacing it with another Fila",
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "dynamic list with different items while core items are found in most"
+            ],
+            "answer": "dynamic list with different items while core items are found in most",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_traditional_wedding"
+          },
+          {
+            "question": "What is The alternative?",
+            "options": [
+              "omoba (or prince) of the Yoruba people in the Nigerian chieftaincy system, his grandfather having been king of \"a part of Oyo State called Awe\"",
+              "multitude of Oriṣa, each with their physical qualities and herbal attributes and sometimes interwoven into one another",
+              "groom not wearing the fila until then, or the Bride replacing it with another Fila",
+              "star of the show and celebrate their newly wedded married life"
+            ],
+            "answer": "groom not wearing the fila until then, or the Bride replacing it with another Fila",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_traditional_wedding"
+          },
+          {
+            "question": "Which term is best described as part of Yoruba wedding traditions?",
+            "options": [
+              "A Dashiki",
+              "The alternative",
+              "The Eru Iyawo",
+              "The alaga"
+            ],
+            "answer": "The alaga",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_traditional_wedding"
+          },
+          {
+            "question": "Which of the following best describes The married couple?",
+            "options": [
+              "twelve horizontal lines, six lines per cheek",
+              "loose-fitting pullover garment, with an ornate V-shaped collar",
+              "multitude of Oriṣa, each with their physical qualities and herbal attributes and sometimes interwoven into one another",
+              "star of the show and celebrate their newly wedded married life"
+            ],
+            "answer": "star of the show and celebrate their newly wedded married life",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_traditional_wedding"
+          },
+          {
+            "question": "What is Yoruba music?",
+            "options": [
+              "pattern/style of music practiced by the Yoruba people of Nigeria, Togo, and Benin",
+              "regional power in Africa and a middle power in international affairs",
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "part of Yoruba wedding traditions"
+            ],
+            "answer": "pattern/style of music practiced by the Yoruba people of Nigeria, Togo, and Benin",
+            "source_url": "https://en.wikipedia.org/wiki/Yoruba_music"
+          }
+        ]
       }
     }
   ],

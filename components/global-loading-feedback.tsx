@@ -59,8 +59,7 @@ export default function GlobalLoadingFeedback() {
   return (
     <div className={`global-loading-feedback${pending ? " is-visible" : ""}`} role="status" aria-live="polite" aria-label={pending ? "Loading" : undefined}>
       <span className="global-loading-feedback__bar" />
-      <span className="global-loading-feedback__spinner" />
-      <span className="global-loading-feedback__label">Loading…</span>
+      <span className="global-loading-feedback__skeleton" aria-hidden="true"><i /><i /></span>
     </div>
   );
 }

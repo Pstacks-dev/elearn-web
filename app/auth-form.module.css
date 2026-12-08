@@ -63,8 +63,12 @@
 .field > label { color: inherit; }
 .inputWrap { display: flex; min-width: 0; min-height: 45px; align-items: center; gap: 10px; padding: 0 12px; border: 1px solid #cfdad2; background: #fff; color: #6c7b71; transition: border-color 180ms ease; }
 .inputWrap:focus-within { border-color: #458266; }
-.inputWrap:has(input[aria-invalid="true"]) { border-color: #bd644a; }
+.inputWrap:has(input[aria-invalid="true"]),
+.inputWrap:has(select[aria-invalid="true"]) { border-color: #bd644a; }
 .inputWrap input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 14px; }
+.inputWrap select { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: 14px; }
+.inputWrap select:has(option[value=""]:checked) { color: #98a29b; }
+.inputWrap select option { color: var(--ink); }
 .inputWrap input::placeholder { color: #98a29b; }
 .fieldMeta { display: flex; justify-content: space-between; gap: 10px; color: #738078; font-size: 11px; font-weight: 450; line-height: 1.45; }
 .fieldMeta > span:first-child { min-width: 0; }
@@ -80,11 +84,8 @@
 .formHint { margin: 0; color: #748078; font-size: 11px; line-height: 1.45; }
 .formReady { color: #286843; }
 .pendingState { display: flex; align-items: center; gap: 8px; margin: -4px 0 0; color: #52675a; font-size: 11px; }
-.spinner { animation: authSpinner 800ms linear infinite; }
-@keyframes authSpinner { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) {
-  .spinner { animation: none; }
-}
+.loadingSkeleton { display: block; width: 15px; height: 7px; flex: 0 0 auto; border-radius: 4px; background: #dce8df; }
+.submitSkeleton { width: 17px; background: rgb(255 255 255 / 55%); }
 .submitButton { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 9px; margin-top: 2px; border: 1px solid var(--green); background: var(--green); color: #fff; font-size: 13px; font-weight: 650; cursor: pointer; transition: border-color 180ms ease, background-color 180ms ease; }
 .submitButton:hover:not(:disabled) { border-color: #174b34; background: #174b34; }
 .submitButton:disabled { cursor: wait; opacity: .72; }

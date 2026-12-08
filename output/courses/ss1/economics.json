@@ -242,7 +242,150 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "What is scarcity? Can you think of two causes of scarcity?",
+            "answer": "Scarcity means human wants for goods and services exceed the available supply. Supply is limited because resources are limited. Demand, however, is virtually unlimited. Whatever the supply, it seems human nature to want more.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63580/index.cnxml"
+          },
+          {
+            "question": "Residents of the town of Smithfield like to consume hams, but each ham requires 10 people to produce it and takes a month. If the town has a total of 100 people, what is the maximum amount of ham the residents can consume in a month?",
+            "answer": "100 people / 10 people per ham = a maximum of 10 hams per month if all residents produce ham. Since consumption is limited by production, the maximum number of hams residents could consume per month is 10.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63580/index.cnxml"
+          },
+          {
+            "question": "A consultant works for $200 per hour. She likes to eat vegetables, but is not very good at growing them. Why does it make more economic sense for her to spend her time at the consulting job and shop for her vegetables?",
+            "answer": "She is very productive at her consulting job, but not very productive growing vegetables. Time spent consulting would produce far more income than it what she could save growing her vegetables using the same amount of time. So on purely economic grounds, it makes more sense for her to maximize her income by applying her labor to what she does best (i.e. specialization of labor).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63580/index.cnxml"
+          },
+          {
+            "question": "A computer systems engineer could paint her house, but it makes more sense for her to hire a painter to do it. Explain why.",
+            "answer": "The engineer is better at computer science than at painting. Thus, his time is better spent working for pay at his job and paying a painter to paint his house. Of course, this assumes he does not paint his house for fun!",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63580/index.cnxml"
+          },
+          {
+            "question": "What would be another example of a “system” in the real world that could serve as a metaphor for micro and macroeconomics?",
+            "answer": "There are many physical systems that would work, for example, the study of planets (micro) in the solar system (macro), or solar systems (micro) in the galaxy (macro).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63581/index.cnxml"
+          },
+          {
+            "question": "Suppose we extend the circular flow model to add imports and exports. Copy the circular flow diagram onto a sheet of paper and then add a foreign country as a third agent. Draw a rough sketch of the flows of imports, exports, and the payments for each on your diagram.",
+            "answer": "Draw a box outside the original circular flow to represent the foreign country. Draw an arrow from the foreign country to firms, to represents imports. Draw an arrow in the reverse direction representing payments for imports. Draw an arrow from firms to the foreign country to represent exports. Draw an arrow in the reverse direction to represent payments for imports.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63582/index.cnxml"
+          },
+          {
+            "question": "What is an example of a problem in the world today, not mentioned in the chapter, that has an economic dimension?",
+            "answer": "There are many such problems. Consider the AIDS epidemic. Why are so few AIDS patients in Africa and Southeast Asia treated with the same drugs that are effective in the United States and Europe? It is because neither those patients nor the countries in which they live have the resources to purchase the same drugs.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63582/index.cnxml"
+          },
+          {
+            "question": "The chapter defines private enterprise as a characteristic of market-oriented economies. What would public enterprise be? Hint: It is a characteristic of command economies.",
+            "answer": "Public enterprise means the factors of production (resources and businesses) are owned and operated by the government.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63584/index.cnxml"
+          },
+          {
+            "question": "Why might Belgium, France, Italy, and Sweden have a higher export to GDP ratio than the United States?",
+            "answer": "The United States is a large country economically speaking, so it has less need to trade internationally than the other countries mentioned. (This is the same reason that France and Italy have lower ratios than Belgium or Sweden.) One additional reason is that each of the other countries is a member of the European Union, where trade between members occurs without barriers to trade, like tariffs and quotas.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63584/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as study of how humans make decisions in the face of scarcity?",
+            "options": [
+              "Producer surplus",
+              "Economics",
+              "Self-interest",
+              "Social surplus"
+            ],
+            "answer": "Economics",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63580/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Scarcity?",
+            "options": [
+              "traditional economy, which is the oldest economic system and is used in parts of Asia, Africa, and South America",
+              "change in natural conditions that increases the quantity supplied at any given price",
+              "goods and services that one produces abroad and then sells domestically",
+              "that human wants for goods, services and resources exceed what is available"
+            ],
+            "answer": "that human wants for goods, services and resources exceed what is available",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63580/index.cnxml"
+          },
+          {
+            "question": "What is A theory?",
+            "options": [
+              "the extreme case in which a percentage change in price, no matter how large, results in zero change in quantity",
+              "sunk cost, and unless the theater manager is sympathetic, Selena will not get a refund",
+              "simplified representation of how two or more variables interact with each other",
+              "traditional economy, which is the oldest economic system and is used in parts of Asia, Africa, and South America"
+            ],
+            "answer": "simplified representation of how two or more variables interact with each other",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63582/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as traditional economy, which is the oldest economic system and is used in parts of Asia, Africa, and South America?",
+            "options": [
+              "The answer",
+              "Economics",
+              "A unitary elasticity",
+              "The first"
+            ],
+            "answer": "The first",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63584/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes A market?",
+            "options": [
+              "sum of consumer surplus and producer surplus",
+              "to satisfy given ends is an almost ubiquitous condition of human nature",
+              "institution that brings together buyers and sellers of goods or services, who may be either individuals or businesses",
+              "rate of change in units along the curve, or the rise/run (change in y over the change in x)"
+            ],
+            "answer": "institution that brings together buyers and sellers of goods or services, who may be either individuals or businesses",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63584/index.cnxml"
+          },
+          {
+            "question": "What is One measure of this?",
+            "options": [
+              "increased buying and selling of goods, services, and assets across national borders—in other words, international trade and financial capital flows",
+              "traditional economy, which is the oldest economic system and is used in parts of Asia, Africa, and South America",
+              "sunk cost, and unless the theater manager is sympathetic, Selena will not get a refund",
+              "rate of change in units along the curve, or the rise/run (change in y over the change in x)"
+            ],
+            "answer": "increased buying and selling of goods, services, and assets across national borders—in other words, international trade and financial capital flows",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63584/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as goods and services that one produces domestically and sells abroad?",
+            "options": [
+              "The result",
+              "Imports",
+              "Price elasticity",
+              "Exports"
+            ],
+            "answer": "Exports",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63584/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Imports?",
+            "options": [
+              "example of a “sin tax,” a tax on something that is bad for you, like alcohol",
+              "goods and services that one produces abroad and then sells domestically",
+              "increased buying and selling of goods, services, and assets across national borders—in other words, international trade and financial capital flows",
+              "institution that brings together buyers and sellers of goods or services, who may be either individuals or businesses"
+            ],
+            "answer": "goods and services that one produces abroad and then sells domestically",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63584/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -707,7 +850,193 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Suppose Alphonso’s town raised the price of bus tickets from $0.50 per trip to $1 per trip (while the price of burgers stayed at $2 and his budget remained $10 per week.) Draw Alphonso’s new budget constraint. What happens to the opportunity cost of bus tickets?",
+            "answer": "The opportunity cost of bus tickets is the number of burgers that must be given up to obtain one more bus ticket. Originally, when the price of bus tickets was 50 cents per trip, this opportunity cost was 0.50/2 = .25 burgers. The reason for this is that at the original prices, one burger ($2) costs the same as four bus tickets ($0.50), so the opportunity cost of a burger is four bus tickets, and the opportunity cost of a bus ticket is .25 burgers (the inverse of the opportunity cost of a burger). With the new, higher price of bus tickets, the opportunity cost rises to $1/$2 or 0.50 burgers. You can see this graphically since the slope of the new budget constraint is steeper than the original one. If Alphonso spends all of his budget on burgers, the higher price of bus tickets has no impact so the vertical intercept of the budget constraint is the same. If he spends his entire budget on bus tickets, he can now afford only half as many, so the horizontal intercept is half as much. In short, the budget constraint rotates clockwise around the vertical intercept, steepening as it goes and the opportunity cost of bus tickets increases.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63594/index.cnxml"
+          },
+          {
+            "question": "Return to the example in . Suppose there is an improvement in medical technology that enables more healthcare with the same amount of resources. How would this affect the production possibilities curve and, in particular, how would it affect the opportunity cost of education?",
+            "answer": "Because of the improvement in technology, the vertical intercept of the PPF would be at a higher level of healthcare. In other words, the PPF would rotate clockwise around the horizontal intercept. This would make the PPF steeper, corresponding to an increase in the opportunity cost of education, since resources devoted to education would now mean forgoing a greater quantity of healthcare.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63610/index.cnxml"
+          },
+          {
+            "question": "Could a nation be producing in a way that is allocatively efficient, but productively inefficient?",
+            "answer": "No. Allocative efficiency requires productive efficiency, because it pertains to choices along the production possibilities frontier.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63610/index.cnxml"
+          },
+          {
+            "question": "What are the similarities between a consumer’s budget constraint and society’s production possibilities frontier, not just graphically but analytically?",
+            "answer": "Both the budget constraint and the PPF show the constraint that each operates under. Both show a tradeoff between having more of one good but less of the other. Both show the opportunity cost graphically as the slope of the constraint (budget or PPF).",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63610/index.cnxml"
+          },
+          {
+            "question": "Individuals may not act in the rational, calculating way described by the economic model of decision making, measuring utility and costs at the margin, but can you make a case that they behave approximately that way?",
+            "answer": "When individuals compare cost per unit in the grocery store, or characteristics of one product versus another, they are behaving approximately like the model describes.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63611/index.cnxml"
+          },
+          {
+            "question": "Would an op-ed piece in a newspaper urging the adoption of a particular economic policy be a positive or normative statement?",
+            "answer": "Since an op-ed makes a case for what should be, it is considered normative.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63611/index.cnxml"
+          },
+          {
+            "question": "Would a research study on the effects of soft drink consumption on children’s cognitive development be a positive or normative statement?",
+            "answer": "Assuming that the study is not taking an explicit position about whether soft drink consumption is good or bad, but just reporting the science, it would be considered positive.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63611/index.cnxml"
+          },
+          {
+            "question": "Review . Suppose the price of gasoline is $1.60 per gallon. Is the quantity demanded higher or lower than at the equilibrium price of $1.40 per gallon? What about the quantity supplied? Is there a shortage or a surplus in the market? If so, how much?",
+            "answer": "Since $1.60 per gallon is above the equilibrium price, the quantity demanded would be lower at 550 gallons and the quantity supplied would be higher at 640 gallons. (These results are due to the laws of demand and supply, respectively.) The outcome of lower Qd and higher Qs would be a surplus in the gasoline market of 640 – 550 = 90 gallons.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63601/index.cnxml"
+          },
+          {
+            "question": "Why do economists use the ceteris paribus assumption?",
+            "answer": "To make it easier to analyze complex problems. Ceteris paribus allows you to look at the effect of one factor at a time on what it is you are trying to analyze. When you have analyzed all the factors individually, you add the results together to get the final answer.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63602/index.cnxml"
+          },
+          {
+            "question": "In an analysis of the market for paint, an economist discovers the facts listed below. State whether each of these changes will affect supply or demand, and in what direction. There have recently been some important cost-saving inventions in the technology for making paint. Paint is lasting longer, so that property owners need not repaint as often. Because of severe hailstorms, many people need to repaint now. The hailstorms damaged several factories that make paint, forcing them to close down for several months.",
+            "answer": "An improvement in technology that reduces the cost of production will cause an increase in supply. Alternatively, you can think of this as a reduction in price necessary for firms to supply any quantity. Either way, this can be shown as a rightward (or downward) shift in the supply curve. An improvement in product quality is treated as an increase in tastes or preferences, meaning consumers demand more paint at any price level, so demand increases or shifts to the right. If this seems counterintuitive, note that demand in the future for the longer-lasting paint will fall, since consumers are essentially shifting demand from the future to the present. An increase in need causes an increase in demand or a rightward shift in the demand curve. Factory damage means that firms are unable to supply as much in the present. Technically, this is an increase in the cost of production. Either way you look at it, the supply curve shifts to the left.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63602/index.cnxml"
+          },
+          {
+            "question": "Many changes are affecting the market for oil. Predict how each of the following events will affect the equilibrium price and quantity in the market for oil. In each case, state how the event will affect the supply and demand diagram. Create a sketch of the diagram if necessary. Cars are becoming more fuel efficient, and therefore get more miles to the gallon. The winter is exceptionally cold. A major discovery of new oil is made off the coast of Norway. The economies of some major oil-using nations, like Japan, slow down. A war in the Middle East disrupts oil-pumping schedules. Landlords install additional insulation in buildings. The price of solar energy falls dramatically. Chemical companies invent a new, popular kind of plastic made from oil.",
+            "answer": "More fuel-efficient cars means there is less need for gasoline. This causes a leftward shift in the demand for gasoline and thus oil. Since the demand curve is shifting down the supply curve, the equilibrium price and quantity both fall. Cold weather increases the need for heating oil. This causes a rightward shift in the demand for heating oil and thus oil. Since the demand curve is shifting up the supply curve, the equilibrium price and quantity both rise. A discovery of new oil will make oil more abundant. This can be shown as a rightward shift in the supply curve, which will cause a decrease in the equilibrium price along with an increase in the equilibrium quantity. (The supply curve shifts down the demand curve so price and quantity follow the law of demand. If price goes down, then the quantity goes up.) When an economy slows down, it produces less output and demands less input, including energy, which is used in the production of virtually everything. A decrease in demand for energy will be reflected as a decrease in the demand for oil, or a leftward shift in demand for oil. Since the demand curve is shifting down the supply curve, both the equilibrium price and quantity of oil will fall. Disruption of oil pumping will reduce the supply of oil. This leftward shift in the supply curve will show a movement up the demand curve, resulting in an increase in the equilibrium price of oil and a decrease in the equilibrium quantity. Increased insulation will decrease the demand for heating. This leftward shift in the demand for oil causes a movement down the supply curve, resulting in a decrease in the equilibrium price and quantity of oil. Solar energy is a substitute for oil-based energy. So if solar energy becomes cheaper, the demand for oil will decrease as consumers switch from oil to solar. The decrease in demand for oil will be shown as a leftward shift in the demand curve. As the demand curve shifts down the supply curve, both equilibrium price and quantity for oil will fall. A new, popular kind of plastic will increase the demand for oil. The increase in demand will be shown as a rightward shift in demand, raising the equilibrium price and quantity of oil.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63602/index.cnxml"
+          },
+          {
+            "question": "Let’s think about the market for air travel. From August 2014 to January 2015, the price of jet fuel increased roughly 47%. Using the four-step analysis, how do you think this fuel price increase affected the equilibrium price and quantity of air travel?",
+            "answer": "Step 1. Draw the graph with the initial supply and demand curves. Label the initial equilibrium price and quantity. Step 2. Did the economic event affect supply or demand? Jet fuel is a cost of producing air travel, so an increase in jet fuel price affects supply. Step 3. An increase in the price of jet fuel caused an increase in the cost of air travel. We show this as an upward or leftward shift in supply.Step 4. A leftward shift in supply causes a movement up the demand curve, increasing the equilibrium price of air travel and decreasing the equilibrium quantity.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63603/index.cnxml"
+          },
+          {
+            "question": "A tariff is a tax on imported goods. Suppose the U.S. government cuts the tariff on imported flat screen televisions. Using the four-step analysis, how do you think the tariff reduction will affect the equilibrium price and quantity of flat screen TVs?",
+            "answer": "Step 1. Draw the graph with the initial supply and demand curves. Label the initial equilibrium price and quantity. Step 2. Did the economic event affect supply or demand? A tariff is treated like a cost of production, so this affects supply. Step 3. A tariff reduction is equivalent to a decrease in the cost of production, which we can show as a rightward (or downward) shift in supply. Step 4. A rightward shift in supply causes a movement down the demand curve, lowering the equilibrium price and raising the equilibrium quantity.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63603/index.cnxml"
+          },
+          {
+            "question": "What is the effect of a price ceiling on the quantity demanded of the product? What is the effect of a price ceiling on the quantity supplied? Why exactly does a price ceiling cause a shortage?",
+            "answer": "A price ceiling (which is below the equilibrium price) will cause the quantity demanded to rise and the quantity supplied to fall. This is why a price ceiling creates a shortage.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63604/index.cnxml"
+          },
+          {
+            "question": "Does a price ceiling change the equilibrium price?",
+            "answer": "A price ceiling is just a legal restriction. Equilibrium is an economic condition. People may or may not obey the price ceiling, so the actual price may be at or above the price ceiling, but the price ceiling does not change the equilibrium price.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63604/index.cnxml"
+          },
+          {
+            "question": "What would be the impact of imposing a price floor below the equilibrium price?",
+            "answer": "A price ceiling is a legal maximum price, but a price floor is a legal minimum price and, consequently, it would leave room for the price to rise to its equilibrium level. In other words, a price floor below equilibrium will not be binding and will have no effect.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63604/index.cnxml"
+          },
+          {
+            "question": "Does a price ceiling increase or decrease the number of transactions in a market? Why? What about a price floor?",
+            "answer": "Assuming that people obey the price ceiling, the market price will be below equilibrium, which means that Qd will be more than Qs. Buyers can only buy what is offered for sale, so the number of transactions will fall to Qs. This is easy to see graphically. By analogous reasoning, with a price floor the market price will be above the equilibrium price, so Qd will be less than Qs. Since the limit on transactions here is demand, the number of transactions will fall to Qd. Note that because both price floors and price ceilings reduce the number of transactions, social surplus is less.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63605/index.cnxml"
+          },
+          {
+            "question": "If a price floor benefits producers, why does a price floor reduce social surplus?",
+            "answer": "Because the losses to consumers are greater than the benefits to producers, so the net effect is negative. Since the lost consumer surplus is greater than the additional producer surplus, social surplus falls.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63605/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as to satisfy given ends is an almost ubiquitous condition of human nature?",
+            "options": [
+              "Scarcity of",
+              "Good weather",
+              "Exports",
+              "Price elasticity"
+            ],
+            "answer": "Scarcity of",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63593/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes The money she spent?",
+            "options": [
+              "fact that the budget constraint is a straight line",
+              "table, like , that shows the quantity supplied at a range of different prices",
+              "goods and services that one produces abroad and then sells domestically",
+              "sunk cost, and unless the theater manager is sympathetic, Selena will not get a refund"
+            ],
+            "answer": "sunk cost, and unless the theater manager is sympathetic, Selena will not get a refund",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63594/index.cnxml"
+          },
+          {
+            "question": "What is It often?",
+            "options": [
+              "admitting an earlier error in judgment",
+              "small number of fundamental principles that explain how economic agents respond in different situations",
+              "positive attribute of investments, but risk is a negative",
+              "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price"
+            ],
+            "answer": "admitting an earlier error in judgment",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63594/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as fact that the budget constraint is a straight line?",
+            "options": [
+              "One measure of this",
+              "A theory",
+              "The first",
+              "Economics"
+            ],
+            "answer": "The first",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63610/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes The second major difference?",
+            "options": [
+              "study of how humans make decisions in the face of scarcity",
+              "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price",
+              "fact that the budget constraint is a straight line",
+              "absence of specific numbers on the axes of the PPF"
+            ],
+            "answer": "absence of specific numbers on the axes of the PPF",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63610/index.cnxml"
+          },
+          {
+            "question": "What is Allocative efficiency?",
+            "options": [
+              "small number of fundamental principles that explain how economic agents respond in different situations",
+              "change in natural conditions that increases the quantity supplied at any given price",
+              "graphic illustration of the relationship between price, shown on the vertical axis, and quantity, shown on the horizontal axis",
+              "that the particular combination of goods and services on the production possibility curve that a society produces represents the combination that society most desires"
+            ],
+            "answer": "that the particular combination of goods and services on the production possibility curve that a society produces represents the combination that society most desires",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63610/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as reasonable starting point for analyzing many economic decisions, without needing to imply that people never do anything that is not in their own immediate self-interest?",
+            "options": [
+              "Imports",
+              "A price ceiling",
+              "Self-interest",
+              "Scarcity"
+            ],
+            "answer": "Self-interest",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63611/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1127,12 +1456,404 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "In the labor market, what causes a movement along the demand curve? What causes a shift in the demand curve?",
+            "answer": "Changes in the wage rate (the price of labor) cause a movement along the demand curve. A change in anything else that affects demand for labor (e.g., changes in output, changes in the production process that use more or less labor, government regulation) causes a shift in the demand curve.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63596/index.cnxml"
+          },
+          {
+            "question": "In the labor market, what causes a movement along the supply curve? What causes a shift in the supply curve?",
+            "answer": "Changes in the wage rate (the price of labor) cause a movement along the supply curve. A change in anything else that affects supply of labor (e.g., changes in how desirable the job is perceived to be, government policy to promote training in the field) causes a shift in the supply curve.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63596/index.cnxml"
+          },
+          {
+            "question": "Why is a living wage considered a price floor? Does imposing a living wage have the same outcome as a minimum wage?",
+            "answer": "Since a living wage is a suggested minimum wage, it acts like a price floor (assuming, of course, that it is followed). If the living wage is binding, it will cause an excess supply of labor at that wage rate.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63596/index.cnxml"
+          },
+          {
+            "question": "In the financial market, what causes a movement along the demand curve? What causes a shift in the demand curve?",
+            "answer": "Changes in the interest rate (i.e., the price of financial capital) cause a movement along the demand curve. A change in anything else (non-price variable) that affects demand for financial capital (e.g., changes in confidence about the future, changes in needs for borrowing) would shift the demand curve.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63597/index.cnxml"
+          },
+          {
+            "question": "In the financial market, what causes a movement along the supply curve? What causes a shift in the supply curve?",
+            "answer": "Changes in the interest rate (i.e., the price of financial capital) cause a movement along the supply curve. A change in anything else that affects the supply of financial capital (a non-price variable) such as income or future needs would shift the supply curve.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63597/index.cnxml"
+          },
+          {
+            "question": "If a usury law limits interest rates to no more than 35%, what would the likely impact be on the amount of loans made and interest rates paid?",
+            "answer": "If market interest rates stay in their normal range, an interest rate limit of 35% would not be binding. If the equilibrium interest rate rose above 35%, the interest rate would be capped at that rate, and the quantity of loans would be lower than the equilibrium quantity, causing a shortage of loans.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63597/index.cnxml"
+          },
+          {
+            "question": "Which of the following changes in the financial market will lead to a decline in interest rates: a rise in demand a fall in demand a rise in supply a fall in supply",
+            "answer": "b and c will lead to a fall in interest rates. At a lower demand, lenders will not be able to charge as much, and with more available lenders, competition for borrowers will drive rates down.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63597/index.cnxml"
+          },
+          {
+            "question": "Which of the following changes in the financial market will lead to an increase in the quantity of loans made and received: a rise in demand a fall in demand a rise in supply a fall in supply",
+            "answer": "a and c will increase the quantity of loans. More people who want to borrow will result in more loans being given, as will more people who want to lend.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63597/index.cnxml"
+          },
+          {
+            "question": "Identify the most accurate statement. A price floor will have the largest effect if it is set: substantially above the equilibrium price slightly above the equilibrium price slightly below the equilibrium price substantially below the equilibrium price Sketch all four of these possibilities on a demand and supply diagram to illustrate your answer.",
+            "answer": "A price floor prevents a price from falling below a certain level, but has no effect on prices above that level. It will have its biggest effect in creating excess supply (as measured by the entire area inside the dotted lines on the graph, from D to S) if it is substantially above the equilibrium price. This is illustrated in the following figure. It will have a lesser effect if it is slightly above the equilibrium price. This is illustrated in the next figure. It will have no effect if it is set either slightly or substantially below the equilibrium price, since an equilibrium price above a price floor will not be affected by that price floor. The following figure illustrates these situations.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63599/index.cnxml"
+          },
+          {
+            "question": "A price ceiling will have the largest effect: substantially below the equilibrium price slightly below the equilibrium price substantially above the equilibrium price slightly above the equilibrium price Sketch all four of these possibilities on a demand and supply diagram to illustrate your answer.",
+            "answer": "A price ceiling prevents a price from rising above a certain level, but has no effect on prices below that level. It will have its biggest effect in creating excess demand if it is substantially below the equilibrium price. The following figure illustrates these situations. When the price ceiling is set substantially or slightly above the equilibrium price, it will have no effect on creating excess demand. The following figure illustrates these situations.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63599/index.cnxml"
+          },
+          {
+            "question": "Select the correct answer. A price floor will usually shift: demand supply both neither Illustrate your answer with a diagram.",
+            "answer": "Neither. A shift in demand or supply means that at every price, either a greater or a lower quantity is demanded or supplied. A price floor does not shift a demand curve or a supply curve. However, if the price floor is set above the equilibrium, it will cause the quantity supplied on the supply curve to be greater than the quantity demanded on the demand curve, leading to excess supply.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63599/index.cnxml"
+          },
+          {
+            "question": "Select the correct answer. A price ceiling will usually shift: demand supply both neither",
+            "answer": "Neither. A shift in demand or supply means that at every price, either a greater or a lower quantity is demanded or supplied. A price ceiling does not shift a demand curve or a supply curve. However, if the price ceiling is set below the equilibrium, it will cause the quantity demanded on the demand curve to be greater than the quantity supplied on the supply curve, leading to excess demand.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63599/index.cnxml"
+          },
+          {
+            "question": "From the data in about demand for smart phones, calculate the price elasticity of demand from: point B to point C, point D to point E, and point G to point H. Classify the elasticity at each point as elastic, inelastic, or unit elastic. Points P Q A 60 3,000 B 70 2,800 C 80 2,600 D 90 2,400 E 100 2,200 F 110 2,000 G 120 1,800 H 130 1,600",
+            "answer": "From point B to point C, price rises from $70 to $80, and Qd decreases from 2,800 to 2,600. So: % change in quantity=2600–28002600+2800÷2 × 100=–2002700 × 100=–7.41% change in price=80–7080+70÷2 × 100=1075 × 100=13.33Elasticity of Demand=–7.41%13.33%=0.56The demand curve is inelastic in this area; that is, its elasticity value is less than one. Answer from Point D to point E: % change in quantity=2200–24002200+2400÷2 × 100=–2002300 × 100=–8.7% change in price=100–90100+90÷2 × 100=1095 × 100=10.53Elasticity of Demand=–8.7% 10.53%=0.83The demand curve is inelastic in this area; that is, its elasticity value is less than one. Answer from Point G to point H: % change in quantity=1600–1800 1700 × 100 =–2001700 × 100 =–11.76% change in price=130–120 125 × 100 =10125 × 100 =8.00Elasticity of Demand=–11.76% 8.00% =–1.47The demand curve is elastic in this interval.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63916/index.cnxml"
+          },
+          {
+            "question": "From the data in about supply of alarm clocks, calculate the price elasticity of supply from: point J to point K, point L to point M, and point N to point P. Classify the elasticity at each point as elastic, inelastic, or unit elastic. Point Price Quantity Supplied J $8 50 K $9 70 L $10 80 M $11 88 N $12 95 P $13 100",
+            "answer": "From point J to point K, price rises from $8 to $9, and quantity rises from 50 to 70. So: % change in quantity=70–5070+50÷2 × 100=2060 × 100=33.33% change in price=$9–$8$9+$8÷2 × 100=18.5 × 100=11.76Elasticity of Supply=33.33%11.76%=2.83The supply curve is elastic in this area; that is, its elasticity value is greater than one. From point L to point M, the price rises from $10 to $11, while the Qs rises from 80 to 88: % change in quantity=88–8088+80÷2 × 100=884 × 100=9.52%change in price=$11–$10$11+$10÷2 × 100=110.5 × 100=9.52Elasticity of Demand=9.52%9.52%=1.0The supply curve has unitary elasticity in this area. From point N to point P, the price rises from $12 to $13, and Qs rises from 95 to 100: % change in quantity=100–95100+95÷2×100=597.5×100=5.13% change in price=$13–$12$13+$12÷2 × 100=112.5 × 100=8.0Elasticity of Supply=5.13%8.0% =0.64The supply curve is inelastic in this region of the supply curve.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63916/index.cnxml"
+          },
+          {
+            "question": "Why is the demand curve with constant unitary elasticity concave?",
+            "answer": "The demand curve with constant unitary elasticity is concave because the absolute value of declines in price are not identical. The left side of the curve starts with high prices, and then price falls by smaller amounts as it goes down toward the right side. This results in a slope of demand that is steeper on the left but flatter on the right, creating a curved, concave shape.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63917/index.cnxml"
+          },
+          {
+            "question": "Why is the supply curve with constant unitary elasticity a straight line?",
+            "answer": "The constant unitary elasticity is a straight line because the curve slopes upward and both price and quantity are increasing proportionally.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63917/index.cnxml"
+          },
+          {
+            "question": "The federal government decides to require that automobile manufacturers install new anti-pollution equipment that costs $2,000 per car. Under what conditions can carmakers pass almost all of this cost along to car buyers? Under what conditions can carmakers pass very little of this cost along to car buyers?",
+            "answer": "Carmakers can pass this cost along to consumers if the demand for these cars is inelastic. If the demand for these cars is elastic, then the manufacturer must pay for the equipment.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63925/index.cnxml"
+          },
+          {
+            "question": "Suppose you are in charge of sales at a pharmaceutical company, and your firm has a new drug that causes bald men to grow hair. Assume that the company wants to earn as much revenue as possible from this drug. If the elasticity of demand for your company’s product at the current price is 1.4, would you advise the company to raise the price, lower the price, or to keep the price the same? What if the elasticity were 0.6? What if it were 1? Explain your answer.",
+            "answer": "If the elasticity is 1.4 at current prices, you would advise the company to lower its price on the product, since a decrease in price will be offset by the increase in the amount of the drug sold. If the elasticity were 0.6, then you would advise the company to increase its price. Increases in price will offset the decrease in number of units sold, but increase your total revenue. If elasticity is 1, the total revenue is already maximized, and you would advise that the company maintain its current price level.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63925/index.cnxml"
+          },
+          {
+            "question": "What would the gasoline price elasticity of supply mean to UPS or FedEx?",
+            "answer": "The percentage change in quantity supplied as a result of a given percentage change in the price of gasoline.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63929/index.cnxml"
+          },
+          {
+            "question": "The average annual income rises from $25,000 to $38,000, and the quantity of bread consumed in a year by the average person falls from 30 loaves to 22 loaves. What is the income elasticity of bread consumption? Is bread a normal or an inferior good?",
+            "answer": "Percentage change in quantity demanded=[(change in quantity)/(original quantity)] × 100=[22 – 30]/[(22 + 30)/2] × 100=–8/26 × 100=–30.77Percentage change in income=[(change in income)/(original income)] × 100=[38,000 – 25,000]/[(38,000 + 25,000)/2] × 100=13/31.5 × 100=41.27 In this example, bread is an inferior good because its consumption falls as income rises.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63929/index.cnxml"
+          },
+          {
+            "question": "Suppose the cross-price elasticity of apples with respect to the price of oranges is 0.4, and the price of oranges falls by 3%. What will happen to the demand for apples?",
+            "answer": "The formula for cross-price elasticity is % change in Qd for apples / % change in P of oranges. Multiplying both sides by % change in P of oranges yields: % change in Qd for apples = cross-price elasticity X% change in P of oranges = 0.4 × (–3%) = –1.2%, or a 1.2 % decrease in demand for apples.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63929/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as positive attribute of investments, but risk is a negative?",
+            "options": [
+              "It often",
+              "Rate of return",
+              "Producer surplus",
+              "Economists believe there"
+            ],
+            "answer": "Rate of return",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63597/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Suppliers?",
+            "options": [
+              "legal maximum price that one pays for some good or service",
+              "positive attribute of investments, but risk is a negative",
+              "companies that issue credit cards",
+              "traditional economy, which is the oldest economic system and is used in parts of Asia, Africa, and South America"
+            ],
+            "answer": "companies that issue credit cards",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63597/index.cnxml"
+          },
+          {
+            "question": "What is Elasticity?",
+            "options": [
+              "area labeled F—that is, the area above the market price and below the demand curve",
+              "economics concept that measures responsiveness of one variable to changes in another variable",
+              "simplified representation of how two or more variables interact with each other",
+              "fact that the budget constraint is a straight line"
+            ],
+            "answer": "economics concept that measures responsiveness of one variable to changes in another variable",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63915/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as example of a “sin tax,” a tax on something that is bad for you, like alcohol?",
+            "options": [
+              "Price elasticity",
+              "A theory",
+              "Cigarette taxes",
+              "Social surplus"
+            ],
+            "answer": "Cigarette taxes",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63915/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "Which of the following best describes A supply schedule?",
+        "options": [
+          "study of how humans make decisions in the face of scarcity",
+          "example of a “sin tax,” a tax on something that is bad for you, like alcohol",
+          "sunk cost, and unless the theater manager is sympathetic, Selena will not get a refund",
+          "table, like , that shows the quantity supplied at a range of different prices"
+        ],
+        "answer": "table, like , that shows the quantity supplied at a range of different prices",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63601/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Price elasticity?",
+        "options": [
+          "ratio between the percentage change in the quantity demanded (Qd) or supplied (Qs) and the corresponding percent change in price",
+          "goods and services that one produces domestically and sells abroad",
+          "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price",
+          "small number of fundamental principles that explain how economic agents respond in different situations"
+        ],
+        "answer": "ratio between the percentage change in the quantity demanded (Qd) or supplied (Qs) and the corresponding percent change in price",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63916/index.cnxml"
+      },
+      {
+        "question": "What is A supply curve?",
+        "options": [
+          "ratio of one percentage change to another percentage change—nothing more—and we read it as an absolute value",
+          "to satisfy given ends is an almost ubiquitous condition of human nature",
+          "graphic illustration of the relationship between price, shown on the vertical axis, and quantity, shown on the horizontal axis",
+          "small number of fundamental principles that explain how economic agents respond in different situations"
+        ],
+        "answer": "graphic illustration of the relationship between price, shown on the vertical axis, and quantity, shown on the horizontal axis",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63601/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as rate of change in units along the curve, or the rise/run (change in y over the change in x)?",
+        "options": [
+          "The slope",
+          "Good weather",
+          "Consumer surplus",
+          "Self-interest"
+        ],
+        "answer": "The slope",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63916/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as good or service that we can use in place of another good or service?",
+        "options": [
+          "A unitary elasticity",
+          "Rate of return",
+          "A substitute",
+          "A supply curve"
+        ],
+        "answer": "A substitute",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63602/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Elasticity?",
+        "options": [
+          "small number of fundamental principles that explain how economic agents respond in different situations",
+          "percentage change, which is a different calculation from the slope and has a different meaning",
+          "simplified representation of how two or more variables interact with each other",
+          "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price"
+        ],
+        "answer": "percentage change, which is a different calculation from the slope and has a different meaning",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63916/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Following?",
+        "options": [
+          "example of a shift in demand due to an income increase",
+          "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price",
+          "positive attribute of investments, but risk is a negative",
+          "quantity supplied in excess of the quantity demanded (Qd)"
+        ],
+        "answer": "example of a shift in demand due to an income increase",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63602/index.cnxml"
+      },
+      {
+        "question": "What is A unitary elasticity?",
+        "options": [
+          "sum of consumer surplus and producer surplus",
+          "that a given percentage change in price leads to an equal percentage change in quantity demanded or supplied",
+          "the extreme case in which a percentage change in price, no matter how large, results in zero change in quantity",
+          "traditional economy, which is the oldest economic system and is used in parts of Asia, Africa, and South America"
+        ],
+        "answer": "that a given percentage change in price leads to an equal percentage change in quantity demanded or supplied",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63916/index.cnxml"
+      },
+      {
+        "question": "What is Following?",
+        "options": [
+          "positive attribute of investments, but risk is a negative",
+          "table, like , that shows the quantity supplied at a range of different prices",
+          "example of a shift in supply due to a production cost increase",
+          "that human wants for goods, services and resources exceed what is available"
+        ],
+        "answer": "example of a shift in supply due to a production cost increase",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63602/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as the extreme case in which a percentage change in price, no matter how large, results in zero change in quantity?",
+        "options": [
+          "Imports",
+          "Zero elasticity",
+          "A supply curve",
+          "Self-interest"
+        ],
+        "answer": "Zero elasticity",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63917/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as example of a natural condition that affects supply?",
+        "options": [
+          "Elasticity",
+          "A supply curve",
+          "Suppliers",
+          "Good weather"
+        ],
+        "answer": "Good weather",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63603/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Good weather?",
+        "options": [
+          "clear application of the theories of supply and demand",
+          "example of a shift in demand due to an income increase",
+          "reasonable starting point for analyzing many economic decisions, without needing to imply that people never do anything that is not in their own immediate self-interest",
+          "change in natural conditions that increases the quantity supplied at any given price"
+        ],
+        "answer": "change in natural conditions that increases the quantity supplied at any given price",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63603/index.cnxml"
+      },
+      {
+        "question": "What is Economists believe there?",
+        "options": [
+          "small number of fundamental principles that explain how economic agents respond in different situations",
+          "traditional economy, which is the oldest economic system and is used in parts of Asia, Africa, and South America",
+          "clear application of the theories of supply and demand",
+          "example of a shift in supply due to a production cost increase"
+        ],
+        "answer": "small number of fundamental principles that explain how economic agents respond in different situations",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63604/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as legal maximum price that one pays for some good or service?",
+        "options": [
+          "A price ceiling",
+          "A supply schedule",
+          "One measure of this",
+          "Exports"
+        ],
+        "answer": "A price ceiling",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63604/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes The result?",
+        "options": [
+          "quantity supplied in excess of the quantity demanded (Qd)",
+          "positive attribute of investments, but risk is a negative",
+          "example of a “sin tax,” a tax on something that is bad for you, like alcohol",
+          "sunk cost, and unless the theater manager is sympathetic, Selena will not get a refund"
+        ],
+        "answer": "quantity supplied in excess of the quantity demanded (Qd)",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63604/index.cnxml"
+      },
+      {
+        "question": "What is Consumer surplus?",
+        "options": [
+          "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price",
+          "goods and services that one produces abroad and then sells domestically",
+          "area labeled F—that is, the area above the market price and below the demand curve",
+          "to satisfy given ends is an almost ubiquitous condition of human nature"
+        ],
+        "answer": "area labeled F—that is, the area above the market price and below the demand curve",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63605/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as clear application of the theories of supply and demand?",
+        "options": [
+          "A price ceiling",
+          "Consumer surplus",
+          "Price elasticity",
+          "The answer"
+        ],
+        "answer": "The answer",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63605/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Consumer surplus?",
+        "options": [
+          "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price",
+          "clear application of the theories of supply and demand",
+          "sum of consumer surplus and producer surplus",
+          "legal maximum price that one pays for some good or service"
+        ],
+        "answer": "gap between the price that consumers are willing to pay, based on their preferences, and the market equilibrium price",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63605/index.cnxml"
+      },
+      {
+        "question": "What is Producer surplus?",
+        "options": [
+          "to satisfy given ends is an almost ubiquitous condition of human nature",
+          "goods and services that one produces abroad and then sells domestically",
+          "gap between the price for which producers are willing to sell a product, based on their costs, and the market equilibrium price",
+          "that the particular combination of goods and services on the production possibility curve that a society produces represents the combination that society most desires"
+        ],
+        "answer": "gap between the price for which producers are willing to sell a product, based on their costs, and the market equilibrium price",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63605/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as sum of consumer surplus and producer surplus?",
+        "options": [
+          "Economists believe there",
+          "Social surplus",
+          "Good weather",
+          "Following"
+        ],
+        "answer": "Social surplus",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63605/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Economics (SS1)"

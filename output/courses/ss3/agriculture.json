@@ -133,7 +133,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Central-State Centers for Agricultural Safety and Health, one of the 12 groups that check safety of people in agriculture?",
+            "options": [
+              "The USDA",
+              "This term",
+              "Agriculture",
+              "CS-CASH"
+            ],
+            "answer": "CS-CASH",
+            "source_url": "https://simple.wikipedia.org/wiki/Centers_for_Agricultural_Safety_and_Health"
+          },
+          {
+            "question": "Which of the following best describes Agriculture?",
+            "options": [
+              "significant sector in California's economy, producing nearly US$59.4 billion in revenue in 2023",
+              "partner of the World Cocoa Foundation",
+              "practice of farming using principles of ecology",
+              "growing of a crop on a different section of the land each year"
+            ],
+            "answer": "significant sector in California's economy, producing nearly US$59.4 billion in revenue in 2023",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_California"
+          },
+          {
+            "question": "What is Delia platura?",
+            "options": [
+              "common seed predator of this crop",
+              "mechanical devices, vehicles, and structures used in farming or other agriculture",
+              "significant sector in California's economy, producing nearly US$59.4 billion in revenue in 2023",
+              "smaller field that is situated away from the farm house; possibly land of lesser quality"
+            ],
+            "answer": "common seed predator of this crop",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_California"
+          },
+          {
+            "question": "Which term is best described as late season pest and rarely an early season pest?",
+            "options": [
+              "The USDA",
+              "Caliothrips fasciatus",
+              "Sand and silt",
+              "Spodoptera praefica"
+            ],
+            "answer": "Spodoptera praefica",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_California"
+          },
+          {
+            "question": "Which of the following best describes Empoasca fabae?",
+            "options": [
+              "common seed predator of this crop",
+              "method to protect crops from weeds by using herbicides, fungicides, and insecticides",
+              "most common leafhopper in the San Joaquin Valley",
+              "late season pest and rarely an early season pest"
+            ],
+            "answer": "most common leafhopper in the San Joaquin Valley",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_California"
+          },
+          {
+            "question": "What is Caliothrips fasciatus?",
+            "options": [
+              "mechanical devices, vehicles, and structures used in farming or other agriculture",
+              "product of physical weathering while clay is the product of chemical weathering",
+              "largest poultry meat producer in the European Union, producing 3.6 million tons in 2024",
+              "pest of the mature plant"
+            ],
+            "answer": "pest of the mature plant",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_California"
+          },
+          {
+            "question": "Which term is best described as major problem for lettuce on the Central Coast?",
+            "options": [
+              "Spodoptera praefica",
+              "Aphids",
+              "Delia platura",
+              "MPITU"
+            ],
+            "answer": "Aphids",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_California"
+          },
+          {
+            "question": "Which of the following best describes Fire Blight?",
+            "options": [
+              "sand, silt and clay composition",
+              "method to protect crops from weeds by using herbicides, fungicides, and insecticides",
+              "major concern as it is throughout the continent",
+              "partner of the World Cocoa Foundation"
+            ],
+            "answer": "major concern as it is throughout the continent",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_California"
+          },
+          {
+            "question": "What is The key?",
+            "options": [
+              "type of agroforestry closely related to the idea of Forest Gardening",
+              "first stroke / which looks like the subcomponents: 丿彡",
+              "mechanical devices, vehicles, and structures used in farming or other agriculture",
+              "lower density of trees with understorey of shrubs etc"
+            ],
+            "answer": "first stroke / which looks like the subcomponents: 丿彡",
+            "source_url": "https://en.wikibooks.org/wiki/Guide_to_Dayi_input/Components/Agriculture"
+          },
+          {
+            "question": "Which term is best described as top part of 羊 uf and that shape kind of looks like a U?",
+            "options": [
+              "Monoculture",
+              "Since another subcomponent",
+              "Compost",
+              "Agriculture"
+            ],
+            "answer": "Since another subcomponent",
+            "source_url": "https://en.wikibooks.org/wiki/Guide_to_Dayi_input/Components/Agriculture"
+          }
+        ]
       }
     },
     {
@@ -257,7 +368,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as controlled partial decomposition of organic materials (those with plant and animal origins) by aerobic or anaerobic biodegradation?",
+            "options": [
+              "So there",
+              "Composting",
+              "Since another subcomponent",
+              "Woodland usually"
+            ],
+            "answer": "Composting",
+            "source_url": "https://www.appropedia.org/Composting"
+          },
+          {
+            "question": "Which of the following best describes Compost?",
+            "options": [
+              "common name for humus, which is the result of the decomposition of organic matter",
+              "mixture of mineral and organic matter",
+              "most common leafhopper in the San Joaquin Valley",
+              "partner of the World Cocoa Foundation"
+            ],
+            "answer": "common name for humus, which is the result of the decomposition of organic matter",
+            "source_url": "https://www.appropedia.org/Composting"
+          },
+          {
+            "question": "What is The USDA?",
+            "options": [
+              "pest of the mature plant",
+              "lower density of trees with understorey of shrubs etc",
+              "partner of the World Cocoa Foundation",
+              "major concern as it is throughout the continent"
+            ],
+            "answer": "partner of the World Cocoa Foundation",
+            "source_url": "https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture"
+          },
+          {
+            "question": "Which term is best described as indispensable tool in the industry of trade and commerce in agriculture as it accelerates the collection, storage, and dissemination of critical information?",
+            "options": [
+              "The solid phase",
+              "MPITU",
+              "Agriculture sprayer application",
+              "Delia platura"
+            ],
+            "answer": "MPITU",
+            "source_url": "https://en.wikiversity.org/wiki/Digital_Media_Concepts/Transforming_Agriculture:_A_Case_Study_on_Pakistan"
+          },
+          {
+            "question": "What is Organic farming?",
+            "options": [
+              "mainstay of Pakistan's economy, accounting for nearly 20 percent of gross domestic product and around 40 percent of the workforce",
+              "form of agriculture in which agricultural land is cultivated without the use of artificial fertilisers, or artificial pesticides, growth regulators and livestock feed additives",
+              "largest poultry meat producer in the European Union, producing 3.6 million tons in 2024",
+              "indispensable tool in the industry of trade and commerce in agriculture as it accelerates the collection, storage, and dissemination of critical information"
+            ],
+            "answer": "form of agriculture in which agricultural land is cultivated without the use of artificial fertilisers, or artificial pesticides, growth regulators and livestock feed additives",
+            "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+          },
+          {
+            "question": "Which term is best described as practice of farming using principles of ecology?",
+            "options": [
+              "CS-CASH",
+              "A back paddock",
+              "MPITU",
+              "Sustainable agriculture"
+            ],
+            "answer": "Sustainable agriculture",
+            "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+          },
+          {
+            "question": "Which of the following best describes Crop rotation?",
+            "options": [
+              "top part of 羊 uf and that shape kind of looks like a U",
+              "growing of a crop on a different section of the land each year",
+              "common name for humus, which is the result of the decomposition of organic matter",
+              "late season pest and rarely an early season pest"
+            ],
+            "answer": "growing of a crop on a different section of the land each year",
+            "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+          },
+          {
+            "question": "What is Agroforestry?",
+            "options": [
+              "significant sector in California's economy, producing nearly US$59.4 billion in revenue in 2023",
+              "forest gardening idea on a very small scale, as small as a 1 m or 1.5 m wide bed along the northern side of a garden",
+              "type of agriculture that makes extensive use of intercropping",
+              "less commonly used term than forest gardening, but the terms are synonymous"
+            ],
+            "answer": "type of agriculture that makes extensive use of intercropping",
+            "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+          },
+          {
+            "question": "Which term is best described as the growing of a diverse number of perennial crops in a single field?",
+            "options": [
+              "Seasonal crop growing",
+              "Empoasca fabae",
+              "Agriculture sprayer application",
+              "Spodoptera praefica"
+            ],
+            "answer": "Seasonal crop growing",
+            "source_url": "https://www.appropedia.org/Organic_and_sustainable_farming"
+          },
+          {
+            "question": "Which of the following best describes A back paddock?",
+            "options": [
+              "smaller field that is situated away from the farm house; possibly land of lesser quality",
+              "sand, silt and clay composition",
+              "common seed predator of this crop",
+              "form of agriculture in which agricultural land is cultivated without the use of artificial fertilisers, or artificial pesticides, growth regulators and livestock feed additives"
+            ],
+            "answer": "smaller field that is situated away from the farm house; possibly land of lesser quality",
+            "source_url": "https://en.wikipedia.org/wiki/Field_(agriculture)"
+          },
+          {
+            "question": "What is The solid phase?",
+            "options": [
+              "mixture of mineral and organic matter",
+              "Central-State Centers for Agricultural Safety and Health, one of the 12 groups that check safety of people in agriculture",
+              "method to protect crops from weeds by using herbicides, fungicides, and insecticides",
+              "period of dormancy and a distinct growing season for many species"
+            ],
+            "answer": "mixture of mineral and organic matter",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outdoor_Industries/Agriculture"
+          },
+          {
+            "question": "Which term is best described as sand, silt and clay composition?",
+            "options": [
+              "Woodland usually",
+              "Soil texture",
+              "Empoasca fabae",
+              "CS-CASH"
+            ],
+            "answer": "Soil texture",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outdoor_Industries/Agriculture"
+          },
+          {
+            "question": "Which of the following best describes Sand and silt?",
+            "options": [
+              "late season pest and rarely an early season pest",
+              "product of physical weathering while clay is the product of chemical weathering",
+              "the growing of a diverse number of perennial crops in a single field",
+              "growing of a crop on a different section of the land each year"
+            ],
+            "answer": "product of physical weathering while clay is the product of chemical weathering",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outdoor_Industries/Agriculture"
+          }
+        ]
       }
     },
     {
@@ -380,7 +635,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as standards for the universal character for the writing scripts for the languages around the world which is useful for sharing textual information in the computing environment?",
+            "options": [
+              "CS-CASH",
+              "Unicodes",
+              "Agriculture",
+              "Spodoptera praefica"
+            ],
+            "answer": "Unicodes",
+            "source_url": "https://en.wikiversity.org/wiki/WikiJournal_Preprints/Content_types_evaluation_of_agriculture_YouTube_videos_in_Nepali_language"
+          },
+          {
+            "question": "Which of the following best describes Poland?",
+            "options": [
+              "smaller field that is situated away from the farm house; possibly land of lesser quality",
+              "major concern as it is throughout the continent",
+              "largest poultry meat producer in the European Union, producing 3.6 million tons in 2024",
+              "common seed predator of this crop"
+            ],
+            "answer": "largest poultry meat producer in the European Union, producing 3.6 million tons in 2024",
+            "source_url": "https://en.wikipedia.org/wiki/Agriculture_in_Poland"
+          },
+          {
+            "question": "What is Agricultural machinery?",
+            "options": [
+              "common name for humus, which is the result of the decomposition of organic matter",
+              "smaller field that is situated away from the farm house; possibly land of lesser quality",
+              "mechanical devices, vehicles, and structures used in farming or other agriculture",
+              "largest poultry meat producer in the European Union, producing 3.6 million tons in 2024"
+            ],
+            "answer": "mechanical devices, vehicles, and structures used in farming or other agriculture",
+            "source_url": "https://en.wikipedia.org/wiki/Agricultural_machinery"
+          },
+          {
+            "question": "Which term is best described as plow, the ancient implement that was upgraded in 1838 by John Deere?",
+            "options": [
+              "Compost",
+              "Caliothrips fasciatus",
+              "The best-known",
+              "Sand and silt"
+            ],
+            "answer": "The best-known",
+            "source_url": "https://en.wikipedia.org/wiki/Agricultural_machinery"
+          },
+          {
+            "question": "Which of the following best describes Agriculture sprayer application?",
+            "options": [
+              "top part of 羊 uf and that shape kind of looks like a U",
+              "method to protect crops from weeds by using herbicides, fungicides, and insecticides",
+              "Central-State Centers for Agricultural Safety and Health, one of the 12 groups that check safety of people in agriculture",
+              "standards for the universal character for the writing scripts for the languages around the world which is useful for sharing textual information in the computing environment"
+            ],
+            "answer": "method to protect crops from weeds by using herbicides, fungicides, and insecticides",
+            "source_url": "https://en.wikipedia.org/wiki/Agricultural_machinery"
+          },
+          {
+            "question": "What is Forest gardening?",
+            "options": [
+              "practice of farming using principles of ecology",
+              "polyculture planting, ideally to create mutually beneficial relationships between neighboring plants (guilds)",
+              "intentional integration of agriculture (crops, livestock) and forestry (tree crops)",
+              "indispensable tool in the industry of trade and commerce in agriculture as it accelerates the collection, storage, and dissemination of critical information"
+            ],
+            "answer": "polyculture planting, ideally to create mutually beneficial relationships between neighboring plants (guilds)",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "Which term is best described as less commonly used term than forest gardening, but the terms are synonymous?",
+            "options": [
+              "Sustainable agriculture",
+              "The best-known",
+              "Because it",
+              "Woodland gardening"
+            ],
+            "answer": "Woodland gardening",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "Which of the following best describes Woodland usually?",
+            "options": [
+              "most common leafhopper in the San Joaquin Valley",
+              "lower density of trees with understorey of shrubs etc",
+              "intentional integration of agriculture (crops, livestock) and forestry (tree crops)",
+              "mixture of mineral and organic matter"
+            ],
+            "answer": "lower density of trees with understorey of shrubs etc",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "What is This term?",
+            "options": [
+              "first stroke / which looks like the subcomponents: 丿彡",
+              "partner of the World Cocoa Foundation",
+              "forest gardening idea on a very small scale, as small as a 1 m or 1.5 m wide bed along the northern side of a garden",
+              "polyculture planting, ideally to create mutually beneficial relationships between neighboring plants (guilds)"
+            ],
+            "answer": "forest gardening idea on a very small scale, as small as a 1 m or 1.5 m wide bed along the northern side of a garden",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "Which term is best described as narrow strip, plenty of light is available from the side?",
+            "options": [
+              "This term",
+              "The USDA",
+              "Composting",
+              "Because it"
+            ],
+            "answer": "Because it",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "Which of the following best describes Agroforestry Agroforestry?",
+            "options": [
+              "product of physical weathering while clay is the product of chemical weathering",
+              "method to protect crops from weeds by using herbicides, fungicides, and insecticides",
+              "intentional integration of agriculture (crops, livestock) and forestry (tree crops)",
+              "less biodiversity, and less resilience to pests and diseases or climate changes (e.g"
+            ],
+            "answer": "intentional integration of agriculture (crops, livestock) and forestry (tree crops)",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "What is Forest Farming This?",
+            "options": [
+              "first stroke / which looks like the subcomponents: 丿彡",
+              "type of agroforestry closely related to the idea of Forest Gardening",
+              "type of agriculture that makes extensive use of intercropping",
+              "partner of the World Cocoa Foundation"
+            ],
+            "answer": "type of agroforestry closely related to the idea of Forest Gardening",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "Which term is best described as less biodiversity, and less resilience to pests and diseases or climate changes (e.g?",
+            "options": [
+              "Fire Blight",
+              "Monoculture",
+              "Since another subcomponent",
+              "This term"
+            ],
+            "answer": "Monoculture",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          },
+          {
+            "question": "Which of the following best describes So there?",
+            "options": [
+              "type of agroforestry closely related to the idea of Forest Gardening",
+              "period of dormancy and a distinct growing season for many species",
+              "lower density of trees with understorey of shrubs etc",
+              "growing of a crop on a different section of the land each year"
+            ],
+            "answer": "period of dormancy and a distinct growing season for many species",
+            "source_url": "https://www.appropedia.org/Forest_gardens"
+          }
+        ]
       }
     }
   ],

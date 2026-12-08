@@ -122,7 +122,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as American English-language writing assistant software tool?",
+            "options": [
+              "A lot",
+              "English clause elements",
+              "Grammarly",
+              "A more formal equivalent"
+            ],
+            "answer": "Grammarly",
+            "source_url": "https://en.wikipedia.org/wiki/Grammarly"
+          },
+          {
+            "question": "Which of the following best describes Traditionally the subject?",
+            "options": [
+              "'but' or indicates an exception: I will not take any late papers except in the case of illness",
+              "critical piece of writing, aimed at presenting objective view of a subject matter",
+              "word or phrase which controls the verb in the clause, that is to say with which the verb agrees (John is but John and Mary are)",
+              "name or word by which a person is addressed"
+            ],
+            "answer": "word or phrase which controls the verb in the clause, that is to say with which the verb agrees (John is but John and Mary are)",
+            "source_url": "https://en.wikipedia.org/wiki/Subject_(grammar)"
+          },
+          {
+            "question": "What is The articles in English?",
+            "options": [
+              "definite article 'the' and the indefinite articles 'a' and 'an' (and sometimes some)",
+              "well known writer of Middle English",
+              "Scottish Celtic language, still spoken by some in the Scottish Highlands and Islands",
+              "only English phrases whose structure includes determinatives and predeterminatives, which add abstract-specifying meaning such as definiteness and proximity"
+            ],
+            "answer": "definite article 'the' and the indefinite articles 'a' and 'an' (and sometimes some)",
+            "source_url": "https://en.wikibooks.org/wiki/Saylor.org%27s_English_Composition/Articles"
+          }
+        ]
       }
     },
     {
@@ -241,7 +275,184 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as a person, place, thing, or idea?",
+            "options": [
+              "A noun",
+              "Traditionally the subject",
+              "Direct address",
+              "These phrases"
+            ],
+            "answer": "A noun",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "Which of the following best describes A noun?",
+            "options": [
+              "third-person, singular, masculine genitive pronoun",
+              "kind of word that is usually the name of something such as a person, place, thing, or idea",
+              "the receiver of the action in a sentence",
+              "only English phrases whose structure includes determinatives and predeterminatives, which add abstract-specifying meaning such as definiteness and proximity"
+            ],
+            "answer": "kind of word that is usually the name of something such as a person, place, thing, or idea",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "What is Direct object?",
+            "options": [
+              "basic structure that writers use to make the statements that form a paragraph",
+              "number, one more than one: Yes, the two of us will go together",
+              "many, a great quantity: We extended the discussion by fifteen minutes because there were a lot of questions",
+              "the receiver of the action in a sentence"
+            ],
+            "answer": "the receiver of the action in a sentence",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "Which term is best described as a noun that identifies or provides further information about another word in the sentence?",
+            "options": [
+              "A noun",
+              "Traditionally the subject",
+              "English clause elements",
+              "Appositive"
+            ],
+            "answer": "Appositive",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "Which of the following best describes Direct address?",
+            "options": [
+              "word derived from the same root as another word",
+              "many, a great quantity: We extended the discussion by fifteen minutes because there were a lot of questions",
+              "name or word by which a person is addressed",
+              "kind of word that is usually the name of something such as a person, place, thing, or idea"
+            ],
+            "answer": "name or word by which a person is addressed",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Nouns"
+          },
+          {
+            "question": "What is English?",
+            "options": [
+              "basic structure that writers use to make the statements that form a paragraph",
+              "picture made using light), or telephone",
+              "Japanese television series",
+              "language that started as the language of the Anglo-Saxons, in England"
+            ],
+            "answer": "language that started as the language of the Anglo-Saxons, in England",
+            "source_url": "https://simple.wikipedia.org/wiki/English_language"
+          },
+          {
+            "question": "Which term is best described as Scottish Celtic language, still spoken by some in the Scottish Highlands and Islands?",
+            "options": [
+              "The articles in English",
+              "Here suo",
+              "The classic example",
+              "Gaelic"
+            ],
+            "answer": "Gaelic",
+            "source_url": "https://simple.wikipedia.org/wiki/English_language"
+          },
+          {
+            "question": "Which of the following best describes Geoffrey Chaucer?",
+            "options": [
+              "loss of case in grammar",
+              "well known writer of Middle English",
+              "third-person, singular, masculine genitive pronoun",
+              "'but' or indicates an exception: I will not take any late papers except in the case of illness"
+            ],
+            "answer": "well known writer of Middle English",
+            "source_url": "https://simple.wikipedia.org/wiki/English_language"
+          },
+          {
+            "question": "What is A photograph?",
+            "options": [
+              "number, one more than one: Yes, the two of us will go together",
+              "picture made using light), or telephone",
+              "subset of English pronouns taking various forms according to number, person, case and grammatical gender",
+              "American English-language writing assistant software tool"
+            ],
+            "answer": "picture made using light), or telephone",
+            "source_url": "https://simple.wikipedia.org/wiki/English_language"
+          },
+          {
+            "question": "Which term is best described as loss of case in grammar?",
+            "options": [
+              "Here",
+              "This gender system",
+              "Appositive",
+              "The classic example"
+            ],
+            "answer": "The classic example",
+            "source_url": "https://simple.wikipedia.org/wiki/English_language"
+          },
+          {
+            "question": "Which of the following best describes English?",
+            "options": [
+              "subset of English pronouns taking various forms according to number, person, case and grammatical gender",
+              "Japanese television series",
+              "American English-language writing assistant software tool",
+              "important language in many places today"
+            ],
+            "answer": "important language in many places today",
+            "source_url": "https://simple.wikipedia.org/wiki/English_language"
+          },
+          {
+            "question": "What is The English personal pronouns?",
+            "options": [
+              "the receiver of the action in a sentence",
+              "subset of English pronouns taking various forms according to number, person, case and grammatical gender",
+              "Japanese television series",
+              "critical piece of writing, aimed at presenting objective view of a subject matter"
+            ],
+            "answer": "subset of English pronouns taking various forms according to number, person, case and grammatical gender",
+            "source_url": "https://en.wikipedia.org/wiki/Personal_pronouns_in_English"
+          },
+          {
+            "question": "Which term is best described as indefinite pronoun one (reflexive oneself, possessive one's)?",
+            "options": [
+              "Traditionally the subject",
+              "A more formal equivalent",
+              "The English personal pronouns",
+              "Direct address"
+            ],
+            "answer": "A more formal equivalent",
+            "source_url": "https://en.wikipedia.org/wiki/Personal_pronouns_in_English"
+          },
+          {
+            "question": "Which of the following best describes Here suo?",
+            "options": [
+              "indefinite pronoun one (reflexive oneself, possessive one's)",
+              "name or word by which a person is addressed",
+              "critical piece of writing, aimed at presenting objective view of a subject matter",
+              "third-person, singular, masculine genitive pronoun"
+            ],
+            "answer": "third-person, singular, masculine genitive pronoun",
+            "source_url": "https://en.wikipedia.org/wiki/Personal_pronouns_in_English"
+          },
+          {
+            "question": "What is A cognate?",
+            "options": [
+              "word derived from the same root as another word",
+              "kind of word that is usually the name of something such as a person, place, thing, or idea",
+              "indefinite pronoun one (reflexive oneself, possessive one's)",
+              "number, one more than one: Yes, the two of us will go together"
+            ],
+            "answer": "word derived from the same root as another word",
+            "source_url": "https://simple.wikipedia.org/wiki/Cognate"
+          },
+          {
+            "question": "Which term is best described as critical piece of writing, aimed at presenting objective view of a subject matter?",
+            "options": [
+              "Grammarly",
+              "Appositive",
+              "An argumentative essay",
+              "The articles in English"
+            ],
+            "answer": "An argumentative essay",
+            "source_url": "https://simple.wikipedia.org/wiki/Essay"
+          }
+        ]
       }
     },
     {
@@ -365,7 +576,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as basic structure that writers use to make the statements that form a paragraph?",
+            "options": [
+              "Gaelic",
+              "Here",
+              "The articles in English",
+              "The sentence"
+            ],
+            "answer": "The sentence",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Subject_and_Predicate/What_is_a_Sentence"
+          },
+          {
+            "question": "Which of the following best describes English clause elements?",
+            "options": [
+              "loss of case in grammar",
+              "American English-language writing assistant software tool",
+              "minimum set of units needed to describe the linear structure of a clause",
+              "word derived from the same root as another word"
+            ],
+            "answer": "minimum set of units needed to describe the linear structure of a clause",
+            "source_url": "https://en.wikipedia.org/wiki/English_clause_element"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "definite article 'the' and the indefinite articles 'a' and 'an' (and sometimes some)",
+              "American English-language writing assistant software tool",
+              "list of frequently confused words and spellings",
+              "important language in many places today"
+            ],
+            "answer": "list of frequently confused words and spellings",
+            "source_url": "https://en.wikibooks.org/wiki/Saylor.org%27s_English_Composition/Frequently_Confused_Words_and_Spellings"
+          },
+          {
+            "question": "Which term is best described as 'but' or indicates an exception: I will not take any late papers except in the case of illness?",
+            "options": [
+              "The English personal pronouns",
+              "English clause elements",
+              "Except",
+              "Infer"
+            ],
+            "answer": "Except",
+            "source_url": "https://en.wikibooks.org/wiki/Saylor.org%27s_English_Composition/Frequently_Confused_Words_and_Spellings"
+          },
+          {
+            "question": "Which of the following best describes A lot?",
+            "options": [
+              "important language in many places today",
+              "many, a great quantity: We extended the discussion by fifteen minutes because there were a lot of questions",
+              "well known writer of Middle English",
+              "Scottish Celtic language, still spoken by some in the Scottish Highlands and Islands"
+            ],
+            "answer": "many, a great quantity: We extended the discussion by fifteen minutes because there were a lot of questions",
+            "source_url": "https://en.wikibooks.org/wiki/Saylor.org%27s_English_Composition/Frequently_Confused_Words_and_Spellings"
+          },
+          {
+            "question": "What is Infer?",
+            "options": [
+              "word or phrase which controls the verb in the clause, that is to say with which the verb agrees (John is but John and Mary are)",
+              "to come to a conclusion because of experience: I was able to infer than he had eaten them because of the crumbs on his clothes",
+              "language that started as the language of the Anglo-Saxons, in England",
+              "important language in many places today"
+            ],
+            "answer": "to come to a conclusion because of experience: I was able to infer than he had eaten them because of the crumbs on his clothes",
+            "source_url": "https://en.wikibooks.org/wiki/Saylor.org%27s_English_Composition/Frequently_Confused_Words_and_Spellings"
+          },
+          {
+            "question": "Which term is best described as number, one more than one: Yes, the two of us will go together?",
+            "options": [
+              "This gender system",
+              "Direct object",
+              "Two",
+              "Mirai Sentai Timeranger"
+            ],
+            "answer": "Two",
+            "source_url": "https://en.wikibooks.org/wiki/Saylor.org%27s_English_Composition/Frequently_Confused_Words_and_Spellings"
+          },
+          {
+            "question": "Which of the following best describes Mirai Sentai Timeranger?",
+            "options": [
+              "number, one more than one: Yes, the two of us will go together",
+              "Japanese television series",
+              "well known writer of Middle English",
+              "subset of English pronouns taking various forms according to number, person, case and grammatical gender"
+            ],
+            "answer": "Japanese television series",
+            "source_url": "https://simple.wikipedia.org/wiki/Mirai_Sentai_Timeranger"
+          },
+          {
+            "question": "What is These phrases?",
+            "options": [
+              "basic structure that writers use to make the statements that form a paragraph",
+              "definite article 'the' and the indefinite articles 'a' and 'an' (and sometimes some)",
+              "Scottish Celtic language, still spoken by some in the Scottish Highlands and Islands",
+              "only English phrases whose structure includes determinatives and predeterminatives, which add abstract-specifying meaning such as definiteness and proximity"
+            ],
+            "answer": "only English phrases whose structure includes determinatives and predeterminatives, which add abstract-specifying meaning such as definiteness and proximity",
+            "source_url": "https://en.wikipedia.org/wiki/English_nouns"
+          },
+          {
+            "question": "Which term is best described as two subsystems: one involving the distinctions between the personal pronouns he, she, and it and another involving the distinctions between the relative pronouns who and which?",
+            "options": [
+              "A more formal equivalent",
+              "This gender system",
+              "Mirai Sentai Timeranger",
+              "Grammarly"
+            ],
+            "answer": "This gender system",
+            "source_url": "https://en.wikipedia.org/wiki/English_nouns"
+          }
+        ]
       }
     }
   ],

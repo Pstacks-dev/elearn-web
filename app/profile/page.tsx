@@ -13,7 +13,8 @@ import {
   UserRound,
 } from "lucide-react";
 import type { CourseSummary } from "@/lib/course-types";
-import { getCourseImage } from "@/lib/course-images";
+import { getCourseImage, getCourseImageAlt } from "@/lib/course-images";
+import LogoutButton from "@/components/logout-button";
 import styles from "./profile.module.css";
 
 type ProfileUser = {
@@ -246,8 +247,10 @@ export default function ProfilePage() {
       <header className={styles.header}>
         <Link href="/" className={styles.brand}>School Note</Link>
         <nav aria-label="Main navigation">
+          <Link href="/">Back to home</Link>
           <Link href="/courses">Browse courses</Link>
           <Link href="/assistant">Study assistant</Link>
+          <LogoutButton className={styles.headerLogout} />
         </nav>
       </header>
 
@@ -270,7 +273,24 @@ export default function ProfilePage() {
         )}
 
         {loading ? (
-          <div className={styles.loading} role="status">Loading your profile…</div>
+          <div className={styles.profileSkeleton} role="status" aria-label="Loading profile" aria-busy="true">
+            <div className={styles.profileSkeletonIdentity}>
+              <span className={`${styles.profileSkeletonShape} ${styles.profileSkeletonAvatar} shimmer-skeleton`} />
+              <div className={styles.profileSkeletonCopy}>
+                <span className={`${styles.profileSkeletonShape} ${styles.profileSkeletonName} shimmer-skeleton`} />
+                <span className={`${styles.profileSkeletonShape} ${styles.profileSkeletonLine} shimmer-skeleton`} />
+              </div>
+            </div>
+            <div className={styles.profileSkeletonSections}>
+              {[0, 1].map((section) => (
+                <div className={styles.profileSkeletonPanel} key={section}>
+                  <span className={`${styles.profileSkeletonShape} ${styles.profileSkeletonHeading} shimmer-skeleton`} />
+                  <span className={`${styles.profileSkeletonShape} ${styles.profileSkeletonLine} shimmer-skeleton`} />
+                  <span className={`${styles.profileSkeletonShape} ${styles.profileSkeletonLine} shimmer-skeleton`} />
+                </div>
+              ))}
+            </div>
+          </div>
         ) : !user && signedOut ? (
           <section className={styles.signedOut}>
             <UserRound size={30} />
@@ -384,8 +404,8 @@ export default function ProfilePage() {
                       >
                         <img
                           className={styles.courseImage}
-                          src={getCourseImage(course.title, course.subject, course.thumbnailUrl)}
-                          alt=""
+                          src={getCourseImage(course.title, course.subject)}
+                          alt={getCourseImageAlt(course.title, course.subject)}
                         />
                         <div className={styles.courseBody}>
                           <span>{course.subject} · {course.level}</span>

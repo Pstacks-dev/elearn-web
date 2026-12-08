@@ -126,7 +126,195 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as views, number of comments, video responses, a rating and the times the video was marked as a favorite?",
+            "options": [
+              "Cybersecurity compliance",
+              "The data collected",
+              "This simply",
+              "Self-aware machines"
+            ],
+            "answer": "The data collected",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Social_Media_Data_Collection"
+          },
+          {
+            "question": "Which of the following best describes Social networking now?",
+            "options": [
+              "artificial human made just like a person",
+              "final stage of Artificial Intelligence, which currently are only theoretical",
+              "billion dollar industry",
+              "ethical concern that those that aren't enhanced will become lesser of second-class citizens"
+            ],
+            "answer": "billion dollar industry",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Social_Media_Privacy_and_Ethics"
+          },
+          {
+            "question": "What is Disinformation?",
+            "options": [
+              "term used to describe ethical hacking",
+              "infection stage where the hacker is well aware of the vulnerability point and it downloads the payload package which installs itself into the computer",
+              "major problem in today’s world, especially in this age of digital media",
+              "generative adversarial network or “GAN” for short"
+            ],
+            "answer": "major problem in today’s world, especially in this age of digital media",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Social_Media_Privacy_and_Ethics"
+          },
+          {
+            "question": "Which term is best described as form of exercising one's freedom of speech however this can potentially cause havoc to the one on the receiving end?",
+            "options": [
+              "Cybersecurity compliance",
+              "While bonding with coworkers",
+              "One can argue this",
+              "The final stage"
+            ],
+            "answer": "One can argue this",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Social_Media_Privacy_and_Ethics"
+          },
+          {
+            "question": "Which of the following best describes Social media platforms?",
+            "options": [
+              "rich source of information, and enemies may utilize them to gather intelligence about their targets",
+              "form of exercising one's freedom of speech however this can potentially cause havoc to the one on the receiving end",
+              "ability of this convergence to provide an unfair advantage in its use or the misuse of the technology for illegal or immoral purposes",
+              "technique of making an apparatus, a process, or a system operate automatically"
+            ],
+            "answer": "rich source of information, and enemies may utilize them to gather intelligence about their targets",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Social_Media_and_Conflicts"
+          },
+          {
+            "question": "What is The second concern?",
+            "options": [
+              "ethical concern that those that aren't enhanced will become lesser of second-class citizens",
+              "technical implementation of the services",
+              "form of exercising one's freedom of speech however this can potentially cause havoc to the one on the receiving end",
+              "final stage of Artificial Intelligence, which currently are only theoretical"
+            ],
+            "answer": "technical implementation of the services",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ephemeral_Messaging"
+          },
+          {
+            "question": "Which term is best described as different standards, regulations, and requirements that are created to protect important data and systems that are in place?",
+            "options": [
+              "Cybersecurity compliance",
+              "White hat",
+              "Offshore outsourcing",
+              "Generative AI"
+            ],
+            "answer": "Cybersecurity compliance",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Why_compliance_management%3F"
+          },
+          {
+            "question": "Which of the following best describes Cybersecurity compliance management?",
+            "options": [
+              "collection of computers that could bee spread around the world the are connected to the internet, they are controlled by one single computer",
+              "process that makes sure that organizations meet all the different cybersecurity compliance requirements that organizations have to meet",
+              "that it is uncertain who would own the rights to the new creative content",
+              "that the information provided can only be seen by certain people, and making sure anyone unauthorized can not view or access the information"
+            ],
+            "answer": "process that makes sure that organizations meet all the different cybersecurity compliance requirements that organizations have to meet",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Why_compliance_management%3F"
+          },
+          {
+            "question": "What is While legal compliance?",
+            "options": [
+              "baseline, it does not hold the ethical responsibility of carrying an organization",
+              "closer someone comes to designing a robot to be more human, then the more off-putting it comes to appear to a human",
+              "major ethical concern given the current state of privacy issues and technology",
+              "virtual network configuration, gateway deployment, internally-hosted application declaration, and user identity and access management"
+            ],
+            "answer": "baseline, it does not hold the ethical responsibility of carrying an organization",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/The_Gap_Between_Legal_and_Ethical_Compliance"
+          },
+          {
+            "question": "Which term is best described as important part of AI ethics, as different types of AI are capable of different things, and some, do not even exist yet?",
+            "options": [
+              "Echo",
+              "Protective wear",
+              "The second concern",
+              "AI classification"
+            ],
+            "answer": "AI classification",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Current_Robotic_Ethics"
+          },
+          {
+            "question": "Which of the following best describes Theory of mind?",
+            "options": [
+              "Civil Rights Act of 1964 in the United States, which prohibits discrimination based on protected traits such as race, sex, and religion",
+              "virtual network configuration, gateway deployment, internally-hosted application declaration, and user identity and access management",
+              "infection stage where the hacker is well aware of the vulnerability point and it downloads the payload package which installs itself into the computer",
+              "artificial intelligence systems that are expected to run under the assumption that decisions taken by others are impacted by their own beliefs, desires, and intentions"
+            ],
+            "answer": "artificial intelligence systems that are expected to run under the assumption that decisions taken by others are impacted by their own beliefs, desires, and intentions",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Current_Robotic_Ethics"
+          },
+          {
+            "question": "What is Self-aware machines?",
+            "options": [
+              "execution of the downloaded program which is designed to make money for the masters",
+              "concept that those leading are adequate to fulfill their position",
+              "that it is uncertain who would own the rights to the new creative content",
+              "final stage of Artificial Intelligence, which currently are only theoretical"
+            ],
+            "answer": "final stage of Artificial Intelligence, which currently are only theoretical",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Current_Robotic_Ethics"
+          },
+          {
+            "question": "Which term is best described as ability of this convergence to provide an unfair advantage in its use or the misuse of the technology for illegal or immoral purposes?",
+            "options": [
+              "Ethical considerations",
+              "Privacy",
+              "The following stage",
+              "AI classification"
+            ],
+            "answer": "Ethical considerations",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Current_Robotic_Ethics"
+          },
+          {
+            "question": "Which of the following best describes This connection?",
+            "options": [
+              "form of exercising one's freedom of speech however this can potentially cause havoc to the one on the receiving end",
+              "enabler to applications and technology that can utilize brain activity to be converted into actions in the physical world",
+              "term used to describe ethical hacking",
+              "artificial human made just like a person"
+            ],
+            "answer": "enabler to applications and technology that can utilize brain activity to be converted into actions in the physical world",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Current_Robotic_Ethics"
+          },
+          {
+            "question": "What is Given human nature there?",
+            "options": [
+              "second principles of the Asimov robot",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+              "billion dollar industry",
+              "ethical concern that those that aren't enhanced will become lesser of second-class citizens"
+            ],
+            "answer": "ethical concern that those that aren't enhanced will become lesser of second-class citizens",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Future_Robotic_Ethics"
+          },
+          {
+            "question": "Which term is best described as major ethical concern given the current state of privacy issues and technology?",
+            "options": [
+              "One can argue this",
+              "Offshore outsourcing",
+              "Privacy",
+              "One example"
+            ],
+            "answer": "Privacy",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Future_Robotic_Ethics"
+          },
+          {
+            "question": "Which of the following best describes The issue with this?",
+            "options": [
+              "attack that targets the website’s database, an XSS attack targets the users who visits these websites directly",
+              "artificial intelligence systems that are expected to run under the assumption that decisions taken by others are impacted by their own beliefs, desires, and intentions",
+              "closer someone comes to designing a robot to be more human, then the more off-putting it comes to appear to a human",
+              "good idea, it can make a hard day a little easier to have work friends around, gossip should not be tolerated, especially about another coworker"
+            ],
+            "answer": "closer someone comes to designing a robot to be more human, then the more off-putting it comes to appear to a human",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Future_Robotic_Ethics"
+          }
+        ]
       }
     },
     {
@@ -247,7 +435,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as form of artificial intelligence that focuses on creating entirely new content—like text, images, music, video, and more?",
+            "options": [
+              "The second concern",
+              "Generative AI",
+              "Tackling this challenge",
+              "The issue with this"
+            ],
+            "answer": "Generative AI",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Generative_AI_Ethics"
+          },
+          {
+            "question": "Which of the following best describes Another important model?",
+            "options": [
+              "generative adversarial network or “GAN” for short",
+              "major ethical concern given the current state of privacy issues and technology",
+              "second principles of the Asimov robot",
+              "final stage of Artificial Intelligence, which currently are only theoretical"
+            ],
+            "answer": "generative adversarial network or “GAN” for short",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Generative_AI_Ethics"
+          },
+          {
+            "question": "What is This simply?",
+            "options": [
+              "final stage of Artificial Intelligence, which currently are only theoretical",
+              "that it is uncertain who would own the rights to the new creative content",
+              "major ethical concern given the current state of privacy issues and technology",
+              "process that makes sure that organizations meet all the different cybersecurity compliance requirements that organizations have to meet"
+            ],
+            "answer": "that it is uncertain who would own the rights to the new creative content",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Generative_AI_Ethics"
+          },
+          {
+            "question": "Which term is best described as Civil Rights Act of 1964 in the United States, which prohibits discrimination based on protected traits such as race, sex, and religion?",
+            "options": [
+              "One example",
+              "Social media platforms",
+              "Another important model",
+              "Android"
+            ],
+            "answer": "One example",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Algorithmic_Bias_and_Fairness"
+          },
+          {
+            "question": "Which of the following best describes Offshore outsourcing?",
+            "options": [
+              "outsourcing of jobs to organization who employees live in a foreign country",
+              "collection of computers that could bee spread around the world the are connected to the internet, they are controlled by one single computer",
+              "artificial human made just like a person",
+              "execution of the downloaded program which is designed to make money for the masters"
+            ],
+            "answer": "outsourcing of jobs to organization who employees live in a foreign country",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Non-traditional_Workers"
+          },
+          {
+            "question": "What is DATA misuse?",
+            "options": [
+              "common occurrence in many company networks",
+              "attack that targets the website’s database, an XSS attack targets the users who visits these websites directly",
+              "opportunity to use twice different types of passwords on the same device, that would add an extra layer of security",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots"
+            ],
+            "answer": "common occurrence in many company networks",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Data_Security"
+          },
+          {
+            "question": "Which term is best described as opportunity to use twice different types of passwords on the same device, that would add an extra layer of security?",
+            "options": [
+              "Social media platforms",
+              "If there",
+              "The ethic of responsibility",
+              "Further there"
+            ],
+            "answer": "If there",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Data_Security"
+          },
+          {
+            "question": "Which of the following best describes Penetration testing?",
+            "options": [
+              "act of legally exploiting computer systems in order to strengthen the system's overall security level",
+              "good idea, it can make a hard day a little easier to have work friends around, gossip should not be tolerated, especially about another coworker",
+              "collection of computers that could bee spread around the world the are connected to the internet, they are controlled by one single computer",
+              "that the information provided can only be seen by certain people, and making sure anyone unauthorized can not view or access the information"
+            ],
+            "answer": "act of legally exploiting computer systems in order to strengthen the system's overall security level",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Data_Security"
+          },
+          {
+            "question": "What is White hat?",
+            "options": [
+              "outsourcing of jobs to organization who employees live in a foreign country",
+              "technique of making an apparatus, a process, or a system operate automatically",
+              "enabler to applications and technology that can utilize brain activity to be converted into actions in the physical world",
+              "term used to describe ethical hacking"
+            ],
+            "answer": "term used to describe ethical hacking",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Data_Security"
+          },
+          {
+            "question": "Which term is best described as good idea, it can make a hard day a little easier to have work friends around, gossip should not be tolerated, especially about another coworker?",
+            "options": [
+              "Penetration testing",
+              "AI classification",
+              "While bonding with coworkers",
+              "The issue with this"
+            ],
+            "answer": "While bonding with coworkers",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Uniform_Treatment_Of_All_Employees"
+          },
+          {
+            "question": "Which of the following best describes Implementation?",
+            "options": [
+              "outsourcing of jobs to organization who employees live in a foreign country",
+              "infection stage where the hacker is well aware of the vulnerability point and it downloads the payload package which installs itself into the computer",
+              "virtual network configuration, gateway deployment, internally-hosted application declaration, and user identity and access management",
+              "technique of making an apparatus, a process, or a system operate automatically"
+            ],
+            "answer": "virtual network configuration, gateway deployment, internally-hosted application declaration, and user identity and access management",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Remote_Work"
+          },
+          {
+            "question": "What is The ethic of responsibility?",
+            "options": [
+              "concept that those leading are adequate to fulfill their position",
+              "ability of this convergence to provide an unfair advantage in its use or the misuse of the technology for illegal or immoral purposes",
+              "virtual network configuration, gateway deployment, internally-hosted application declaration, and user identity and access management",
+              "responsibility of incident teams to act on such attacks and mitigate the impact"
+            ],
+            "answer": "concept that those leading are adequate to fulfill their position",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Role_of_Ethics_in_Risk_Management"
+          },
+          {
+            "question": "Which term is best described as responsibility of incident teams to act on such attacks and mitigate the impact?",
+            "options": [
+              "Further there",
+              "Penetration testing",
+              "The issue with this",
+              "White hat"
+            ],
+            "answer": "Further there",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Role_of_Ethics_in_Risk_Management"
+          }
+        ]
       }
     },
     {
@@ -375,7 +707,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as cylindrical shaped device that has a voice-controlled interface, and has much of the same functionality as a smartphone virtual assistant?",
+            "options": [
+              "While SQL Injection",
+              "Privacy",
+              "Given human nature there",
+              "Echo"
+            ],
+            "answer": "Echo",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/AI_at_Home_and_on_the_Go"
+          },
+          {
+            "question": "Which of the following best describes Botnets?",
+            "options": [
+              "act of legally exploiting computer systems in order to strengthen the system's overall security level",
+              "good idea, it can make a hard day a little easier to have work friends around, gossip should not be tolerated, especially about another coworker",
+              "cylindrical shaped device that has a voice-controlled interface, and has much of the same functionality as a smartphone virtual assistant",
+              "collection of computers that could bee spread around the world the are connected to the internet, they are controlled by one single computer"
+            ],
+            "answer": "collection of computers that could bee spread around the world the are connected to the internet, they are controlled by one single computer",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cyber-_Crimes_I"
+          },
+          {
+            "question": "What is While SQL Injection?",
+            "options": [
+              "ethical concern that those that aren't enhanced will become lesser of second-class citizens",
+              "attack that targets the website’s database, an XSS attack targets the users who visits these websites directly",
+              "technique of making an apparatus, a process, or a system operate automatically",
+              "different standards, regulations, and requirements that are created to protect important data and systems that are in place"
+            ],
+            "answer": "attack that targets the website’s database, an XSS attack targets the users who visits these websites directly",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cyber-_Crimes_I"
+          },
+          {
+            "question": "Which term is best described as infection stage where the hacker is well aware of the vulnerability point and it downloads the payload package which installs itself into the computer?",
+            "options": [
+              "The following stage",
+              "Generative AI",
+              "While legal compliance",
+              "DATA misuse"
+            ],
+            "answer": "The following stage",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cyber-_Crimes_I"
+          },
+          {
+            "question": "Which of the following best describes The final stage?",
+            "options": [
+              "second principles of the Asimov robot",
+              "execution of the downloaded program which is designed to make money for the masters",
+              "common occurrence in many company networks",
+              "different standards, regulations, and requirements that are created to protect important data and systems that are in place"
+            ],
+            "answer": "execution of the downloaded program which is designed to make money for the masters",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cyber-_Crimes_I"
+          },
+          {
+            "question": "What is It basically?",
+            "options": [
+              "process that makes sure that organizations meet all the different cybersecurity compliance requirements that organizations have to meet",
+              "enhancing platform algorithms, educating users, and developing regulatory measures that support both truth and freedom of expression",
+              "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+              "that the information provided can only be seen by certain people, and making sure anyone unauthorized can not view or access the information"
+            ],
+            "answer": "that the information provided can only be seen by certain people, and making sure anyone unauthorized can not view or access the information",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Data_Protection_Ethics"
+          },
+          {
+            "question": "Which term is best described as second principles of the Asimov robot?",
+            "options": [
+              "While SQL Injection",
+              "Automation",
+              "The second serious problem",
+              "While legal compliance"
+            ],
+            "answer": "The second serious problem",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_of_Future_Robotic_Ethics"
+          },
+          {
+            "question": "Which of the following best describes Protective wear?",
+            "options": [
+              "concept that those leading are adequate to fulfill their position",
+              "baseline, it does not hold the ethical responsibility of carrying an organization",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+              "ethical concern that those that aren't enhanced will become lesser of second-class citizens"
+            ],
+            "answer": "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_of_Robotic_Technology_Current_Practices"
+          },
+          {
+            "question": "What is Automation?",
+            "options": [
+              "technique of making an apparatus, a process, or a system operate automatically",
+              "Civil Rights Act of 1964 in the United States, which prohibits discrimination based on protected traits such as race, sex, and religion",
+              "common occurrence in many company networks",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots"
+            ],
+            "answer": "technique of making an apparatus, a process, or a system operate automatically",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_of_Robotics"
+          },
+          {
+            "question": "Which term is best described as helmet, ear and eye protection, long pants and long sleeved shirt as well as boots?",
+            "options": [
+              "Protective wear",
+              "Offshore outsourcing",
+              "White hat",
+              "Penetration testing"
+            ],
+            "answer": "Protective wear",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_of_Robotics"
+          },
+          {
+            "question": "Which of the following best describes Android?",
+            "options": [
+              "technique of making an apparatus, a process, or a system operate automatically",
+              "second principles of the Asimov robot",
+              "that it is uncertain who would own the rights to the new creative content",
+              "artificial human made just like a person"
+            ],
+            "answer": "artificial human made just like a person",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_of_Robotics"
+          },
+          {
+            "question": "What is Humanoid?",
+            "options": [
+              "major ethical concern given the current state of privacy issues and technology",
+              "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+              "concept that those leading are adequate to fulfill their position",
+              "form of exercising one's freedom of speech however this can potentially cause havoc to the one on the receiving end"
+            ],
+            "answer": "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_of_Robotics"
+          },
+          {
+            "question": "Which term is best described as enhancing platform algorithms, educating users, and developing regulatory measures that support both truth and freedom of expression?",
+            "options": [
+              "Further there",
+              "Cybersecurity compliance management",
+              "While SQL Injection",
+              "Tackling this challenge"
+            ],
+            "answer": "Tackling this challenge",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Expansion_of_Free_Expression"
+          }
+        ]
       }
     }
   ],

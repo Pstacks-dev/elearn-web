@@ -128,7 +128,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as measure of how far north or south you are, and varies from -90° (90° south) to +90° (90° north)?",
+            "options": [
+              "The environment",
+              "Flashings",
+              "Latitude",
+              "The main advantage"
+            ],
+            "answer": "Latitude",
+            "source_url": "https://en.wikiversity.org/wiki/Solar_energy/Resource_availability"
+          },
+          {
+            "question": "Which of the following best describes The longitude?",
+            "options": [
+              "reduction in reliance on 2 batteries, hence reducing the cost and environmental impact",
+              "predominant material used in 90 percent of worldwide produced solar modules, while its rival thin-film has lost market-share",
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+              "necessary component in the corrosion process which acts like an electrolyte when in contact with the metal"
+            ],
+            "answer": "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+            "source_url": "https://en.wikiversity.org/wiki/Solar_energy/Resource_availability"
+          },
+          {
+            "question": "What is This is correct and?",
+            "options": [
+              "type of solar cell made by depositing thin layers of photovoltaic material onto a glass, plastic or metal substrate",
+              "ERPC-5 pulse width modulator (PWM)",
+              "result of oxidation of metal when it is exposed to moisture",
+              "how early or late compared to true solar time the sun will be"
+            ],
+            "answer": "how early or late compared to true solar time the sun will be",
+            "source_url": "https://en.wikiversity.org/wiki/Solar_energy/Resource_availability"
+          },
+          {
+            "question": "Which term is best described as follow-up to the solar panel systems installed in La Yuca and Ghetto2Garden, in addition to the installation of a new system completed in Las Malvinas?",
+            "options": [
+              "La Yuca",
+              "Thin-film solar cells",
+              "In areas where freezing",
+              "This project"
+            ],
+            "answer": "This project",
+            "source_url": "https://www.appropedia.org/Practivistas_solar_2015"
+          },
+          {
+            "question": "Which of the following best describes Crystalline silicon?",
+            "options": [
+              "predominant material used in 90 percent of worldwide produced solar modules, while its rival thin-film has lost market-share",
+              "coil of wire that turns electric energy into heat energy, expending the excess energy diverted by the relay",
+              "necessary component in the corrosion process which acts like an electrolyte when in contact with the metal",
+              "a summation of the panel ratings, in watts, kilowatts, or megawatts"
+            ],
+            "answer": "predominant material used in 90 percent of worldwide produced solar modules, while its rival thin-film has lost market-share",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_system"
+          },
+          {
+            "question": "What is A solar cell?",
+            "options": [
+              "a situation with a large family or a situation in which the hot water demand is excessive due to frequent laundry washing",
+              "electrical device that can directly convert photons energy into electricity",
+              "a summation of the panel ratings, in watts, kilowatts, or megawatts",
+              "alternative to conventional wafer (or bulk) crystalline silicon"
+            ],
+            "answer": "electrical device that can directly convert photons energy into electricity",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_system"
+          },
+          {
+            "question": "Which term is best described as a tempered glass as cover, a soft and flexible encapsulant, a rear backsheet made of a weathering and fire-resistant material and an aluminium frame around the outer edge?",
+            "options": [
+              "Latitude",
+              "The module",
+              "In areas where freezing",
+              "A solar hydrogen panel"
+            ],
+            "answer": "The module",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_system"
+          },
+          {
+            "question": "Which of the following best describes A solar array?",
+            "options": [
+              "one or many such panels",
+              "type of solar energy solution known as building-integrated photovoltaics (BIPV)",
+              "reduction in reliance on 2 batteries, hence reducing the cost and environmental impact",
+              "device for artificial photosynthesis that produces photohydrogen from sunlight and water"
+            ],
+            "answer": "one or many such panels",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_system"
+          },
+          {
+            "question": "What is The array rating?",
+            "options": [
+              "result of oxidation of metal when it is exposed to moisture",
+              "possibility, freeze-tolerance (the capability to freeze repeatedly without cracking) can be achieved by the use of flexible polymers",
+              "type of solar cell made by depositing thin layers of photovoltaic material onto a glass, plastic or metal substrate",
+              "a summation of the panel ratings, in watts, kilowatts, or megawatts"
+            ],
+            "answer": "a summation of the panel ratings, in watts, kilowatts, or megawatts",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_system"
+          },
+          {
+            "question": "Which term is best described as durable metal plate that provide a water resistant seal between the mounts and roof surface?",
+            "options": [
+              "Flashings",
+              "Electricity generation",
+              "Thin-film solar cells",
+              "The task"
+            ],
+            "answer": "Flashings",
+            "source_url": "https://en.wikipedia.org/wiki/Rooftop_solar_power"
+          },
+          {
+            "question": "Which of the following best describes Solar shingles?",
+            "options": [
+              "type of solar energy solution known as building-integrated photovoltaics (BIPV)",
+              "follow-up to the solar panel systems installed in La Yuca and Ghetto2Garden, in addition to the installation of a new system completed in Las Malvinas",
+              "world's largest organization dedicated to sharing appropriate technologies in a public setting",
+              "type of solar cell made by depositing thin layers of photovoltaic material onto a glass, plastic or metal substrate"
+            ],
+            "answer": "type of solar energy solution known as building-integrated photovoltaics (BIPV)",
+            "source_url": "https://en.wikipedia.org/wiki/Rooftop_solar_power"
+          }
+        ]
       }
     },
     {
@@ -249,7 +371,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as making of electricity for use by people?",
+            "options": [
+              "This design",
+              "This project",
+              "Electricity generation",
+              "Unglazed flat plate collectors"
+            ],
+            "answer": "Electricity generation",
+            "source_url": "https://simple.wikipedia.org/wiki/Electricity_generation"
+          },
+          {
+            "question": "Which of the following best describes Thin-film solar cells?",
+            "options": [
+              "a situation with a large family or a situation in which the hot water demand is excessive due to frequent laundry washing",
+              "reduction in reliance on 2 batteries, hence reducing the cost and environmental impact",
+              "a summation of the panel ratings, in watts, kilowatts, or megawatts",
+              "type of solar cell made by depositing thin layers of photovoltaic material onto a glass, plastic or metal substrate"
+            ],
+            "answer": "type of solar cell made by depositing thin layers of photovoltaic material onto a glass, plastic or metal substrate",
+            "source_url": "https://en.wikipedia.org/wiki/Thin-film_solar_cell"
+          },
+          {
+            "question": "What is A prominent manufacturer?",
+            "options": [
+              "preferred devices for heating swimming pool water",
+              "electrical device that can directly convert photons energy into electricity",
+              "US-company First Solar based in Tempe, Arizona, that produces CdTe-panels with an efficiency of about 18 percent",
+              "predominant material used in 90 percent of worldwide produced solar modules, while its rival thin-film has lost market-share"
+            ],
+            "answer": "US-company First Solar based in Tempe, Arizona, that produces CdTe-panels with an efficiency of about 18 percent",
+            "source_url": "https://en.wikipedia.org/wiki/Thin-film_solar_cell"
+          },
+          {
+            "question": "Which term is best described as alternative to conventional wafer (or bulk) crystalline silicon?",
+            "options": [
+              "The module",
+              "Thin-film silicon",
+              "Galvanizing",
+              "The environment"
+            ],
+            "answer": "Thin-film silicon",
+            "source_url": "https://en.wikipedia.org/wiki/Thin-film_solar_cell"
+          },
+          {
+            "question": "Which of the following best describes The task?",
+            "options": [
+              "predominant material used in 90 percent of worldwide produced solar modules, while its rival thin-film has lost market-share",
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+              "world's largest organization dedicated to sharing appropriate technologies in a public setting",
+              "the consideration of the materials to be used, the simplicity of the design, the practicality and cost, and the development of user-friendly instructions to accompany the product"
+            ],
+            "answer": "the consideration of the materials to be used, the simplicity of the design, the practicality and cost, and the development of user-friendly instructions to accompany the product",
+            "source_url": "https://www.appropedia.org/APSC_100_213B_Solar_Powered_Laptop"
+          },
+          {
+            "question": "What is A solar hydrogen panel?",
+            "options": [
+              "result of oxidation of metal when it is exposed to moisture",
+              "world's largest organization dedicated to sharing appropriate technologies in a public setting",
+              "device for artificial photosynthesis that produces photohydrogen from sunlight and water",
+              "public company that has been working on the development of efficient solar hydrogen panels since 2009"
+            ],
+            "answer": "device for artificial photosynthesis that produces photohydrogen from sunlight and water",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_hydrogen_panel"
+          },
+          {
+            "question": "Which term is best described as public company that has been working on the development of efficient solar hydrogen panels since 2009?",
+            "options": [
+              "Thin-film silicon",
+              "SunHydrogen",
+              "Thin-film solar cells",
+              "In areas where freezing"
+            ],
+            "answer": "SunHydrogen",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_hydrogen_panel"
+          },
+          {
+            "question": "Which of the following best describes La Yuca?",
+            "options": [
+              "the production of a central component housing with the purchase of multiple electrical components",
+              "device for artificial photosynthesis that produces photohydrogen from sunlight and water",
+              "small community located in the city of Santo Domingo, Dominican Republic",
+              "follow-up to the solar panel systems installed in La Yuca and Ghetto2Garden, in addition to the installation of a new system completed in Las Malvinas"
+            ],
+            "answer": "small community located in the city of Santo Domingo, Dominican Republic",
+            "source_url": "https://www.appropedia.org/La_Yuca_renewable_energy_2014"
+          },
+          {
+            "question": "What is Unglazed flat plate collectors?",
+            "options": [
+              "small community located in the city of Santo Domingo, Dominican Republic",
+              "type of solar energy solution known as building-integrated photovoltaics (BIPV)",
+              "making of electricity for use by people",
+              "preferred devices for heating swimming pool water"
+            ],
+            "answer": "preferred devices for heating swimming pool water",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_thermal_collector"
+          },
+          {
+            "question": "Which term is best described as possibility, freeze-tolerance (the capability to freeze repeatedly without cracking) can be achieved by the use of flexible polymers?",
+            "options": [
+              "In areas where freezing",
+              "The array rating",
+              "Electricity generation",
+              "This design"
+            ],
+            "answer": "In areas where freezing",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_thermal_collector"
+          },
+          {
+            "question": "Which of the following best describes This generally?",
+            "options": [
+              "a situation with a large family or a situation in which the hot water demand is excessive due to frequent laundry washing",
+              "result of oxidation of metal when it is exposed to moisture",
+              "world's largest organization dedicated to sharing appropriate technologies in a public setting",
+              "necessary component in the corrosion process which acts like an electrolyte when in contact with the metal"
+            ],
+            "answer": "a situation with a large family or a situation in which the hot water demand is excessive due to frequent laundry washing",
+            "source_url": "https://en.wikipedia.org/wiki/Solar_thermal_collector"
+          },
+          {
+            "question": "What is Appropedia?",
+            "options": [
+              "world's largest organization dedicated to sharing appropriate technologies in a public setting",
+              "result of oxidation of metal when it is exposed to moisture",
+              "fan that controls the heat level of a building's attic by removing the hot air",
+              "US-company First Solar based in Tempe, Arizona, that produces CdTe-panels with an efficiency of about 18 percent"
+            ],
+            "answer": "world's largest organization dedicated to sharing appropriate technologies in a public setting",
+            "source_url": "https://www.appropedia.org/215_Solar_for_low_power_medical_equipment"
+          }
+        ]
       }
     },
     {
@@ -370,7 +625,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as reduction in reliance on 2 batteries, hence reducing the cost and environmental impact?",
+            "options": [
+              "The model being used",
+              "SunHydrogen",
+              "The main advantage",
+              "This generally"
+            ],
+            "answer": "The main advantage",
+            "source_url": "https://www.appropedia.org/Bottle_Cap_LED_Lighting"
+          },
+          {
+            "question": "Which of the following best describes This design?",
+            "options": [
+              "the production of a central component housing with the purchase of multiple electrical components",
+              "measure of how far east or west one is, and varies from -180° (180° west) to +180° (180° east)",
+              "possibility, freeze-tolerance (the capability to freeze repeatedly without cracking) can be achieved by the use of flexible polymers",
+              "a situation with a large family or a situation in which the hot water demand is excessive due to frequent laundry washing"
+            ],
+            "answer": "the production of a central component housing with the purchase of multiple electrical components",
+            "source_url": "https://www.appropedia.org/Bottle_Cap_LED_Lighting"
+          },
+          {
+            "question": "What is Rust?",
+            "options": [
+              "type of solar energy solution known as building-integrated photovoltaics (BIPV)",
+              "result of oxidation of metal when it is exposed to moisture",
+              "necessary component in the corrosion process which acts like an electrolyte when in contact with the metal",
+              "device for artificial photosynthesis that produces photohydrogen from sunlight and water"
+            ],
+            "answer": "result of oxidation of metal when it is exposed to moisture",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2012"
+          },
+          {
+            "question": "Which term is best described as necessary component in the corrosion process which acts like an electrolyte when in contact with the metal?",
+            "options": [
+              "The main advantage",
+              "The environment",
+              "Flashings",
+              "Solar shingles"
+            ],
+            "answer": "The environment",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2012"
+          },
+          {
+            "question": "Which of the following best describes Galvanizing?",
+            "options": [
+              "a summation of the panel ratings, in watts, kilowatts, or megawatts",
+              "efficient way to protect steel because even if the surface is scratched, the zinc still protects the underlying layer",
+              "US-company First Solar based in Tempe, Arizona, that produces CdTe-panels with an efficiency of about 18 percent",
+              "public company that has been working on the development of efficient solar hydrogen panels since 2009"
+            ],
+            "answer": "efficient way to protect steel because even if the surface is scratched, the zinc still protects the underlying layer",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2012"
+          },
+          {
+            "question": "What is A shunt resistor?",
+            "options": [
+              "coil of wire that turns electric energy into heat energy, expending the excess energy diverted by the relay",
+              "reduction in reliance on 2 batteries, hence reducing the cost and environmental impact",
+              "preferred devices for heating swimming pool water",
+              "efficient way to protect steel because even if the surface is scratched, the zinc still protects the underlying layer"
+            ],
+            "answer": "coil of wire that turns electric energy into heat energy, expending the excess energy diverted by the relay",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2012"
+          },
+          {
+            "question": "Which term is best described as ERPC-5 pulse width modulator (PWM)?",
+            "options": [
+              "The model being used",
+              "Galvanizing",
+              "This system provides a",
+              "Thin-film silicon"
+            ],
+            "answer": "The model being used",
+            "source_url": "https://www.appropedia.org/La_Yuca_small_scale_renewable_energy_2012"
+          },
+          {
+            "question": "Which of the following best describes An attic fan?",
+            "options": [
+              "follow-up to the solar panel systems installed in La Yuca and Ghetto2Garden, in addition to the installation of a new system completed in Las Malvinas",
+              "necessary component in the corrosion process which acts like an electrolyte when in contact with the metal",
+              "a situation with a large family or a situation in which the hot water demand is excessive due to frequent laundry washing",
+              "fan that controls the heat level of a building's attic by removing the hot air"
+            ],
+            "answer": "fan that controls the heat level of a building's attic by removing the hot air",
+            "source_url": "https://simple.wikipedia.org/wiki/Attic_fan"
+          },
+          {
+            "question": "What is This system provides a?",
+            "options": [
+              "a summation of the panel ratings, in watts, kilowatts, or megawatts",
+              "fan that controls the heat level of a building's attic by removing the hot air",
+              "the production of a central component housing with the purchase of multiple electrical components",
+              "for shareholders to contact the AEF for the food season"
+            ],
+            "answer": "for shareholders to contact the AEF for the food season",
+            "source_url": "https://www.appropedia.org/Bayside_Park_Farm/Photovoltaic_system"
+          }
+        ]
       }
     }
   ],

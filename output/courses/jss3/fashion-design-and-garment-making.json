@@ -124,7 +124,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 2026 job simulation game developed by Cozy Lives and published by Free Lives?",
+            "options": [
+              "Angora",
+              "A hobby",
+              "Dressmaker",
+              "The project"
+            ],
+            "answer": "Dressmaker",
+            "source_url": "https://en.wikipedia.org/wiki/Dressmaker_(video_game)"
+          },
+          {
+            "question": "Which of the following best describes The advantage?",
+            "options": [
+              "device that converts human kinetic energy into electric potential energy",
+              "pillow made taking in count the shape and anatomy of the person that will use them",
+              "size bigger that the one we will require to be able to cut it in an personalize shape",
+              "saving of time and effort in measuring, cutting and marking, this will be done automatically by the laser cuter using, in around 3 minutes"
+            ],
+            "answer": "saving of time and effort in measuring, cutting and marking, this will be done automatically by the laser cuter using, in around 3 minutes",
+            "source_url": "https://en.wikibooks.org/wiki/Short_introduction_to_the_use_of_sewing_machines/Sewing_labs/USB_Carrier"
+          },
+          {
+            "question": "What is Dreamo?",
+            "options": [
+              "pillow made taking in count the shape and anatomy of the person that will use them",
+              "leisure activity that people do for fun or recreation",
+              "the long, thick, soft hair of the angora rabbit",
+              "saving of time and effort in measuring, cutting and marking, this will be done automatically by the laser cuter using, in around 3 minutes"
+            ],
+            "answer": "pillow made taking in count the shape and anatomy of the person that will use them",
+            "source_url": "https://en.wikibooks.org/wiki/Short_introduction_to_the_use_of_sewing_machines/Sewing_labs/Dreamo"
+          },
+          {
+            "question": "Which term is best described as leisure activity that people do for fun or recreation?",
+            "options": [
+              "A hobby",
+              "Silk",
+              "Dressmaker",
+              "Ingeo"
+            ],
+            "answer": "A hobby",
+            "source_url": "https://simple.wikipedia.org/wiki/Hobby"
+          }
+        ]
       }
     },
     {
@@ -247,7 +292,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as size bigger that the one we will require to be able to cut it in an personalize shape?",
+            "options": [
+              "A convenient size",
+              "The pillow surface",
+              "Dressmaker",
+              "Feed dogs"
+            ],
+            "answer": "A convenient size",
+            "source_url": "https://en.wikibooks.org/wiki/Short_introduction_to_the_use_of_sewing_machines/Sewing_labs/The_writer%27s_carrier"
+          },
+          {
+            "question": "Which of the following best describes Feed dogs?",
+            "options": [
+              "area were the tension or pressure is supposed to be reduced and the material should not be pushing against its user",
+              "movable plates that pulls fabric through a sewing machine in discrete steps between stitches, different feed dogs allow to create different stitches patterns",
+              "polylactide fibre mixed with other fibres such as cotton and used in clothing",
+              "saving of time and effort in measuring, cutting and marking, this will be done automatically by the laser cuter using, in around 3 minutes"
+            ],
+            "answer": "movable plates that pulls fabric through a sewing machine in discrete steps between stitches, different feed dogs allow to create different stitches patterns",
+            "source_url": "https://en.wikibooks.org/wiki/Short_introduction_to_the_use_of_sewing_machines"
+          },
+          {
+            "question": "What is The pillow surface?",
+            "options": [
+              "area were the tension or pressure is supposed to be reduced and the material should not be pushing against its user",
+              "leisure activity that people do for fun or recreation",
+              "animal textile made from the fibres of the cocoon of the Chinese silkworm",
+              "2026 job simulation game developed by Cozy Lives and published by Free Lives"
+            ],
+            "answer": "area were the tension or pressure is supposed to be reduced and the material should not be pushing against its user",
+            "source_url": "https://en.wikibooks.org/wiki/Short_introduction_to_the_use_of_sewing_machines/Sewing_labs/Dreamo/Dreamo_origin_-_The_design_of_a_new_pillow_paradigm"
+          }
+        ]
       }
     },
     {
@@ -368,7 +447,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as common abbreviation of haute couture?",
+            "options": [
+              "Feed dogs",
+              "Silk",
+              "Couture",
+              "The pillow surface"
+            ],
+            "answer": "Couture",
+            "source_url": "https://simple.wikipedia.org/wiki/Haute_couture"
+          },
+          {
+            "question": "Which of the following best describes The Treadmill-a-volt?",
+            "options": [
+              "polylactide fibre mixed with other fibres such as cotton and used in clothing",
+              "2026 job simulation game developed by Cozy Lives and published by Free Lives",
+              "device that converts human kinetic energy into electric potential energy",
+              "American television show about sewing, hosted by Nancy Zieman"
+            ],
+            "answer": "device that converts human kinetic energy into electric potential energy",
+            "source_url": "https://www.appropedia.org/Treadmill-a-volt_treadmill_powered_charging"
+          },
+          {
+            "question": "What is The project?",
+            "options": [
+              "assignment for ENGR 305 (Appropriate Technology) at Cal Poly Humboldt, Arcata, CA",
+              "area were the tension or pressure is supposed to be reduced and the material should not be pushing against its user",
+              "animal textile made from the fibres of the cocoon of the Chinese silkworm",
+              "American television show about sewing, hosted by Nancy Zieman"
+            ],
+            "answer": "assignment for ENGR 305 (Appropriate Technology) at Cal Poly Humboldt, Arcata, CA",
+            "source_url": "https://www.appropedia.org/Treadmill-a-volt_treadmill_powered_charging"
+          },
+          {
+            "question": "Which term is best described as the long, thick, soft hair of the angora rabbit?",
+            "options": [
+              "Sewing with Nancy",
+              "Angora",
+              "A hobby",
+              "The Treadmill-a-volt"
+            ],
+            "answer": "Angora",
+            "source_url": "https://simple.wikipedia.org/wiki/Textile"
+          },
+          {
+            "question": "Which of the following best describes Sea silk?",
+            "options": [
+              "extremely fine, rare, and valuable fabric",
+              "the long, thick, soft hair of the angora rabbit",
+              "polylactide fibre mixed with other fibres such as cotton and used in clothing",
+              "2026 job simulation game developed by Cozy Lives and published by Free Lives"
+            ],
+            "answer": "extremely fine, rare, and valuable fabric",
+            "source_url": "https://simple.wikipedia.org/wiki/Textile"
+          },
+          {
+            "question": "What is Silk?",
+            "options": [
+              "the long, thick, soft hair of the angora rabbit",
+              "animal textile made from the fibres of the cocoon of the Chinese silkworm",
+              "size bigger that the one we will require to be able to cut it in an personalize shape",
+              "metallic fibre used in clothing embellishment"
+            ],
+            "answer": "animal textile made from the fibres of the cocoon of the Chinese silkworm",
+            "source_url": "https://simple.wikipedia.org/wiki/Textile"
+          },
+          {
+            "question": "Which term is best described as fibre used in activewear, linings, and warm clothing?",
+            "options": [
+              "Sewing with Nancy",
+              "Olefin fibre",
+              "Silk",
+              "Feed dogs"
+            ],
+            "answer": "Olefin fibre",
+            "source_url": "https://simple.wikipedia.org/wiki/Textile"
+          },
+          {
+            "question": "Which of the following best describes Ingeo?",
+            "options": [
+              "pillow made taking in count the shape and anatomy of the person that will use them",
+              "polylactide fibre mixed with other fibres such as cotton and used in clothing",
+              "fibre used in activewear, linings, and warm clothing",
+              "device that converts human kinetic energy into electric potential energy"
+            ],
+            "answer": "polylactide fibre mixed with other fibres such as cotton and used in clothing",
+            "source_url": "https://simple.wikipedia.org/wiki/Textile"
+          },
+          {
+            "question": "What is Lurex?",
+            "options": [
+              "assignment for ENGR 305 (Appropriate Technology) at Cal Poly Humboldt, Arcata, CA",
+              "American television show about sewing, hosted by Nancy Zieman",
+              "metallic fibre used in clothing embellishment",
+              "area were the tension or pressure is supposed to be reduced and the material should not be pushing against its user"
+            ],
+            "answer": "metallic fibre used in clothing embellishment",
+            "source_url": "https://simple.wikipedia.org/wiki/Textile"
+          },
+          {
+            "question": "Which term is best described as American television show about sewing, hosted by Nancy Zieman?",
+            "options": [
+              "Ingeo",
+              "Dressmaker",
+              "Feed dogs",
+              "Sewing with Nancy"
+            ],
+            "answer": "Sewing with Nancy",
+            "source_url": "https://en.wikipedia.org/wiki/Sewing_with_Nancy"
+          }
+        ]
       }
     }
   ],

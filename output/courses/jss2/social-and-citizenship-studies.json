@@ -164,7 +164,103 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Questions 1. Use the terms 'constituency' and 'represent' to explain who an MLA is and how is the person elected?",
+            "answer": "MLA is the members of the legislative assembly who represent people and also form the government.",
+            "options": [],
+            "source_url": "https://en.wikiversity.org/wiki/NCERT/Textbook_Solutions/Class_VII/Civics"
+          },
+          {
+            "question": "Questions 3. Why should decisions taken by the Chief Minister and other ministers be debated in the Legislative Assembly?",
+            "answer": "Decisions taken by the Chief Minister and other ministers should be debated in the Legislative Assembly because:-",
+            "options": [],
+            "source_url": "https://en.wikiversity.org/wiki/NCERT/Textbook_Solutions/Class_VII/Civics"
+          },
+          {
+            "question": "Questions 5. What is the difference between the work that MLAs do in the Assembly and the work done by government departments?",
+            "answer": "Difference between the work that MLAs do in the Assembly and the work done by government departments are:-",
+            "options": [],
+            "source_url": "https://en.wikiversity.org/wiki/NCERT/Textbook_Solutions/Class_VII/Civics"
+          },
+          {
+            "question": "Which term is best described as few of the more common perspectives: Critical and transformative perspective?",
+            "options": [
+              "The Lagodekhi national park",
+              "The following",
+              "Lake Arpi and Samtskhe-Javakheti",
+              "It particularly"
+            ],
+            "answer": "The following",
+            "source_url": "https://en.wikipedia.org/wiki/Global_citizenship"
+          },
+          {
+            "question": "Which of the following best describes Statutory citizenship?",
+            "options": [
+              "few of the more common perspectives: Critical and transformative perspective",
+              "regions of The Maritimes with French roots, language, and culture, primarily in New Brunswick, Nova Scotia, the Magdalen Islands and Prince Edward Island, as well as in Maine",
+              "form of citizenship where the people or groups of people receiving citizenship are given access to citizenship by a legislative body of the nation",
+              "test applicants for Australian citizenship who also meet the basic requirements for citizenship are required to take"
+            ],
+            "answer": "form of citizenship where the people or groups of people receiving citizenship are given access to citizenship by a legislative body of the nation",
+            "source_url": "https://en.wikipedia.org/wiki/Statutory_citizenship"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "government senators, and on their left the opposition",
+              "few of the more common perspectives: Critical and transformative perspective",
+              "youngest twinning pair national parks in the whole Caucasus region"
+            ],
+            "answer": "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(India)"
+          },
+          {
+            "question": "Which term is best described as youngest twinning pair national parks in the whole Caucasus region?",
+            "options": [
+              "The Australian citizenship test",
+              "On their right",
+              "Lake Arpi and Samtskhe-Javakheti",
+              "Statutory citizenship"
+            ],
+            "answer": "Lake Arpi and Samtskhe-Javakheti",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Socio-economic_Tools_for_Integrated_Conservation_Planning_in_the_Multi-Ethnic_South_Caucasus"
+          },
+          {
+            "question": "Which of the following best describes The Lagodekhi national park?",
+            "options": [
+              "few of the more common perspectives: Critical and transformative perspective",
+              "non-profit educational organization",
+              "oldest protected area of the whole Caucasus",
+              "government senators, and on their left the opposition"
+            ],
+            "answer": "oldest protected area of the whole Caucasus",
+            "source_url": "https://en.wikiversity.org/wiki/CIVICS/Socio-economic_Tools_for_Integrated_Conservation_Planning_in_the_Multi-Ethnic_South_Caucasus"
+          },
+          {
+            "question": "What is The Honda Civic?",
+            "options": [
+              "youngest twinning pair national parks in the whole Caucasus region",
+              "subcompact and compact car that is built by the Honda company",
+              "test applicants for Australian citizenship who also meet the basic requirements for citizenship are required to take",
+              "about 150,000 people living in an electorate"
+            ],
+            "answer": "subcompact and compact car that is built by the Honda company",
+            "source_url": "https://simple.wikipedia.org/wiki/Honda_Civic"
+          },
+          {
+            "question": "Which term is best described as Civic Si and Type R, which are only available with a manual transmission and come with a more powerful engine?",
+            "options": [
+              "Statutory citizenship",
+              "Lake Arpi and Samtskhe-Javakheti",
+              "The highest trim levels",
+              "The Australian citizenship test"
+            ],
+            "answer": "The highest trim levels",
+            "source_url": "https://simple.wikipedia.org/wiki/Honda_Civic"
+          }
+        ]
       }
     },
     {
@@ -564,7 +660,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as non-profit educational organization?",
+            "options": [
+              "The Lagodekhi national park",
+              "The following",
+              "It particularly",
+              "Khan Academy"
+            ],
+            "answer": "Khan Academy",
+            "source_url": "https://simple.wikipedia.org/wiki/Khan_Academy"
+          },
+          {
+            "question": "Which of the following best describes The exception?",
+            "options": [
+              "test applicants for Australian citizenship who also meet the basic requirements for citizenship are required to take",
+              "subcompact and compact car that is built by the Honda company",
+              "Civic Si and Type R, which are only available with a manual transmission and come with a more powerful engine",
+              "child born to unknown or stateless parents"
+            ],
+            "answer": "child born to unknown or stateless parents",
+            "source_url": "https://en.wikibooks.org/wiki/Citizenship_and_Nationality/China"
+          },
+          {
+            "question": "What is It particularly?",
+            "options": [
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "regions of The Maritimes with French roots, language, and culture, primarily in New Brunswick, Nova Scotia, the Magdalen Islands and Prince Edward Island, as well as in Maine",
+              "Civic Si and Type R, which are only available with a manual transmission and come with a more powerful engine",
+              "test applicants for Australian citizenship who also meet the basic requirements for citizenship are required to take"
+            ],
+            "answer": "regions of The Maritimes with French roots, language, and culture, primarily in New Brunswick, Nova Scotia, the Magdalen Islands and Prince Edward Island, as well as in Maine",
+            "source_url": "https://en.wikibooks.org/wiki/Workbook_Canada_-_Citizenship_Test"
+          }
+        ]
       }
     },
     {
@@ -685,7 +815,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as test applicants for Australian citizenship who also meet the basic requirements for citizenship are required to take?",
+            "options": [
+              "The following",
+              "The Australian citizenship test",
+              "The exception",
+              "Khan Academy"
+            ],
+            "answer": "The Australian citizenship test",
+            "source_url": "https://en.wikipedia.org/wiki/Australian_citizenship_test"
+          },
+          {
+            "question": "Which of the following best describes The Parliament of Australia?",
+            "options": [
+              "youngest twinning pair national parks in the whole Caucasus region",
+              "test applicants for Australian citizenship who also meet the basic requirements for citizenship are required to take",
+              "oldest protected area of the whole Caucasus",
+              "federal governing system in Australia"
+            ],
+            "answer": "federal governing system in Australia",
+            "source_url": "https://simple.wikipedia.org/wiki/Parliament_of_Australia"
+          },
+          {
+            "question": "What is Each member?",
+            "options": [
+              "about 150,000 people living in an electorate",
+              "subcompact and compact car that is built by the Honda company",
+              "few of the more common perspectives: Critical and transformative perspective",
+              "federal governing system in Australia"
+            ],
+            "answer": "about 150,000 people living in an electorate",
+            "source_url": "https://simple.wikipedia.org/wiki/Parliament_of_Australia"
+          },
+          {
+            "question": "Which term is best described as government senators, and on their left the opposition?",
+            "options": [
+              "Khan Academy",
+              "On their right",
+              "The Australian citizenship test",
+              "It also"
+            ],
+            "answer": "On their right",
+            "source_url": "https://simple.wikipedia.org/wiki/Parliament_of_Australia"
+          }
+        ]
       }
     }
   ],

@@ -131,7 +131,195 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as way of joining bits of fabric together with stitches?",
+            "options": [
+              "A dressmaker",
+              "Industrial shoemaking",
+              "This bamboo",
+              "Seams"
+            ],
+            "answer": "Seams",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Seams"
+          },
+          {
+            "question": "Which of the following best describes Caring for the commons?",
+            "options": [
+              "dyeing with kermes, a red insect dye",
+              "main bamboo in China, covering about 3 million hectares",
+              "outstanding way to gain experience in the workforce",
+              "more than just regulating"
+            ],
+            "answer": "more than just regulating",
+            "source_url": "https://www.appropedia.org/Community_resources"
+          },
+          {
+            "question": "What is Basketmaking?",
+            "options": [
+              "very naturalistic looking stitch that is often used to make leaves and branches",
+              "technique for repairing holes or worn areas in fabric or knitting using needle and thread",
+              "main bamboo in China, covering about 3 million hectares",
+              "very old practice; it features in myths from various cultures"
+            ],
+            "answer": "very old practice; it features in myths from various cultures",
+            "source_url": "https://simple.wikipedia.org/wiki/Basket"
+          },
+          {
+            "question": "Which term is best described as craft of fastening or attaching objects using stitches made with needle and thread?",
+            "options": [
+              "Basketmaking",
+              "Sewing",
+              "Darning",
+              "Miller needles"
+            ],
+            "answer": "Sewing",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_sewing_terms"
+          },
+          {
+            "question": "Which of the following best describes Sewing?",
+            "options": [
+              "city in Union County, New Jersey, United States",
+              "fundamental process underlying a variety of textile arts and crafts, including embroidery, tapestry, quilting, appliqué and patchwork",
+              "creating a mock-up pattern made of a strong fabric (such as calico) in a linen weave",
+              "written work of substantial length created by one or more authors"
+            ],
+            "answer": "fundamental process underlying a variety of textile arts and crafts, including embroidery, tapestry, quilting, appliqué and patchwork",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_sewing_terms"
+          },
+          {
+            "question": "What is Darning?",
+            "options": [
+              "craft of fastening or attaching objects using stitches made with needle and thread",
+              "technique for repairing holes or worn areas in fabric or knitting using needle and thread",
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+              "method of sewing or tying two layers of cloth with a layer of insulating batting in between"
+            ],
+            "answer": "technique for repairing holes or worn areas in fabric or knitting using needle and thread",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_sewing_terms"
+          },
+          {
+            "question": "Which term is best described as person who makes custom clothing for women, such as dresses, blouses, and evening gowns?",
+            "options": [
+              "Elizabeth",
+              "Sewing",
+              "Glass",
+              "A dressmaker"
+            ],
+            "answer": "A dressmaker",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_sewing_terms"
+          },
+          {
+            "question": "Which of the following best describes Dyed in the grain?",
+            "options": [
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+              "only animals that wear clothing",
+              "city in Union County, New Jersey, United States",
+              "dyeing with kermes, a red insect dye"
+            ],
+            "answer": "dyeing with kermes, a red insect dye",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_sewing_terms"
+          },
+          {
+            "question": "What is A placket?",
+            "options": [
+              "opening in the upper part of trousers or skirts, or at the neck or sleeve of a garment Plackets allow clothing to be put on or removed easily",
+              "very poor insulator, having an R-value of 1 (for single panes)",
+              "craft of fastening or attaching objects using stitches made with needle and thread",
+              "main bamboo in China, covering about 3 million hectares"
+            ],
+            "answer": "opening in the upper part of trousers or skirts, or at the neck or sleeve of a garment Plackets allow clothing to be put on or removed easily",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_sewing_terms"
+          },
+          {
+            "question": "Which term is best described as method of sewing or tying two layers of cloth with a layer of insulating batting in between?",
+            "options": [
+              "Quilting",
+              "CCAT",
+              "Bamboo fabric",
+              "Sewing"
+            ],
+            "answer": "Quilting",
+            "source_url": "https://en.wikipedia.org/wiki/Glossary_of_sewing_terms"
+          },
+          {
+            "question": "Which of the following best describes Miller needles?",
+            "options": [
+              "opening in the upper part of trousers or skirts, or at the neck or sleeve of a garment Plackets allow clothing to be put on or removed easily",
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+              "technique for repairing holes or worn areas in fabric or knitting using needle and thread",
+              "method of sewing or tying two layers of cloth with a layer of insulating batting in between"
+            ],
+            "answer": "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Printable_version"
+          },
+          {
+            "question": "What is Seams?",
+            "options": [
+              "many people in making shoes in a factory",
+              "way of joining bits of fabric together with stitches",
+              "main bamboo in China, covering about 3 million hectares",
+              "series of steps involved in its creation and dissemination, often undertaken in modern times by a commercial publishing company"
+            ],
+            "answer": "way of joining bits of fabric together with stitches",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Printable_version"
+          },
+          {
+            "question": "Which term is best described as very naturalistic looking stitch that is often used to make leaves and branches?",
+            "options": [
+              "The book publishing process",
+              "Miller needles",
+              "The result",
+              "CCAT"
+            ],
+            "answer": "The result",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Printable_version"
+          },
+          {
+            "question": "Which of the following best describes Glass?",
+            "options": [
+              "technique for repairing holes or worn areas in fabric or knitting using needle and thread",
+              "opening in the upper part of trousers or skirts, or at the neck or sleeve of a garment Plackets allow clothing to be put on or removed easily",
+              "method of sewing or tying two layers of cloth with a layer of insulating batting in between",
+              "very poor insulator, having an R-value of 1 (for single panes)"
+            ],
+            "answer": "very poor insulator, having an R-value of 1 (for single panes)",
+            "source_url": "https://www.appropedia.org/CCAT_thermal_curtains_howto"
+          },
+          {
+            "question": "What is Industrial shoemaking?",
+            "options": [
+              "series of steps involved in its creation and dissemination, often undertaken in modern times by a commercial publishing company",
+              "many people in making shoes in a factory",
+              "way of joining bits of fabric together with stitches",
+              "very old practice; it features in myths from various cultures"
+            ],
+            "answer": "many people in making shoes in a factory",
+            "source_url": "https://simple.wikipedia.org/wiki/Industrialisation"
+          },
+          {
+            "question": "Which term is best described as creating a mock-up pattern made of a strong fabric (such as calico) in a linen weave?",
+            "options": [
+              "Bamboo fabric",
+              "The draping method",
+              "Quilting",
+              "The result"
+            ],
+            "answer": "The draping method",
+            "source_url": "https://en.wikipedia.org/wiki/Pattern_(sewing)"
+          },
+          {
+            "question": "Which of the following best describes A marker?",
+            "options": [
+              "arrangement of all of the pattern pieces over the area of the fabric to be cut that minimizes fabric waste while maintaining the desired grainlines",
+              "registered non-profit organization and is the home for three students who live in the house and direct the program for one-year periods",
+              "series of steps involved in its creation and dissemination, often undertaken in modern times by a commercial publishing company",
+              "person who makes custom clothing for women, such as dresses, blouses, and evening gowns"
+            ],
+            "answer": "arrangement of all of the pattern pieces over the area of the fabric to be cut that minimizes fabric waste while maintaining the desired grainlines",
+            "source_url": "https://en.wikipedia.org/wiki/Pattern_(sewing)"
+          }
+        ]
       }
     },
     {
@@ -252,7 +440,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as only animals that wear clothing?",
+            "options": [
+              "Humans",
+              "Caring for the commons",
+              "The book publishing process",
+              "This bamboo"
+            ],
+            "answer": "Humans",
+            "source_url": "https://simple.wikipedia.org/wiki/Clothing"
+          },
+          {
+            "question": "Which of the following best describes Bamboo fabric?",
+            "options": [
+              "method of sewing or tying two layers of cloth with a layer of insulating batting in between",
+              "written work of substantial length created by one or more authors",
+              "material made from the bamboo plant",
+              "more than just regulating"
+            ],
+            "answer": "material made from the bamboo plant",
+            "source_url": "https://www.appropedia.org/Bamboo_fabric"
+          },
+          {
+            "question": "What is This bamboo?",
+            "options": [
+              "very old practice; it features in myths from various cultures",
+              "more than just regulating",
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+              "main bamboo in China, covering about 3 million hectares"
+            ],
+            "answer": "main bamboo in China, covering about 3 million hectares",
+            "source_url": "https://www.appropedia.org/Bamboo_fabric"
+          },
+          {
+            "question": "Which term is best described as device for providing a small amount of space in between a garment and a button?",
+            "options": [
+              "Humans",
+              "Glass",
+              "A book",
+              "A shank"
+            ],
+            "answer": "A shank",
+            "source_url": "https://en.wikipedia.org/wiki/Shank_(sewing)"
+          }
+        ]
       }
     },
     {
@@ -373,7 +606,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as written work of substantial length created by one or more authors?",
+            "options": [
+              "A book",
+              "The draping method",
+              "Darning",
+              "Quilting"
+            ],
+            "answer": "A book",
+            "source_url": "https://en.wikipedia.org/wiki/Book"
+          },
+          {
+            "question": "Which of the following best describes The book publishing process?",
+            "options": [
+              "opening in the upper part of trousers or skirts, or at the neck or sleeve of a garment Plackets allow clothing to be put on or removed easily",
+              "city in Union County, New Jersey, United States",
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+              "series of steps involved in its creation and dissemination, often undertaken in modern times by a commercial publishing company"
+            ],
+            "answer": "series of steps involved in its creation and dissemination, often undertaken in modern times by a commercial publishing company",
+            "source_url": "https://en.wikipedia.org/wiki/Book"
+          },
+          {
+            "question": "What is Elizabeth?",
+            "options": [
+              "city in Union County, New Jersey, United States",
+              "only animals that wear clothing",
+              "many people in making shoes in a factory",
+              "more than just regulating"
+            ],
+            "answer": "city in Union County, New Jersey, United States",
+            "source_url": "https://simple.wikipedia.org/wiki/Elizabeth,_New_Jersey"
+          },
+          {
+            "question": "Which term is best described as registered non-profit organization and is the home for three students who live in the house and direct the program for one-year periods?",
+            "options": [
+              "Seams",
+              "Bamboo fabric",
+              "CCAT",
+              "A marker"
+            ],
+            "answer": "CCAT",
+            "source_url": "https://www.appropedia.org/Campus_Center_for_Appropriate_Technology_(CCAT)"
+          },
+          {
+            "question": "Which of the following best describes Networking?",
+            "options": [
+              "great way to make new friends and meet local people around the community",
+              "registered non-profit organization and is the home for three students who live in the house and direct the program for one-year periods",
+              "material made from the bamboo plant",
+              "fundamental process underlying a variety of textile arts and crafts, including embroidery, tapestry, quilting, appliqué and patchwork"
+            ],
+            "answer": "great way to make new friends and meet local people around the community",
+            "source_url": "https://www.appropedia.org/Campus_Center_for_Appropriate_Technology_(CCAT)"
+          },
+          {
+            "question": "What is An internship?",
+            "options": [
+              "craft of fastening or attaching objects using stitches made with needle and thread",
+              "outstanding way to gain experience in the workforce",
+              "only animals that wear clothing",
+              "many people in making shoes in a factory"
+            ],
+            "answer": "outstanding way to gain experience in the workforce",
+            "source_url": "https://www.appropedia.org/Campus_Center_for_Appropriate_Technology_(CCAT)"
+          }
+        ]
       }
     }
   ],

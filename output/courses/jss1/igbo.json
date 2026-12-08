@@ -67,7 +67,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as word used to identify a person, animal, place, thing, substance, group, idea, or other entity?",
+            "options": [
+              "Obiakwa The Obiakwa",
+              "Aka",
+              "A pronoun",
+              "A noun"
+            ],
+            "answer": "A noun",
+            "source_url": "https://en.wikibooks.org/wiki/Igbo/Nouns_and_noun_phrases"
+          },
+          {
+            "question": "Which of the following best describes A pronoun?",
+            "options": [
+              "form used to refer to a participant, person, thing, or group without naming that participant with a full noun phrase",
+              "word used to identify a person, animal, place, thing, substance, group, idea, or other entity",
+              "Igbo (Nigeria) term that means a repeater or someone who comes and departs",
+              "important part of both Igbo men's and Women's dress fashion"
+            ],
+            "answer": "form used to refer to a participant, person, thing, or group without naming that participant with a full noun phrase",
+            "source_url": "https://en.wikibooks.org/wiki/Igbo/Pronouns"
+          },
+          {
+            "question": "What is Ogbanje?",
+            "options": [
+              "word used to identify a person, animal, place, thing, substance, group, idea, or other entity",
+              "word \"eze\" which means \"king\" or \"teeth\"",
+              "form used to refer to a participant, person, thing, or group without naming that participant with a full noun phrase",
+              "Igbo (Nigeria) term that means a repeater or someone who comes and departs"
+            ],
+            "answer": "Igbo (Nigeria) term that means a repeater or someone who comes and departs",
+            "source_url": "https://en.wikiversity.org/wiki/Igbo_culture"
+          },
+          {
+            "question": "Which term is best described as traditional women's double- wrapper attire unique to Igbo weaving traditions such as Akwete cloth?",
+            "options": [
+              "Ogbanje",
+              "Obiakwa The Obiakwa",
+              "Aka",
+              "A noun"
+            ],
+            "answer": "Obiakwa The Obiakwa",
+            "source_url": "https://en.wikiversity.org/wiki/Igbo_culture"
+          },
+          {
+            "question": "Which of the following best describes Ichafu Ichafu?",
+            "options": [
+              "traditional women's double- wrapper attire unique to Igbo weaving traditions such as Akwete cloth",
+              "Igbo (Nigeria) term that means a repeater or someone who comes and departs",
+              "25th largest state by land area, and its landscape is shaped by the many rivers that run through it, including the Bonny River",
+              "elaborate head-tie or headdress worn by Igbo women, especially for church services, ceremonies and other social occasions"
+            ],
+            "answer": "elaborate head-tie or headdress worn by Igbo women, especially for church services, ceremonies and other social occasions",
+            "source_url": "https://en.wikiversity.org/wiki/Igbo_culture"
+          },
+          {
+            "question": "What is Aka?",
+            "options": [
+              "word used to identify a person, animal, place, thing, substance, group, idea, or other entity",
+              "important part of both Igbo men's and Women's dress fashion",
+              "elaborate head-tie or headdress worn by Igbo women, especially for church services, ceremonies and other social occasions",
+              "ancient system of graphic communication indigenous to peoples in southeastern Nigeria and southwestern Cameroon in the Cross River region"
+            ],
+            "answer": "important part of both Igbo men's and Women's dress fashion",
+            "source_url": "https://en.wikiversity.org/wiki/Igbo_regalia_and_headdresses"
+          }
+        ]
       }
     },
     {
@@ -127,7 +194,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as word \"eze\" which means \"king\" or \"teeth\"?",
+            "options": [
+              "A noun",
+              "Another example",
+              "Aka",
+              "Ichafu Ichafu"
+            ],
+            "answer": "Another example",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_language"
+          },
+          {
+            "question": "Which of the following best describes Nsibidi?",
+            "options": [
+              "elaborate head-tie or headdress worn by Igbo women, especially for church services, ceremonies and other social occasions",
+              "form used to refer to a participant, person, thing, or group without naming that participant with a full noun phrase",
+              "important part of both Igbo men's and Women's dress fashion",
+              "ancient system of graphic communication indigenous to peoples in southeastern Nigeria and southwestern Cameroon in the Cross River region"
+            ],
+            "answer": "ancient system of graphic communication indigenous to peoples in southeastern Nigeria and southwestern Cameroon in the Cross River region",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_language"
+          }
+        ]
       }
     },
     {
@@ -182,7 +272,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 25th largest state by land area, and its landscape is shaped by the many rivers that run through it, including the Bonny River?",
+            "options": [
+              "Obiakwa The Obiakwa",
+              "Ichafu Ichafu",
+              "Nsibidi",
+              "Rivers"
+            ],
+            "answer": "Rivers",
+            "source_url": "https://simple.wikipedia.org/wiki/Rivers_State"
+          }
+        ]
       }
     }
   ],

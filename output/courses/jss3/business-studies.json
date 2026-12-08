@@ -139,7 +139,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as goal based initiative to achieve a percentage of MBE participation on State issued contracts?",
+            "options": [
+              "Business development",
+              "The only difference",
+              "Risky Business",
+              "The MBE Program"
+            ],
+            "answer": "The MBE Program",
+            "source_url": "https://en.wikibooks.org/wiki/The_Maryland_Entrepreneur%27s_Guide/Business_Enterprise_Programs"
+          },
+          {
+            "question": "Which of the following best describes A WBE?",
+            "options": [
+              "business owned, operated and controlled by one or more women who have 51% ownership, and is located in the Baltimore City Market Area",
+              "hierarchical schema consisting of a 3-digit class, 5-digit class-item, 7-digit class-item-group, and an 11-digit class-item-group-detail",
+              "tool to manage the integrity of the organic production and ensures traceability during buying",
+              "financial translation of the detailed activities and their financial requirement"
+            ],
+            "answer": "business owned, operated and controlled by one or more women who have 51% ownership, and is located in the Baltimore City Market Area",
+            "source_url": "https://en.wikibooks.org/wiki/The_Maryland_Entrepreneur%27s_Guide/Business_Enterprise_Programs"
+          },
+          {
+            "question": "What is Pre-qualification?",
+            "options": [
+              "the business to the outside world, and develops linkages and alliances with other stakeholders (see chapter \"Management structures and capacity\")",
+              "documents such as forms, standards, checklists etc",
+              "concept of making the full life-cycle impacts public",
+              "process by which the City’s Office of Boards and Commissions (the “Office”) determines the work capacity of a contractor"
+            ],
+            "answer": "process by which the City’s Office of Boards and Commissions (the “Office”) determines the work capacity of a contractor",
+            "source_url": "https://en.wikibooks.org/wiki/The_Maryland_Entrepreneur%27s_Guide/Business_Enterprise_Programs"
+          },
+          {
+            "question": "Which term is best described as organisation which sells a product or service, usually to make a profit?",
+            "options": [
+              "Financial planning",
+              "The ICS",
+              "This production plan",
+              "A business entity"
+            ],
+            "answer": "A business entity",
+            "source_url": "https://simple.wikipedia.org/wiki/Types_of_business_entity"
+          },
+          {
+            "question": "Which of the following best describes Risky Business?",
+            "options": [
+              "pace of evolution which is determined by how quickly these steps can be practically completed",
+              "goal based initiative to achieve a percentage of MBE participation on State issued contracts",
+              "actual physical object that can be perceived by touch, such as a building, vehicle, gadget, or clothing",
+              "1983 American coming-of-age teen comedy film written and directed by Paul Brickman (in his directorial debut) and starring Tom Cruise and Rebecca De Mornay"
+            ],
+            "answer": "1983 American coming-of-age teen comedy film written and directed by Paul Brickman (in his directorial debut) and starring Tom Cruise and Rebecca De Mornay",
+            "source_url": "https://en.wikipedia.org/wiki/Risky_Business"
+          },
+          {
+            "question": "What is Upon discovering that Jackie?",
+            "options": [
+              "concept of making the full life-cycle impacts public",
+              "pace of evolution which is determined by how quickly these steps can be practically completed",
+              "basis for calculating costs, revenues and the break even point (see chapter \"Financial planning and management\")",
+              "burly cross-dresser, Joel pays him simply to leave"
+            ],
+            "answer": "burly cross-dresser, Joel pays him simply to leave",
+            "source_url": "https://en.wikipedia.org/wiki/Risky_Business"
+          },
+          {
+            "question": "Which term is best described as tool to manage the integrity of the organic production and ensures traceability during buying?",
+            "options": [
+              "A WBE",
+              "Sending bulk junk e-mail",
+              "Bookkeeper360",
+              "The ICS"
+            ],
+            "answer": "The ICS",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Planning_and_managing_your_business"
+          },
+          {
+            "question": "Which of the following best describes The management also?",
+            "options": [
+              "business owned, operated and controlled by one or more women who have 51% ownership, and is located in the Baltimore City Market Area",
+              "the business to the outside world, and develops linkages and alliances with other stakeholders (see chapter \"Management structures and capacity\")",
+              "1983 American coming-of-age teen comedy film written and directed by Paul Brickman (in his directorial debut) and starring Tom Cruise and Rebecca De Mornay",
+              "process by which the City’s Office of Boards and Commissions (the “Office”) determines the work capacity of a contractor"
+            ],
+            "answer": "the business to the outside world, and develops linkages and alliances with other stakeholders (see chapter \"Management structures and capacity\")",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Planning_and_managing_your_business"
+          },
+          {
+            "question": "What is As the ICS usually?",
+            "options": [
+              "documents such as forms, standards, checklists etc",
+              "creation of long-term value for an organization from customers, markets, and relationships",
+              "document consisting of all the materials that are included in a product or construction",
+              "goal based initiative to achieve a percentage of MBE participation on State issued contracts"
+            ],
+            "answer": "documents such as forms, standards, checklists etc",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Planning_and_managing_your_business"
+          },
+          {
+            "question": "Which term is best described as basis for calculating costs, revenues and the break even point (see chapter \"Financial planning and management\")?",
+            "options": [
+              "As the ICS usually",
+              "A tangible product",
+              "This production plan",
+              "A material passport"
+            ],
+            "answer": "This production plan",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Planning_and_managing_your_business"
+          },
+          {
+            "question": "Which of the following best describes This means that there?",
+            "options": [
+              "continuous development",
+              "tool to manage the integrity of the organic production and ensures traceability during buying",
+              "financial translation of the detailed activities and their financial requirement",
+              "creation of long-term value for an organization from customers, markets, and relationships"
+            ],
+            "answer": "continuous development",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Planning_and_managing_your_business"
+          },
+          {
+            "question": "What is Financial planning?",
+            "options": [
+              "broad picture of e-banking in three ASEAN countries",
+              "organisation which sells a product or service, usually to make a profit",
+              "financial translation of the detailed activities and their financial requirement",
+              "documents such as forms, standards, checklists etc"
+            ],
+            "answer": "financial translation of the detailed activities and their financial requirement",
+            "source_url": "https://en.wikibooks.org/wiki/Organic_Business_Guide/Planning_and_managing_your_business"
+          },
+          {
+            "question": "Which term is best described as framework that takes seemingly difficult to quantify benefits and assigns a number to them?",
+            "options": [
+              "Pre-qualification",
+              "A WBE",
+              "What is needed",
+              "A typical course outline"
+            ],
+            "answer": "What is needed",
+            "source_url": "https://en.wikiversity.org/wiki/Business_process_management/Charter_for_alignment"
+          },
+          {
+            "question": "Which of the following best describes A typical course outline?",
+            "options": [
+              "financial translation of the detailed activities and their financial requirement",
+              "either structured coursework, independent research, or a combination of the two, with a strong emphasis on student initiative",
+              "hierarchical schema consisting of a 3-digit class, 5-digit class-item, 7-digit class-item-group, and an 11-digit class-item-group-detail",
+              "broad picture of e-banking in three ASEAN countries"
+            ],
+            "answer": "either structured coursework, independent research, or a combination of the two, with a strong emphasis on student initiative",
+            "source_url": "https://en.wikipedia.org/wiki/Master_of_Business"
+          }
+        ]
       }
     },
     {
@@ -269,7 +424,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as broad picture of e-banking in three ASEAN countries?",
+            "options": [
+              "Full product transparency",
+              "Below",
+              "What is needed",
+              "The Business Council"
+            ],
+            "answer": "Below",
+            "source_url": "https://en.wikibooks.org/wiki/E-Commerce_and_E-Business/E-Commerce_Applications:_Issues_and_Prospects"
+          },
+          {
+            "question": "Which of the following best describes Sending bulk junk e-mail?",
+            "options": [
+              "either structured coursework, independent research, or a combination of the two, with a strong emphasis on student initiative",
+              "actual physical object that can be perceived by touch, such as a building, vehicle, gadget, or clothing",
+              "lot cheaper compared to receiving the same",
+              "process by which the City’s Office of Boards and Commissions (the “Office”) determines the work capacity of a contractor"
+            ],
+            "answer": "lot cheaper compared to receiving the same",
+            "source_url": "https://en.wikibooks.org/wiki/E-Commerce_and_E-Business/E-Commerce_Applications:_Issues_and_Prospects"
+          },
+          {
+            "question": "What is Business development?",
+            "options": [
+              "documents such as forms, standards, checklists etc",
+              "creation of long-term value for an organization from customers, markets, and relationships",
+              "financial translation of the detailed activities and their financial requirement",
+              "product that can only be perceived indirectly, such as an insurance policy"
+            ],
+            "answer": "creation of long-term value for an organization from customers, markets, and relationships",
+            "source_url": "https://en.wikipedia.org/wiki/Business_development"
+          }
+        ]
       }
     },
     {
@@ -390,7 +579,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as nonpartisan organization of business leaders headquartered in Washington, D.C?",
+            "options": [
+              "A material passport",
+              "An intangible product",
+              "The Business Council",
+              "This production plan"
+            ],
+            "answer": "The Business Council",
+            "source_url": "https://en.wikipedia.org/wiki/The_Business_Council"
+          },
+          {
+            "question": "Which of the following best describes Below?",
+            "options": [
+              "sample risk plan for a WBT project",
+              "pace of evolution which is determined by how quickly these steps can be practically completed",
+              "concept of making the full life-cycle impacts public",
+              "continuous development"
+            ],
+            "answer": "sample risk plan for a WBT project",
+            "source_url": "https://en.wikiversity.org/wiki/Instructional_design/WBT_risks/Risky_Business"
+          },
+          {
+            "question": "What is A tangible product?",
+            "options": [
+              "actual physical object that can be perceived by touch, such as a building, vehicle, gadget, or clothing",
+              "burly cross-dresser, Joel pays him simply to leave",
+              "US-based financial technology company that offers cloud-based bookkeeping, payroll, tax, and advisory services for small and medium-sized businesses",
+              "either structured coursework, independent research, or a combination of the two, with a strong emphasis on student initiative"
+            ],
+            "answer": "actual physical object that can be perceived by touch, such as a building, vehicle, gadget, or clothing",
+            "source_url": "https://en.wikipedia.org/wiki/Product_(business)"
+          },
+          {
+            "question": "Which term is best described as product that can only be perceived indirectly, such as an insurance policy?",
+            "options": [
+              "The only difference",
+              "Financial planning",
+              "This means that there",
+              "An intangible product"
+            ],
+            "answer": "An intangible product",
+            "source_url": "https://en.wikipedia.org/wiki/Product_(business)"
+          },
+          {
+            "question": "Which of the following best describes The NIGP Code?",
+            "options": [
+              "business owned, operated and controlled by one or more women who have 51% ownership, and is located in the Baltimore City Market Area",
+              "US-based financial technology company that offers cloud-based bookkeeping, payroll, tax, and advisory services for small and medium-sized businesses",
+              "hierarchical schema consisting of a 3-digit class, 5-digit class-item, 7-digit class-item-group, and an 11-digit class-item-group-detail",
+              "basis for calculating costs, revenues and the break even point (see chapter \"Financial planning and management\")"
+            ],
+            "answer": "hierarchical schema consisting of a 3-digit class, 5-digit class-item, 7-digit class-item-group, and an 11-digit class-item-group-detail",
+            "source_url": "https://en.wikipedia.org/wiki/Product_(business)"
+          },
+          {
+            "question": "What is Full product transparency?",
+            "options": [
+              "concept of making the full life-cycle impacts public",
+              "pace of evolution which is determined by how quickly these steps can be practically completed",
+              "nonpartisan organization of business leaders headquartered in Washington, D.C",
+              "framework that takes seemingly difficult to quantify benefits and assigns a number to them"
+            ],
+            "answer": "concept of making the full life-cycle impacts public",
+            "source_url": "https://en.wikipedia.org/wiki/Product_(business)"
+          },
+          {
+            "question": "Which term is best described as document consisting of all the materials that are included in a product or construction?",
+            "options": [
+              "A material passport",
+              "Pre-qualification",
+              "Upon discovering that Jackie",
+              "Financial planning"
+            ],
+            "answer": "A material passport",
+            "source_url": "https://en.wikipedia.org/wiki/Product_(business)"
+          },
+          {
+            "question": "Which of the following best describes The only difference?",
+            "options": [
+              "continuous development",
+              "framework that takes seemingly difficult to quantify benefits and assigns a number to them",
+              "the business to the outside world, and develops linkages and alliances with other stakeholders (see chapter \"Management structures and capacity\")",
+              "pace of evolution which is determined by how quickly these steps can be practically completed"
+            ],
+            "answer": "pace of evolution which is determined by how quickly these steps can be practically completed",
+            "source_url": "https://en.wikiversity.org/wiki/Business_process_management/Charter_for_bpm_investment"
+          },
+          {
+            "question": "What is Bookkeeper360?",
+            "options": [
+              "creation of long-term value for an organization from customers, markets, and relationships",
+              "US-based financial technology company that offers cloud-based bookkeeping, payroll, tax, and advisory services for small and medium-sized businesses",
+              "financial translation of the detailed activities and their financial requirement",
+              "nonpartisan organization of business leaders headquartered in Washington, D.C"
+            ],
+            "answer": "US-based financial technology company that offers cloud-based bookkeeping, payroll, tax, and advisory services for small and medium-sized businesses",
+            "source_url": "https://simple.wikipedia.org/wiki/Bookkeeper360"
+          }
+        ]
       }
     }
   ],

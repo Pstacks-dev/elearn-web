@@ -388,7 +388,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "In the example below, the scientific method is used to solve an everyday problem. Match the scientific method steps (numbered items) with the process of solving the everyday problem (lettered items). Based on the results of the experiment, is the hypothesis correct? If it is incorrect, propose some alternative hypotheses. 1. Observation a. There is something wrong with the electrical outlet. 2. Question b. If something is wrong with the outlet, my coffeemaker also won’t work when plugged into it. 3. Hypothesis (answer) c. My toaster doesn’t toast my bread. 4. Prediction d. I plug my coffee maker into the outlet. 5. Experiment e. My coffeemaker works. 6. Result f. Why doesn’t my toaster work?",
+            "answer": "1: C; 2: F; 3: A; 4: B; 5: D; 6: E. The original hypothesis is incorrect, as the coffeemaker works when plugged into the outlet. Alternative hypotheses include that the toaster might be broken or that the toaster wasn't turned on.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "Decide if each of the following is an example of inductive or deductive reasoning. All flying birds and insects have wings. Birds and insects flap their wings as they move through the air. Therefore, wings enable flight. Insects generally survive mild winters better than harsh ones. Therefore, insect pests will become more problematic if global temperatures increase. Chromosomes, the carriers of DNA, separate into daughter cells during cell division. Therefore, each daughter cell will have the same chromosome set as the mother cell. Animals as diverse as humans, insects, and wolves all exhibit social behavior. Therefore, social behavior must have an evolutionary advantage.",
+            "answer": "1: inductive; 2: deductive; 3: deductive; 4: inductive.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "The first forms of life on Earth were ________. plants microorganisms birds dinosaurs",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "A suggested and testable explanation for an event is called a ________. hypothesis variable theory control",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "Which of the following sciences is not considered a natural science? biology astronomy physics computer science",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "The type of logical thinking that uses related observations to arrive at a general conclusion is called ________. deductive reasoning the scientific method hypothesis-based science inductive reasoning",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "The process of ________ helps to ensure that a scientist’s research is original, significant, logical, and thorough. publication public speaking peer review the scientific method",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "A person notices that her houseplants that are regularly exposed to music seem to grow more quickly than those in rooms with no music. As a result, she determines that plants grow better when exposed to music. This example most closely resembles which type of reasoning? inductive reasoning deductive reasoning neither, because no hypothesis was made both inductive and deductive reasoning",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "Although the scientific method is used by most of the sciences, it can also be applied to everyday situations. Think about a problem that you may have at home, at school, or with your car, and apply the scientific method to solve it.",
+            "answer": "Answers will vary, but should apply the steps of the scientific method. One possibility could be a car which doesn’t start. The hypothesis could be that the car doesn’t start because the battery is dead. The experiment would be to change the battery or to charge the battery and then check whether the car starts or not. If it starts, the problem was due to the battery, and the hypothesis is accepted.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "Give an example of how applied science has had a direct effect on your daily life.",
+            "answer": "Answers will vary. One example of how applied science has had a direct effect on daily life is the presence of vaccines. Vaccines to prevent diseases such polio, measles, tetanus, and even influenza affect daily life by contributing to individual and societal health.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "Name two topics that are likely to be studied by biologists, and two areas of scientific study that would fall outside the realm of biology.",
+            "answer": "Answers will vary. Topics that fall inside the area of biological study include how diseases affect human bodies, how pollution impacts a species’ habitat, and how plants respond to their environments. Topics that fall outside of biology (the “study of life”) include how metamorphic rock is formed and how planetary orbits function.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "Thinking about the topic of cancer, write a basic science question and an applied science question that a researcher interested in this topic might ask.",
+            "answer": "Answers will vary. Basic science: What evolutionary purpose might cancer serve? Applied science: What strategies might be found to prevent cancer from reproducing at the cellular level?",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66427/index.cnxml"
+          },
+          {
+            "question": "Which of the following statements is false? Tissues exist within organs which exist within organ systems. Communities exist within populations which exist within ecosystems. Organelles exist within cells which exist within tissues. Communities exist within ecosystems which exist in the biosphere.",
+            "answer": "Communities exist within populations which exist within ecosystems.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "The smallest unit of biological structure that meets the functional requirements of “living” is the ________. organ organelle cell macromolecule",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "Viruses are not considered living because they ________. are not made of cells lack cell nuclei do not contain DNA or RNA cannot reproduce",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "The presence of a membrane-enclosed nucleus is a characteristic of ________. prokaryotic cells eukaryotic cells living organisms bacteria",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "A group of individuals of the same species living in the same area is called a(n) ________. family community population ecosystem",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "Which of the following sequences represents the hierarchy of biological organization from the most inclusive to the least complex level? organelle, tissue, biosphere, ecosystem, population organ, organism, tissue, organelle, molecule organism, community, biosphere, molecule, tissue, organ biosphere, ecosystem, community, population, organism",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "Where in a phylogenetic tree would you expect to find the organism that had evolved most recently? at the base within the branches at the nodes at the branch tips",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "Select two items that biologists agree are necessary in order to consider an organism “alive.” For each, give an example of a nonliving object that otherwise fits the definition of “alive.”",
+            "answer": "Answers will vary. Layers of sedimentary rock have order but are not alive. Technology is capable of regulation but is not, of itself, alive.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "Consider the levels of organization of the biological world, and place each of these items in order from smallest level of organization to most encompassing: skin cell, elephant, water molecule, planet Earth, tropical rainforest, hydrogen atom, wolf pack, liver.",
+            "answer": "Smallest level of organization to largest: hydrogen atom, water molecule, skin cell, liver, elephant, wolf pack, tropical rainforest, planet Earth",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "You go for a long walk on a hot day. Give an example of a way in which homeostasis keeps your body healthy.",
+            "answer": "During your walk, you may begin to perspire, which cools your body and helps your body to maintain a constant internal temperature. You might also become thirsty and pause long enough for a cool drink, which will help to restore the water lost during perspiration.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "Using examples, explain how biology can be studied from a microscopic approach to a global approach.",
+            "answer": "Researchers can approach biology from the smallest to the largest, and everything in between. For instance, an ecologist may study a population of individuals, the population’s community, the community’s ecosystem, and the ecosystem’s part in the biosphere. When studying an individual organism, a biologist could examine the cell and its organelles, the tissues that the cells make up, the organs and their respective organ systems, and the sum total—the organism itself.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66428/index.cnxml"
+          },
+          {
+            "question": "How many neutrons do carbon-12 and carbon-13 have, respectively?",
+            "answer": "Carbon-12 has six neutrons. Carbon-13 has seven neutrons.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+          },
+          {
+            "question": "An atom may give, take, or share electrons with another atom to achieve a full valence shell, the most stable electron configuration. Looking at this figure, how many electrons do elements in group 1 need to lose in order to achieve a stable electron configuration? How many electrons do elements in groups 14 and 17 need to gain to achieve a stable configuration?",
+            "answer": "Elements in group 1 need to lose one electron to achieve a stable electron configuration. Elements in groups 14 and 17 need to gain four and one electrons, respectively, to achieve a stable configuration.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -811,7 +962,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which categories of amino acid would you expect to find on the surface of a soluble protein, and which would you expect to find in the interior? What distribution of amino acids would you expect to find in a protein embedded in a lipid bilayer?",
+            "answer": "Polar and charged amino acid residues (the remainder after peptide bond formation) are more likely to be found on the surface of soluble proteins where they can interact with water, and nonpolar (e.g., amino acid side chains) are more likely to be found in the interior where they are sequestered from water. In membrane proteins, nonpolar and hydrophobic amino acid side chains associate with the hydrophobic tails of phospholipids, while polar and charged amino acid side chains interact with the polar head groups or with the aqueous solution. However, there are exceptions. Sometimes, positively and negatively charged amino acid side chains interact with one another in the interior of a protein, and polar or charged amino acid side chains that interact with a ligand can be found in the ligand binding pocket.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66442/index.cnxml"
+          },
+          {
+            "question": "The monomers that make up proteins are called ________. nucleotides disaccharides amino acids chaperones",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66442/index.cnxml"
+          },
+          {
+            "question": "The α-helix and the β-pleated sheet are part of which protein structure? primary secondary tertiary quaternary",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66442/index.cnxml"
+          },
+          {
+            "question": "Mad cow disease is an infectious disease where one misfolded protein causes all other copies of the protein to begin misfolding. This is an example of a disease impacting ____ structure. primary secondary tertiary quaternary",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66442/index.cnxml"
+          },
+          {
+            "question": "Explain what happens if even one amino acid is substituted for another in a polypeptide chain. Provide a specific example.",
+            "answer": "A change in gene sequence can lead to a different amino acid being added to a polypeptide chain instead of the normal one. This causes a change in protein structure and function. For example, in sickle cell anemia, the hemoglobin β chain has a single amino acid substitution—the amino acid glutamic acid in position six is substituted by valine. Because of this change, hemoglobin molecules form aggregates, and the disc-shaped red blood cells assume a crescent shape, which results in serious health problems.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66442/index.cnxml"
+          },
+          {
+            "question": "Describe the differences in the four protein structures.",
+            "answer": "The sequence and number of amino acids in a polypeptide chain is its primary structure. The local folding of the polypeptide in some regions is the secondary structure of the protein. The three-dimensional structure of a polypeptide is known as its tertiary structure, created in part by chemical interactions such as hydrogen bonds between polar side chains, van der Waals interactions, disulfide linkages, and hydrophobic interactions. Some proteins are formed from multiple polypeptides, also known as subunits, and the interaction of these subunits forms the quaternary structure.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66442/index.cnxml"
+          },
+          {
+            "question": "Aquaporins are proteins embedded in the plasma membrane that allow water molecules to move between the extracellular matrix and the intracellular space. Based on its function and location, describe the key features of the protein’s shape and the chemical characteristics of its amino acids.",
+            "answer": "The protein must form a channel in the plasma membrane that allows water into the cell since water cannot cross the plasma membrane by itself. Since aquaporins are embedded in the plasma membrane and connect with both the intracellular and extracellular spaces, it must be amphipathic like the plasma membrane. The top and bottom of the protein must contain charged or polar amino acids (hydrophilic) to interact with the aqueous environments. The exterior transmembrane region must contain non-polar amino acids (hydrophobic) that can interact with the phospholipid tails. However, the inside of this channel must contain hydrophilic amino acids since they will interact with the traveling water molecules.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66442/index.cnxml"
+          },
+          {
+            "question": "A mutation occurs, and cytosine is replaced with adenine. What impact do you think this will have on the DNA structure?",
+            "answer": "Adenine is larger than cytosine and will not be able to base pair properly with the guanine on the opposing strand. This will cause the DNA to bulge. DNA repair enzymes may recognize the bulge and replace the incorrect nucleotide.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66443/index.cnxml"
+          },
+          {
+            "question": "A nucleotide of DNA may contain ________. ribose, uracil, and a phosphate group deoxyribose, uracil, and a phosphate group deoxyribose, thymine, and a phosphate group ribose, thymine, and a phosphate group",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66443/index.cnxml"
+          },
+          {
+            "question": "The building blocks of nucleic acids are ________. sugars nitrogenous bases peptides nucleotides",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66443/index.cnxml"
+          },
+          {
+            "question": "How does the double helix structure of DNA support its role in encoding the genome? The sugar-phosphate backbone provides a template for DNA replication. tRNA pairing with the template strand creates proteins encoded by the genome. Complementary base pairing creates a very stable structure. Complementary base pairing allows for easy editing of both strands of DNA.",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66443/index.cnxml"
+          },
+          {
+            "question": "What are the structural differences between RNA and DNA?",
+            "answer": "DNA has a double-helix structure. The sugar and the phosphate are on the outside of the helix and the nitrogenous bases are in the interior. The monomers of DNA are nucleotides containing deoxyribose, one of the four nitrogenous bases (A, T, G and C), and a phosphate group. RNA is usually single-stranded and is made of ribonucleotides that are linked by phosphodiester linkages. A ribonucleotide contains ribose (the pentose sugar), one of the four nitrogenous bases (A,U, G, and C), and the phosphate group.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66443/index.cnxml"
+          },
+          {
+            "question": "What are the four types of RNA and how do they function?",
+            "answer": "The four types of RNA are messenger RNA, ribosomal RNA, transfer RNA, and microRNA. Messenger RNA carries the information from the DNA that controls all cellular activities. The mRNA binds to the ribosomes that are constructed of proteins and rRNA, and tRNA transfers the correct amino acid to the site of protein synthesis. microRNA regulates the availability of mRNA for translation.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66443/index.cnxml"
+          },
+          {
+            "question": "When viewing a specimen through a light microscope, scientists use ________ to distinguish the individual components of cells. a beam of electrons radioactive isotopes special stains high temperatures",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66445/index.cnxml"
+          },
+          {
+            "question": "The ________ is the basic unit of life. organism cell tissue organ",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66445/index.cnxml"
+          },
+          {
+            "question": "In your everyday life, you have probably noticed that certain instruments are ideal for certain situations. For example, you would use a spoon rather than a fork to eat soup because a spoon is shaped for scooping, while soup would slip between the tines of a fork. The use of ideal instruments also applies in science. In what situation(s) would the use of a light microscope be ideal, and why?",
+            "answer": "A light microscope would be ideal when viewing a small living organism, especially when the cell has been stained to reveal details.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66445/index.cnxml"
+          },
+          {
+            "question": "In what situation(s) would the use of a scanning electron microscope be ideal, and why?",
+            "answer": "A scanning electron microscope would be ideal when you want to view the minute details of a cell’s surface, because its beam of electrons moves back and forth over the surface to convey the image.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66445/index.cnxml"
+          },
+          {
+            "question": "In what situation(s) would a transmission electron microscope be ideal, and why?",
+            "answer": "A transmission electron microscope would be ideal for viewing the cell’s internal structures, because many of the internal structures have membranes that are not visible by the light microscope.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66445/index.cnxml"
+          },
+          {
+            "question": "What are the advantages and disadvantages of each of these types of microscopes?",
+            "answer": "The advantages of light microscopes are that they are easily obtained, and the light beam does not kill the cells. However, typical light microscopes are somewhat limited in the amount of detail they can reveal. Electron microscopes are ideal because you can view intricate details, but they are bulky and costly, and preparation for the microscopic examination kills the specimen.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66445/index.cnxml"
+          },
+          {
+            "question": "Explain how the formation of an adult human follows the cell theory.",
+            "answer": "The cell theory states: All living things are made of cells.; Cells are the most basic unit of life.; New cells arise from existing cells. All humans are multicellular organisms whose smallest building blocks are cells. Adult humans begin with the fusion of a male gamete cell with a female gamete cell to form a fertilized egg (single cell). That cell then divides into two cells, which each divides into two more cells, and so forth until all the cells of a human embryo are made. As the embryo passes through all the developmental stages to make an adult human, the cells that are added arise from division of existing cells.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66445/index.cnxml"
+          },
+          {
+            "question": "Prokaryotic cells are much smaller than eukaryotic cells. What advantages might small cell size confer on a cell? What advantages might large cell size have?",
+            "answer": "Substances can diffuse more quickly through small cells. Small cells have no need for organelles and therefore do not need to expend energy getting substances across organelle membranes. Large cells have organelles that can separate cellular processes, enabling them to build molecules that are more complex.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66446/index.cnxml"
+          },
+          {
+            "question": "Prokaryotes depend on ________ to obtain some materials and to get rid of wastes. ribosomes flagella cell division diffusion",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66446/index.cnxml"
+          },
+          {
+            "question": "Bacteria that lack fimbriae are less likely to ________. adhere to cell surfaces swim through bodily fluids synthesize proteins retain the ability to divide",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66446/index.cnxml"
+          },
+          {
+            "question": "Which of the following organisms is a prokaryote? amoeba influenza A virus charophyte algae E. coli",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66446/index.cnxml"
+          },
+          {
+            "question": "Antibiotics are medicines that are used to fight bacterial infections. These medicines kill prokaryotic cells without harming human cells. What part or parts of the bacterial cell do you think antibiotics target? Why?",
+            "answer": "The cell wall would be targeted by antibiotics as well as the bacteria’s ability to replicate. This would inhibit the bacteria’s ability to reproduce, and it would compromise its defense mechanisms.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66446/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1150,12 +1452,464 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Injecting a potassium solution into a person’s blood is lethal. Capital punishment and euthanasia utilize this method in their subjects. Why do you think a potassium solution injection is lethal?",
+            "answer": "Cells typically have a high concentration of potassium in the cytoplasm and are bathed in a high concentration of sodium. Injection of potassium dissipates this electrochemical gradient. In heart muscle, the sodium/potassium potential is responsible for transmitting the signal that causes the muscle to contract. When this potential is dissipated, the signal can’t be transmitted, and the heart stops beating. Potassium injections are also used to stop the heart from beating during surgery.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "If the pH outside the cell decreases, would you expect the amount of amino acids transported into the cell to increase or decrease?",
+            "answer": "A decrease in pH means an increase in positively charged H+ ions, and an increase in the electrical gradient across the membrane. The transport of amino acids into the cell will increase.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "Active transport must function continuously because __________. plasma membranes wear out not all membranes are amphiphilic facilitated transport opposes active transport diffusion is constantly moving solutes in opposite directions",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "How does the sodium-potassium pump make the interior of the cell negatively charged? by expelling anions by pulling in anions by expelling more cations than are taken in by taking in and expelling an equal number of cations",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "What is the combination of an electrical gradient and a concentration gradient called? potential gradient electrical potential concentration potential electrochemical gradient",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "Where does the cell get energy for active transport processes?",
+            "answer": "The cell harvests energy from ATP produced by its own metabolism to power active transport processes, such as the activity of pumps.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "How does the sodium-potassium pump contribute to the net negative charge of the interior of the cell?",
+            "answer": "The sodium-potassium pump forces out three (positive) Na+ ions for every two (positive) K+ ions it pumps in, thus the cell loses a positive charge at every cycle of the pump.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "Glucose from digested food enters intestinal epithelial cells by active transport. Why would intestinal cells use active transport when most body cells use facilitated diffusion?",
+            "answer": "Intestinal epithelial cells use active transport to fulfill their specific role as the cells that transfer glucose from the digested food to the bloodstream. Intestinal cells are exposed to an environment with fluctuating glucose levels. Immediately after eating, glucose in the gut lumen will be high, and could accumulate in intestinal cells by diffusion. However, when the gut lumen is empty, glucose levels are higher in the intestinal cells. If glucose moved by facilitated diffusion, this would cause glucose to flow back out of the intestinal cells and into the gut. Active transport proteins ensure that glucose moves into the intestinal cells, and cannot move back into the gut. It also ensures that glucose transport continues to occur even if high levels of glucose are already present in the intestinal cells. This maximizes the amount of energy the body can harvest from food.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "The sodium/calcium exchanger (NCX) transports sodium into and calcium out of cardiac muscle cells. Describe why this transporter is classified as secondary active transport.",
+            "answer": "The NCX moves sodium down its electrochemical gradient into the cell. Since sodium’s electrochemical gradient is created by the Na+/K+ pump, a transport pump that requires ATP hydrolysis to establish the gradient, the NCX is a secondary active transport process.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66375/index.cnxml"
+          },
+          {
+            "question": "What happens to the membrane of a vesicle after exocytosis? It leaves the cell. It is disassembled by the cell. It fuses with and becomes part of the plasma membrane. It is used again in another exocytosis event.",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "Which transport mechanism can bring whole cells into a cell? pinocytosis phagocytosis facilitated transport primary active transport",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "In what important way does receptor-mediated endocytosis differ from phagocytosis? It transports only small amounts of fluid. It does not involve the pinching off of membrane. It brings in only a specifically targeted substance. It brings substances into the cell, while phagocytosis removes substances.",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "Many viruses enter host cells through receptor-mediated endocytosis. What is an advantage of this entry strategy? The virus directly enters the cytoplasm of the cell. The virus is protected from recognition by white blood cells. The virus only enters its target host cell type. The virus can directly inject its genome into the cell’s nucleus.",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "Which of the following organelles relies on exocytosis to complete its function? Golgi apparatus vacuole mitochondria endoplasmic reticulum",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "Imagine a cell can perform exocytosis, but only minimal endocytosis. What would happen to the cell? The cell would secrete all its intracellular proteins. The plasma membrane would increase in size over time. The cell would stop expressing integral receptor proteins in its plasma membrane. The cell would lyse.",
+            "answer": "B",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "Why is it important that there are different types of proteins in plasma membranes for the transport of materials into and out of a cell?",
+            "answer": "The proteins allow a cell to select what compound will be transported, meeting the needs of the cell and not bringing in anything else.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "Why do ions have a difficult time getting through plasma membranes despite their small size?",
+            "answer": "Ions are charged, and consequently, they are hydrophilic and cannot associate with the lipid portion of the membrane. Ions must be transported by carrier proteins or ion channels.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66376/index.cnxml"
+          },
+          {
+            "question": "Energy is stored long-term in the bonds of _____ and used short-term to perform work from a(n) _____ molecule. ATP : glucose an anabolic molecule : catabolic molecule glucose : ATP a catabolic molecule : anabolic molecule",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66457/index.cnxml"
+          },
+          {
+            "question": "DNA replication involves unwinding two strands of parent DNA, copying each strand to synthesize complementary strands, and releasing the parent and daughter DNA. Which of the following accurately describes this process? This is an anabolic process. This is a catabolic process. This is both anabolic and catabolic. This is a metabolic process but is neither anabolic nor catabolic.",
+            "answer": "A",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66457/index.cnxml"
+          },
+          {
+            "question": "Does physical exercise involve anabolic and/or catabolic processes? Give evidence for your answer.",
+            "answer": "Physical exercise involves both anabolic and catabolic processes. Body cells break down sugars to provide ATP to do the work necessary for exercise, such as muscle contractions. This is catabolism. Muscle cells also must repair muscle tissue damaged by exercise by building new muscle. This is anabolism.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66457/index.cnxml"
+          },
+          {
+            "question": "Name two different cellular functions that require energy that parallel human energy-requiring functions.",
+            "answer": "Energy is required for cellular motion, through beating of cilia or flagella, as well as human motion, produced by muscle contraction. Cells also need energy to perform digestion, as humans require energy to digest food.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66457/index.cnxml"
+          },
+          {
+            "question": "Look at each of the processes, and decide if it is endergonic or exergonic. In each case, does enthalpy increase or decrease, and does entropy increase or decrease?",
+            "answer": "A compost pile decomposing is an exergonic process; enthalpy decreases (energy is released) and entropy increases (large molecules are broken down into smaller ones). A baby developing from a fertilized egg is an endergonic process; enthalpy increases (energy is absorbed) and entropy decreases. Sand art being destroyed is an exergonic process; there is no change in enthalpy, but entropy increases. A ball rolling downhill is an exergonic process; enthalpy decreases (energy is released), but there is no change in entropy.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66459/index.cnxml"
+          },
+          {
+            "question": "If no activation energy were required to break down sucrose (table sugar), would you be able to store it in a sugar bowl?",
+            "answer": "No. We can store chemical energy because of the need to overcome the barrier to its breakdown.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66459/index.cnxml"
+          },
+          {
+            "question": "Consider a pendulum swinging. Which type(s) of energy is/are associated with the pendulum in the following instances: i. the moment at which it completes one cycle, just before it begins to fall back towards the other end, ii. the moment that it is in the middle between the two ends, and iii. just before it reaches the end of one cycle (just before instant i.). i. potential and kinetic, ii. potential and kinetic, iii. kinetic i. potential, ii. potential and kinetic, iii. potential and kinetic i. potential, ii. kinetic, iii. potential and kinetic i. potential and kinetic, ii. kinetic iii. kinetic",
+            "answer": "C",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66459/index.cnxml"
+          },
+          {
+            "question": "Which of the following comparisons or contrasts between endergonic and exergonic reactions is false? Endergonic reactions have a positive ∆G and exergonic reactions have a negative ∆G. Endergonic reactions consume energy and exergonic reactions release energy. Both endergonic and exergonic reactions require a small amount of energy to overcome an activation barrier. Endergonic reactions take place slowly and exergonic reactions take place quickly.",
+            "answer": "D",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66459/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "If xenon has an atomic number of 54 and a mass number of 131, how many neutrons does it have? 77 27 100 108",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+      },
+      {
+        "question": "Explain why not all microbes are harmful.",
+        "answer": "Some microbes are beneficial. For instance, E. coli bacteria populate the human gut and help break down fiber in the diet. Some foods such as yogurt are formed by bacteria.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66446/index.cnxml"
+      },
+      {
+        "question": "Which of the following is the best way to judge the relative activation energies between two given chemical reactions? Compare the ∆G values between the two reactions. Compare their reaction rates. Compare their ideal environmental conditions. Compare the spontaneity between the two reactions.",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66459/index.cnxml"
+      },
+      {
+        "question": "Atoms that vary in the number of neutrons found in their nuclei are called ________. ions neutrons neutral atoms isotopes",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+      },
+      {
+        "question": "If the nucleolus were not able to carry out its function, what other cellular organelles would be affected?",
+        "answer": "Free ribosomes and rough endoplasmic reticulum (which contains ribosomes) would not be able to form.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "Explain in your own words the difference between a spontaneous reaction and one that occurs instantaneously, and what causes this difference.",
+        "answer": "A spontaneous reaction is one that has a negative ∆G and thus releases energy. However, a spontaneous reaction need not occur quickly or suddenly like an instantaneous reaction. It may occur over long periods due to a large energy of activation, which prevents the reaction from occurring quickly.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66459/index.cnxml"
+      },
+      {
+        "question": "Potassium has an atomic number of 19. What is its electron configuration? shells 1 and 2 are full, and shell 3 has nine electrons shells 1, 2 and 3 are full and shell 4 has three electrons shells 1, 2 and 3 are full and shell 4 has one electron shells 1, 2 and 3 are full and no other electrons are present",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+      },
+      {
+        "question": "Which of the following is surrounded by two phospholipid bilayers? the ribosomes the vesicles the cytoplasm the nucleoplasm",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "Describe the position of the transition state on a vertical energy scale, from low to high, relative to the position of the reactants and products, for both endergonic and exergonic reactions.",
+        "answer": "The transition state is always higher in energy than the reactants and the products of a reaction (therefore, above), regardless of whether the reaction is endergonic or exergonic.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66459/index.cnxml"
+      },
+      {
+        "question": "Which type of bond represents a weak chemical bond? hydrogen bond atomic bond covalent bond nonpolar covalent bond",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+      },
+      {
+        "question": "Peroxisomes got their name because hydrogen peroxide is: used in their detoxification reactions produced during their oxidation reactions incorporated into their membranes a cofactor for the organelles’ enzymes",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "Which of the following is not an example of an energy transformation? turning on a light switch solar panels at work formation of static electricity none of the above",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66461/index.cnxml"
+      },
+      {
+        "question": "What makes ionic bonds different from covalent bonds?",
+        "answer": "Ionic bonds are created between ions. The electrons are not shared between the atoms, but rather are associated more with one ion than the other. Ionic bonds are strong bonds, but are weaker than covalent bonds, meaning it takes less energy to break an ionic bond compared with a covalent one.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+      },
+      {
+        "question": "In plant cells, the function of the lysosomes is carried out by __________. vacuoles peroxisomes ribosomes nuclei",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "In each of the three systems, determine the state of entropy (low or high) when comparing the first and second: i. the instant that a perfume bottle is sprayed compared with 30 seconds later, ii. an old 1950s car compared with a brand new car, and iii. a living cell compared with a dead cell. i. low, ii. high, iii. low i. low, ii. high, iii. high i. high, ii. low, iii. high i. high, ii. low, iii. low",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66461/index.cnxml"
+      },
+      {
+        "question": "Why are hydrogen bonds and van der Waals interactions necessary for cells?",
+        "answer": "Hydrogen bonds and van der Waals interactions form weak associations between different molecules or within different regions of the same molecule. They provide the structure and shape necessary for proteins and DNA within cells so that they function properly.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66430/index.cnxml"
+      },
+      {
+        "question": "Which of the following is both in eukaryotic and prokaryotic cells? nucleus mitochondrion vacuole ribosomes",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "Imagine an elaborate ant farm with tunnels and passageways through the sand where ants live in a large community. Now imagine that an earthquake shook the ground and demolished the ant farm. In which of these two scenarios, before or after the earthquake, was the ant farm system in a state of higher or lower entropy?",
+        "answer": "The ant farm had lower entropy before the earthquake because it was a highly ordered system. After the earthquake, the system became much more disordered and had higher entropy.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66461/index.cnxml"
+      },
+      {
+        "question": "Which of the following statements is not true? Water is polar. Water stabilizes temperature. Water is essential for life. Water is the most abundant molecule in the Earth’s atmosphere.",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66434/index.cnxml"
+      },
+      {
+        "question": "Tay-Sachs disease is a genetic disorder that results in the destruction of neurons due to a buildup of sphingolipids in the cells. Which organelle is malfunctioning in Tay-Sachs? lysosome endoplasmic reticulum peroxisome mitochondria",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "Energy transfers take place constantly in everyday activities. Think of two scenarios: cooking on a stove and driving. Explain how the second law of thermodynamics applies to these two scenarios.",
+        "answer": "While cooking, food is heating up on the stove, but not all of the heat goes to cooking the food, some of it is lost as heat energy to the surrounding air, increasing entropy. While driving, cars burn gasoline to run the engine and move the car. This reaction is not completely efficient, as some energy during this process is lost as heat energy, which is why the hood and the components underneath it heat up while the engine is turned on. The tires also heat up because of friction with the pavement, which is additional energy loss. This energy transfer, like all others, also increases entropy.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66461/index.cnxml"
+      },
+      {
+        "question": "When acids are added to a solution, the pH should ________. decrease increase stay the same cannot tell without testing",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66434/index.cnxml"
+      },
+      {
+        "question": "You already know that ribosomes are abundant in red blood cells. In what other cells of the body would you find them in great abundance? Why?",
+        "answer": "Ribosomes are abundant in muscle cells as well because muscle cells are constructed of the proteins made by the ribosomes.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "One ATP molecule's hydrolysis releases 7.3 kcal/mol of energy (∆G = −7.3 kcal/mol of energy). If it takes 2.1 kcal/mol of energy to move one Na+ across the membrane (∆G = +2.1 kcal/mol of energy), how many sodium ions could one ATP molecule's hydrolysis move?",
+        "answer": "Three sodium ions could be moved by the hydrolysis of one ATP molecule. The ∆G of the coupled reaction must be negative. Movement of three sodium ions across the membrane will take 6.3 kcal of energy (2.1 kcal × 3 Na+ ions = 6.3 kcal). Hydrolysis of ATP provides 7.3 kcal of energy, more than enough to power this reaction. Movement of four sodium ions across the membrane, however, would require 8.4 kcal of energy, more than one ATP molecule can provide.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66462/index.cnxml"
+      },
+      {
+        "question": "We call a molecule that binds up excess hydrogen ions in a solution a(n) ________. acid isotope base donator",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66434/index.cnxml"
+      },
+      {
+        "question": "What are the structural and functional similarities and differences between mitochondria and chloroplasts?",
+        "answer": "Both are similar in that they are enveloped in a double membrane, both have an intermembrane space, and both make ATP. Both mitochondria and chloroplasts have DNA, and mitochondria have inner folds called cristae and a matrix, while chloroplasts have chlorophyll and accessory pigments in the thylakoids that form stacks (grana) and a stroma.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "The energy released by the hydrolysis of ATP is____ primarily stored between the alpha and beta phosphates equal to −57 kcal/mol harnessed as heat energy by the cell to perform work providing energy to coupled reactions",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66462/index.cnxml"
+      },
+      {
+        "question": "Which of the following statements is true? Acids and bases cannot mix together. Acids and bases will neutralize each other. Acids, but not bases, can change the pH of a solution. Acids donate hydroxide ions (OH–); bases donate hydrogen ions (H+).",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66434/index.cnxml"
+      },
+      {
+        "question": "Why are plasma membranes arranged as a bilayer rather than a monolayer?",
+        "answer": "The plasma membrane is a bilayer because the phospholipids that create it are amphiphilic (hydrophilic head, hydrophobic tail). If the plasma membrane was a monolayer, the hydrophobic tails of the phospholipids would be in direct contact with the inside of the cell. Since the cytoplasm is largely made of water, this interaction would not be stable, and would disrupt the plasma membrane of the cell as the tails were repulsed by the cytoplasm (in water, phospholipids spontaneously form spherical droplets with the hydrophilic heads facing outward to isolate the hydrophobic tails from the water). By having a bilayer, the hydrophilic heads are exposed to the aqueous cytoplasm and extracellular space, while the hydrophobic tails interact with each other in the middle of the membrane.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66449/index.cnxml"
+      },
+      {
+        "question": "Which of the following molecules is likely to have the most potential energy? sucrose ATP glucose ADP",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66462/index.cnxml"
+      },
+      {
+        "question": "Discuss how buffers help prevent drastic swings in pH.",
+        "answer": "Buffers absorb the free hydrogen ions and hydroxide ions that result from chemical reactions. Because they can bond these ions, they prevent increases or decreases in pH. An example of a buffer system is the bicarbonate system in the human body. This system is able to absorb hydrogen and hydroxide ions to prevent changes in pH and keep cells functioning properly.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66434/index.cnxml"
+      },
+      {
+        "question": "If a peripheral membrane protein were synthesized in the lumen (inside) of the ER, would it end up on the inside or outside of the plasma membrane?",
+        "answer": "It would end up on the outside. After the vesicle passes through the Golgi apparatus and fuses with the plasma membrane, it turns inside out.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66452/index.cnxml"
+      },
+      {
+        "question": "Do you think that the EA for ATP hydrolysis is relatively low or high? Explain your reasoning.",
+        "answer": "The activation energy for hydrolysis is very low. Not only is ATP hydrolysis an exergonic process with a large −∆G, but ATP is also a very unstable molecule that rapidly breaks down into ADP + Pi if not utilized quickly. This suggests a very low EA since it hydrolyzes so quickly.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66462/index.cnxml"
+      },
+      {
+        "question": "Why can some insects walk on water?",
+        "answer": "Some insects can walk on water, although they are heavier (denser) than water, because of the surface tension of water. Surface tension results from cohesion, or the attraction between water molecules at the surface of the body of water (the liquid-air/gas interface).",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66434/index.cnxml"
+      },
+      {
+        "question": "Which of the following is not a component of the endomembrane system? mitochondrion Golgi apparatus endoplasmic reticulum lysosome",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66452/index.cnxml"
+      },
+      {
+        "question": "Which of the following is not true about enzymes: They increase ∆G of reactions. They are usually made of amino acids. They lower the activation energy of chemical reactions. Each one is specific to the particular substrate(s) to which it binds.",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66463/index.cnxml"
+      },
+      {
+        "question": "Which of the following statements is false? Molecules with the formulas CH3CH2COOH and C3H6O2 could be structural isomers. Molecules must have a double bond to be cis-trans isomers. To be enantiomers, a molecule must have at least three different atoms or groups connected to a central carbon. To be enantiomers, a molecule must have at least four different atoms or groups connected to a central carbon.",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66436/index.cnxml"
+      },
+      {
+        "question": "The process by which a cell engulfs a foreign particle is known as: endosymbiosis phagocytosis hydrolysis membrane synthesis",
+        "answer": "B",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66452/index.cnxml"
+      },
+      {
+        "question": "An allosteric inhibitor does which of the following? Binds to an enzyme away from the active site and changes the conformation of the active site, increasing its affinity for substrate binding. Binds to the active site and blocks it from binding substrate. Binds to an enzyme away from the active site and changes the conformation of the active site, decreasing its affinity for the substrate. Binds directly to the active site and mimics the substrate.",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66463/index.cnxml"
+      },
+      {
+        "question": "Each carbon atom can bond with as many as________ other atom(s) or molecule(s). one two six four",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66436/index.cnxml"
+      },
+      {
+        "question": "Which of the following is most likely to have the greatest concentration of smooth endoplasmic reticulum? a cell that secretes enzymes a cell that destroys pathogens a cell that makes steroid hormones a cell that engages in photosynthesis",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66452/index.cnxml"
+      },
+      {
+        "question": "Which of the following analogies best describes the induced-fit model of enzyme-substrate binding? a hug between two people a key fitting into a lock a square peg fitting through the square hole and a round peg fitting through the round hole of a children’s toy the fitting together of two jigsaw puzzle pieces",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66463/index.cnxml"
+      },
+      {
+        "question": "Which of the following is not a functional group that can bond with carbon? sodium hydroxyl phosphate carbonyl",
+        "answer": "A",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66436/index.cnxml"
+      },
+      {
+        "question": "Which of the following sequences correctly lists in order the steps involved in the incorporation of a proteinaceous molecule within a cell? protein synthesis of the protein on the ribosome; modification in the Golgi apparatus; packaging in the endoplasmic reticulum; tagging in the vesicle synthesis of the protein on the lysosome; tagging in the Golgi; packaging in the vesicle; distribution in the endoplasmic reticulum synthesis of the protein on the ribosome; modification in the endoplasmic reticulum; tagging in the Golgi; distribution via the vesicle synthesis of the protein on the lysosome; packaging in the vesicle; distribution via the Golgi; tagging in the endoplasmic reticulum",
+        "answer": "C",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66452/index.cnxml"
+      },
+      {
+        "question": "With regard to enzymes, why are vitamins necessary for good health? Give examples.",
+        "answer": "Most vitamins and minerals act as coenzymes and cofactors for enzyme action. Many enzymes require the binding of certain cofactors or coenzymes to be able to catalyze their reactions. Since enzymes catalyze many important reactions, it is critical to obtain sufficient vitamins and minerals from the diet and from supplements. Vitamin C (ascorbic acid) is a coenzyme necessary for the action of enzymes that build collagen, an important protein component of connective tissue throughout the body. Magnesium ion (Mg++) is an important cofactor that is necessary for the enzyme pyruvate dehydrogenase to catalyze part of the pathway that breaks down sugar to produce energy. Vitamins cannot be produced in the human body and therefore must be obtained in the diet.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66463/index.cnxml"
+      },
+      {
+        "question": "What property of carbon makes it essential for organic life?",
+        "answer": "Carbon is unique and found in all living things because it can form up to four covalent bonds between atoms or molecules. These can be nonpolar or polar covalent bonds, and they allow for the formation of long chains of carbon molecules that combine to form proteins and DNA.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66436/index.cnxml"
+      },
+      {
+        "question": "Congenital disorders of glycosylation are a growing class of rare diseases. Which organelle would be most commonly involved in the glycoprotein disorder portion of the group? RER ribosomes endosomes Golgi apparatus",
+        "answer": "D",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66452/index.cnxml"
+      },
+      {
+        "question": "Explain in your own words how enzyme feedback inhibition benefits a cell.",
+        "answer": "Feedback inhibition allows cells to control the amounts of metabolic products produced. If there is too much of a particular product relative to the cell’s needs, feedback inhibition effectively causes the cell to decrease production of that particular product. In general, this reduces the production of superfluous products and conserves energy, maximizing energy efficiency.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66463/index.cnxml"
+      },
+      {
+        "question": "Compare and contrast saturated and unsaturated triglycerides.",
+        "answer": "Saturated triglycerides contain no double bonds between carbon atoms; they are usually solid at room temperature. Unsaturated triglycerides contain at least one double bond between carbon atoms and are usually liquid at room temperature.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66436/index.cnxml"
+      },
+      {
+        "question": "In the context of cell biology, what do we mean by form follows function? What are at least two examples of this concept?",
+        "answer": "“Form follows function” refers to the idea that the function of a body part dictates the form of that body part. As an example, compare your arm to a bat’s wing. While the bones of the two correspond, the parts serve different functions in each organism and their forms have adapted to follow that function.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-biology-bundle/blob/main/modules/m66452/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Biology (SS1)"

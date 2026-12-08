@@ -1,9 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import "./admin.css";
 
-type Tab = "dashboard" | "courses" | "content" | "students" | "feedback";
+type Tab = "dashboard" | "courses" | "content" | "students" | "feedback" | "chat";
 type Notice = { ok?: string; err?: string };
 
 type Course = {
@@ -52,12 +53,39 @@ type FeedbackData = {
   items: FeedbackItem[];
 };
 
+type ChatConversation = {
+  conversation_id: string;
+  course_id: string;
+  course_title: string;
+  messages: { role: "user" | "assistant"; content: string }[];
+  created_at: string;
+  updated_at: string;
+};
+
 type DashboardStats = {
   totalStudents: number;
   activeCourses: number;
   pendingFeedback: number;
   totalEnrollments: number;
 };
+
+function AdminLoadingSkeleton({ label, columns = 1 }: { label: string; columns?: number }) {
+  return (
+    <div className="adminLoadingSkeleton" role="status" aria-label={label} aria-busy="true">
+      {Array.from({ length: 3 }, (_, row) => (
+        <div
+          className="adminLoadingSkeletonRow"
+          key={row}
+          style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}
+        >
+          {Array.from({ length: columns }, (_, column) => (
+            <span className="adminLoadingSkeletonCell shimmer-skeleton" key={column} />
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
 
 async function api<T>(url: string, opts?: RequestInit): Promise<T> {
   const response = await fetch(url, { ...opts, cache: "no-store" });
@@ -251,6 +279,7 @@ function Courses() {
                 </tr>
               );
             })}
+            {loading && !filteredRows.length && <tr><td colSpan={7}><AdminLoadingSkeleton label="Loading courses" columns={7} /></td></tr>}
             {!loading && !filteredRows.length && <tr><td colSpan={7}>{query ? "No courses match this search." : "No courses available."}</td></tr>}
           </tbody>
         </table>
@@ -364,7 +393,7 @@ function Content() {
               </tr>
             ))}
             {!loading && !rows.length && <tr><td colSpan={6}>{query ? "No materials match this search." : "No course materials uploaded yet."}</td></tr>}
-            {loading && <tr><td colSpan={6}>Loading course materials…</td></tr>}
+            {loading && !rows.length && <tr><td colSpan={6}><AdminLoadingSkeleton label="Loading course materials" columns={6} /></td></tr>}
           </tbody>
         </table>
       </div>
@@ -444,7 +473,7 @@ function Students() {
               </tr>
             ))}
             {!loading && !rows.length && <tr><td colSpan={6}>{query ? "No students match this search." : "No student accounts found."}</td></tr>}
-            {loading && <tr><td colSpan={6}>Loading students…</td></tr>}
+            {loading && !rows.length && <tr><td colSpan={6}><AdminLoadingSkeleton label="Loading students" columns={6} /></td></tr>}
           </tbody>
         </table>
       </div>
@@ -522,7 +551,113 @@ function Feedback() {
           </table>
         </div>
       </>}
-      {loading && !data && <p>Loading feedback…</p>}
+      {loading && !data && <AdminLoadingSkeleton label="Loading feedback" />}
+    </div>
+  );
+}
+
+function ChatConversations() {
+  const [rows, setRows] = useState<ChatConversation[]>([]);
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(true);
+  const [deletingId, setDeletingId] = useState("");
+
+  const load = useCallback(async () => {
+    setLoading(true);
+    setError("");
+    try {
+      setRows(await api<ChatConversation[]>("/api/admin/chat-conversations"));
+    } catch (reason) {
+      setError((reason as Error).message);
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+
+    async function loadInitialConversations() {
+      try {
+        const conversations = await api<ChatConversation[]>("/api/admin/chat-conversations");
+        if (active) setRows(conversations);
+      } catch (reason) {
+        if (active) setError((reason as Error).message);
+      } finally {
+        if (active) setLoading(false);
+      }
+    }
+
+    void loadInitialConversations();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  async function removeConversation(conversation: ChatConversation) {
+    if (!window.confirm(`Delete conversation ${conversation.conversation_id.slice(0, 8)}? This cannot be undone.`)) {
+      return;
+    }
+
+    setDeletingId(conversation.conversation_id);
+    setError("");
+    try {
+      await api(
+        `/api/admin/chat-conversations/${encodeURIComponent(conversation.conversation_id)}`,
+        { method: "DELETE" },
+      );
+      setRows((current) => current.filter((row) =>
+        row.conversation_id !== conversation.conversation_id,
+      ));
+    } catch (reason) {
+      setError((reason as Error).message);
+    } finally {
+      setDeletingId("");
+    }
+  }
+
+  return (
+    <div className="panel">
+      <div className="panelHeader panelHeaderRow">
+        <div><span className="sectionEyebrow">ASSISTANT HISTORY</span><h2>Chat conversations</h2></div>
+        <button className="btn grey" type="button" onClick={() => void load()} disabled={loading}>
+          {loading ? "Loading…" : "Refresh"}
+        </button>
+      </div>
+      <p className="chatHistoryNotice">Conversation content is visible to admins, identified only by anonymous IDs, and retained until an admin deletes it.</p>
+      {error && <ErrorNotice message={error} />}
+      {loading && !rows.length ? <AdminLoadingSkeleton label="Loading conversations" /> : null}
+      {!loading && rows.length === 0 ? <p>No conversations have been saved yet.</p> : null}
+      <div className="chatConversationList">
+        {rows.map((conversation) => (
+          <article className="chatConversation" key={conversation.conversation_id}>
+            <header>
+              <div>
+                <h3>{conversation.course_title}</h3>
+                <small>
+                  Anonymous · {conversation.conversation_id.slice(0, 8)} · {formatDate(conversation.updated_at)}
+                </small>
+              </div>
+              <button
+                className="btn red"
+                type="button"
+                disabled={deletingId === conversation.conversation_id}
+                onClick={() => void removeConversation(conversation)}
+              >
+                {deletingId === conversation.conversation_id ? "Deleting…" : "Delete"}
+              </button>
+            </header>
+            <ol>
+              {conversation.messages.map((message, index) => (
+                <li className={message.role} key={`${conversation.conversation_id}-${index}`}>
+                  <strong>{message.role === "user" ? "Learner" : "School Note"}</strong>
+                  <p>{message.content}</p>
+                </li>
+              ))}
+            </ol>
+          </article>
+        ))}
+      </div>
     </div>
   );
 }
@@ -533,11 +668,73 @@ const TABS: { id: Tab; label: string }[] = [
   { id: "content", label: "Learning materials" },
   { id: "students", label: "Students" },
   { id: "feedback", label: "Feedback" },
+  { id: "chat", label: "Chat conversations" },
 ];
 
 export default function AdminPage() {
   const [tab, setTab] = useState<Tab>("dashboard");
+  const [access, setAccess] = useState<"checking" | "allowed" | "error">("checking");
+  const [accessError, setAccessError] = useState("");
+  const [logoutError, setLogoutError] = useState("");
   const title = TABS.find((item) => item.id === tab)?.label ?? "Dashboard";
+
+  useEffect(() => {
+    let active = true;
+
+    async function checkAdminAccess() {
+      try {
+        const response = await fetch("/api/auth/me", { cache: "no-store" });
+        if (response.status === 401) {
+          window.location.replace("/admin/login");
+          return;
+        }
+        if (!response.ok) {
+          throw new Error("Could not verify the administrator session.");
+        }
+
+        const payload = await response.json() as {
+          user?: { role?: string };
+        };
+        if (payload.user?.role !== "admin") {
+          await fetch("/api/auth/logout", { method: "POST" });
+          window.location.replace("/admin/login");
+          return;
+        }
+        if (active) setAccess("allowed");
+      } catch (reason) {
+        if (!active) return;
+        setAccessError(reason instanceof Error ? reason.message : "Could not verify the administrator session.");
+        setAccess("error");
+      }
+    }
+
+    void checkAdminAccess();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  async function logOut() {
+    setLogoutError("");
+    try {
+      await api("/api/auth/logout", { method: "POST" });
+      window.location.replace("/admin/login");
+    } catch (reason) {
+      setLogoutError((reason as Error).message);
+    }
+  }
+
+  if (access === "checking") {
+    return <main className="adm authChecking">Checking administrator access…</main>;
+  }
+  if (access === "error") {
+    return (
+      <main className="adm authChecking">
+        <p>{accessError}</p>
+        <a href="/admin/login" className="headerAction">Admin sign in</a>
+      </main>
+    );
+  }
 
   return (
     <div className="adm shell">
@@ -558,13 +755,19 @@ export default function AdminPage() {
       <main className="dashboardMain">
         <header className="topBar">
           <div><span className="eyebrow">Course administration</span><h1>{title}</h1></div>
-          <a href="/courses" className="headerAction">View learner portal</a>
+          <div className="adminHeaderActions">
+            <Link href="/assistant" className="headerAction">Study assistant</Link>
+            <Link href="/courses" className="headerAction">View learner portal</Link>
+            <button type="button" className="headerAction" onClick={() => void logOut()}>Log out</button>
+          </div>
         </header>
+        {logoutError && <ErrorNotice message={logoutError} />}
         {tab === "dashboard" && <Dashboard onNavigate={setTab} />}
         {tab === "courses" && <Courses />}
         {tab === "content" && <Content />}
         {tab === "students" && <Students />}
         {tab === "feedback" && <Feedback />}
+        {tab === "chat" && <ChatConversations />}
       </main>
     </div>
   );

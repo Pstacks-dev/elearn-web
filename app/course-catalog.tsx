@@ -3,11 +3,11 @@
 import Link from "next/link";
 import {
   Atom, ArrowRight, BookOpen, Calculator, Compass, GraduationCap,
-  HeartPulse, Landmark, LoaderCircle, Search, SlidersHorizontal, type LucideIcon,
+  HeartPulse, Landmark, Search, SlidersHorizontal, type LucideIcon,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { CourseSummary } from "@/lib/course-types";
-import { getCourseImage } from "@/lib/course-images";
+import { getCourseImage, getCourseImageAlt } from "@/lib/course-images";
 import styles from "./course-catalog.module.css";
 
 type CatalogState = "loading" | "ready" | "error";
@@ -96,7 +96,7 @@ function isSecondaryCourse(course: CourseSummary) {
 }
 
 function getCourseBanner(course: CourseSummary) {
-  return getCourseImage(course.title, course.subject, course.thumbnailUrl);
+  return getCourseImage(course.title, course.subject);
 }
 
 export default function CourseCatalog() {
@@ -214,7 +214,7 @@ export default function CourseCatalog() {
           <Link href="/feedback">Feedback</Link>
           <Link href="/courses">All courses <ArrowRight size={14} strokeWidth={2} /></Link>
         </nav>
-        <Link href="/admin" className={styles.headerNote}>Teaching hub</Link>
+        <Link href="/admin/login" className={styles.headerNote}>Teaching hub</Link>
       </header>
 
       <section className={styles.intro} aria-labelledby="catalog-title">
@@ -284,11 +284,19 @@ export default function CourseCatalog() {
       </div>
 
       {state === "loading" ? (
-        <section className={styles.loadingState} role="status" aria-live="polite">
-          <LoaderCircle size={22} strokeWidth={1.8} aria-hidden="true" />
-          <span>Loading courses…</span>
+        <section className={styles.loadingState} role="status" aria-label="Loading courses" aria-busy="true">
           <div className={styles.skeletonGrid} aria-hidden="true">
-            {[0, 1, 2, 3, 4, 5].map((item) => <div className={styles.skeleton} key={item} />)}
+            {[0, 1, 2, 3, 4, 5].map((item) => (
+              <article className={styles.skeletonCard} key={item}>
+                <span className={`${styles.skeletonArtwork} shimmer-skeleton`} />
+                <div className={styles.skeletonDetails}>
+                  <span className={`${styles.skeletonTag} shimmer-skeleton`} />
+                  <span className={`${styles.skeletonTitle} shimmer-skeleton`} />
+                  <span className={`${styles.skeletonLine} shimmer-skeleton`} />
+                  <span className={`${styles.skeletonLine} shimmer-skeleton`} />
+                </div>
+              </article>
+            ))}
           </div>
         </section>
       ) : null}
@@ -334,7 +342,7 @@ export default function CourseCatalog() {
                 <div className={styles.courseArtwork}>
                   <img
                     src={getCourseBanner(course)}
-                    alt=""
+                    alt={getCourseImageAlt(course.title, course.subject)}
                     loading={index > 5 ? "lazy" : "eager"}
                   />
                   <span>{course.subject}</span>

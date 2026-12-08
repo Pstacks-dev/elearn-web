@@ -91,7 +91,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Nigerian digital newspaper and magazine?",
+            "options": [
+              "This new state",
+              "Kaduna State",
+              "Kano State",
+              "The Herald"
+            ],
+            "answer": "The Herald",
+            "source_url": "https://simple.wikipedia.org/wiki/The_Herald_(Nigeria)"
+          },
+          {
+            "question": "Which of the following best describes The Nigeria Police Force?",
+            "options": [
+              "main language in the state and in most parts of northern Nigeria",
+              "industrial center of northern Nigeria",
+              "most populous country in Africa and the eighth most populous country in the world with a population of over 140 million",
+              "principal law enforcement and the lead security agency in Nigeria"
+            ],
+            "answer": "principal law enforcement and the lead security agency in Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria_Police_Force"
+          },
+          {
+            "question": "What is The Nigeria Police Force?",
+            "options": [
+              "successor of what was called the 'Northern Region of Nigeria'",
+              "principal law enforcement and the lead security agency in Nigeria",
+              "member of the People's Democratic Party (PDP), which ruled Nigeria between May 1999 and May 2015",
+              "very large organisation consisting of 36 State commands and Federal Capital Territory (FCT) grouped into 17 zones and 8 administrative organs"
+            ],
+            "answer": "very large organisation consisting of 36 State commands and Federal Capital Territory (FCT) grouped into 17 zones and 8 administrative organs",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria_Police_Force"
+          },
+          {
+            "question": "Which term is best described as main language in the state and in most parts of northern Nigeria?",
+            "options": [
+              "Kano State",
+              "Nigeria",
+              "The major Muslim festivals",
+              "The Hausa language"
+            ],
+            "answer": "The Hausa language",
+            "source_url": "https://simple.wikipedia.org/wiki/Kano_State"
+          },
+          {
+            "question": "Which of the following best describes Kano State?",
+            "options": [
+              "principal law enforcement and the lead security agency in Nigeria",
+              "major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chili peppers",
+              "federal constitutional republic comprising thirty-six states and one Federal Capital Territory",
+              "most populous country in Africa and the eighth most populous country in the world with a population of over 140 million"
+            ],
+            "answer": "major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chili peppers",
+            "source_url": "https://simple.wikipedia.org/wiki/Kano_State"
+          }
+        ]
       }
     },
     {
@@ -179,7 +235,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as successor of what was called the 'Northern Region of Nigeria'?",
+            "options": [
+              "The Hausa language",
+              "This new state",
+              "Kano State",
+              "Nigeria"
+            ],
+            "answer": "This new state",
+            "source_url": "https://simple.wikipedia.org/wiki/Kaduna_State"
+          },
+          {
+            "question": "Which of the following best describes The major Muslim festivals?",
+            "options": [
+              "successor of what was called the 'Northern Region of Nigeria'",
+              "very large organisation consisting of 36 State commands and Federal Capital Territory (FCT) grouped into 17 zones and 8 administrative organs",
+              "\"Salah\", celebrations of \"Id EI Fitri\" and \"Id EI Kabir\"",
+              "member of the Ijaw ethnic group"
+            ],
+            "answer": "\"Salah\", celebrations of \"Id EI Fitri\" and \"Id EI Kabir\"",
+            "source_url": "https://simple.wikipedia.org/wiki/Kaduna_State"
+          },
+          {
+            "question": "What is Kaduna State?",
+            "options": [
+              "industrial center of northern Nigeria",
+              "Nigerian digital newspaper and magazine",
+              "member of the Ijaw ethnic group",
+              "principal law enforcement and the lead security agency in Nigeria"
+            ],
+            "answer": "industrial center of northern Nigeria",
+            "source_url": "https://simple.wikipedia.org/wiki/Kaduna_State"
+          },
+          {
+            "question": "Which term is best described as federal constitutional republic comprising thirty-six states and one Federal Capital Territory?",
+            "options": [
+              "Jonathan",
+              "The Herald",
+              "Kaduna State",
+              "Nigeria"
+            ],
+            "answer": "Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Outline_of_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Nigeria?",
+            "options": [
+              "most populous country in Africa and the eighth most populous country in the world with a population of over 140 million",
+              "successor of what was called the 'Northern Region of Nigeria'",
+              "major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chili peppers",
+              "member of the Ijaw ethnic group"
+            ],
+            "answer": "most populous country in Africa and the eighth most populous country in the world with a population of over 140 million",
+            "source_url": "https://en.wikipedia.org/wiki/Outline_of_Nigeria"
+          }
+        ]
       }
     },
     {
@@ -267,7 +379,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as member of the People's Democratic Party (PDP), which ruled Nigeria between May 1999 and May 2015?",
+            "options": [
+              "Kaduna State",
+              "Jonathan",
+              "The Nigeria Police Force",
+              "The Hausa language"
+            ],
+            "answer": "Jonathan",
+            "source_url": "https://simple.wikipedia.org/wiki/Goodluck_Jonathan"
+          },
+          {
+            "question": "Which of the following best describes Jonathan?",
+            "options": [
+              "main language in the state and in most parts of northern Nigeria",
+              "member of the Ijaw ethnic group",
+              "successor of what was called the 'Northern Region of Nigeria'",
+              "federal constitutional republic comprising thirty-six states and one Federal Capital Territory"
+            ],
+            "answer": "member of the Ijaw ethnic group",
+            "source_url": "https://simple.wikipedia.org/wiki/Goodluck_Jonathan"
+          }
+        ]
       }
     }
   ],

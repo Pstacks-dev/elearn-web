@@ -483,7 +483,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "A friend tells you they have learned about a new law of nature. What can you know about the information even before your friend describes the law? How would the information be different if your friend told you they had learned about a scientific theory rather than a law?",
+            "answer": "Without knowing the details of the law, you can still infer that the information your friend has learned conforms to the requirements of all laws of nature: it will be a concise description of the universe around us; a statement of the underlying rules that all natural processes follow. If the information had been a theory, you would be able to infer that the information will be a large-scale, broadly applicable generalization.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42092/index.cnxml"
+          },
+          {
+            "question": "Some hummingbirds beat their wings more than 50 times per second. A scientist is measuring the time it takes for a hummingbird to beat its wings once. Which fundamental unit should the scientist use to describe the measurement? Which factor of 10 is the scientist likely to use to describe the motion precisely? Identify the metric prefix that corresponds to this factor of 10.",
+            "answer": "The scientist will measure the time between each movement using the fundamental unit of seconds. Because the wings beat so fast, the scientist will probably need to measure in milliseconds, or 10−3 seconds. (50 beats per second corresponds to 20 milliseconds per beat.)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42091/index.cnxml"
+          },
+          {
+            "question": "One cubic centimeter is equal to one milliliter. What does this tell you about the different units in the SI metric system?",
+            "answer": "The fundamental unit of length (meter) is probably used to create the derived unit of volume (liter). The measure of a milliliter is dependent on the measure of a centimeter.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42091/index.cnxml"
+          },
+          {
+            "question": "The speed limit on some interstate highways is roughly 100 km/h. (a) What is this in meters per second? (b) How many miles per hour is this?",
+            "answer": "(a) 27 . 8 m/s (b) 62.1 mph",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42091/index.cnxml"
+          },
+          {
+            "question": "Show that 1.0 m/s=3.6 km/h. Hint: Show the explicit steps involved in converting 1.0 m/s=3.6 km/h.",
+            "answer": "1.0 m s = 1 . 0 m s × 3600 s 1 hr × 1 km 1000 m =3.6 km/h.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42091/index.cnxml"
+          },
+          {
+            "question": "Soccer fields vary in size. A large soccer field is 115 m long and 85 m wide. What are its dimensions in feet and inches? (Assume that 1 meter equals 3.281 feet.)",
+            "answer": "length: 377 ft; 4.53×103 in. width: 280 ft; 3.3×103 in.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42091/index.cnxml"
+          },
+          {
+            "question": "Mount Everest, at 29,028 feet, is the tallest mountain on the Earth. What is its height in kilometers? (Assume that 1 kilometer equals 3,281 feet.)",
+            "answer": "8 . 847 km",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42091/index.cnxml"
+          },
+          {
+            "question": "Tectonic plates are large segments of the Earth’s crust that move slowly. Suppose that one such plate has an average speed of 4.0 cm/year. (a) What distance does it move in 1 s at this speed? (b) What is its speed in kilometers per million years?",
+            "answer": "(a) 1.3×10−9 m(b) 40 km/My",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42091/index.cnxml"
+          },
+          {
+            "question": "A high school track coach has just purchased a new stopwatch. The stopwatch manual states that the stopwatch has an uncertainty of ±0.05 s. The team's top sprinter clocked a 100 meter sprint at 12.04 seconds last week and at 11.96 seconds this week. Can we conclude that this week's time was faster?",
+            "answer": "No, the uncertainty in the stopwatch is too great to effectively differentiate between the sprint times.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "Determine the number of significant figures in the following measurements: 0.0009 15,450.0 6 × 10 3 87.990 30.42",
+            "answer": "(a) 1; the zeros in this number are placekeepers that indicate the decimal point (b) 6; here, the zeros indicate that a measurement was made to the 0.1 decimal point, so the zeros are significant (c) 1; the value 103 signifies the decimal place, not the number of measured values (d) 5; the final zero indicates that a measurement was made to the 0.001 decimal point, so it is significant (e) 4; any zeros located in between significant figures in a number are also significant",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "Perform the following calculations and express your answer using the correct number of significant digits. (a) A woman has three bags: two of the bags weigh 13.5 pounds each, and one bag weighs of 10.2 pounds. What is the total weight of the bags? (b) The force F on an object is equal to its mass m multiplied by its acceleration a. If a wagon with mass 55 kg accelerates at a rate of 0.0255 m/s2, what is the force on the wagon? (The unit of force is called the newton, and it is expressed with the symbol N.)",
+            "answer": "(a) 37.2 pounds; Because the number of bags is an exact value, it is not considered in the significant figures.(b) 1.4 N; Because the value 55 kg has only two significant figures, the final value must also contain two significant figures.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "Suppose that your bathroom scale reads your mass as 65 kg with a 3% uncertainty. What is the uncertainty in your mass (in kilograms)?",
+            "answer": "2 kg",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "(a) A car speedometer has a 5.0% uncertainty. What is the range of possible speeds when it reads 90km/h? (b) Convert this range to miles per hour. 1 km=0.6214 mi",
+            "answer": "(a) 85 to 95 km/h (b) 53 to 59 mi/h",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "(a) Suppose that a person has an average heart rate of 72.0 beats/min. How many beats do they have in 2.0 y? (b) In 2.00 y? (c) In 2.000 y?",
+            "answer": "(a) 7 . 6 × 10 7 beats (b) 7 . 57 × 10 7 beats (c) 7 . 57 × 10 7 beats",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "State how many significant figures are proper in the results of the following calculations: (a) 106.798.2/46.2101.01 (b) 18.72 (c) 1.60×10−193712.",
+            "answer": "(a) 3 (b) 3 (c) 3",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "(a) If your speedometer has an uncertainty of 2.0km/h at a speed of 90km/h, what is the percent uncertainty? (b) If it has the same percent uncertainty when it reads 60 km/h, what is the range of speeds you could be going?",
+            "answer": "(a) 2.2%(b) 59 to 61 km/h",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "A person measures their heart rate by counting the number of beats in 30s. If 40±1 beats are counted in 30.0±0.5s, what is the heart rate and its uncertainty in beats per minute?",
+            "answer": "80 ± 3 beats/min",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "If a marathon runner averages 9.5 mi/h, how long does it take him or her to run a 26.22-mi marathon?",
+            "answer": "2 . 8 h",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "The sides of a small rectangular box are measured to be 1.80±0.01cm, 2.05±0.02cm, and 3.1±0.1cm long. Calculate its volume and uncertainty in cubic centimeters.",
+            "answer": "11.4±0.6cm3",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "The length and width of a rectangular room are measured to be 3.955±0.005m and 3.050±0.005 m. Calculate the area of the room and its uncertainty in square meters.",
+            "answer": "12 . 06 ± 0 . 04 m 2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42120/index.cnxml"
+          },
+          {
+            "question": "Using mental math and your understanding of fundamental units, approximate the area of a regulation basketball court. Describe the process you used to arrive at your final approximation.",
+            "answer": "An average male is about two meters tall. It would take approximately 15 males laid out end to end to cover the length, and about 7 to cover the width. That gives an approximate area of 420 m2.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42121/index.cnxml"
+          },
+          {
+            "question": "How many heartbeats are there in a lifetime?",
+            "answer": "Sample answer: 2×109 heartbeats",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42121/index.cnxml"
+          },
+          {
+            "question": "How many times longer than the mean life of an extremely unstable atomic nucleus is the lifetime of a human? (Hint: The lifetime of an unstable atomic nucleus is on the order of 10−22 s.)",
+            "answer": "Sample answer: 2×1031 if an average human lifetime is taken to be about 70 years.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42121/index.cnxml"
+          },
+          {
+            "question": "Approximately how many atoms thick is a cell membrane, assuming all atoms there average about twice the size of a hydrogen atom?",
+            "answer": "Sample answer: 50 atoms",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42121/index.cnxml"
+          },
+          {
+            "question": "(a) Calculate the number of cells in a hummingbird assuming the mass of an average cell is ten times the mass of a bacterium. (b) Making the same assumption, how many cells are there in a human?",
+            "answer": "Sample answers: (a) 1012 cells/hummingbird (b) 1016 cells/human",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42121/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1221,7 +1372,158 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "An airplane lands on a runway traveling east. Describe its acceleration.",
+            "answer": "If we take east to be positive, then the airplane has negative acceleration, as it is accelerating toward the west. It is also decelerating: its acceleration is opposite in direction to its velocity.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42100/index.cnxml"
+          },
+          {
+            "question": "Push a book across a table and observe it slow to a stop. Draw graphs showing the book's position vs. time and velocity vs. time if the direction of its motion is considered positive. Draw graphs showing the book's position vs. time and velocity vs. time if the direction of its motion is considered negative.",
+            "answer": "The position vs. time graph should be represented with a positively sloped line whose slope steadily decreases to zero. The y-intercept of the graph may be any value. The line on the velocity vs. time graph should have a positive y-intercept and a negative slope. Because the final velocity of the book is zero, the line should finish on the x-axis. The position vs. time graph should be represented with a negatively sloped line whose slope steadily decreases to zero. The y-intercept of the graph may be any value. The line on the velocity vs. time graph should have a negative y-intercept and a positive slope. Because the final velocity of the book is zero, the line should finish on the x-axis.]",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42100/index.cnxml"
+          },
+          {
+            "question": "A cheetah can accelerate from rest to a speed of 30.0 m/s in 7.00 s. What is its acceleration?",
+            "answer": "4 . 29 m/s 2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42100/index.cnxml"
+          },
+          {
+            "question": "A commuter backs her car out of her garage with an acceleration of 1.40 m/s2. (a) How long does it take her to reach a speed of 2.00 m/s? (b) If she then brakes to a stop in 0.800 s, what is her deceleration?",
+            "answer": "(a) 1.43 s(b) −2.50m/s2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42100/index.cnxml"
+          },
+          {
+            "question": "A rocket accelerates at a rate of 20 m/s2 during launch. How long does it take the rocket to reach a velocity of 400 m/s?",
+            "answer": "To answer this, choose an equation that allows you to solve for time t, given only a, v0, and v. v = v 0 + at Rearrange to solve for t. t = v − v 0 a = 400 m/s − 0 m/s 20 m/s 2 = 20 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "An Olympic-class sprinter starts a race with an acceleration of 4.50 m/s2. (a) What is her speed 2.40 s later? (b) Sketch a graph of her position vs. time for this period.",
+            "answer": "(a) 10.8m/s(b)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "A well-thrown ball is caught in a well-padded mitt. If the deceleration of the ball is 2.10×104 m/s2, and 1.85 ms (1 ms=10−3 s) elapses from the time the ball first touches the mitt until it stops, what was the initial velocity of the ball?",
+            "answer": "38.9 m/s (about 87 miles per hour)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "(a) A light-rail commuter train accelerates at a rate of 1.35 m/s2. How long does it take to reach its top speed of 80.0 km/h, starting from rest? (b) The same train ordinarily decelerates at a rate of 1.65 m/s2. How long does it take to come to a stop from its top speed? (c) In emergencies the train can decelerate more rapidly, coming to rest from 80.0 km/h in 8.30 s. What is its emergency deceleration in m/s2?",
+            "answer": "(a) 16.5 s (b) 13.5 s (c) −2.68 m/s2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "At the end of a race, a runner decelerates from a velocity of 9.00 m/s at a rate of 2.00 m/s2. (a) How far does she travel in the next 5.00 s? (b) What is her final velocity? (c) Evaluate the result. Does it make sense?",
+            "answer": "(a) 20.0 m (b) −1.00 m/s(c) This result does not really make sense. If the runner starts at 9.00 m/s and decelerates at 2.00 m/s2, then she will have stopped after 4.50 s. If she continues to decelerate, she will be running backwards.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "In a slap shot, a hockey player accelerates the puck from a velocity of 8.00 m/s to 40.0 m/s in the same direction. If this shot takes 3.33×10−2 s, calculate the distance over which the puck accelerates.",
+            "answer": "0 . 799 m",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "Freight trains can produce only relatively small accelerations and decelerations. (a) What is the final velocity of a freight train that accelerates at a rate of 0.0500 m/s2 for 8.00 min, starting with an initial velocity of 4.00 m/s? (b) If the train can slow down at a rate of 0.550 m/s2, how long will it take to come to a stop from this velocity? (c) How far will it travel in each case?",
+            "answer": "(a) 28.0 m/s (b) 50.9 s (c) 7.68 km to accelerate and 713 m to decelerate",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "A swan on a lake gets airborne by flapping its wings and running on top of the water. (a) If the swan must reach a velocity of 6.00 m/s to take off and it accelerates from rest at an average rate of 0.350 m/s2, how far will it travel before becoming airborne? (b) How long does this take?",
+            "answer": "(a) 51.4m(b) 17.1 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "An unwary football player collides with a padded goalpost while running at a velocity of 7.50 m/s and comes to a full stop after compressing the padding and his body 0.350 m. (a) What is his deceleration? (b) How long does the collision last?",
+            "answer": "(a) −80.4m/s2 (b) 9.33×10−2 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "Consider a grey squirrel falling out of a tree to the ground. (a) If we ignore air resistance in this case (only for the sake of this problem), determine a squirrel’s velocity just before hitting the ground, assuming it fell from a height of 3.0 m. (b) If the squirrel stops in a distance of 2.0 cm through bending its limbs, compare its deceleration with that of the airman in the previous problem.",
+            "answer": "(a) 7.7 m/s (b) −15×102m/s2. This is about 3 times the deceleration of the pilots, who were falling from thousands of meters high!",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "Dragsters can actually reach a top speed of 145 m/s in only 4.45 s—considerably less time than given in and . (a) Calculate the average acceleration for such a dragster. (b) Find the final velocity of this dragster starting from rest and accelerating at the rate found in (a) for 402 m (a quarter mile) without using any information on time. (c) Why is the final velocity greater than that used to find the average acceleration? Hint: Consider whether the assumption of constant acceleration is valid for a dragster. If not, discuss whether the acceleration would be greater at the beginning or end of the run and what effect that would have on the final velocity.",
+            "answer": "(a) 32.6 m/s2 (b) 162 m/s (c) v>vmax, because the assumption of constant acceleration is not valid for a dragster. A dragster changes gears, and would have a greater acceleration in first gear than second gear than third gear, etc. The acceleration would be greatest at the beginning, so it would not be accelerating at 32.6 m/s2 during the last few meters, but substantially less, and the final velocity would be less than 162 m/s.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "In 1967, New Zealander Burt Munro set the world record for an Indian motorcycle, on the Bonneville Salt Flats in Utah, with a maximum speed of 183.58 mi/h. The one-way course was 5.00 mi long. Acceleration rates are often described by the time it takes to reach 60.0 mi/h from rest. If this time was 4.00 s, and Burt accelerated at this rate until he reached his maximum speed, how long did it take Burt to complete the course?",
+            "answer": "104 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "(a) A world record was set for the men’s 100-m dash in the 2008 Olympic Games in Beijing by Usain Bolt of Jamaica. Bolt “coasted” across the finish line with a time of 9.69 s. If we assume that Bolt accelerated for 3.00 s to reach his maximum speed, and maintained that speed for the rest of the race, calculate his maximum speed and his acceleration. (b) During the same Olympics, Bolt also set the world record in the 200-m dash with a time of 19.30 s. Using the same assumptions as for the 100-m dash, what was his maximum speed for this race?",
+            "answer": "(a) v=12.2 m/s; a=4.07 m/s2(b) v=11.2 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42099/index.cnxml"
+          },
+          {
+            "question": "A chunk of ice breaks off a glacier and falls 30.0 meters before it hits the water. Assuming it falls freely (there is no air resistance), how long does it take to hit the water?",
+            "answer": "We know that initial position y0=0, final position y=−30.0 m, and a=−g=−9.80 m/s2. We can then use the equation y=y0+v0t+12 at2 to solve for t. Inserting a=−g, we obtain y = 0 + 0 − 1 2 gt 2 t 2 = 2y − g t = ± 2y − g = ± 2 ( − 30.0 m ) − 9.80 m /s 2 = ± 6.12 s 2 = 2.47 s ≈ 2.5 s where we take the positive value as the physically relevant answer. Thus, it takes about 2.5 seconds for the piece of ice to hit the water.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          },
+          {
+            "question": "Observing a spacecraft land on a distant asteroid, scientists notice that the craft is falling at a rate of 5 m/s. When it is 100 m closer to the surface of the asteroid, the craft reports a velocity of 8 m/s. According to their data, what is the approximate gravitational acceleration on this asteroid? 0 m/s2 0.03 m/s2 0.20 m/s2 0.65 m/s2 33 m/s2",
+            "answer": "(c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          },
+          {
+            "question": "Calculate the displacement and velocity at times of (a) 0.500, (b) 1.00, (c) 1.50, and (d) 2.00 s for a ball thrown straight up with an initial velocity of 15.0 m/s. Take the point of release to be y0=0.",
+            "answer": "(a) y1=6.28 m; v1=10.1 m/s (b) y2=10.1 m; v2=5.20 m/s (c) y3=11.5 m; v3=0.300 m/s(d) y4=10.4 m; v4=−4.60 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          },
+          {
+            "question": "A basketball referee tosses the ball straight up for the starting tip-off. At what minimum velocity must a basketball player leave the ground to rise 1.25 m above the floor in an attempt to get the ball?",
+            "answer": "v 0 = 4 . 95 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          },
+          {
+            "question": "A dolphin in an aquatic show jumps straight up out of the water at a velocity of 13.0 m/s. (a) List the knowns in this problem. (b) How high does his body rise above the water? To solve this part, first note that the final velocity is now a known and identify its value. Then identify the unknown, and discuss how you chose the appropriate equation to solve for it. After choosing the equation, show your steps in solving for the unknown, checking units, and discuss whether the answer is reasonable. (c) How long is the dolphin in the air? Neglect any effects due to his size or orientation.",
+            "answer": "(a) a=−9.80 m/s2; v0=13.0 m/s; y0=0 m (b) v=0m/s. Unknown is distance y to top of trajectory, where velocity is zero. Use equation v2=v02+2ay−y0 because it contains all known values except for y, so we can solve for y. Solving for y gives v 2 − v 0 2 = 2a y − y 0 v 2 − v 0 2 2a = y − y 0 y = y 0 + v 2 − v 0 2 2a = 0 m + 0 m/s 2 − 13.0 m/s 2 2 − 9.80 m /s 2 = 8.62 m Dolphins measure about 2 meters long and can jump several times their length out of the water, so this is a reasonable result. (c) 2.65 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          },
+          {
+            "question": "(a) Calculate the height of a cliff if it takes 2.35 s for a rock to hit the ground when it is thrown straight up from the cliff with an initial velocity of 8.00 m/s. (b) How long would it take to reach the ground if it is thrown straight down with the same speed?",
+            "answer": "(a) 8.26 m (b) 0.717 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          },
+          {
+            "question": "You throw a ball straight up with an initial velocity of 15.0 m/s. It passes a tree branch on the way up at a height of 7.00 m. How much additional time will pass before the ball passes the tree branch on the way back down?",
+            "answer": "1.91 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          },
+          {
+            "question": "Standing at the base of one of the cliffs of Mt. Arapiles in Victoria, Australia, a hiker hears a rock break loose from a height of 105 m. He can’t see the rock right away but then does, 1.50 s later. (a) How far above the hiker is the rock when he can see it? (b) How much time does he have to move before the rock hits his head?",
+            "answer": "(a) 94.0 m (b) 3.13 s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1919,12 +2221,484 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Bryan Allen pedaled a human-powered aircraft across the English Channel from the cliffs of Dover to Cap Gris-Nez on June 12, 1979. (a) He flew for 169 min at an average velocity of 3.53 m/s in a direction 45º south of east. What was his total displacement? (b) Allen encountered a headwind averaging 2.00 m/s almost precisely in the opposite direction of his motion relative to the Earth. What was his average velocity relative to the air? (c) What was his total displacement relative to the air mass?",
+            "answer": "(a) 35.8 km, 45º south of east(b) 5.53 m/s, 45º south of east(c) 56.1 km, 45º south of east",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "Near the end of a marathon race, the first two runners are separated by a distance of 45.0 m. The front runner has a velocity of 3.50 m/s, and the second a velocity of 4.20 m/s. (a) What is the velocity of the second runner relative to the first? (b) If the front runner is 250 m from the finish line, who will win the race, assuming they run at constant velocity? (c) What distance ahead will the winner be when she crosses the finish line?",
+            "answer": "(a) 0.70 m/s faster(b) Second runner wins (c) 4.17 m",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "A football quarterback is moving straight backward at a speed of 2.00 m/s when he throws a pass to a player 18.0 m straight downfield. The ball is thrown at an angle of 25.0º relative to the ground and is caught at the same height as it is released. What is the initial velocity of the ball relative to the quarterback ?",
+            "answer": "17.0 m/s, 22.1º",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "(a) A jet airplane flying from Darwin, Australia, has an air speed of 260 m/s in a direction 5.0º south of west. It is in the jet stream, which is blowing at 35.0 m/s in a direction 15º south of east. What is the velocity of the airplane relative to the Earth? (b) Discuss whether your answers are consistent with your expectations for the effect of the wind on the plane’s path.",
+            "answer": "(a) 230 m/s, 8.0º south of west(b) The wind should make the plane travel slower and more to the south, which is what was calculated.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "(a) Another airplane is flying in a jet stream that is blowing at 45.0 m/s in a direction 20º south of east (as in ). Its direction of motion relative to the Earth is 45.0º south of west, while its direction of travel relative to the air is 5.00º south of west. What is the airplane’s speed relative to the air mass? (b) What is the airplane’s speed relative to the Earth?",
+            "answer": "(a) 63.5 m/s(b) 29.6 m/s",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "The velocity of the wind relative to the water is crucial to sailboats. Suppose a sailboat is in an ocean current that has a velocity of 2.20 m/s in a direction 30.0º east of north relative to the Earth. It encounters a wind that has a velocity of 4.50 m/s in a direction of 50.0º south of west relative to the Earth. What is the velocity of the wind relative to the water?",
+            "answer": "6.68 m/s, 53.3º south of west",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "(a) Use the distance and velocity data in to find the rate of expansion as a function of distance. (b) If you extrapolate back in time, how long ago would all of the galaxies have been at approximately the same position? The two parts of this problem give you some idea of how the Hubble constant for universal expansion and the time back to the Big Bang are determined, respectively.",
+            "answer": "(a) H average = 14 . 9 km/s Mly (b) 20.2 billion years",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "A ship sailing in the Gulf Stream is heading 25.0º west of north at a speed of 4.00 m/s relative to the water. Its velocity relative to the Earth is 4.80 m/s 5.00º west of north. What is the velocity of the Gulf Stream? (The velocity obtained is typical for the Gulf Stream a few hundred kilometers off the east coast of the United States.)",
+            "answer": "1.72 m/s, 42.3º north of east",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "Critical Thinking Two identical spring-loaded launchers are fixed to the end of a table. Launcher A is inclined 40º above the horizontal and launcher B is inclined 50º above the horizontal. (a) Which of these launchers will fire the ball the greatest vertical height above the launcher before it crashes into the ground? (b) Based on experimental data, an equation that fits the data is suggested for the vertical height above the launcher, y, which may not be correct: y=K V 0 2 sinθ , where K is a constant with appropriate units, V 0 is the initial velocity of the launcher, and θ is the angle relative to the x-axis of the launcher. Is this equation consistent with your answer from part a? Explain why or why not. Does this equation make sense? Explain why or why not. (c) Graph the magnitude of the velocity vs. vertical height for both launcher A and B.",
+            "answer": "(a) Since sin 2 50> sin 2 40 , then B reaches the greatest height. (b) i. Yes, it is consistent because sin50>sin40 . ii. No, it does not make sense because y is proportional to sin 2 θ . (c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42045/index.cnxml"
+          },
+          {
+            "question": "The figure above represents a racetrack with semicircular sections connected by straight sections. Each section has length d, and markers along the track are spaced d/4 apart. Two people drive cars counterclockwise around the track, as shown. Car X goes around the curves at constant speed vc, increases speed at constant acceleration for half of each straight section to reach a maximum speed of 2vc, then brakes at constant acceleration for the other half of each straight section to return to speed vc. Car Y also goes around the curves at constant speed vc, increases its speed at constant acceleration for one-fourth of each straight section to reach the same maximum speed 2vc, stays at that speed for half of each straight section, then brakes at constant acceleration for the remaining fourth of each straight section to return to speed vc.(a) On the figures below, draw an arrow showing the direction of the net force on each of the cars at the positions noted by the dots. If the net force is zero at any position, label the dot with 0. The position of the six dots on the Car Y track on the right are as follows: The first dot on the left center of the track is at the same position as it is on the Car X track. The second dot is just slight to the right of the Car X dot (less than a dash) past three perpendicular hash marks moving to the right. The third dot is about one and two-thirds perpendicular hash marks to the right of the center top perpendicular has mark. The fourth dot is in the same position as the Car X figure (one perpendicular hash mark above the center right perpendicular hash mark). The fifth dot is about one and two-third perpendicular hash marks to the right of the center bottom perpendicular hash mark. The sixth dot is in the same position as the Car Y dot (one and two third perpendicular hash marks to the left of the center bottom hash mark). (b) i. Indicate which car, if either, completes one trip around the track in less time, and justify your answer qualitatively without using equations. ii. Justify your answer about which car, if either, completes one trip around the track in less time quantitatively with appropriate equations.",
+            "answer": "Car X is shown on the left, and Car Y is shown on the right.i. Car X takes longer to accelerate and does not spend any time traveling at top speed. Car Y accelerates over a shorter time and spends time going at top speed. So Car Y must cover the straightaways in a shorter time. Curves take the same time, so Car Y must overall take a shorter time. ii. The only difference in the calculations for the time of one segment of linear acceleration is the difference in distances. That shows that Car X takes longer to accelerate. The equation d4vc=tc corresponds to Car Y traveling for a time at top speed. Substituting a=vct1 into the displacement equation in part (b) ii gives D=32vct1. This shows that a car takes less time to reach its maximum speed when it accelerates over a shorter distance. Therefore, Car Y reaches its maximum speed more quickly, and spends more time at its maximum speed than Car X does, as argued in part (b) i.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42069/index.cnxml"
+          },
+          {
+            "question": "A hawk accelerates as it glides in the air. Does the force causing the acceleration come from the hawk itself? Explain.",
+            "answer": "A body cannot exert a force on itself. The hawk may accelerate as a result of several forces. The hawk may accelerate toward Earth as a result of the force due to gravity. The hawk may accelerate as a result of the additional force exerted on it by wind. The hawk may accelerate as a result of orienting its body to create less air resistance, thus increasing the net force forward.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42069/index.cnxml"
+          },
+          {
+            "question": "Which has more mass: a kilogram of cotton balls or a kilogram of gold?",
+            "answer": "They are equal. A kilogram of one substance is equal in mass to a kilogram of another substance. The quantities that might differ between them are volume and density.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42130/index.cnxml"
+          },
+          {
+            "question": "A 63.0-kg sprinter starts a race with an acceleration of 4.20 m/s2. What is the net external force on him?",
+            "answer": "265 N",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42073/index.cnxml"
+          },
+          {
+            "question": "A cleaner pushes a 4.50-kg laundry cart in such a way that the net external force on it is 60.0 N. Calculate the magnitude of its acceleration.",
+            "answer": "13.3 m/s2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42073/index.cnxml"
+          },
+          {
+            "question": "(a) If the rocket sled shown in starts with only one rocket burning, what is the magnitude of its acceleration? Assume that the mass of the system is 2100 kg, the thrust T is 2.59×104 N, and the force of friction opposing the motion is known to be 650 N. (b) Why is the acceleration not one-fourth of what it is with all rockets burning?",
+            "answer": "(a) 12 m/s 2 .(b) The acceleration is not one-fourth of what it was with all rockets burning because the frictional force is still as large as it was with all rockets burning.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42073/index.cnxml"
+          },
+          {
+            "question": "Suppose two children push horizontally, but in exactly opposite directions, on a third child in a wagon. The first child exerts a force of 75.0 N, the second a force of 90.0 N, friction is 12.0 N, and the mass of the third child plus wagon is 23.0 kg. What is the system of interest if the acceleration of the child in the wagon is to be calculated? Draw a free-body diagram, including all forces acting on the system. Calculate the acceleration. What would the acceleration be if friction were 15.0 N?",
+            "answer": "(a) The system is the child in the wagon plus the wagon. (b) (c) a=0.130 m/s2 in the direction of the second child’s push. (d) a=0.00 m/s2",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42073/index.cnxml"
+          },
+          {
+            "question": "The rocket sled shown in accelerates at a rate of 49.0 m/s2. Its passenger has a mass of 75.0 kg. (a) Calculate the horizontal component of the force the seat exerts against his body. Compare this with his weight by using a ratio. (b) Calculate the direction and magnitude of the total force the seat exerts against his body.",
+            "answer": "(a) 3.68 × 10 3 N . This force is 5.00 times greater than his weight.(b) 3750 N; 11.3º above horizontal",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42073/index.cnxml"
+          },
+          {
+            "question": "The weight of an astronaut plus their space suit on the Moon is only 250 N. How much do they weigh on Earth? What is the mass on the Moon? On Earth?",
+            "answer": "1.5 × 10 3 N , 150 kg , 150 kg",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42073/index.cnxml"
+          },
+          {
+            "question": "What object or objects commonly exert forces on the following objects in motion? (a) a soccer ball being kicked, (b) a dolphin jumping, (c) a parachutist drifting to Earth.",
+            "answer": "(a) A soccer player, gravity, air, and friction commonly exert forces on a soccer ball being kicked. (b) Gravity and the surrounding water commonly exert forces on a dolphin jumping. (The dolphin moves its muscles to exert a force on the water. The water exerts an equal force on the dolphin, resulting in the dolphin’s motion.) (c) Gravity and air exert forces on a parachutist drifting to Earth.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42074/index.cnxml"
+          },
+          {
+            "question": "Which of the following is true? Earth exerts a force due to gravity on your body, and your body exerts a smaller force on the Earth, because your mass is smaller than the mass of the Earth. The Moon orbits the Earth because the Earth exerts a force on the Moon and the Moon exerts a force equal in magnitude and direction on the Earth. A rocket taking off exerts a force on the Earth equal to the force the Earth exerts on the rocket. An airplane cruising at a constant speed is not affected by gravity.",
+            "answer": "(c)",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42074/index.cnxml"
+          },
+          {
+            "question": "The current in a river exerts a force of 9.0 N on a balloon floating in the river. A wind exerts a force of 13.0 N on the balloon in the opposite direction. Draw a free-body diagram to show the forces acting on the balloon. Use your free-body diagram to predict the effect on the balloon.",
+            "answer": "The diagram consists of a black dot in the center and two small red arrows pointing up (Fb) and down (Fg) and two long red arrows pointing right (Fc = 9.0 N) and left (Fw=13.0 N). In the diagram, Fg represents the force due to gravity on the balloon, and Fb represents the buoyant force. These two forces are equal in magnitude and opposite in direction. Fc represents the force of the current. Fw represents the force of the wind. The net force on the balloon will be Fw−Fc=4.0 N and the balloon will accelerate in the direction the wind is blowing.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42074/index.cnxml"
+          },
+          {
+            "question": "A parachutist’s fall to Earth is determined by two opposing forces. A gravitational force of 539 N acts on the parachutist. After 2 s, she opens her parachute and experiences an air resistance of 615 N. At what speed is the parachutist falling after 10 s?",
+            "answer": "Since m=F/a, the parachutist has a mass of 539 N/9.8 km/s2=55 kg.For the first 2 s, the parachutist accelerates at 9.8 m/s2. v=at=9.8ms2•2s=19.6ms Her speed after 2 s is 19.6 m/s. From 2 s to 10 s, the net force on the parachutist is 539 N – 615 N, or 76 N upward. a=Fm=−76 N55​​​​ kg=−1.4 ms2 Since v=v0+at, v=19.6 m/s2+(−1.4 m/s2)(8s) =8.4 m/s2. At 10 s, the parachutist is falling to Earth at 8.4 m/s.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42074/index.cnxml"
+          },
+          {
+            "question": "A landscaper is easing a wheelbarrow full of soil down a hill. Define the system you would analyze and list all the forces that you would need to include to calculate the acceleration of the wheelbarrow.",
+            "answer": "The system includes the gardener and the wheelbarrow with its contents. The following forces are important to include: the weight of the wheelbarrow, the weight of the gardener, the normal force for the wheelbarrow and the gardener, the force of the gardener pushing against the ground and the equal force of the ground pushing back against the gardener, and any friction in the wheelbarrow’s wheels.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42074/index.cnxml"
+          },
+          {
+            "question": "A figure skater has a mass of 40 kg and her partner's mass is 50 kg. She pushes against the ice with a force of 120 N, causing her and her partner to move forward. Calculate the pair’s acceleration. Assume that all forces opposing the motion, such as friction and air resistance, total 5.0 N.",
+            "answer": "The system undergoing acceleration is the two figure skaters together. Net force = 120 N – 5.0 N = 115 N. Total mass = 40 kg + 50 kg = 90 kg. Using Newton’s second law, we have that a=Fm=115 N90 kg=1.28 ms2The pair accelerates forward at 1.28 m/s2.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42074/index.cnxml"
+          },
+          {
+            "question": "What net external force is exerted on a 1100-kg artillery shell fired from a battleship if the shell is accelerated at 2.40×104 m/s2? What is the magnitude of the force exerted on the ship by the artillery shell?",
+            "answer": "Force on shell: 2.64×107NForce exerted on ship = −2.64×107N, by Newton’s third law",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42074/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "A cyclist rides 3 km west and then turns around and rides 2 km east. (a) What is their displacement? (b) What distance do they ride? (c) What is the magnitude of their displacement?",
+        "answer": "(a) The rider’s displacement is Δx=xf −x0=−1 km. (The displacement is negative because we take east to be positive and west to be negative.) (b) The distance traveled is 3 km + 2 km = 5 km. (c) The magnitude of the displacement is 1 km.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42033/index.cnxml"
+      },
+      {
+        "question": "There is a 250-m-high cliff at Half Dome in Yosemite National Park in California. Suppose a boulder breaks loose from the top of this cliff. (a) How fast will it be going when it strikes the ground? (b) Assuming a reaction time of 0.300 s, how long will a tourist at the bottom have to get out of the way after hearing the sound of the rock breaking loose (neglecting the height of the tourist, which would become negligible anyway if hit)? The speed of sound is 335 m/s on this day.",
+        "answer": "(a) -70.0 m/s (downward) (b) 6.10 s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+      },
+      {
+        "question": "A cable raises a mass of 120.0 kg with an acceleration of 1.3 m/s2. What force of tension is in the cable?",
+        "answer": "The force of tension must equal the force of gravity plus the force necessary to accelerate the mass. F=mg can be used to calculate the first, and F=ma can be used to calculate the second. For gravity: F=mg=(120.0 kg)(9.8 m/s2)=1205.4 N For acceleration: F=ma=(120.0 kg)(1.3 m/s2)=159.9 N The total force of tension in the cable is 1176 N + 156 N = 1332 N.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42075/index.cnxml"
+      },
+      {
+        "question": "Which of the following statements comparing position, distance traveled, and displacement is correct?An object may record a distance traveled of zero while recording a non-zero displacement. An object may record a non-zero distance traveled while recording a displacement of zero. An object may record a non-zero distance traveled while maintaining a position of zero. An object may record a non-zero displacement while maintaining a position of zero.",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42033/index.cnxml"
+      },
+      {
+        "question": "Suppose you drop a rock into a dark well and, using precision equipment, you measure the time for the sound of a splash to return. (a) Neglecting the time required for sound to travel up the well, calculate the distance to the water if the sound returns in 2.0000 s. (b) Now calculate the distance taking into account the time for sound to travel up the well. The speed of sound is 332.00 m/s in this well.",
+        "answer": "(a) 19.6 m (b) 18.5 m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+      },
+      {
+        "question": "Two teams are engaging in a tug–of-war. The rope suddenly snaps. Which statement is true about the forces involved? The forces exerted by the two teams are no longer equal; the teams will accelerate in opposite directions as a result. The forces exerted by the players are no longer balanced by the force of tension in the rope; the teams will accelerate in opposite directions as a result. The force of gravity balances the forces exerted by the players; the teams will fall as a result The force of tension in the rope is transferred to the players; the teams will accelerate in opposite directions as a result.",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42075/index.cnxml"
+      },
+      {
+        "question": "Find the following for path A in : (a) The distance traveled. (b) The magnitude of the displacement from start to finish. (c) The displacement from start to finish.",
+        "answer": "(a) 7 m (b) 7 m (c) +7 m",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42033/index.cnxml"
+      },
+      {
+        "question": "A coin is dropped from a hot-air balloon that is 300 m above the ground and rising at 10.0 m/s upward. For the coin, find (a) the maximum height reached, (b) its position and velocity 4.00 s after being released, and (c) the time before it hits the ground.",
+        "answer": "(a) 305 m (b) 262 m, -29.2 m/s (c) 8.91 s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42102/index.cnxml"
+      },
+      {
+        "question": "Draw a free-body diagram to represent the forces acting on a kite on a string that is floating stationary in the air. Label the forces in your diagram.",
+        "answer": "The diagram has a black dot and three solid red arrows pointing away from the dot. Arrow Ft is long and pointing to the left and slightly down. Arrow Fw is also long and is a bit below a diagonal line halfway between pointing up and pointing to the right. A short arrow Fg is pointing down. Fg is the force on the kite due to gravity.Fw is the force exerted on the kite by the wind.Ft is the force of tension in the string holding the kite. It must balance the vector sum of the other two forces for the kite to float stationary in the air.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42075/index.cnxml"
+      },
+      {
+        "question": "Find the following for path C in : (a) The distance traveled. (b) The magnitude of the displacement from start to finish. (c) The displacement from start to finish.",
+        "answer": "a. 8 m+2 m+3 m= 13 m ¯ b. 9 m ¯ c. Δx=11 m−2 m= 9 m ¯",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42033/index.cnxml"
+      },
+      {
+        "question": "A graph of velocity vs. time of a ship coming into a harbor is shown below. (a) Describe the motion of the ship based on the graph. (b)What would a graph of the ship’s acceleration look like?",
+        "answer": "(a) The ship moves at constant velocity and then begins to decelerate at a constant rate. At some point, its deceleration rate decreases. It maintains this lower deceleration rate until it stops moving. (b) A graph of acceleration vs. time would show zero acceleration in the first leg, large and constant negative acceleration in the second leg, and constant negative acceleration.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42103/index.cnxml"
+      },
+      {
+        "question": "Two teams of nine members each engage in a tug of war. Each of the first team’s members has an average mass of 68 kg and exerts an average force of 1350 N horizontally. Each of the second team’s members has an average mass of 73 kg and exerts an average force of 1365 N horizontally. (a) What is magnitude of the acceleration of the two teams? (b) What is the tension in the section of rope between the teams?",
+        "answer": "(a) 0.11 m/s2 (b) 1.2× 10 4 N",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42075/index.cnxml"
+      },
+      {
+        "question": "A person’s speed can stay the same as they round a corner and changes direction. Given this information, is speed a scalar or a vector quantity? Explain.",
+        "answer": "Speed is a scalar quantity. It does not change at all with direction changes; therefore, it has magnitude only. If it were a vector quantity, it would change as direction changes (even if its magnitude remained constant).",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42124/index.cnxml"
+      },
+      {
+        "question": "(a) By taking the slope of the curve in , verify that the velocity of the jet car is 115 m/s at t=20 s. (b) By taking the slope of the curve at any point in , verify that the jet car’s acceleration is 5.0 m/s2.",
+        "answer": "(a) 115 m/s (b) 5.0 m/s2",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42103/index.cnxml"
+      },
+      {
+        "question": "(a) Calculate the tension in a vertical strand of spider web if a spider of mass 8.00×10−5 kg hangs motionless on it. (b) Calculate the tension in a horizontal strand of spider web if the same spider sits motionless in the middle of it much like the tightrope walker in . The strand sags at an angle of 12º below the horizontal. Compare this with the tension in the vertical strand (find their ratio).",
+        "answer": "(a) 7.84×10-4 N(b) 1.89×10–3 N. This is 2.41 times the tension in the vertical strand.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42075/index.cnxml"
+      },
+      {
+        "question": "A commuter train travels from Baltimore to Washington, DC, and back in 1 hour and 45 minutes. The distance between the two stations is approximately 40 miles. What is (a) the average velocity of the train, and (b) the average speed of the train in m/s?",
+        "answer": "(a) The average velocity of the train is zero because xf=x0; the train ends up at the same place it starts.(b) The average speed of the train is calculated below. Note that the train travels 40 miles one way and 40 miles back, for a total distance of 80 miles. distance time = 80 miles 105 minutes 80 miles 105 minutes × 5280 feet 1 mile × 1 meter 3 . 28 feet × 1 minute 60 seconds = 20 m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "Using approximate values, calculate the slope of the curve in at t=10.0 s and at t=30 s find the velocity at these times. (b) Using your answer to part a, find the approximate acceleration at t=20 s. Assume all values are known to 2 significant figures.",
+        "answer": "(a)At t = 10 , v = 0.208 m/s ; at t = 30 , v = 0.238 m/s . (b) 0.0015 m/s2",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42103/index.cnxml"
+      },
+      {
+        "question": "Show that, as stated in the text, a force F⊥ exerted on a flexible medium at its center and perpendicular to its length (such as on the tightrope wire in ) gives rise to a tension of magnitude T=F⊥2sin(θ).",
+        "answer": "Newton’s second law applied in vertical direction gives Fy=F−2T sin θ=0 F = 2T sin θ T = F 2 sin θ .",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42075/index.cnxml"
+      },
+      {
+        "question": "A group of students has two carts, A and B, with wheels that turn with negligible friction. The two carts travel along a straight horizontal track and eventually collide. Before the collision, cart A travels to the right and cart B is initially at rest. After the collision, the carts stick together. Describe an experimental procedure to determine the velocities of the carts before and after the collision, including all the additional equipment you would need. You may include a labeled diagram of your setup to help in your description. Indicate what measurements you would take and how you would take them. Include enough detail so that another student could carry out your procedure. There will be sources of error in the measurements taken in the experiment both before and after the collision. Which velocity will be more greatly affected by this error: the velocity prior to the collision or the velocity after the collision? Or will both sets of data be affected equally? Justify your answer.",
+        "answer": "(a) Use tape to mark off two distances on the track — one for cart A before the collision and one for the combined carts after the collision. Push cart A to give it an initial speed. Use a stopwatch to measure the time it takes for the cart(s) to cross the marked distances. The speeds are the distances divided by the times. (b) If the measurement errors are of the same magnitude, they will have a greater effect after the collision. The speed of the combined carts will be less than the initial speed of cart A. As a result, these errors will be a greater percentage of the actual velocity value after the collision occurs. (Note: Other arguments could properly be made for ‘more error before the collision' and error that ‘equally affects both sets of measurement.')",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "A graph of vt is shown for a world-class track sprinter in a 100-m race. (See ). (a) What is his average velocity for the first 4 s? (b) What is his instantaneous velocity at t=5 s? (c) What is his average acceleration between 0 and 4 s? (d) What is his time for the race?",
+        "answer": "(a) 6 m/s (b) 12 m/s (c) 3 m/s2 (d) 10 s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42103/index.cnxml"
+      },
+      {
+        "question": "A toboggan with two riders has a total mass of 85.0 kg. A third person is pushing with a force of 42.5 N in the direction of motion on a toboggan moving on a sloped surface at the top of a hill that has a downward angle of 15°. The force of friction on the toboggan is 31.0 N. Which statement describes an accurate free-body diagram to represent the situation? An arrow of magnitude 10.5 N points down the slope of the hill. An arrow of magnitude 833 N points straight down. An arrow of magnitude 833 N points perpendicular to the slope of the hill. An arrow of magnitude 73.5 N points down the slope of the hill.",
+        "answer": "(b)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "(a) Calculate Earth’s average speed relative to the Sun. (b) What is its average velocity over a period of one year?",
+        "answer": "(a) 3.0 ×104 m/s(b) 0 m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "Critical Thinking Two cars are side by side on a path where friction is negligible. Car A starts from rest and has a positive, constant acceleration while car B travels at a constant speed. The cars reach the same check point down the road at the same time. (a) Which car is traveling faster at the check point? Briefly explain your reasoning. (b) Based on experimental data, an equation that fits the data is suggested for the speed of car A at the check point, V, which may not be correct: V=KV0, where K is a constant with appropriate units and V0 is the initial velocity of car B. Is this equation consistent with your answer from part a? Explain why or why not. Does this equation make sense? Explain why or why not. (c) Graph the velocity of car A and the velocity of car B vs. distance along the path, starting when the cars are side by side.",
+        "answer": "(a) Car A is traveling faster at the checkpoint because it must go past the speed of car B to reach the same distance. (b) i. Yes, the equation is consistent with the answer because the speed of car A is only a constant away from the correct answer. ii. Yes, the equation makes sense because V=2 V 0 . (c)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42103/index.cnxml"
+      },
+      {
+        "question": "Which statement is true about drawing free-body diagrams?Drawing a free-body diagram should be the last step in solving a problem about forces. Drawing a free-body diagram helps you compare forces quantitatively. The forces in a free-body diagram should always balance. Drawing a free-body diagram can help you determine the net force.",
+        "answer": "(d)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "The North American and European continents are moving apart at a rate of about 3 cm/y. At this rate how long will it take them to drift 500 km farther apart than they are at present?",
+        "answer": "2 × 10 7 years",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "A ball is thrown at an angle of 45 degrees above the horizontal. Which of the following best describes the acceleration of the ball from the instant after it leaves the thrower's hand until the time it hits the ground? Always in the same direction as the motion, initially positive and gradually dropping to zero by the time it hits the ground Initially positive in the upward direction, then zero at maximum height, then negative from there until it hits the ground Always in the opposite direction as the motion, initially positive and gradually dropping to zero by the time it hits the ground Always in the downward direction with the same constant value",
+        "answer": "(d)",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42104/index.cnxml"
+      },
+      {
+        "question": "A 5.00×105-kg rocket is accelerating straight up. Its engines produce 1.250×107 N of thrust, and air resistance is 4.50×106 N. What is the rocket’s acceleration? Explicitly show how you follow the steps in the Problem-Solving Strategy for Newton’s laws of motion.",
+        "answer": "Using the free-body diagram: Fnet=T−f−mg=ma,so that a=T−f−mgm=1.250×107 N−4.50×106 N−(5.00×105 kg)(9.80 m/s2)5.00×105 kg=6.20 m/s2.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "On May 26, 1934, a streamlined, stainless steel diesel train called the Zephyr set the world’s nonstop long-distance speed record for trains. Its run from Denver to Chicago took 13 hours, 4 minutes, 58 seconds, and was witnessed by more than a million people along the route. The total distance traveled was 1633.8 km. What was its average speed in km/h and m/s?",
+        "answer": "34 . 689 m/s = 124 . 88 km/h",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "A student wishes to design an experiment to show that the acceleration of an object is independent of the object's velocity. To do this, ball A is launched horizontally with some initial speed at an elevation 1.5 meters above the ground, ball B is dropped from rest 1.5 meters above the ground, and ball C is launched vertically with some initial speed at an elevation 1.5 meters above the ground. What information would the student need to collect about each ball in order to test the hypothesis?",
+        "answer": "We would need to know the horizontal and vertical positions of each ball at several times. From that data, we could deduce the velocities over several time intervals and also the accelerations (both horizontal and vertical) for each ball over several time intervals.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42104/index.cnxml"
+      },
+      {
+        "question": "Calculate the force a 70.0-kg high jumper must exert on the ground to produce an upward acceleration 4.00 times the acceleration due to gravity. Explicitly show how you follow the steps in the Problem-Solving Strategy for Newton’s laws of motion.",
+        "answer": "Use Newton’s laws of motion. Given : a=4.00g=(4.00)(9.80 m/s2)=39.2 m/s2 ; m=70.0 kg, Find: F. ∑F=+F−w=ma , so that F=ma+w=ma+mg=m(a+g). F=(70.0 kg)[(39.2 m/s2)+(9.80 m/s2)]=3.43×103 N. The force exerted by the high-jumper is actually down on the ground, but F is up from the ground and makes him jump. This result is reasonable, since it is quite possible for a person to exert a force of the magnitude of 103 N.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "A student drove to the university from their home and noted that the odometer reading of their car increased by 12.0 km. The trip took 18.0 min. (a) What was their average speed? (b) If the straight-line distance from their home to the university is 10.3 km in a direction 25.0º south of east, what was their average velocity? (c) If they returned home by the same path 7 h 30 min after they left, what were their average speed and velocity for the entire trip?",
+        "answer": "(a) 40.0 km/h (b) 34.3 km/h, 25º S of E.(c) average speed=3.20 km/h,v-=0.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "Height (m) Time (sec) 0.490 0.1 0.882 0.2 1.176 0.3 1.372 0.4 1.470 0.5 1.470 0.6 1.372 0.7 A ball is launched at an angle of 60 degrees above the horizontal, and the vertical position of the ball is recorded at various points in time in the table shown, assuming the ball was at a height of 0 at time t = 0. Draw a graph of the ball's vertical velocity versus time. Describe the graph of the ball's horizontal velocity. Draw a graph of the ball's vertical acceleration versus time.",
+        "answer": "The graph of the ball's vertical velocity over time should begin at 4.90 m/s during the time interval 0 - 0.1 sec (there should be a data point at t = 0.05 sec, v = 4.90 m/s). It should then have a slope of -9.8 m/s2, crossing through v = 0 at t = 0.55 sec and ending at v = -0.98 m/s at t = 0.65 sec.The graph of the ball's horizontal velocity would be a constant positive value, a flat horizontal line at some positive velocity from t = 0 until t = 0.7 sec.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42127/index.cnxml"
+      },
+      {
+        "question": "A freight train consists of two 8.00 × 10 4 -kg engines and 45 cars with average masses of 5.50 × 10 4 kg . (a) What force must each engine exert backward on the track to accelerate the train at a rate of 5.00×10–2 m/s2 if the force of friction is 7.50×105 N, assuming the engines exert identical forces? This is not a large frictional force for such a massive system. Rolling friction for trains is small, and consequently trains are very energy-efficient transportation systems. (b) What is the force in the coupling between the 37th and 38th cars (this is the force each exerts on the other), assuming all cars have the same mass and that friction is evenly distributed among all of the cars and engines?",
+        "answer": "(a) 4.41×105 N(b) 1.50×105 N",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "Conversations with astronauts on the lunar surface were characterized by a kind of echo in which the earthbound person’s voice was so loud in the astronaut’s space helmet that it was picked up by the astronaut’s microphone and transmitted back to Earth. It is reasonable to assume that the echo time equals the time necessary for the radio wave to travel from the Earth to the Moon and back (that is, neglecting any time delays in the electronic equipment). Calculate the distance from Earth to the Moon given that the echo time was 2.56 s and that radio waves travel at the speed of light (3.00×108 m/s).",
+        "answer": "384,000 km",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "Find the following for path A in : (a) the total distance traveled, and (b) the magnitude and direction of the displacement from start to finish. The various lines represent paths taken by different people walking in a city. All blocks are 120 m on a side.",
+        "answer": "(a) 480 m (b) 379 m, 18.4º east of north",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42127/index.cnxml"
+      },
+      {
+        "question": "A 1100-kg car pulls a boat on a trailer. (a) What total force resists the motion of the car, boat, and trailer, if the car exerts a 1900-N force on the road and produces an acceleration of 0.550 m/s2? The mass of the boat plus trailer is 700 kg. (b) What is the force in the hitch between the car and the trailer if 80% of the resisting forces are experienced by the boat and trailer?",
+        "answer": "(a) 910 N(b) 1.11×103 N",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "The planetary model of the atom pictures electrons orbiting the atomic nucleus much as planets orbit the Sun. In this model you can view hydrogen, the simplest atom, as having a single electron in a circular orbit 1.06×10−10 m in diameter. (a) If the average speed of the electron in this orbit is known to be 2.20×106 m/s, calculate the number of revolutions per second it makes about the nucleus. (b) What is the electron’s average velocity per revolution?",
+        "answer": "(a) 6.61×1015rev/s(b) 0 m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42096/index.cnxml"
+      },
+      {
+        "question": "Find the north and east components of the displacement for the hikers shown in .",
+        "answer": "north component 3.21 km, east component 3.83 km",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42127/index.cnxml"
+      },
+      {
+        "question": "Two children pull a third child on a snow saucer sled exerting forces F 1 and F 2 as shown from above in . Find the acceleration of the 49.00-kg sled and child system. Note that the direction of the frictional force is unspecified; it will be in the opposite direction of the sum of F 1 and F 2 .",
+        "answer": "a = 0.139 m/s2, θ = 12.4º north of east",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as ongoing result of a supernova that occurred 8,000 years ago?",
+        "options": [
+          "Deceleration",
+          "The unique structure",
+          "Average speed",
+          "Since force"
+        ],
+        "answer": "The unique structure",
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42119/index.cnxml"
+      },
+      {
+        "question": "Suppose you first walk 12.0 m in a direction 20º west of north and then 20.0 m in a direction 40.0º south of west. How far are you from your starting point, and what is the compass direction of a line connecting your starting point to your final position? (If you represent the two legs of the walk as vector displacements A and B, as in , then this problem finds their sum R = A + B.)",
+        "answer": "19.5 m, 4.65º south of west",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42127/index.cnxml"
+      },
+      {
+        "question": "What force is exerted on the tooth in if the tension in the wire is 25.0 N? Note that the force applied to the tooth is smaller than the tension in the wire, but this is necessitated by practical considerations of how force can be applied in the mouth. Explicitly show how you follow steps in the Problem-Solving Strategy for Newton’s laws of motion.",
+        "answer": "Use Newton’s laws since we are looking for forces. Draw a free-body diagram: The tension is given as T=25.0 N. Find Fapp. Using Newton’s laws gives: Σ Fy=0, so that applied force is due to the y-components of the two tensions: Fapp=2 T sin θ=2(25.0 N)sin(15º)=12.9 N The x-components of the tension cancel. ∑Fx=0. This seems reasonable, since the applied tensions should be greater than the force applied to the tooth.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42076/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes The forces out there?",
+        "options": [
+          "vector and thus has a direction",
+          "drawing of all external forces acting on a body",
+          "foundation of many important disciplines and contributes directly to others",
+          "same as the ones here on Earth"
+        ],
+        "answer": "same as the ones here on Earth",
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42119/index.cnxml"
+      },
+      {
+        "question": "(a) Repeat the problem two problems prior, but for the second leg you walk 20.0 m in a direction 40.0º north of east, (which is equivalent to subtracting B from A —that is, finding R′=A–B). (b) Repeat the problem two problems prior, but now you first walk 20.0 m in a direction 40.0º east of south (which is equivalent to subtracting A from B —that is, to finding R′′= B-A=-R′). Show that this is the case.",
+        "answer": "(a) 26.6 m, 65.1º north of east(b) 26.6 m, 65.1º south of west",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42127/index.cnxml"
+      },
+      {
+        "question": "Two people push on a boulder to try to move it. The mass of the boulder is 825 kg. One person pushes north with a force of 64 N. The other pushes west with a force of 38 N. Predict the magnitude of the acceleration of the boulder. Assume that friction is negligible.",
+        "answer": "A free-body diagram would show a northward force of 64 N and a westward force of 38 N. The net force is equal to the sum of the two applied forces. It can be found using the Pythagorean theorem: Fnet=Fx2+Fyw=(38 N)2+(64​ N)2=74.4 N Since a=Fm, a=74.4 N825 kg=0.09 m/s2 The boulder will accelerate at 0.09 m/s2.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42132/index.cnxml"
+      },
+      {
+        "question": "What is Physics?",
+        "options": [
+          "foundation of many important disciplines and contributes directly to others",
+          "ongoing result of a supernova that occurred 8,000 years ago",
+          "a certain symmetry in nature: Forces always occur in pairs, and one body cannot exert a force on another without experiencing a force itself",
+          "force that opposes the motion past each other of objects that are touching"
+        ],
+        "answer": "foundation of many important disciplines and contributes directly to others",
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42092/index.cnxml"
+      },
+      {
+        "question": "Show that the sum of the vectors discussed in gives the result shown in .",
+        "answer": "52.9 m, 90.1º with respect to the x-axis.",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42127/index.cnxml"
+      },
+      {
+        "question": "A flea jumps by exerting a force of 1.20×10−5 N straight down on the ground. A breeze blowing on the flea parallel to the ground exerts a force of 0.500×10−6 N on the flea. Find the direction and magnitude of the acceleration of the flea if its mass is 6.00×10−7 kg. Do not neglect the gravitational force.",
+        "answer": "10.2 m/s 2 , 4.67º from vertical",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42132/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as physics; for example, cancer radiotherapy uses ionizing radiation?",
+        "options": [
+          "Strategy This",
+          "Medical therapy sometimes directly",
+          "Uncertainty",
+          "Starting from rest"
+        ],
+        "answer": "Medical therapy sometimes directly",
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42092/index.cnxml"
+      },
+      {
+        "question": "Find the components of vtot along the x- and y-axes in .",
+        "answer": "x-component 4.41 m/sy-component 5.07 m/s",
+        "options": [],
+        "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/blob/main/modules/m42127/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Physics (SS1)"

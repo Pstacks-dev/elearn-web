@@ -58,7 +58,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as main Nilo-Saharan languages spoken in Sudan?",
+            "options": [
+              "Another",
+              "Dinka and Nuer",
+              "The main rivers",
+              "Maguzawa"
+            ],
+            "answer": "Dinka and Nuer",
+            "source_url": "https://simple.wikipedia.org/wiki/Sudan"
+          },
+          {
+            "question": "Which of the following best describes Islam?",
+            "options": [
+              "traditional Hausa state in what is today south central Maradi Region Niger and north Sokoto State Nigeria",
+              "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+              "a combination of music and dance that takes place in a Dandali (opera house)",
+              "Nigerian bandit conflict, in which gangs carry out attacks, mostly in the northwest"
+            ],
+            "answer": "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+            "source_url": "https://simple.wikipedia.org/wiki/Sudan"
+          },
+          {
+            "question": "What is Konni?",
+            "options": [
+              "traditional Hausa state in what is today south central Maradi Region Niger and north Sokoto State Nigeria",
+              "subcategory of the Hausa people",
+              "Niger and the Benue River",
+              "official state religion and the majority of Sudanese are Muslims, mostly Sunni"
+            ],
+            "answer": "traditional Hausa state in what is today south central Maradi Region Niger and north Sokoto State Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Konni_(Hausa_state)"
+          }
+        ]
       }
     },
     {
@@ -113,7 +147,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as a combination of music and dance that takes place in a Dandali (opera house)?",
+            "options": [
+              "Another",
+              "The drama",
+              "Maguzawa",
+              "Dinka and Nuer"
+            ],
+            "answer": "The drama",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_literature"
+          }
+        ]
       }
     },
     {
@@ -171,7 +217,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Nigerian bandit conflict, in which gangs carry out attacks, mostly in the northwest?",
+            "options": [
+              "Another",
+              "Rising intonation",
+              "Dinka and Nuer",
+              "Konni"
+            ],
+            "answer": "Another",
+            "source_url": "https://simple.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "Which of the following best describes The main rivers?",
+            "options": [
+              "official state religion and the majority of Sudanese are Muslims, mostly Sunni",
+              "main Nilo-Saharan languages spoken in Sudan",
+              "Niger and the Benue River",
+              "a combination of music and dance that takes place in a Dandali (opera house)"
+            ],
+            "answer": "Niger and the Benue River",
+            "source_url": "https://simple.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "What is Rising intonation?",
+            "options": [
+              "Nigerian bandit conflict, in which gangs carry out attacks, mostly in the northwest",
+              "subcategory of the Hausa people",
+              "the pitch of the voice increases over time; falling intonation means that the pitch decreases with time",
+              "main Nilo-Saharan languages spoken in Sudan"
+            ],
+            "answer": "the pitch of the voice increases over time; falling intonation means that the pitch decreases with time",
+            "source_url": "https://simple.wikipedia.org/wiki/Intonation_(linguistics)"
+          },
+          {
+            "question": "Which term is best described as subcategory of the Hausa people?",
+            "options": [
+              "Rising intonation",
+              "Konni",
+              "The drama",
+              "Maguzawa"
+            ],
+            "answer": "Maguzawa",
+            "source_url": "https://en.wikipedia.org/wiki/Maguzawa_Hausa_people"
+          }
+        ]
       }
     }
   ],

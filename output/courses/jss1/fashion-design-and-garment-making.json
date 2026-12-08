@@ -126,7 +126,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery?",
+            "options": [
+              "Sewing needles",
+              "Inside the backpack unit",
+              "Miller needles",
+              "This page"
+            ],
+            "answer": "Miller needles",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Sewing_utensils"
+          },
+          {
+            "question": "Which of the following best describes Seams?",
+            "options": [
+              "dent that runs along the shaft",
+              "way of joining bits of fabric together with stitches",
+              "only mammals known to wear clothing, with the exception of human pets clothed by their owners",
+              "tip of the needle that penetrates the fabric"
+            ],
+            "answer": "way of joining bits of fabric together with stitches",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Seams"
+          },
+          {
+            "question": "What is Embroidery?",
+            "options": [
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+              "art or handicraft of decorating fabric or other materials with needle and thread",
+              "only mammals known to wear clothing, with the exception of human pets clothed by their owners",
+              "dent that runs along the shaft"
+            ],
+            "answer": "art or handicraft of decorating fabric or other materials with needle and thread",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Embroidery"
+          },
+          {
+            "question": "Which term is best described as very naturalistic looking stitch that is often used to make leaves and branches?",
+            "options": [
+              "Singer Corporation",
+              "The result",
+              "Inside the backpack unit",
+              "This page"
+            ],
+            "answer": "The result",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Embroidery"
+          },
+          {
+            "question": "Which of the following best describes Fashion design?",
+            "options": [
+              "1/3hp, PM motor which can be geared to produce 110v dc while pedaling at about 90 rpm",
+              "applied art dedicated to the design of clothing and lifestyle accessories created within the cultural and social influences of a specific time",
+              "seam from the bottom crotch to the lower ankle that binds the length of the inner trouser leg",
+              "internal lay of the fabric - that is how the threads from which the fabric is woven are arranged"
+            ],
+            "answer": "applied art dedicated to the design of clothing and lifestyle accessories created within the cultural and social influences of a specific time",
+            "source_url": "https://en.wikiversity.org/wiki/Fashion_Design"
+          },
+          {
+            "question": "What is Human beings?",
+            "options": [
+              "only mammals known to wear clothing, with the exception of human pets clothed by their owners",
+              "next portion of the sewing needle",
+              "living system that is designed to be sustainable and mobile while providing a way to teach and inspire people",
+              "1/3hp, PM motor which can be geared to produce 110v dc while pedaling at about 90 rpm"
+            ],
+            "answer": "only mammals known to wear clothing, with the exception of human pets clothed by their owners",
+            "source_url": "https://en.wikiversity.org/wiki/Fashion_Design"
+          }
+        ]
       }
     },
     {
@@ -254,7 +321,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as part that is attached to a sewing machine or the part that is held to hand sew?",
+            "options": [
+              "The scarf",
+              "Fashion design",
+              "Glass",
+              "The shank"
+            ],
+            "answer": "The shank",
+            "source_url": "https://en.wikipedia.org/wiki/Sewing_needle"
+          },
+          {
+            "question": "Which of the following best describes The groove?",
+            "options": [
+              "1/3hp, PM motor which can be geared to produce 110v dc while pedaling at about 90 rpm",
+              "dent that runs along the shaft",
+              "very naturalistic looking stitch that is often used to make leaves and branches",
+              "\"Team Biopod,\" the solar dehydration group for Flock House"
+            ],
+            "answer": "dent that runs along the shaft",
+            "source_url": "https://en.wikipedia.org/wiki/Sewing_needle"
+          },
+          {
+            "question": "What is The scarf?",
+            "options": [
+              "line that would go from corner to corner on a square piece of fabric",
+              "next portion of the sewing needle",
+              "way of joining bits of fabric together with stitches",
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery"
+            ],
+            "answer": "next portion of the sewing needle",
+            "source_url": "https://en.wikipedia.org/wiki/Sewing_needle"
+          },
+          {
+            "question": "Which term is best described as tip of the needle that penetrates the fabric?",
+            "options": [
+              "Bias",
+              "An inseam",
+              "Embroidery",
+              "The point"
+            ],
+            "answer": "The point",
+            "source_url": "https://en.wikipedia.org/wiki/Sewing_needle"
+          },
+          {
+            "question": "Which of the following best describes Sewing needles?",
+            "options": [
+              "tray made of mesh that acts as the food shelf, the tray is angled within the unit so it collects more of the sun's energy",
+              "\"Team Biopod,\" the solar dehydration group for Flock House",
+              "only mammals known to wear clothing, with the exception of human pets clothed by their owners",
+              "application of wire-making technology, which started to appear in the second millennium B.C"
+            ],
+            "answer": "application of wire-making technology, which started to appear in the second millennium B.C",
+            "source_url": "https://en.wikipedia.org/wiki/Sewing_needle"
+          },
+          {
+            "question": "What is Bias?",
+            "options": [
+              "\"Team Biopod,\" the solar dehydration group for Flock House",
+              "very naturalistic looking stitch that is often used to make leaves and branches",
+              "tray made of mesh that acts as the food shelf, the tray is angled within the unit so it collects more of the sun's energy",
+              "line that would go from corner to corner on a square piece of fabric"
+            ],
+            "answer": "line that would go from corner to corner on a square piece of fabric",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Basic_Sewing"
+          },
+          {
+            "question": "Which term is best described as internal lay of the fabric - that is how the threads from which the fabric is woven are arranged?",
+            "options": [
+              "The point",
+              "The groove",
+              "This page",
+              "Grain of Fabric"
+            ],
+            "answer": "Grain of Fabric",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Basic_Sewing"
+          },
+          {
+            "question": "Which of the following best describes Glass?",
+            "options": [
+              "applied art dedicated to the design of clothing and lifestyle accessories created within the cultural and social influences of a specific time",
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+              "American manufacturer of consumer sewing machines, first established as I",
+              "very poor insulator, having an R-value of 1 (for single panes)"
+            ],
+            "answer": "very poor insulator, having an R-value of 1 (for single panes)",
+            "source_url": "https://www.appropedia.org/How_to_make_awesome_thermal_curtains"
+          },
+          {
+            "question": "What is Victorian fashion?",
+            "options": [
+              "living system that is designed to be sustainable and mobile while providing a way to teach and inspire people",
+              "internal lay of the fabric - that is how the threads from which the fabric is woven are arranged",
+              "the various fashions and trends of Europe during the Victorian Era, which lasted from 1837 to 1901, and is named after the reigning queen of England at the time, Queen Victoria",
+              "application of wire-making technology, which started to appear in the second millennium B.C"
+            ],
+            "answer": "the various fashions and trends of Europe during the Victorian Era, which lasted from 1837 to 1901, and is named after the reigning queen of England at the time, Queen Victoria",
+            "source_url": "https://simple.wikipedia.org/wiki/Victorian_fashion"
+          },
+          {
+            "question": "Which term is best described as seam from the bottom crotch to the lower ankle that binds the length of the inner trouser leg?",
+            "options": [
+              "An inseam",
+              "Bias",
+              "Fashion design",
+              "The point"
+            ],
+            "answer": "An inseam",
+            "source_url": "https://en.wikipedia.org/wiki/Seam_(sewing)"
+          },
+          {
+            "question": "Which of the following best describes Miller needles?",
+            "options": [
+              "tray made of mesh that acts as the food shelf, the tray is angled within the unit so it collects more of the sun's energy",
+              "internal lay of the fabric - that is how the threads from which the fabric is woven are arranged",
+              "dent that runs along the shaft",
+              "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery"
+            ],
+            "answer": "types of needle we're the eye as the same thickness as the rest of the needle and are useful for embroidery",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Sewing_utensils"
+          }
+        ]
       }
     },
     {
@@ -375,7 +564,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as American manufacturer of consumer sewing machines, first established as I?",
+            "options": [
+              "Human beings",
+              "Victorian fashion",
+              "Singer Corporation",
+              "The scarf"
+            ],
+            "answer": "Singer Corporation",
+            "source_url": "https://en.wikipedia.org/wiki/Singer_Corporation"
+          },
+          {
+            "question": "Which of the following best describes Embroidery?",
+            "options": [
+              "tip of the needle that penetrates the fabric",
+              "art or handicraft of decorating fabric or other materials with needle and thread",
+              "very poor insulator, having an R-value of 1 (for single panes)",
+              "very naturalistic looking stitch that is often used to make leaves and branches"
+            ],
+            "answer": "art or handicraft of decorating fabric or other materials with needle and thread",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Embroidery"
+          },
+          {
+            "question": "What is The result?",
+            "options": [
+              "tray made of mesh that acts as the food shelf, the tray is angled within the unit so it collects more of the sun's energy",
+              "very naturalistic looking stitch that is often used to make leaves and branches",
+              "line that would go from corner to corner on a square piece of fabric",
+              "internal lay of the fabric - that is how the threads from which the fabric is woven are arranged"
+            ],
+            "answer": "very naturalistic looking stitch that is often used to make leaves and branches",
+            "source_url": "https://en.wikibooks.org/wiki/Sewing/Embroidery"
+          },
+          {
+            "question": "Which term is best described as \"Team Biopod,\" the solar dehydration group for Flock House?",
+            "options": [
+              "Miller needles",
+              "The Flock House",
+              "Human beings",
+              "This page"
+            ],
+            "answer": "This page",
+            "source_url": "https://www.appropedia.org/Flock_House_Biopod"
+          },
+          {
+            "question": "Which of the following best describes The Flock House?",
+            "options": [
+              "living system that is designed to be sustainable and mobile while providing a way to teach and inspire people",
+              "1/3hp, PM motor which can be geared to produce 110v dc while pedaling at about 90 rpm",
+              "line that would go from corner to corner on a square piece of fabric",
+              "\"Team Biopod,\" the solar dehydration group for Flock House"
+            ],
+            "answer": "living system that is designed to be sustainable and mobile while providing a way to teach and inspire people",
+            "source_url": "https://www.appropedia.org/Flock_House_Biopod"
+          },
+          {
+            "question": "What is Inside the backpack unit?",
+            "options": [
+              "very poor insulator, having an R-value of 1 (for single panes)",
+              "\"Team Biopod,\" the solar dehydration group for Flock House",
+              "very naturalistic looking stitch that is often used to make leaves and branches",
+              "tray made of mesh that acts as the food shelf, the tray is angled within the unit so it collects more of the sun's energy"
+            ],
+            "answer": "tray made of mesh that acts as the food shelf, the tray is angled within the unit so it collects more of the sun's energy",
+            "source_url": "https://www.appropedia.org/Flock_House_Biopod"
+          },
+          {
+            "question": "Which term is best described as 1/3hp, PM motor which can be geared to produce 110v dc while pedaling at about 90 rpm?",
+            "options": [
+              "The generator",
+              "Victorian fashion",
+              "Grain of Fabric",
+              "Inside the backpack unit"
+            ],
+            "answer": "The generator",
+            "source_url": "https://www.appropedia.org/CCAT_pedal_sewing_machine"
+          }
+        ]
       }
     }
   ],

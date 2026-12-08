@@ -128,7 +128,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 'expert song', or 'expert singer', referring to the music or artist respectively?",
+            "options": [
+              "This film",
+              "The Contemporary Music period",
+              "Mor lam",
+              "The piano accompaniment"
+            ],
+            "answer": "Mor lam",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/South_East_Asian"
+          },
+          {
+            "question": "Which of the following best describes A tablature?",
+            "options": [
+              "indicator that a pitch is to be raised one half-step",
+              "first American film to ever have an original leitmotif used in a movie score",
+              "more direct way of showing how the instrument should be played, listing finger positions rather than notes",
+              "'expert song', or 'expert singer', referring to the music or artist respectively"
+            ],
+            "answer": "more direct way of showing how the instrument should be played, listing finger positions rather than notes",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music"
+          }
+        ]
       }
     },
     {
@@ -249,7 +272,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as indicator that a pitch is to be lowered one half-step?",
+            "options": [
+              "The exclamatio",
+              "The flat",
+              "The piano accompaniment",
+              "The brown part"
+            ],
+            "answer": "The flat",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music/Notation"
+          },
+          {
+            "question": "Which of the following best describes The sharp?",
+            "options": [
+              "most important svara in the Saptak or in the Indian classical music",
+              "indicator that a pitch is to be raised one half-step",
+              "study of suspensions against a cantus firmus",
+              "indicator that a pitch is to be lowered one half-step"
+            ],
+            "answer": "indicator that a pitch is to be raised one half-step",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music/Notation"
+          },
+          {
+            "question": "What is A double bar line?",
+            "options": [
+              "a Melody, set to a sacred Latin text, sung unaccompanied which moves predominantly in stepwise motion within a narrow range of pitches",
+              "indicator that a pitch is to be lowered one half-step",
+              "period following the Modern Music period",
+              "the end of a section, and an end bar line represents the end of a work of music"
+            ],
+            "answer": "the end of a section, and an end bar line represents the end of a work of music",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music/Notation"
+          },
+          {
+            "question": "Which term is best described as study of suspensions against a cantus firmus?",
+            "options": [
+              "Risabha",
+              "The brown part",
+              "A tablature",
+              "The fourth species"
+            ],
+            "answer": "The fourth species",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Counterpoint/Species_Counterpoint"
+          },
+          {
+            "question": "Which of the following best describes Parallel Motion?",
+            "options": [
+              "subset of Direct Motion wherein both voices move in the same direction by the same amount (the vertical interval between them does not change)",
+              "the end of a section, and an end bar line represents the end of a work of music",
+              "musical passage that vividly expresses fleeing or chasing",
+              "'expert song', or 'expert singer', referring to the music or artist respectively"
+            ],
+            "answer": "subset of Direct Motion wherein both voices move in the same direction by the same amount (the vertical interval between them does not change)",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Counterpoint/Species_Counterpoint/In_Two_Voices"
+          },
+          {
+            "question": "What is Ragas where Ga?",
+            "options": [
+              "period following the Modern Music period",
+              "occipital lobe that manages sight",
+              "Samvadi svara - Raga Sohni, etc",
+              "\"astrological predictions of character\" and are considered the least genuine of her writings"
+            ],
+            "answer": "Samvadi svara - Raga Sohni, etc",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Indian/G%C4%81ndh%C4%81ra"
+          },
+          {
+            "question": "Which term is best described as only Tivra svara in the Saptak?",
+            "options": [
+              "Hence Sa",
+              "The fourth species",
+              "The flat",
+              "In fact Madhyama"
+            ],
+            "answer": "In fact Madhyama",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Indian/Madhyama"
+          },
+          {
+            "question": "Which of the following best describes Ragas where Ma?",
+            "options": [
+              "period following the Modern Music period",
+              "Samvadi svara - Raga Bhairav, etc",
+              "more direct way of showing how the instrument should be played, listing finger positions rather than notes",
+              "Samvadi svara - Raga Malkauns"
+            ],
+            "answer": "Samvadi svara - Raga Malkauns",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Indian/Madhyama"
+          }
+        ]
       }
     },
     {
@@ -370,7 +482,184 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as long form of the syllables रे and री?",
+            "options": [
+              "The brown part",
+              "The piano accompaniment",
+              "A tablature",
+              "Risabha"
+            ],
+            "answer": "Risabha",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Indian/%E1%B9%9Ai%E1%B9%A3abha"
+          },
+          {
+            "question": "Which of the following best describes Ragas where Re?",
+            "options": [
+              "most important svara in the Saptak or in the Indian classical music",
+              "indicator that a pitch is to be lowered one half-step",
+              "Samvadi svara - Raga Bhairav, etc",
+              "musical exclamation, usually coinciding with an exclamation in the text"
+            ],
+            "answer": "Samvadi svara - Raga Bhairav, etc",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Indian/%E1%B9%9Ai%E1%B9%A3abha"
+          },
+          {
+            "question": "What is Hence Sa?",
+            "options": [
+              "only Tivra svara in the Saptak",
+              "most important svara in the Saptak or in the Indian classical music",
+              "the end of a section, and an end bar line represents the end of a work of music",
+              "indicator that a pitch is to be lowered one half-step"
+            ],
+            "answer": "most important svara in the Saptak or in the Indian classical music",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Indian/%E1%B9%A2a%E1%B8%8Dja"
+          },
+          {
+            "question": "Which term is best described as a Melody, set to a sacred Latin text, sung unaccompanied which moves predominantly in stepwise motion within a narrow range of pitches?",
+            "options": [
+              "Risabha",
+              "The chant essentially",
+              "Ragas where Ga",
+              "Here"
+            ],
+            "answer": "The chant essentially",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Medieval_Music"
+          },
+          {
+            "question": "Which of the following best describes The last?",
+            "options": [
+              "only Tivra svara in the Saptak",
+              "\"astrological predictions of character\" and are considered the least genuine of her writings",
+              "Samvadi svara - Raga Malkauns",
+              "integral element in the piece, and serves as an interpretive partner to the voice, rather than a simplistic accompaniment"
+            ],
+            "answer": "\"astrological predictions of character\" and are considered the least genuine of her writings",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Medieval_Music"
+          },
+          {
+            "question": "What is The exclamatio?",
+            "options": [
+              "large blend of elements from these diverse influences",
+              "musical exclamation, usually coinciding with an exclamation in the text",
+              "integral element in the piece, and serves as an interpretive partner to the voice, rather than a simplistic accompaniment",
+              "great and popular movie musical The Sound of Music"
+            ],
+            "answer": "musical exclamation, usually coinciding with an exclamation in the text",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Baroque_Music"
+          },
+          {
+            "question": "Which term is best described as musical passage that vividly expresses fleeing or chasing?",
+            "options": [
+              "Fuga in alio sensu",
+              "In fact Madhyama",
+              "The exclamatio",
+              "The fourth species"
+            ],
+            "answer": "Fuga in alio sensu",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Baroque_Music"
+          },
+          {
+            "question": "Which of the following best describes The piano accompaniment?",
+            "options": [
+              "integral element in the piece, and serves as an interpretive partner to the voice, rather than a simplistic accompaniment",
+              "musical exclamation, usually coinciding with an exclamation in the text",
+              "musical passage that vividly expresses fleeing or chasing",
+              "subset of Direct Motion wherein both voices move in the same direction by the same amount (the vertical interval between them does not change)"
+            ],
+            "answer": "integral element in the piece, and serves as an interpretive partner to the voice, rather than a simplistic accompaniment",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Romantic_Music"
+          },
+          {
+            "question": "What is The Contemporary Music period?",
+            "options": [
+              "musical passage that vividly expresses fleeing or chasing",
+              "indicator that a pitch is to be lowered one half-step",
+              "study of suspensions against a cantus firmus",
+              "period following the Modern Music period"
+            ],
+            "answer": "period following the Modern Music period",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Contemporary_Music"
+          },
+          {
+            "question": "Which term is best described as great and popular movie musical The Sound of Music?",
+            "options": [
+              "The exception to this",
+              "Star Wars",
+              "The sharp",
+              "Ragas where Re"
+            ],
+            "answer": "The exception to this",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Contemporary_Music"
+          },
+          {
+            "question": "Which of the following best describes This film?",
+            "options": [
+              "example: a stroke patient who learns to play the piano will enable him to rehabilitate his motor skills little by little",
+              "Samvadi svara - Raga Sohni, etc",
+              "long form of the syllables रे and री",
+              "first American film to ever have an original leitmotif used in a movie score"
+            ],
+            "answer": "first American film to ever have an original leitmotif used in a movie score",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Contemporary_Music"
+          },
+          {
+            "question": "What is Star Wars?",
+            "options": [
+              "the end of a section, and an end bar line represents the end of a work of music",
+              "first American film to ever have an original leitmotif used in a movie score",
+              "first film to have specific themes per character or place, for example, Darth Vader has The Imperial March or Yoda has Yoda’s Theme",
+              "integral part of movies today, especially big blockbuster films that are put out by certain companies such as Disney, Marvel, DC, Warner Brothers, Universal Studios, etc"
+            ],
+            "answer": "first film to have specific themes per character or place, for example, Darth Vader has The Imperial March or Yoda has Yoda’s Theme",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Contemporary_Music"
+          },
+          {
+            "question": "Which term is best described as integral part of movies today, especially big blockbuster films that are put out by certain companies such as Disney, Marvel, DC, Warner Brothers, Universal Studios, etc?",
+            "options": [
+              "Film score",
+              "The sharp",
+              "The brown part",
+              "The exclamatio"
+            ],
+            "answer": "Film score",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Contemporary_Music"
+          },
+          {
+            "question": "Which of the following best describes The brown part?",
+            "options": [
+              "Samvadi svara - Raga Malkauns",
+              "study of suspensions against a cantus firmus",
+              "occipital lobe that manages sight",
+              "indicator that a pitch is to be raised one half-step"
+            ],
+            "answer": "occipital lobe that manages sight",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Contemporary_Music"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "integral part of movies today, especially big blockbuster films that are put out by certain companies such as Disney, Marvel, DC, Warner Brothers, Universal Studios, etc",
+              "indicator that a pitch is to be raised one half-step",
+              "example: a stroke patient who learns to play the piano will enable him to rehabilitate his motor skills little by little",
+              "most important svara in the Saptak or in the Indian classical music"
+            ],
+            "answer": "example: a stroke patient who learns to play the piano will enable him to rehabilitate his motor skills little by little",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Contemporary_Music"
+          },
+          {
+            "question": "Which term is best described as large blend of elements from these diverse influences?",
+            "options": [
+              "Ragas where Ma",
+              "Film score",
+              "The flat",
+              "Old country music"
+            ],
+            "answer": "Old country music",
+            "source_url": "https://en.wikibooks.org/wiki/Western_Music_History/Old_Country_Music"
+          }
+        ]
       }
     }
   ],

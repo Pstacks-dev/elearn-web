@@ -124,7 +124,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as use of science and math to design or make things?",
+            "options": [
+              "The first Core i5",
+              "The PC",
+              "Computer graphics",
+              "Engineering"
+            ],
+            "answer": "Engineering",
+            "source_url": "https://simple.wikipedia.org/wiki/Engineering"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "easy way to share data (information)",
+              "computer that has been built to solve only a few very specific problems and is not easily changed",
+              "few of the many types of engineers: Aerospace engineers design space vehicles or airplanes",
+              "that the client acts as one tier and server process acts as the other tier"
+            ],
+            "answer": "few of the many types of engineers: Aerospace engineers design space vehicles or airplanes",
+            "source_url": "https://simple.wikipedia.org/wiki/Engineering"
+          },
+          {
+            "question": "What is An airplane?",
+            "options": [
+              "big mechanical system with many parts, so a mechanical engineer and a systems engineer are also needed",
+              "easy way to share data (information)",
+              "documented set of procedures and tasks to perform to protect the consistency and integrity of a corporate IT system",
+              "version of the earlier Core i7, the Lynnfield core"
+            ],
+            "answer": "big mechanical system with many parts, so a mechanical engineer and a systems engineer are also needed",
+            "source_url": "https://simple.wikipedia.org/wiki/Engineering"
+          },
+          {
+            "question": "Which term is best described as learning to work within limited budgetary and material constraints (limits)?",
+            "options": [
+              "UserBenchmark",
+              "Much of their training",
+              "MacBook Pro",
+              "The word embedded"
+            ],
+            "answer": "Much of their training",
+            "source_url": "https://simple.wikipedia.org/wiki/Engineering"
+          },
+          {
+            "question": "Which of the following best describes UserBenchmark?",
+            "options": [
+              "traffic cone collected by Ecole Centrale's Networking Students' Association",
+              "computer benchmarking website that provides users with performance scores for various hardware components",
+              "learning to work within limited budgetary and material constraints (limits)",
+              "port that can send data very quickly"
+            ],
+            "answer": "computer benchmarking website that provides users with performance scores for various hardware components",
+            "source_url": "https://en.wikipedia.org/wiki/UserBenchmark"
+          },
+          {
+            "question": "What is WALL-E?",
+            "options": [
+              "learning to work within limited budgetary and material constraints (limits)",
+              "small, highly cost-engineered, printed circuit board",
+              "2008 American animated movie created by Pixar and Disney",
+              "data used for accounting"
+            ],
+            "answer": "2008 American animated movie created by Pixar and Disney",
+            "source_url": "https://simple.wikipedia.org/wiki/WALL-E"
+          },
+          {
+            "question": "Which term is best described as computer that has been built to solve only a few very specific problems and is not easily changed?",
+            "options": [
+              "WALL-E",
+              "The ALU",
+              "Mike Prospero",
+              "An embedded system"
+            ],
+            "answer": "An embedded system",
+            "source_url": "https://simple.wikipedia.org/wiki/Embedded_system"
+          },
+          {
+            "question": "Which of the following best describes The word embedded?",
+            "options": [
+              "Internet meme that became popular through the imageboard 4chan",
+              "combinational logic device having two 16-bit input operands and a single 16-bit output",
+              "2008 American animated movie created by Pixar and Disney",
+              "it is built into the system"
+            ],
+            "answer": "it is built into the system",
+            "source_url": "https://simple.wikipedia.org/wiki/Embedded_system"
+          },
+          {
+            "question": "What is Mike Prospero?",
+            "options": [
+              "processing fields of different sizes, it can be advantageous to address to the bit",
+              "learning to work within limited budgetary and material constraints (limits)",
+              "current US Editor-in-Chief alongside Managing Editors Philip Michaels, Jason England, Nick Pino and Senior Deals Editor Louis Ramirez",
+              "that the client acts as one tier and server process acts as the other tier"
+            ],
+            "answer": "current US Editor-in-Chief alongside Managing Editors Philip Michaels, Jason England, Nick Pino and Senior Deals Editor Louis Ramirez",
+            "source_url": "https://en.wikipedia.org/wiki/Tom%27s_Hardware"
+          },
+          {
+            "question": "Which term is best described as technology company, based in Japan, which makes many electric products?",
+            "options": [
+              "Sony",
+              "An example of this",
+              "Mike Prospero",
+              "Flash drives"
+            ],
+            "answer": "Sony",
+            "source_url": "https://simple.wikipedia.org/wiki/Sony"
+          },
+          {
+            "question": "Which of the following best describes The ALU?",
+            "options": [
+              "name that Intel uses for the computer processors it makes for desktop and laptop computers",
+              "easy way to share data (information)",
+              "use of science and math to design or make things",
+              "combinational logic device having two 16-bit input operands and a single 16-bit output"
+            ],
+            "answer": "combinational logic device having two 16-bit input operands and a single 16-bit output",
+            "source_url": "https://en.wikipedia.org/wiki/Hack_computer"
+          },
+          {
+            "question": "What is This M register therefore?",
+            "options": [
+              "documented set of procedures and tasks to perform to protect the consistency and integrity of a corporate IT system",
+              "traffic cone collected by Ecole Centrale's Networking Students' Association",
+              "easy way to share data (information)",
+              "the value contained in RAM having the address of the current value contained in the A register"
+            ],
+            "answer": "the value contained in RAM having the address of the current value contained in the A register",
+            "source_url": "https://en.wikipedia.org/wiki/Hack_computer"
+          },
+          {
+            "question": "Which term is best described as 16-bit binary counter whose low 15 bits specify the address in instruction memory of the next instruction for execution?",
+            "options": [
+              "WALL-E",
+              "Intel Core i5",
+              "Backups",
+              "The PC"
+            ],
+            "answer": "The PC",
+            "source_url": "https://en.wikipedia.org/wiki/Hack_computer"
+          },
+          {
+            "question": "Which of the following best describes It is the only?",
+            "options": [
+              "core technology in digital photography, film, video games, digital art, cell phone and computer displays, and many specialized applications",
+              "to introduce a (non-negative) numeric value into the computer under program control; that is, it may be used to create program constants",
+              "documented set of procedures and tasks to perform to protect the consistency and integrity of a corporate IT system",
+              "computer benchmarking website that provides users with performance scores for various hardware components"
+            ],
+            "answer": "to introduce a (non-negative) numeric value into the computer under program control; that is, it may be used to create program constants",
+            "source_url": "https://en.wikipedia.org/wiki/Hack_computer"
+          }
+        ]
       }
     },
     {
@@ -245,7 +400,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as distributed system made up of both client and server software?",
+            "options": [
+              "The two-tier architecture",
+              "UserBenchmark",
+              "An embedded system",
+              "A client-server application"
+            ],
+            "answer": "A client-server application",
+            "source_url": "https://simple.wikipedia.org/wiki/Client-server"
+          },
+          {
+            "question": "Which of the following best describes The two-tier architecture?",
+            "options": [
+              "worker in a field of technology who is proficient in the relevant skill and technique, with a relatively practical understanding of the theoretical principles",
+              "it is built into the system",
+              "big mechanical system with many parts, so a mechanical engineer and a systems engineer are also needed",
+              "that the client acts as one tier and server process acts as the other tier"
+            ],
+            "answer": "that the client acts as one tier and server process acts as the other tier",
+            "source_url": "https://simple.wikipedia.org/wiki/Client-server"
+          },
+          {
+            "question": "What is Computer graphics?",
+            "options": [
+              "worker in a field of technology who is proficient in the relevant skill and technique, with a relatively practical understanding of the theoretical principles",
+              "version of the earlier Core i7, the Lynnfield core",
+              "distributed system made up of both client and server software",
+              "core technology in digital photography, film, video games, digital art, cell phone and computer displays, and many specialized applications"
+            ],
+            "answer": "core technology in digital photography, film, video games, digital art, cell phone and computer displays, and many specialized applications",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_graphics"
+          },
+          {
+            "question": "Which term is best described as processing fields of different sizes, it can be advantageous to address to the bit?",
+            "options": [
+              "WALL-E",
+              "A disaster recovery plan",
+              "When the workload",
+              "Here"
+            ],
+            "answer": "When the workload",
+            "source_url": "https://en.wikipedia.org/wiki/Word_(computer_architecture)"
+          },
+          {
+            "question": "Which of the following best describes Another example?",
+            "options": [
+              "documented set of procedures and tasks to perform to protect the consistency and integrity of a corporate IT system",
+              "x86 family, of which processors of three different word lengths (16-bit, later 32- and 64-bit) have been released, while word continues to designate a 16-bit quantity",
+              "16-bit binary counter whose low 15 bits specify the address in instruction memory of the next instruction for execution",
+              "worker in a field of technology who is proficient in the relevant skill and technique, with a relatively practical understanding of the theoretical principles"
+            ],
+            "answer": "x86 family, of which processors of three different word lengths (16-bit, later 32- and 64-bit) have been released, while word continues to designate a 16-bit quantity",
+            "source_url": "https://en.wikipedia.org/wiki/Word_(computer_architecture)"
+          },
+          {
+            "question": "What is An example of this?",
+            "options": [
+              "small, highly cost-engineered, printed circuit board",
+              "traffic cone collected by Ecole Centrale's Networking Students' Association",
+              "distributed system made up of both client and server software",
+              "data used for accounting"
+            ],
+            "answer": "data used for accounting",
+            "source_url": "https://simple.wikipedia.org/wiki/Backup"
+          },
+          {
+            "question": "Which term is best described as simple form of disaster recovery?",
+            "options": [
+              "Backups",
+              "An embedded system",
+              "The word embedded",
+              "Sony"
+            ],
+            "answer": "Backups",
+            "source_url": "https://simple.wikipedia.org/wiki/Backup"
+          },
+          {
+            "question": "Which of the following best describes A disaster recovery plan?",
+            "options": [
+              "technology company, based in Japan, which makes many electric products",
+              "computer benchmarking website that provides users with performance scores for various hardware components",
+              "documented set of procedures and tasks to perform to protect the consistency and integrity of a corporate IT system",
+              "version of the earlier Core i7, the Lynnfield core"
+            ],
+            "answer": "documented set of procedures and tasks to perform to protect the consistency and integrity of a corporate IT system",
+            "source_url": "https://simple.wikipedia.org/wiki/Backup"
+          },
+          {
+            "question": "What is A computer repair technician?",
+            "options": [
+              "simple form of disaster recovery",
+              "processing fields of different sizes, it can be advantageous to address to the bit",
+              "computer that has been built to solve only a few very specific problems and is not easily changed",
+              "person who repairs and maintains devices including desktops, laptops, phones and servers"
+            ],
+            "answer": "person who repairs and maintains devices including desktops, laptops, phones and servers",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_repair_technician"
+          },
+          {
+            "question": "Which term is best described as line of laptop computers made by Apple Inc.?",
+            "options": [
+              "Much of their training",
+              "UserBenchmark",
+              "An example of this",
+              "MacBook Pro"
+            ],
+            "answer": "MacBook Pro",
+            "source_url": "https://simple.wikipedia.org/wiki/MacBook_Pro"
+          },
+          {
+            "question": "Which of the following best describes Thunderbolt?",
+            "options": [
+              "distributed system made up of both client and server software",
+              "port that can send data very quickly",
+              "learning to work within limited budgetary and material constraints (limits)",
+              "version of the earlier Core i7, the Lynnfield core"
+            ],
+            "answer": "port that can send data very quickly",
+            "source_url": "https://simple.wikipedia.org/wiki/MacBook_Pro"
+          },
+          {
+            "question": "What is Pedobear?",
+            "options": [
+              "combinational logic device having two 16-bit input operands and a single 16-bit output",
+              "use of science and math to design or make things",
+              "Internet meme that became popular through the imageboard 4chan",
+              "name that Intel uses for the computer processors it makes for desktop and laptop computers"
+            ],
+            "answer": "Internet meme that became popular through the imageboard 4chan",
+            "source_url": "https://en.wikipedia.org/wiki/Pedobear"
+          },
+          {
+            "question": "Which term is best described as easy way to share data (information)?",
+            "options": [
+              "This M register therefore",
+              "The two-tier architecture",
+              "The PC",
+              "Flash drives"
+            ],
+            "answer": "Flash drives",
+            "source_url": "https://simple.wikipedia.org/wiki/USB_flash_drive"
+          },
+          {
+            "question": "Which of the following best describes Inside the plastic casing?",
+            "options": [
+              "to introduce a (non-negative) numeric value into the computer under program control; that is, it may be used to create program constants",
+              "current US Editor-in-Chief alongside Managing Editors Philip Michaels, Jason England, Nick Pino and Senior Deals Editor Louis Ramirez",
+              "computer benchmarking website that provides users with performance scores for various hardware components",
+              "small, highly cost-engineered, printed circuit board"
+            ],
+            "answer": "small, highly cost-engineered, printed circuit board",
+            "source_url": "https://simple.wikipedia.org/wiki/USB_flash_drive"
+          },
+          {
+            "question": "What is Bruce Doucette?",
+            "options": [
+              "American sovereign citizen \"guru\" and self-proclaimed judge who has been convicted of racketeering, conspiracy and other felonies, and sentenced to 38 years imprisonment in 2018",
+              "computer benchmarking website that provides users with performance scores for various hardware components",
+              "x86 family, of which processors of three different word lengths (16-bit, later 32- and 64-bit) have been released, while word continues to designate a 16-bit quantity",
+              "person who repairs and maintains devices including desktops, laptops, phones and servers"
+            ],
+            "answer": "American sovereign citizen \"guru\" and self-proclaimed judge who has been convicted of racketeering, conspiracy and other felonies, and sentenced to 38 years imprisonment in 2018",
+            "source_url": "https://en.wikipedia.org/wiki/Bruce_Doucette"
+          }
+        ]
       }
     },
     {
@@ -366,7 +687,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as name that Intel uses for the computer processors it makes for desktop and laptop computers?",
+            "options": [
+              "Intel Core i5",
+              "Mike Prospero",
+              "Engineering",
+              "A computer repair technician"
+            ],
+            "answer": "Intel Core i5",
+            "source_url": "https://simple.wikipedia.org/wiki/Intel_Core_i5"
+          },
+          {
+            "question": "Which of the following best describes The first Core i5?",
+            "options": [
+              "version of the earlier Core i7, the Lynnfield core",
+              "documented set of procedures and tasks to perform to protect the consistency and integrity of a corporate IT system",
+              "simple form of disaster recovery",
+              "that the client acts as one tier and server process acts as the other tier"
+            ],
+            "answer": "version of the earlier Core i7, the Lynnfield core",
+            "source_url": "https://simple.wikipedia.org/wiki/Intel_Core_i5"
+          },
+          {
+            "question": "What is A technician?",
+            "options": [
+              "worker in a field of technology who is proficient in the relevant skill and technique, with a relatively practical understanding of the theoretical principles",
+              "the value contained in RAM having the address of the current value contained in the A register",
+              "that the client acts as one tier and server process acts as the other tier",
+              "combinational logic device having two 16-bit input operands and a single 16-bit output"
+            ],
+            "answer": "worker in a field of technology who is proficient in the relevant skill and technique, with a relatively practical understanding of the theoretical principles",
+            "source_url": "https://en.wikipedia.org/wiki/Technician"
+          },
+          {
+            "question": "Which term is best described as traffic cone collected by Ecole Centrale's Networking Students' Association?",
+            "options": [
+              "Much of their training",
+              "The icon of VLC",
+              "Intel Core i5",
+              "A computer repair technician"
+            ],
+            "answer": "The icon of VLC",
+            "source_url": "https://simple.wikipedia.org/wiki/VLC_media_player"
+          }
+        ]
       }
     }
   ],

@@ -126,7 +126,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as style of traditional cooking, usually related with a region or culture?",
+            "options": [
+              "A cuisine",
+              "A stew",
+              "Solar cooking",
+              "Cooking bananas"
+            ],
+            "answer": "A cuisine",
+            "source_url": "https://en.wikiversity.org/wiki/English-Chinese/Cuisine"
+          },
+          {
+            "question": "Which of the following best describes Cooking?",
+            "options": [
+              "common brand name and the lamps tend to be of simple construction with the mantle holder and valve assembly fitted directly to the bottle",
+              "process of preparing food, often with the use of heat",
+              "crucial part of the Activity unit",
+              "beloved dish on the island celebrating a blend of cultures making it one of Puerto Ricos most important dishes"
+            ],
+            "answer": "process of preparing food, often with the use of heat",
+            "source_url": "https://www.appropedia.org/Cooking"
+          },
+          {
+            "question": "What is Cooking Channel?",
+            "options": [
+              "significant source of indoor air pollution",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice",
+              "a handle mounted over a large enclosure containing the motor, which drives two beaters",
+              "American television channel"
+            ],
+            "answer": "American television channel",
+            "source_url": "https://simple.wikipedia.org/wiki/Cooking_Channel"
+          },
+          {
+            "question": "Which term is best described as cooking process using direct electrical induction heating of cookware, rather than relying on flames or heating elements?",
+            "options": [
+              "Wood or wood charcoal",
+              "Here",
+              "Cooking",
+              "Induction cooking"
+            ],
+            "answer": "Induction cooking",
+            "source_url": "https://en.wikipedia.org/wiki/Induction_cooking"
+          },
+          {
+            "question": "Which of the following best describes Gas stoves?",
+            "options": [
+              "American half-hour cooking show",
+              "traditional and very popular lunch dish in Cuba, and essentially akin to the Puerto Rican mofongo",
+              "plant that originated in the Americas and its name in Nahuatl (the Aztec language) is toconayao",
+              "significant source of indoor air pollution"
+            ],
+            "answer": "significant source of indoor air pollution",
+            "source_url": "https://en.wikipedia.org/wiki/Induction_cooking"
+          },
+          {
+            "question": "What is Cooking?",
+            "options": [
+              "variety of wood-burning cooking stove with a higher efficiency than other types of traditional ovens due to a better insulation and a better combustion process",
+              "five main games on Nintendo DS and Nintendo 3DS, two spin-offs on Wii and Nintendo DS each, as well as a spin off on 3DS that is also a spin-off to the Gardening Mama series",
+              "plant that originated in the Americas and its name in Nahuatl (the Aztec language) is toconayao",
+              "knowledge of ingredients and equipment, the use of skills and techniques and the ability to plan and safely organise food preparation, usually within budget and time constraints"
+            ],
+            "answer": "knowledge of ingredients and equipment, the use of skills and techniques and the ability to plan and safely organise food preparation, usually within budget and time constraints",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Introduction"
+          },
+          {
+            "question": "Which term is best described as crucial part of the Activity unit?",
+            "options": [
+              "Alcapurrias",
+              "As it",
+              "The practical cooking assignment",
+              "The term typically"
+            ],
+            "answer": "The practical cooking assignment",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Introduction"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice",
+              "guide on how to make a solar cooker: Gather materials: You will need a few basic materials to build your solar cooker",
+              "beloved dish on the island celebrating a blend of cultures making it one of Puerto Ricos most important dishes",
+              "staple food in the tropical regions of the world, ranking as the tenth most important staple food in the world"
+            ],
+            "answer": "guide on how to make a solar cooker: Gather materials: You will need a few basic materials to build your solar cooker",
+            "source_url": "https://www.appropedia.org/Solar_cooker"
+          },
+          {
+            "question": "What is Solar cooking?",
+            "options": [
+              "piece of black plastic pipe, filled with water, and laid in the sun for the water to heat up",
+              "important part of Integrated Cooking, which also includes the use of fuel-efficient woodstoves and heat-retention cookers",
+              "guide on how to make a solar cooker: Gather materials: You will need a few basic materials to build your solar cooker",
+              "knowledge of ingredients and equipment, the use of skills and techniques and the ability to plan and safely organise food preparation, usually within budget and time constraints"
+            ],
+            "answer": "important part of Integrated Cooking, which also includes the use of fuel-efficient woodstoves and heat-retention cookers",
+            "source_url": "https://www.appropedia.org/Solar_cooker"
+          },
+          {
+            "question": "Which term is best described as typical machine for outdoor cooking using coke or other fuel for providing heat from underneath?",
+            "options": [
+              "Jerk",
+              "Alcapurrias",
+              "The series so far",
+              "A barbecue"
+            ],
+            "answer": "A barbecue",
+            "source_url": "https://simple.wikipedia.org/wiki/Grill_(cooking)"
+          },
+          {
+            "question": "Which of the following best describes Jerk?",
+            "options": [
+              "traditional snack with masa dough made from grated green banana, yautía, seasoned with lard, annatto and stuffed with picadillo",
+              "style of cooking native to Jamaica, in which meat is dry-rubbed or wet-marinated with a hot spice mixture called Jamaican jerk spice",
+              "of pressurising the kerosene is to use a header tank",
+              "cooking process using direct electrical induction heating of cookware, rather than relying on flames or heating elements"
+            ],
+            "answer": "style of cooking native to Jamaica, in which meat is dry-rubbed or wet-marinated with a hot spice mixture called Jamaican jerk spice",
+            "source_url": "https://en.wikipedia.org/wiki/Jerk_(cooking)"
+          }
+        ]
       }
     },
     {
@@ -247,7 +369,283 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as a handle mounted over a large enclosure containing the motor, which drives two beaters?",
+            "options": [
+              "Gas stoves",
+              "The term typically",
+              "The plantain",
+              "It typically"
+            ],
+            "answer": "It typically",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Cooking"
+          },
+          {
+            "question": "Which of the following best describes The term typically?",
+            "options": [
+              "temperature at which hot oil produces sufficient vapors they will catch on fire and burn",
+              "way of cooking without added oil, it is popular in low-fat diets",
+              "a stationary, upright electrical device, which is to be distinguished from a hand-powered or electric mixer that may be used for similar purposes",
+              "staple food in the tropical regions of the world, ranking as the tenth most important staple food in the world"
+            ],
+            "answer": "a stationary, upright electrical device, which is to be distinguished from a hand-powered or electric mixer that may be used for similar purposes",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Cooking"
+          },
+          {
+            "question": "What is At the bottom?",
+            "options": [
+              "flour mixture with liquid and other ingredients such as sugar, salt, egg, milk and leavening used for cooking",
+              "blade assembly, typically removable for cleaning purposes",
+              "cross-bread of two high quality strains of rice which are Jasmine rice (Jasmine 105) and Black Fragment (Hom nil)",
+              "a different activity in the meal preparation, such as mixing, frying, or chopping the provided ingredients"
+            ],
+            "answer": "blade assembly, typically removable for cleaning purposes",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Cooking"
+          },
+          {
+            "question": "Which term is best described as way of cooking without added oil, it is popular in low-fat diets?",
+            "options": [
+              "Solar power",
+              "The flash point",
+              "As it",
+              "Equally important"
+            ],
+            "answer": "As it",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Cooking"
+          },
+          {
+            "question": "Which of the following best describes Fried foods?",
+            "options": [
+              "least healthful way to cook food, and unfortunately, this is the technique used most frequently by \"fast food\" restaurants",
+              "a green, unripe plantain which has been cut into sections, fried, flattened, fried again, and salted",
+              "significant source of indoor air pollution",
+              "a handle mounted over a large enclosure containing the motor, which drives two beaters"
+            ],
+            "answer": "least healthful way to cook food, and unfortunately, this is the technique used most frequently by \"fast food\" restaurants",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Cooking"
+          },
+          {
+            "question": "What is Spinach?",
+            "options": [
+              "distributed collector system",
+              "cookery simulation-styled minigame compilation of many video games and adventures for Nintendo gaming platforms",
+              "common ingredient in Indian cuisine, where it is known as saag",
+              "group of banana cultivars in the genus Musa whose fruits are generally used in cooking"
+            ],
+            "answer": "common ingredient in Indian cuisine, where it is known as saag",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Cooking"
+          },
+          {
+            "question": "Which term is best described as cross-bread of two high quality strains of rice which are Jasmine rice (Jasmine 105) and Black Fragment (Hom nil)?",
+            "options": [
+              "At the bottom",
+              "Corn",
+              "Rice Berry",
+              "A stew"
+            ],
+            "answer": "Rice Berry",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Riceberry"
+          },
+          {
+            "question": "Which of the following best describes Solar energy?",
+            "options": [
+              "energy from sunlight, in any form",
+              "framing — real food, minimally processed — and three numbers: protein, dairy fat, and added sugar",
+              "part of the instructional design course",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice"
+            ],
+            "answer": "energy from sunlight, in any form",
+            "source_url": "https://www.appropedia.org/Solar_energy"
+          },
+          {
+            "question": "What is Solar power?",
+            "options": [
+              "primary cooking fuel in Haiti, and this dependence has contributed to only 2% of Haiti's forests remaining",
+              "energy from sunlight, in any form",
+              "renewable alternative to the greenhouse gas-emitting fossil fuels affecting the atmosphere and the climate",
+              "dish cooked for a long time, and served in the gravy produced by the cooking"
+            ],
+            "answer": "renewable alternative to the greenhouse gas-emitting fossil fuels affecting the atmosphere and the climate",
+            "source_url": "https://www.appropedia.org/Solar_energy"
+          },
+          {
+            "question": "Which term is best described as staple food in tropical regions, treated similarly to potatoes?",
+            "options": [
+              "Plantains",
+              "The first",
+              "Mofongo",
+              "Alcapurrias"
+            ],
+            "answer": "Plantains",
+            "source_url": "https://simple.wikipedia.org/wiki/Plantain"
+          },
+          {
+            "question": "Which of the following best describes The plantain?",
+            "options": [
+              "a handle mounted over a large enclosure containing the motor, which drives two beaters",
+              "pourable consistency that cannot be kneaded",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice",
+              "plant that originated in the Americas and its name in Nahuatl (the Aztec language) is toconayao"
+            ],
+            "answer": "main food source of the Dominican Republic, and is used just as much as, if not more than, rice",
+            "source_url": "https://simple.wikipedia.org/wiki/Plantain"
+          },
+          {
+            "question": "What is Cooking bananas?",
+            "options": [
+              "a handle mounted over a large enclosure containing the motor, which drives two beaters",
+              "American half-hour cooking show",
+              "roasted plantain Amazonian cuisine dish from Peru",
+              "group of banana cultivars in the genus Musa whose fruits are generally used in cooking"
+            ],
+            "answer": "group of banana cultivars in the genus Musa whose fruits are generally used in cooking",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "Which term is best described as major food staple in West and Central Africa, the Caribbean islands, Central America, and northern South America?",
+            "options": [
+              "Cooking bananas",
+              "Batters",
+              "At the bottom",
+              "Chifles"
+            ],
+            "answer": "Cooking bananas",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "Which of the following best describes Plantains?",
+            "options": [
+              "style of traditional cooking, usually related with a region or culture",
+              "staple food in the tropical regions of the world, ranking as the tenth most important staple food in the world",
+              "piece of black plastic pipe, filled with water, and laid in the sun for the water to heat up",
+              "variety of wood-burning cooking stove with a higher efficiency than other types of traditional ovens due to a better insulation and a better combustion process"
+            ],
+            "answer": "staple food in the tropical regions of the world, ranking as the tenth most important staple food in the world",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "What is Boli or bole?",
+            "options": [
+              "group of banana cultivars in the genus Musa whose fruits are generally used in cooking",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice",
+              "way of cooking without added oil, it is popular in low-fat diets",
+              "term used for roasted plantain in Nigeria"
+            ],
+            "answer": "term used for roasted plantain in Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "Which term is best described as Spanish term used in Peru and Ecuador for fried green plantains sliced 1–2 mm (1⁄32–3⁄32 in) thick; it is also used to describe plantain chips which are sliced thinner?",
+            "options": [
+              "The first",
+              "Pasta",
+              "Chifles",
+              "Mofongo"
+            ],
+            "answer": "Chifles",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "Which of the following best describes Tacacho?",
+            "options": [
+              "distributed collector system",
+              "common ingredient in Indian cuisine, where it is known as saag",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice",
+              "roasted plantain Amazonian cuisine dish from Peru"
+            ],
+            "answer": "roasted plantain Amazonian cuisine dish from Peru",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "What is Alcapurrias?",
+            "options": [
+              "five main games on Nintendo DS and Nintendo 3DS, two spin-offs on Wii and Nintendo DS each, as well as a spin off on 3DS that is also a spin-off to the Gardening Mama series",
+              "traditional snack with masa dough made from grated green banana, yautía, seasoned with lard, annatto and stuffed with picadillo",
+              "a different activity in the meal preparation, such as mixing, frying, or chopping the provided ingredients",
+              "cookery simulation-styled minigame compilation of many video games and adventures for Nintendo gaming platforms"
+            ],
+            "answer": "traditional snack with masa dough made from grated green banana, yautía, seasoned with lard, annatto and stuffed with picadillo",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "Which term is best described as beloved dish on the island celebrating a blend of cultures making it one of Puerto Ricos most important dishes?",
+            "options": [
+              "Cooking bananas",
+              "The series so far",
+              "Batters",
+              "Mofongo"
+            ],
+            "answer": "Mofongo",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "Which of the following best describes Fufu de platano?",
+            "options": [
+              "cooking process using direct electrical induction heating of cookware, rather than relying on flames or heating elements",
+              "style of traditional cooking, usually related with a region or culture",
+              "traditional and very popular lunch dish in Cuba, and essentially akin to the Puerto Rican mofongo",
+              "plant that originated in the Americas and its name in Nahuatl (the Aztec language) is toconayao"
+            ],
+            "answer": "traditional and very popular lunch dish in Cuba, and essentially akin to the Puerto Rican mofongo",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "What is Tostada?",
+            "options": [
+              "a green, unripe plantain which has been cut into sections, fried, flattened, fried again, and salted",
+              "'Power Tower' design which uses thousands of sun-tracking reflectors or heliostats to direct and concentrate solar radiation onto a boiler located atop a tower",
+              "beloved dish on the island celebrating a blend of cultures making it one of Puerto Ricos most important dishes",
+              "five main games on Nintendo DS and Nintendo 3DS, two spin-offs on Wii and Nintendo DS each, as well as a spin off on 3DS that is also a spin-off to the Gardening Mama series"
+            ],
+            "answer": "a green, unripe plantain which has been cut into sections, fried, flattened, fried again, and salted",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_banana"
+          },
+          {
+            "question": "Which term is best described as piece of black plastic pipe, filled with water, and laid in the sun for the water to heat up?",
+            "options": [
+              "Plantains",
+              "Jerk",
+              "The second type",
+              "The simplest"
+            ],
+            "answer": "The simplest",
+            "source_url": "https://www.appropedia.org/Practical_Action/Solar_thermal_energy"
+          },
+          {
+            "question": "Which of the following best describes The first?",
+            "options": [
+              "temperature at which oil vapors will ignite but are not produced in sufficient quantities to stay lit",
+              "'Power Tower' design which uses thousands of sun-tracking reflectors or heliostats to direct and concentrate solar radiation onto a boiler located atop a tower",
+              "traditional snack with masa dough made from grated green banana, yautía, seasoned with lard, annatto and stuffed with picadillo",
+              "common brand name and the lamps tend to be of simple construction with the mantle holder and valve assembly fitted directly to the bottle"
+            ],
+            "answer": "'Power Tower' design which uses thousands of sun-tracking reflectors or heliostats to direct and concentrate solar radiation onto a boiler located atop a tower",
+            "source_url": "https://www.appropedia.org/Practical_Action/Solar_thermal_energy"
+          },
+          {
+            "question": "What is The second type?",
+            "options": [
+              "guide on how to make a solar cooker: Gather materials: You will need a few basic materials to build your solar cooker",
+              "distributed collector system",
+              "significant source of indoor air pollution",
+              "knowledge of edible plants, fungi, and lichens"
+            ],
+            "answer": "distributed collector system",
+            "source_url": "https://www.appropedia.org/Practical_Action/Solar_thermal_energy"
+          },
+          {
+            "question": "Which term is best described as American half-hour cooking show?",
+            "options": [
+              "Fufu de platano",
+              "Solar energy",
+              "The Frugal Gourmet",
+              "Corn"
+            ],
+            "answer": "The Frugal Gourmet",
+            "source_url": "https://simple.wikipedia.org/wiki/The_Frugal_Gourmet"
+          }
+        ]
       }
     },
     {
@@ -371,12 +769,212 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as framing — real food, minimally processed — and three numbers: protein, dairy fat, and added sugar?",
+            "options": [
+              "Equally important",
+              "Each minigame",
+              "Batter",
+              "What changed"
+            ],
+            "answer": "What changed",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Household_Arts/Cooking_-_Advanced"
+          },
+          {
+            "question": "What is This page?",
+            "options": [
+              "flour mixture with liquid and other ingredients such as sugar, salt, egg, milk and leavening used for cooking",
+              "cookery simulation-styled minigame compilation of many video games and adventures for Nintendo gaming platforms",
+              "part of the instructional design course",
+              "blade assembly, typically removable for cleaning purposes"
+            ],
+            "answer": "part of the instructional design course",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Pasta"
+          },
+          {
+            "question": "Which term is best described as correct amount for each adult, 4 ounces?",
+            "options": [
+              "Batter",
+              "Pasta",
+              "Fried foods",
+              "The fire point"
+            ],
+            "answer": "Pasta",
+            "source_url": "https://en.wikiversity.org/wiki/Cooking/Pasta"
+          },
+          {
+            "question": "Which of the following best describes A rocket stove?",
+            "options": [
+              "traditional snack with masa dough made from grated green banana, yautía, seasoned with lard, annatto and stuffed with picadillo",
+              "variety of wood-burning cooking stove with a higher efficiency than other types of traditional ovens due to a better insulation and a better combustion process",
+              "a different activity in the meal preparation, such as mixing, frying, or chopping the provided ingredients",
+              "Spanish term used in Peru and Ecuador for fried green plantains sliced 1–2 mm (1⁄32–3⁄32 in) thick; it is also used to describe plantain chips which are sliced thinner"
+            ],
+            "answer": "variety of wood-burning cooking stove with a higher efficiency than other types of traditional ovens due to a better insulation and a better combustion process",
+            "source_url": "https://www.appropedia.org/Rocket_stove"
+          },
+          {
+            "question": "What is Wood or wood charcoal?",
+            "options": [
+              "typical machine for outdoor cooking using coke or other fuel for providing heat from underneath",
+              "cooking process using direct electrical induction heating of cookware, rather than relying on flames or heating elements",
+              "primary cooking fuel in Haiti, and this dependence has contributed to only 2% of Haiti's forests remaining",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice"
+            ],
+            "answer": "primary cooking fuel in Haiti, and this dependence has contributed to only 2% of Haiti's forests remaining",
+            "source_url": "https://www.appropedia.org/Rocket_stove"
+          },
+          {
+            "question": "Which term is best described as temperature at which oil vapors will ignite but are not produced in sufficient quantities to stay lit?",
+            "options": [
+              "Alcapurrias",
+              "The flash point",
+              "The simplest",
+              "The plantain"
+            ],
+            "answer": "The flash point",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_oil"
+          },
+          {
+            "question": "Which of the following best describes The fire point?",
+            "options": [
+              "chemical-free process that collects oils from a source using a mechanical press with minimal heat",
+              "framing — real food, minimally processed — and three numbers: protein, dairy fat, and added sugar",
+              "crucial part of the Activity unit",
+              "temperature at which hot oil produces sufficient vapors they will catch on fire and burn"
+            ],
+            "answer": "temperature at which hot oil produces sufficient vapors they will catch on fire and burn",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_oil"
+          },
+          {
+            "question": "What is Expeller pressing?",
+            "options": [
+              "correct amount for each adult, 4 ounces",
+              "a different activity in the meal preparation, such as mixing, frying, or chopping the provided ingredients",
+              "distributed collector system",
+              "chemical-free process that collects oils from a source using a mechanical press with minimal heat"
+            ],
+            "answer": "chemical-free process that collects oils from a source using a mechanical press with minimal heat",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_oil"
+          },
+          {
+            "question": "Which term is best described as knowledge of edible plants, fungi, and lichens?",
+            "options": [
+              "Equally important",
+              "The practical cooking assignment",
+              "Again Camping Gaz",
+              "Solar cooking"
+            ],
+            "answer": "Equally important",
+            "source_url": "https://en.wikibooks.org/wiki/Backpack_Camping_and_Woodland_Survival/Skills/Cooking"
+          },
+          {
+            "question": "Which of the following best describes Corn?",
+            "options": [
+              "plant that originated in the Americas and its name in Nahuatl (the Aztec language) is toconayao",
+              "major food staple in West and Central Africa, the Caribbean islands, Central America, and northern South America",
+              "cooking process using direct electrical induction heating of cookware, rather than relying on flames or heating elements",
+              "traditional snack with masa dough made from grated green banana, yautía, seasoned with lard, annatto and stuffed with picadillo"
+            ],
+            "answer": "plant that originated in the Americas and its name in Nahuatl (the Aztec language) is toconayao",
+            "source_url": "https://en.wikiversity.org/wiki/Spanish_2/Chapter_13_(Cooking)"
+          },
+          {
+            "question": "What is Another?",
+            "options": [
+              "of pressurising the kerosene is to use a header tank",
+              "roasted plantain Amazonian cuisine dish from Peru",
+              "major food staple in West and Central Africa, the Caribbean islands, Central America, and northern South America",
+              "list of some foods that contain caffeine: Caffeinated Coffee Some Soft drinks Some Root Beer Some Teas Chocolate Cocoa Kola Nuts == 13"
+            ],
+            "answer": "of pressurising the kerosene is to use a header tank",
+            "source_url": "https://www.appropedia.org/Practical_Action/Kerosene_and_liquid_petroleum_gas"
+          },
+          {
+            "question": "Which term is best described as common brand name and the lamps tend to be of simple construction with the mantle holder and valve assembly fitted directly to the bottle?",
+            "options": [
+              "The plantain",
+              "A stew",
+              "Again Camping Gaz",
+              "Corn"
+            ],
+            "answer": "Again Camping Gaz",
+            "source_url": "https://www.appropedia.org/Practical_Action/Kerosene_and_liquid_petroleum_gas"
+          },
+          {
+            "question": "Which of the following best describes A stew?",
+            "options": [
+              "dish cooked for a long time, and served in the gravy produced by the cooking",
+              "staple food in the tropical regions of the world, ranking as the tenth most important staple food in the world",
+              "crucial part of the Activity unit",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice"
+            ],
+            "answer": "dish cooked for a long time, and served in the gravy produced by the cooking",
+            "source_url": "https://simple.wikipedia.org/wiki/Stew"
+          },
+          {
+            "question": "What is The series?",
+            "options": [
+              "style of cooking native to Jamaica, in which meat is dry-rubbed or wet-marinated with a hot spice mixture called Jamaican jerk spice",
+              "main food source of the Dominican Republic, and is used just as much as, if not more than, rice",
+              "cookery simulation-styled minigame compilation of many video games and adventures for Nintendo gaming platforms",
+              "common brand name and the lamps tend to be of simple construction with the mantle holder and valve assembly fitted directly to the bottle"
+            ],
+            "answer": "cookery simulation-styled minigame compilation of many video games and adventures for Nintendo gaming platforms",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_Mama"
+          },
+          {
+            "question": "Which term is best described as five main games on Nintendo DS and Nintendo 3DS, two spin-offs on Wii and Nintendo DS each, as well as a spin off on 3DS that is also a spin-off to the Gardening Mama series?",
+            "options": [
+              "The term typically",
+              "The series so far",
+              "Solar cooking",
+              "Cooking"
+            ],
+            "answer": "The series so far",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_Mama"
+          },
+          {
+            "question": "Which of the following best describes Each minigame?",
+            "options": [
+              "a different activity in the meal preparation, such as mixing, frying, or chopping the provided ingredients",
+              "typical machine for outdoor cooking using coke or other fuel for providing heat from underneath",
+              "renewable alternative to the greenhouse gas-emitting fossil fuels affecting the atmosphere and the climate",
+              "blade assembly, typically removable for cleaning purposes"
+            ],
+            "answer": "a different activity in the meal preparation, such as mixing, frying, or chopping the provided ingredients",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking_Mama"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "Which of the following best describes Batter?",
+        "options": [
+          "flour mixture with liquid and other ingredients such as sugar, salt, egg, milk and leavening used for cooking",
+          "Spanish term used in Peru and Ecuador for fried green plantains sliced 1–2 mm (1⁄32–3⁄32 in) thick; it is also used to describe plantain chips which are sliced thinner",
+          "variety of wood-burning cooking stove with a higher efficiency than other types of traditional ovens due to a better insulation and a better combustion process",
+          "list of some foods that contain caffeine: Caffeinated Coffee Some Soft drinks Some Root Beer Some Teas Chocolate Cocoa Kola Nuts == 13"
+        ],
+        "answer": "flour mixture with liquid and other ingredients such as sugar, salt, egg, milk and leavening used for cooking",
+        "source_url": "https://en.wikipedia.org/wiki/Batter_(cooking)"
+      },
+      {
+        "question": "What is Batters?",
+        "options": [
+          "pourable consistency that cannot be kneaded",
+          "staple food in the tropical regions of the world, ranking as the tenth most important staple food in the world",
+          "renewable alternative to the greenhouse gas-emitting fossil fuels affecting the atmosphere and the climate",
+          "knowledge of edible plants, fungi, and lichens"
+        ],
+        "answer": "pourable consistency that cannot be kneaded",
+        "source_url": "https://en.wikipedia.org/wiki/Batter_(cooking)"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Catering Craft (SS1)"

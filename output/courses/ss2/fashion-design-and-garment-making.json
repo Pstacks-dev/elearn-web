@@ -131,7 +131,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as person who designs or plans how something will look, work, or be made?",
+            "options": [
+              "A flounce",
+              "A designer",
+              "The binding",
+              "An advanced simulator"
+            ],
+            "answer": "A designer",
+            "source_url": "https://simple.wikipedia.org/wiki/Designer"
+          },
+          {
+            "question": "Which of the following best describes Bernina International AG?",
+            "options": [
+              "philosophy and business model that uses technology to recreate brand images and reinvent consumer experiences, as well as between the virtual and physical world",
+              "privately owned international manufacturer of sewing and embroidery systems",
+              "second biggest selling fashion brand after LVMH",
+              "the binder holding the book by its pages and inserting the wire into a \"closer\" which is basically a vise that crimps the wire closed and into its round shape"
+            ],
+            "answer": "privately owned international manufacturer of sewing and embroidery systems",
+            "source_url": "https://en.wikipedia.org/wiki/Bernina_International"
+          },
+          {
+            "question": "What is Connected Fashion?",
+            "options": [
+              "philosophy and business model that uses technology to recreate brand images and reinvent consumer experiences, as well as between the virtual and physical world",
+              "problem of attaching the measuring equipment to the harness, the solutions for these are custom jobs and on-the-spot solutions such as tape, safety pins and zip-ties",
+              "the use of a C-shaped wire spine that is squeezed into a round shape using a wire closing device",
+              "the sewing craft of constructing a cover, hanging or item of clothing from pieces of fabric of varying shapes, sizes and colours"
+            ],
+            "answer": "philosophy and business model that uses technology to recreate brand images and reinvent consumer experiences, as well as between the virtual and physical world",
+            "source_url": "https://simple.wikipedia.org/wiki/Connected_fashion"
+          },
+          {
+            "question": "Which term is best described as way of producing and selling clothes?",
+            "options": [
+              "An advanced simulator",
+              "Oversewing",
+              "Fast fashion",
+              "World Shelters"
+            ],
+            "answer": "Fast fashion",
+            "source_url": "https://simple.wikipedia.org/wiki/Fast_fashion"
+          },
+          {
+            "question": "Which of the following best describes It also?",
+            "options": [
+              "privately owned international manufacturer of sewing and embroidery systems",
+              "the sewing craft of constructing a cover, hanging or item of clothing from pieces of fabric of varying shapes, sizes and colours",
+              "very strong method of binding and can be done on books up to five inches thick",
+              "that the time to market is shorter than with regular fashion"
+            ],
+            "answer": "that the time to market is shorter than with regular fashion",
+            "source_url": "https://simple.wikipedia.org/wiki/Fast_fashion"
+          },
+          {
+            "question": "What is A flounce?",
+            "options": [
+              "application of conceptual knowledge to achieve practical goals, especially in a reproducible way",
+              "a particular type of fabric manipulation that creates a similar look but with less bulk",
+              "a bone layer, periosteal layer, plunge detector, muscle and skin",
+              "front wall and Part D is the top"
+            ],
+            "answer": "a particular type of fabric manipulation that creates a similar look but with less bulk",
+            "source_url": "https://en.wikipedia.org/wiki/Ruffle_(sewing)"
+          },
+          {
+            "question": "Which term is best described as a bone layer, periosteal layer, plunge detector, muscle and skin?",
+            "options": [
+              "Connected Fashion",
+              "An advanced simulator",
+              "Technology",
+              "The next step"
+            ],
+            "answer": "An advanced simulator",
+            "source_url": "https://www.appropedia.org/ETALO_Bone_Drilling_Module/Building_an_Advanced_Simulator"
+          }
+        ]
       }
     },
     {
@@ -252,7 +330,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as dropleaf to give expanded space?",
+            "options": [
+              "The next step",
+              "World Shelters",
+              "A common attachment",
+              "The binding"
+            ],
+            "answer": "A common attachment",
+            "source_url": "https://en.wikipedia.org/wiki/Sewing_table"
+          },
+          {
+            "question": "Which of the following best describes Patchwork?",
+            "options": [
+              "the sewing craft of constructing a cover, hanging or item of clothing from pieces of fabric of varying shapes, sizes and colours",
+              "privately owned international manufacturer of sewing and embroidery systems",
+              "process of building a book, usually in codex format, from an ordered stack of paper sheets with one's hands and tools, or in modern publishing, by a series of automated processes",
+              "a bone layer, periosteal layer, plunge detector, muscle and skin"
+            ],
+            "answer": "the sewing craft of constructing a cover, hanging or item of clothing from pieces of fabric of varying shapes, sizes and colours",
+            "source_url": "https://www.appropedia.org/Patchwork_and_quilting"
+          },
+          {
+            "question": "What is World Shelters?",
+            "options": [
+              "the hardcover binding of books intended for the rigors of library use and are largely serials and paperback publications",
+              "person who designs or plans how something will look, work, or be made",
+              "non-profit organization dedicated to producing housing for disaster relief and general humanitarian needs",
+              "process of building a book, usually in codex format, from an ordered stack of paper sheets with one's hands and tools, or in modern publishing, by a series of automated processes"
+            ],
+            "answer": "non-profit organization dedicated to producing housing for disaster relief and general humanitarian needs",
+            "source_url": "https://www.appropedia.org/World_Shelters_-_Bags_of_Shelter"
+          }
+        ]
       }
     },
     {
@@ -375,7 +487,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as application of conceptual knowledge to achieve practical goals, especially in a reproducible way?",
+            "options": [
+              "The breathing zone",
+              "The binding",
+              "Technology",
+              "World Shelters"
+            ],
+            "answer": "Technology",
+            "source_url": "https://en.wikipedia.org/wiki/Technology"
+          },
+          {
+            "question": "Which of the following best describes The breathing zone?",
+            "options": [
+              "application of conceptual knowledge to achieve practical goals, especially in a reproducible way",
+              "non-profit organization dedicated to producing housing for disaster relief and general humanitarian needs",
+              "privately owned international manufacturer of sewing and embroidery systems",
+              "area immediately surrounding a worker's nose and mouth (15-25cm)"
+            ],
+            "answer": "area immediately surrounding a worker's nose and mouth (15-25cm)",
+            "source_url": "https://www.appropedia.org/Universal_Clip-On_for_Environmental_Emission_Detector"
+          },
+          {
+            "question": "What is Then there?",
+            "options": [
+              "very strong method of binding and can be done on books up to five inches thick",
+              "a particular type of fabric manipulation that creates a similar look but with less bulk",
+              "problem of attaching the measuring equipment to the harness, the solutions for these are custom jobs and on-the-spot solutions such as tape, safety pins and zip-ties",
+              "application of conceptual knowledge to achieve practical goals, especially in a reproducible way"
+            ],
+            "answer": "problem of attaching the measuring equipment to the harness, the solutions for these are custom jobs and on-the-spot solutions such as tape, safety pins and zip-ties",
+            "source_url": "https://www.appropedia.org/Universal_Clip-On_for_Environmental_Emission_Detector"
+          },
+          {
+            "question": "Which term is best described as process of building a book, usually in codex format, from an ordered stack of paper sheets with one's hands and tools, or in modern publishing, by a series of automated processes?",
+            "options": [
+              "Fast fashion",
+              "Bookbinding",
+              "It also",
+              "Technology"
+            ],
+            "answer": "Bookbinding",
+            "source_url": "https://en.wikipedia.org/wiki/Bookbinding"
+          },
+          {
+            "question": "Which of the following best describes Library binding?",
+            "options": [
+              "second biggest selling fashion brand after LVMH",
+              "way of producing and selling clothes",
+              "the hardcover binding of books intended for the rigors of library use and are largely serials and paperback publications",
+              "front wall and Part D is the top"
+            ],
+            "answer": "the hardcover binding of books intended for the rigors of library use and are largely serials and paperback publications",
+            "source_url": "https://en.wikipedia.org/wiki/Bookbinding"
+          },
+          {
+            "question": "What is Oversewing?",
+            "options": [
+              "non-profit organization dedicated to producing housing for disaster relief and general humanitarian needs",
+              "very strong method of binding and can be done on books up to five inches thick",
+              "a bone layer, periosteal layer, plunge detector, muscle and skin",
+              "that the time to market is shorter than with regular fashion"
+            ],
+            "answer": "very strong method of binding and can be done on books up to five inches thick",
+            "source_url": "https://en.wikipedia.org/wiki/Bookbinding"
+          },
+          {
+            "question": "Which term is best described as the use of a C-shaped wire spine that is squeezed into a round shape using a wire closing device?",
+            "options": [
+              "Connected Fashion",
+              "The binding",
+              "An advanced simulator",
+              "Library binding"
+            ],
+            "answer": "The binding",
+            "source_url": "https://en.wikipedia.org/wiki/Bookbinding"
+          },
+          {
+            "question": "Which of the following best describes The next step?",
+            "options": [
+              "philosophy and business model that uses technology to recreate brand images and reinvent consumer experiences, as well as between the virtual and physical world",
+              "the sewing craft of constructing a cover, hanging or item of clothing from pieces of fabric of varying shapes, sizes and colours",
+              "the binder holding the book by its pages and inserting the wire into a \"closer\" which is basically a vise that crimps the wire closed and into its round shape",
+              "non-profit organization dedicated to producing housing for disaster relief and general humanitarian needs"
+            ],
+            "answer": "the binder holding the book by its pages and inserting the wire into a \"closer\" which is basically a vise that crimps the wire closed and into its round shape",
+            "source_url": "https://en.wikipedia.org/wiki/Bookbinding"
+          },
+          {
+            "question": "What is Gucci?",
+            "options": [
+              "a bone layer, periosteal layer, plunge detector, muscle and skin",
+              "very strong method of binding and can be done on books up to five inches thick",
+              "second biggest selling fashion brand after LVMH",
+              "way of producing and selling clothes"
+            ],
+            "answer": "second biggest selling fashion brand after LVMH",
+            "source_url": "https://simple.wikipedia.org/wiki/Gucci"
+          },
+          {
+            "question": "Which term is best described as front wall and Part D is the top?",
+            "options": [
+              "Then there",
+              "It also",
+              "Part B",
+              "Technology"
+            ],
+            "answer": "Part B",
+            "source_url": "https://www.appropedia.org/TissueDB/Simulators/Laparoscopic_Box_Trainer_Simulator"
+          }
+        ]
       }
     }
   ],

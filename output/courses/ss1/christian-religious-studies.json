@@ -124,7 +124,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as priceless work of pen and parchment and was ignored for close to a hundred years by a state that shunned religion?",
+            "options": [
+              "This codex",
+              "For you",
+              "Paul",
+              "Their motivation"
+            ],
+            "answer": "This codex",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/The_Bible/Origin_of_the_Bible"
+          },
+          {
+            "question": "Which of the following best describes The Bible?",
+            "options": [
+              "athletic festival only second to the Olympic Games in importance",
+              "apostle does not mean that he loses all his rights as a human",
+              "book of the Church, the church is not the Bible",
+              "example for the Corinthians (4:6) B"
+            ],
+            "answer": "book of the Church, the church is not the Bible",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/Christianity/The_Bible/Origin_of_the_Bible/Bible_canonization"
+          }
+        ]
       }
     },
     {
@@ -266,7 +289,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as beginning of thanksgiving that Paul traditionally puts at the beginning of his letters?",
+            "options": [
+              "And three",
+              "Darkness",
+              "This phrase",
+              "The Bible"
+            ],
+            "answer": "This phrase",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_1"
+          },
+          {
+            "question": "Which of the following best describes Verses 27-31 Now we?",
+            "options": [
+              "priceless work of pen and parchment and was ignored for close to a hundred years by a state that shunned religion",
+              "athletic festival only second to the Olympic Games in importance",
+              "body of Christ and each and every one of us is a part of it",
+              "matter of grace (Cousar, 15-24)"
+            ],
+            "answer": "body of Christ and each and every one of us is a part of it",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_12"
+          },
+          {
+            "question": "What is The Isthmian games?",
+            "options": [
+              "body of Christ and each and every one of us is a part of it",
+              "athletic festival only second to the Olympic Games in importance",
+              "book of the Church, the church is not the Bible",
+              "witnesses on the earth, (the Spirit, the water and the blood)"
+            ],
+            "answer": "athletic festival only second to the Olympic Games in importance",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_12"
+          },
+          {
+            "question": "Which term is best described as display for these people that creates distinguishable characteristics of followers of Christ (Garland, 616)?",
+            "options": [
+              "The main issue here",
+              "For you",
+              "You",
+              "Love"
+            ],
+            "answer": "Love",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_13"
+          },
+          {
+            "question": "Which of the following best describes The church?",
+            "options": [
+              "big part of running this race for Christ",
+              "apostle does not mean that he loses all his rights as a human",
+              "so many distractions and takes the focus off of the Lord and puts it on the spouse",
+              "place to grow and fellowship"
+            ],
+            "answer": "place to grow and fellowship",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_14"
+          },
+          {
+            "question": "What is Also of relevance?",
+            "options": [
+              "display for these people that creates distinguishable characteristics of followers of Christ (Garland, 616)",
+              "only one that can make anything develop and change; men can do nothing but be the hands of God",
+              "apostle does not mean that he loses all his rights as a human",
+              "grammatical voice in which the salvation occurs"
+            ],
+            "answer": "grammatical voice in which the salvation occurs",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_15"
+          },
+          {
+            "question": "Which term is best described as they will be saved only if they can hold firmly to the message?",
+            "options": [
+              "The Bible",
+              "An isthmus",
+              "CONTENTS This",
+              "This interpretation"
+            ],
+            "answer": "This interpretation",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_15"
+          },
+          {
+            "question": "Which of the following best describes God?",
+            "options": [
+              "accessible chapter-by-chapter commentary on Paul's letter to the Galatians",
+              "only one that can make anything develop and change; men can do nothing but be the hands of God",
+              "body of Christ and each and every one of us is a part of it",
+              "prize for winning the race"
+            ],
+            "answer": "only one that can make anything develop and change; men can do nothing but be the hands of God",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_3"
+          },
+          {
+            "question": "What is You?",
+            "options": [
+              "symbol of sin, lies, and death",
+              "temple of God and he lives in you and you must not clutter it",
+              "only one that can make anything develop and change; men can do nothing but be the hands of God",
+              "small strip of land that connects two larger pieces of land"
+            ],
+            "answer": "temple of God and he lives in you and you must not clutter it",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_3"
+          },
+          {
+            "question": "Which term is best described as them as worldly or carnal which in Greek is sarkinos which means that these people were still “carnal” in their ways of thinking and acting (Metz 329)?",
+            "options": [
+              "The main issue here",
+              "Just because he",
+              "Paul",
+              "CONTENTS This"
+            ],
+            "answer": "Paul",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_3"
+          }
+        ]
       }
     },
     {
@@ -443,7 +577,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as small strip of land that connects two larger pieces of land?",
+            "options": [
+              "Paul",
+              "Darkness",
+              "Marriage",
+              "An isthmus"
+            ],
+            "answer": "An isthmus",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_4"
+          },
+          {
+            "question": "Which of the following best describes The apostles?",
+            "options": [
+              "accessible chapter-by-chapter commentary on Paul's letter to the Galatians",
+              "example for the Corinthians (4:6) B",
+              "prize for winning the race",
+              "athletic festival only second to the Olympic Games in importance"
+            ],
+            "answer": "example for the Corinthians (4:6) B",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_4"
+          },
+          {
+            "question": "What is My celibacy?",
+            "options": [
+              "gift from God, to use as opportunity to serve him, however marriage is also a gift from God, both are good",
+              "witnesses on the earth, (the Spirit, the water and the blood)",
+              "matter of grace (Cousar, 15-24)",
+              "example for the Corinthians (4:6) B"
+            ],
+            "answer": "gift from God, to use as opportunity to serve him, however marriage is also a gift from God, both are good",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_7"
+          },
+          {
+            "question": "Which term is best described as so many distractions and takes the focus off of the Lord and puts it on the spouse?",
+            "options": [
+              "My celibacy",
+              "Marriage",
+              "Discipline",
+              "And three"
+            ],
+            "answer": "Marriage",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_7"
+          },
+          {
+            "question": "Which of the following best describes For you?",
+            "options": [
+              "apostle does not mean that he loses all his rights as a human",
+              "seal of my apostleship in the Lord",
+              "display for these people that creates distinguishable characteristics of followers of Christ (Garland, 616)",
+              "temple of God and he lives in you and you must not clutter it"
+            ],
+            "answer": "seal of my apostleship in the Lord",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_9"
+          },
+          {
+            "question": "What is Just because he?",
+            "options": [
+              "grammatical voice in which the salvation occurs",
+              "matter of grace (Cousar, 15-24)",
+              "apostle does not mean that he loses all his rights as a human",
+              "priceless work of pen and parchment and was ignored for close to a hundred years by a state that shunned religion"
+            ],
+            "answer": "apostle does not mean that he loses all his rights as a human",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_9"
+          },
+          {
+            "question": "Which term is best described as prize for winning the race?",
+            "options": [
+              "Just because he",
+              "The Isthmian games",
+              "Their motivation",
+              "This codex"
+            ],
+            "answer": "Their motivation",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_9"
+          },
+          {
+            "question": "Which of the following best describes Discipline?",
+            "options": [
+              "so many distractions and takes the focus off of the Lord and puts it on the spouse",
+              "only one that can make anything develop and change; men can do nothing but be the hands of God",
+              "book of the Church, the church is not the Bible",
+              "big part of running this race for Christ"
+            ],
+            "answer": "big part of running this race for Christ",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_Corinthians/Chapter_9"
+          },
+          {
+            "question": "What is What follows?",
+            "options": [
+              "gift from God, to use as opportunity to serve him, however marriage is also a gift from God, both are good",
+              "beginning of thanksgiving that Paul traditionally puts at the beginning of his letters",
+              "personalized account and in no way reflects the views of the sponsor: v 1 John was a trustworthy witness because he relates what he himself saw, touched and heard",
+              "only one that can make anything develop and change; men can do nothing but be the hands of God"
+            ],
+            "answer": "personalized account and in no way reflects the views of the sponsor: v 1 John was a trustworthy witness because he relates what he himself saw, touched and heard",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_John/Chapter_1"
+          },
+          {
+            "question": "Which term is best described as symbol of sin, lies, and death?",
+            "options": [
+              "An isthmus",
+              "Verses 27-31 Now we",
+              "The apostles",
+              "Darkness"
+            ],
+            "answer": "Darkness",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_John/Chapter_1"
+          },
+          {
+            "question": "Which of the following best describes And three?",
+            "options": [
+              "only one that can make anything develop and change; men can do nothing but be the hands of God",
+              "priceless work of pen and parchment and was ignored for close to a hundred years by a state that shunned religion",
+              "witnesses on the earth, (the Spirit, the water and the blood)",
+              "temple of God and he lives in you and you must not clutter it"
+            ],
+            "answer": "witnesses on the earth, (the Spirit, the water and the blood)",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/1_John/Chapter_5"
+          },
+          {
+            "question": "What is CONTENTS This?",
+            "options": [
+              "accessible chapter-by-chapter commentary on Paul's letter to the Galatians",
+              "beginning of thanksgiving that Paul traditionally puts at the beginning of his letters",
+              "personalized account and in no way reflects the views of the sponsor: v 1 John was a trustworthy witness because he relates what he himself saw, touched and heard",
+              "book of the Church, the church is not the Bible"
+            ],
+            "answer": "accessible chapter-by-chapter commentary on Paul's letter to the Galatians",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians"
+          },
+          {
+            "question": "Which term is best described as matter of grace (Cousar, 15-24)?",
+            "options": [
+              "Discipline",
+              "The apostles",
+              "The main issue here",
+              "The Bible"
+            ],
+            "answer": "The main issue here",
+            "source_url": "https://en.wikibooks.org/wiki/Biblical_Studies/New_Testament_Commentaries/Galatians/Chapter_1"
+          }
+        ]
       }
     }
   ],

@@ -124,7 +124,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as early spring source of pollen and nectar for bees?",
+            "options": [
+              "The flower",
+              "Some maples",
+              "Alder",
+              "Hand-pulling"
+            ],
+            "answer": "Some maples",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer"
+          },
+          {
+            "question": "Which of the following best describes Bonsai Maples?",
+            "options": [
+              "popular choice for the art of bonsai",
+              "light-demanding, fast-growing tree that is very tolerant and grows well on poorer soils",
+              "15 to 25 milimeter (.5 to .75 inch) long double samara with somewhat divergent wings at an angle of 50 to 60 degrees",
+              "best rooting medium, although Sugar Maple can grow well on sandy soil which does not become excessively dry"
+            ],
+            "answer": "popular choice for the art of bonsai",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer"
+          },
+          {
+            "question": "What is The fruit?",
+            "options": [
+              "light-demanding, fast-growing tree that is very tolerant and grows well on poorer soils",
+              "paired samara with the nutlets 7 mm diameter with a 20–25 mm wing, hanging under the leaves",
+              "popular choice for the art of bonsai",
+              "plant of concern in the global warming issue, because tests have shown that higher levels of carbon dioxide will greatly increase pollen production"
+            ],
+            "answer": "paired samara with the nutlets 7 mm diameter with a 20–25 mm wing, hanging under the leaves",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_japonicum"
+          },
+          {
+            "question": "Which term is best described as pair of winged samaras, each samara 2–3 cm long with a 6–8 mm seed?",
+            "options": [
+              "The fruit",
+              "Alder",
+              "The bark",
+              "The salicylic acid derivatives"
+            ],
+            "answer": "The fruit",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_palmatum"
+          },
+          {
+            "question": "Which of the following best describes Red-leafed cultivars?",
+            "options": [
+              "pair of winged samaras, each samara 2–3 cm long with a 6–8 mm seed",
+              "symbol of the city of Kiev, capital of Ukraine",
+              "best rooting medium, although Sugar Maple can grow well on sandy soil which does not become excessively dry",
+              "most popular, followed by cascading green shrubs with deeply dissected leaves"
+            ],
+            "answer": "most popular, followed by cascading green shrubs with deeply dissected leaves",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_palmatum"
+          },
+          {
+            "question": "Which term is best described as member (and is the type species) of the section Platanoidea Pax, characterised by flattened, disc-shaped seeds and the shoots and leaves containing milky sap?",
+            "options": [
+              "Bonsai Maples",
+              "Norway Maple",
+              "The Grey Alder",
+              "The bark"
+            ],
+            "answer": "Norway Maple",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_platanoides"
+          },
+          {
+            "question": "Which of the following best describes The bark?",
+            "options": [
+              "direct translation of the Indonesian name ailanto for a closely related species in the same genus",
+              "15 to 25 milimeter (.5 to .75 inch) long double samara with somewhat divergent wings at an angle of 50 to 60 degrees",
+              "pale grey and smooth when the individual is young",
+              "light-demanding, fast-growing tree that is very tolerant and grows well on poorer soils"
+            ],
+            "answer": "pale grey and smooth when the individual is young",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_rubrum"
+          },
+          {
+            "question": "Which term is best described as used as a food source by several forms of wildlife?",
+            "options": [
+              "In Bavaria the chestnut",
+              "The fruit",
+              "The red maple",
+              "Common yarrow"
+            ],
+            "answer": "The red maple",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_rubrum"
+          },
+          {
+            "question": "Which of the following best describes Red Maple?",
+            "options": [
+              "direct translation of the Indonesian name ailanto for a closely related species in the same genus",
+              "good choice of a tree for urban areas when there is ample room for its root system",
+              "State Tree of New York, Vermont, West Virginia and Wisconsin",
+              "weedy species and can become invasive"
+            ],
+            "answer": "good choice of a tree for urban areas when there is ample room for its root system",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_rubrum"
+          },
+          {
+            "question": "Which term is best described as best rooting medium, although Sugar Maple can grow well on sandy soil which does not become excessively dry?",
+            "options": [
+              "Chives",
+              "Red-leafed cultivars",
+              "Deep well-drained loam",
+              "The common name"
+            ],
+            "answer": "Deep well-drained loam",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_saccharum"
+          },
+          {
+            "question": "Which of the following best describes Sugar Maple?",
+            "options": [
+              "preferred wood for charcoal making, formerly used in the manufacture of gunpowder, or for smelting metal ores, now used primarily for cooking",
+              "symbol of the city of Kiev, capital of Ukraine",
+              "used as a food source by several forms of wildlife",
+              "State Tree of New York, Vermont, West Virginia and Wisconsin"
+            ],
+            "answer": "State Tree of New York, Vermont, West Virginia and Wisconsin",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Acer_saccharum"
+          },
+          {
+            "question": "What is Common yarrow?",
+            "options": [
+              "weedy species and can become invasive",
+              "good choice of a tree for urban areas when there is ample room for its root system",
+              "pale grey and smooth when the individual is young",
+              "State Tree of New York, Vermont, West Virginia and Wisconsin"
+            ],
+            "answer": "weedy species and can become invasive",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Achillea_millefolium"
+          },
+          {
+            "question": "Which term is best described as component of aspirin, which may account for its use in treating fevers and reducing pain?",
+            "options": [
+              "In Bavaria the chestnut",
+              "Hand-pulling",
+              "Bonsai Maples",
+              "The salicylic acid derivatives"
+            ],
+            "answer": "The salicylic acid derivatives",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Achillea_millefolium"
+          }
+        ]
       }
     },
     {
@@ -245,7 +389,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as typical tree for a beer garden?",
+            "options": [
+              "Deep well-drained loam",
+              "The salicylic acid derivatives",
+              "In Bavaria the chestnut",
+              "Ragweed"
+            ],
+            "answer": "In Bavaria the chestnut",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Aesculus_hippocastanum"
+          },
+          {
+            "question": "Which of the following best describes The flower?",
+            "options": [
+              "important winter food for many bird species",
+              "symbol of the city of Kiev, capital of Ukraine",
+              "good choice of a tree for urban areas when there is ample room for its root system",
+              "used as a food source by several forms of wildlife"
+            ],
+            "answer": "symbol of the city of Kiev, capital of Ukraine",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Aesculus_hippocastanum"
+          },
+          {
+            "question": "What is The common name?",
+            "options": [
+              "direct translation of the Indonesian name ailanto for a closely related species in the same genus",
+              "plant of concern in the global warming issue, because tests have shown that higher levels of carbon dioxide will greatly increase pollen production",
+              "member (and is the type species) of the section Platanoidea Pax, characterised by flattened, disc-shaped seeds and the shoots and leaves containing milky sap",
+              "important winter food for many bird species"
+            ],
+            "answer": "direct translation of the Indonesian name ailanto for a closely related species in the same genus",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Ailanthus_altissima"
+          },
+          {
+            "question": "Which term is best described as highly effective way to remove young seedlings before the development of a tap root, but thereafter it is ineffective?",
+            "options": [
+              "Chives",
+              "Bonsai Maples",
+              "The flower",
+              "Hand-pulling"
+            ],
+            "answer": "Hand-pulling",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Ailanthus_altissima"
+          }
+        ]
       }
     },
     {
@@ -366,7 +555,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as only species of Allium native to both the Old World and New?",
+            "options": [
+              "Deep well-drained loam",
+              "Sugar Maple",
+              "The Grey Alder",
+              "Chives"
+            ],
+            "answer": "Chives",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Allium_schoenophrasum"
+          },
+          {
+            "question": "Which of the following best describes Alder?",
+            "options": [
+              "plant of concern in the global warming issue, because tests have shown that higher levels of carbon dioxide will greatly increase pollen production",
+              "preferred wood for charcoal making, formerly used in the manufacture of gunpowder, or for smelting metal ores, now used primarily for cooking",
+              "paired samara with the nutlets 7 mm diameter with a 20–25 mm wing, hanging under the leaves",
+              "15 to 25 milimeter (.5 to .75 inch) long double samara with somewhat divergent wings at an angle of 50 to 60 degrees"
+            ],
+            "answer": "preferred wood for charcoal making, formerly used in the manufacture of gunpowder, or for smelting metal ores, now used primarily for cooking",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Alnus"
+          },
+          {
+            "question": "What is The Grey Alder?",
+            "options": [
+              "component of aspirin, which may account for its use in treating fevers and reducing pain",
+              "double samara with two winged seeds, the seeds are globose, 7–10 mm diameter, the wing 2–3 cm long",
+              "light-demanding, fast-growing tree that is very tolerant and grows well on poorer soils",
+              "preferred wood for charcoal making, formerly used in the manufacture of gunpowder, or for smelting metal ores, now used primarily for cooking"
+            ],
+            "answer": "light-demanding, fast-growing tree that is very tolerant and grows well on poorer soils",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Alnus_incana"
+          },
+          {
+            "question": "Which term is best described as important winter food for many bird species?",
+            "options": [
+              "The seeds",
+              "Red Maple",
+              "The salicylic acid derivatives",
+              "The flower"
+            ],
+            "answer": "The seeds",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Ambrosia"
+          },
+          {
+            "question": "Which of the following best describes Ragweed?",
+            "options": [
+              "only species of Allium native to both the Old World and New",
+              "light-demanding, fast-growing tree that is very tolerant and grows well on poorer soils",
+              "double samara with two winged seeds, the seeds are globose, 7–10 mm diameter, the wing 2–3 cm long",
+              "plant of concern in the global warming issue, because tests have shown that higher levels of carbon dioxide will greatly increase pollen production"
+            ],
+            "answer": "plant of concern in the global warming issue, because tests have shown that higher levels of carbon dioxide will greatly increase pollen production",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Ambrosia"
+          }
+        ]
       }
     }
   ],

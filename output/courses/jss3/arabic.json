@@ -80,7 +80,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as free-to-air channel in the Arab World, it often edits certain programs for content, cutting out certain scenes from them?",
+            "options": [
+              "Siculo-Arabic or Sicilian Arabic",
+              "Since the channel",
+              "Judeo-Arabic",
+              "It also"
+            ],
+            "answer": "Since the channel",
+            "source_url": "https://simple.wikipedia.org/wiki/Cartoon_Network_Arabic"
+          },
+          {
+            "question": "Which of the following best describes Judeo-Arabic?",
+            "options": [
+              "universal kindness that Allah bestows on all beings, good and bad, believers and unbelievers alike",
+              "group of Arabic language varieties that were spoken in the Emirate of Sicily from the 9th century, persisting under the subsequent Norman rule until the 13th century",
+              "mixed form of Arabic, in its formal and vernacular varieties, as it has been used by Jews, and refers to both written forms and spoken dialects",
+              "ghayn (غ), which is a rougher version with more of the ch from \"Bach\", only with vocal cords vibrating"
+            ],
+            "answer": "mixed form of Arabic, in its formal and vernacular varieties, as it has been used by Jews, and refers to both written forms and spoken dialects",
+            "source_url": "https://en.wikipedia.org/wiki/Judeo-Arabic"
+          },
+          {
+            "question": "What is Judeo-Arabic?",
+            "options": [
+              "blend of Arabic, Arabic dialects, Hebrew, and Aramaic",
+              "al-Matuh, the object of worship or the object of confusion for minds",
+              "artistic tradition similar to that of opera singing, where a singer (known as a qāriʾ) is expected to have mastery of vocal skills",
+              "universal kindness that Allah bestows on all beings, good and bad, believers and unbelievers alike"
+            ],
+            "answer": "blend of Arabic, Arabic dialects, Hebrew, and Aramaic",
+            "source_url": "https://en.wikipedia.org/wiki/Judeo-Arabic"
+          },
+          {
+            "question": "Which term is best described as ghayn (غ), which is a rougher version with more of the ch from \"Bach\", only with vocal cords vibrating?",
+            "options": [
+              "Similar",
+              "Al-ilah",
+              "Since the channel",
+              "It also"
+            ],
+            "answer": "Similar",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/Arabic_sounds"
+          }
+        ]
       }
     },
     {
@@ -159,7 +204,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as al-Matuh, the object of worship or the object of confusion for minds?",
+            "options": [
+              "This new dialect",
+              "Judeo-Arabic",
+              "Rahman",
+              "Al-ilah"
+            ],
+            "answer": "Al-ilah",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "Which of the following best describes Alaha?",
+            "options": [
+              "ghayn (غ), which is a rougher version with more of the ch from \"Bach\", only with vocal cords vibrating",
+              "blend of Arabic, Arabic dialects, Hebrew, and Aramaic",
+              "free-to-air channel in the Arab World, it often edits certain programs for content, cutting out certain scenes from them",
+              "to worship, it gives rise to the verbal noun ilaha"
+            ],
+            "answer": "to worship, it gives rise to the verbal noun ilaha",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "What is Others believe it?",
+            "options": [
+              "anything or anyone who has been the subject of extreme or unrestrained devotion; the old English word for this is godship",
+              "free-to-air channel in the Arab World, it often edits certain programs for content, cutting out certain scenes from them",
+              "Bangla language writing method through a modified Arabic-script, terming it as \"Hurful Quran\" as in the \"script of the Quran\"",
+              "Hebrew word, Iloha, used by Jews and Christians"
+            ],
+            "answer": "Hebrew word, Iloha, used by Jews and Christians",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "Which term is best described as anything or anyone who has been the subject of extreme or unrestrained devotion; the old English word for this is godship?",
+            "options": [
+              "Similar",
+              "Al-ilah",
+              "It also",
+              "Rahman"
+            ],
+            "answer": "It also",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "Which of the following best describes Since Allah?",
+            "options": [
+              "to worship, it gives rise to the verbal noun ilaha",
+              "proper name that captures the essence of Allah uniquely, derivatives are not appropriate",
+              "Hebrew word, Iloha, used by Jews and Christians",
+              "anything or anyone who has been the subject of extreme or unrestrained devotion; the old English word for this is godship"
+            ],
+            "answer": "proper name that captures the essence of Allah uniquely, derivatives are not appropriate",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "What is Al-Rahman?",
+            "options": [
+              "precursor to the Arabic verb, meaning the highest importance in divine mercy, whereas the latter makes use of the infinite supply of grace from the divine being",
+              "Bangla language writing method through a modified Arabic-script, terming it as \"Hurful Quran\" as in the \"script of the Quran\"",
+              "ghayn (غ), which is a rougher version with more of the ch from \"Bach\", only with vocal cords vibrating",
+              "universal kindness that Allah bestows on all beings, good and bad, believers and unbelievers alike"
+            ],
+            "answer": "universal kindness that Allah bestows on all beings, good and bad, believers and unbelievers alike",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "Which term is best described as precursor to the Arabic verb, meaning the highest importance in divine mercy, whereas the latter makes use of the infinite supply of grace from the divine being?",
+            "options": [
+              "Since Allah",
+              "It also",
+              "Since the channel",
+              "Rahman"
+            ],
+            "answer": "Rahman",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "Which of the following best describes Recitation of the Quran?",
+            "options": [
+              "artistic tradition similar to that of opera singing, where a singer (known as a qāriʾ) is expected to have mastery of vocal skills",
+              "proper name that captures the essence of Allah uniquely, derivatives are not appropriate",
+              "group of Arabic language varieties that were spoken in the Emirate of Sicily from the 9th century, persisting under the subsequent Norman rule until the 13th century",
+              "language of Malta, and a language of the European Union"
+            ],
+            "answer": "artistic tradition similar to that of opera singing, where a singer (known as a qāriʾ) is expected to have mastery of vocal skills",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_language_in_Islam"
+          },
+          {
+            "question": "What is Siculo-Arabic or Sicilian Arabic?",
+            "options": [
+              "precursor to the Arabic verb, meaning the highest importance in divine mercy, whereas the latter makes use of the infinite supply of grace from the divine being",
+              "group of Arabic language varieties that were spoken in the Emirate of Sicily from the 9th century, persisting under the subsequent Norman rule until the 13th century",
+              "free-to-air channel in the Arab World, it often edits certain programs for content, cutting out certain scenes from them",
+              "one that is socially dominant and is used in popular singing, in theatre and cinema, in radio and TV announcements and most notably in publicity marketing"
+            ],
+            "answer": "group of Arabic language varieties that were spoken in the Emirate of Sicily from the 9th century, persisting under the subsequent Norman rule until the 13th century",
+            "source_url": "https://en.wikipedia.org/wiki/Siculo-Arabic"
+          },
+          {
+            "question": "Which term is best described as Bangla language writing method through a modified Arabic-script, terming it as \"Hurful Quran\" as in the \"script of the Quran\"?",
+            "options": [
+              "Since Allah",
+              "The Quran",
+              "Bengali-Arabic script",
+              "Others believe it"
+            ],
+            "answer": "Bengali-Arabic script",
+            "source_url": "https://simple.wikipedia.org/wiki/Bengali%E2%80%93Arabic_script"
+          },
+          {
+            "question": "Which of the following best describes This new dialect?",
+            "options": [
+              "universal kindness that Allah bestows on all beings, good and bad, believers and unbelievers alike",
+              "al-Matuh, the object of worship or the object of confusion for minds",
+              "one that is socially dominant and is used in popular singing, in theatre and cinema, in radio and TV announcements and most notably in publicity marketing",
+              "artistic tradition similar to that of opera singing, where a singer (known as a qāriʾ) is expected to have mastery of vocal skills"
+            ],
+            "answer": "one that is socially dominant and is used in popular singing, in theatre and cinema, in radio and TV announcements and most notably in publicity marketing",
+            "source_url": "https://en.wikipedia.org/wiki/Moroccan_Arabic"
+          }
+        ]
       }
     },
     {
@@ -236,7 +403,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as language of Malta, and a language of the European Union?",
+            "options": [
+              "It also",
+              "Since the channel",
+              "Maltese",
+              "Al-Rahman"
+            ],
+            "answer": "Maltese",
+            "source_url": "https://simple.wikipedia.org/wiki/Maltese_language"
+          },
+          {
+            "question": "Which of the following best describes The Quran?",
+            "options": [
+              "one that is socially dominant and is used in popular singing, in theatre and cinema, in radio and TV announcements and most notably in publicity marketing",
+              "language of Malta, and a language of the European Union",
+              "earliest surviving Arabic literature, with 114 surahs (chapters) containing 6,236 ayat (verses)",
+              "group of Arabic language varieties that were spoken in the Emirate of Sicily from the 9th century, persisting under the subsequent Norman rule until the 13th century"
+            ],
+            "answer": "earliest surviving Arabic literature, with 114 surahs (chapters) containing 6,236 ayat (verses)",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_literature"
+          }
+        ]
       }
     }
   ],

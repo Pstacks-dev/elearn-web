@@ -58,7 +58,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as sound used in some spoken languages?",
+            "options": [
+              "While Okonkwo",
+              "Ofe Achara",
+              "Igbo-Ukwu",
+              "The voiceless bilabial implosive"
+            ],
+            "answer": "The voiceless bilabial implosive",
+            "source_url": "https://simple.wikipedia.org/wiki/Voiceless_bilabial_implosive"
+          },
+          {
+            "question": "Which of the following best describes The town?",
+            "options": [
+              "study of an archaeological site located in a town of the same name: Igbo-Ukwu, an Igbo town in Anambra State in southeastern Nigeria",
+              "sound used in some spoken languages",
+              "location of Oyo State College of Agriculture and Technology",
+              "grandson of Okonkwo from Things Fall Apart"
+            ],
+            "answer": "location of Oyo State College of Agriculture and Technology",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo-Ora"
+          }
+        ]
       }
     },
     {
@@ -113,7 +136,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as range of ethnic nationalist ideologies relating to the Igbo people of southeastern Nigeria?",
+            "options": [
+              "The voiceless bilabial implosive",
+              "Anti-Igbo sentiment",
+              "The town",
+              "Igbo nationalism"
+            ],
+            "answer": "Igbo nationalism",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_nationalism"
+          }
+        ]
       }
     },
     {
@@ -168,7 +203,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as study of an archaeological site located in a town of the same name: Igbo-Ukwu, an Igbo town in Anambra State in southeastern Nigeria?",
+            "options": [
+              "Igbo-Ora",
+              "Anti-Igbo sentiment",
+              "Afa (Igbo divination)",
+              "The archaeology of Igbo-Ukwu"
+            ],
+            "answer": "The archaeology of Igbo-Ukwu",
+            "source_url": "https://en.wikipedia.org/wiki/Archaeology_of_Igbo-Ukwu"
+          },
+          {
+            "question": "Which of the following best describes No Longer at Ease?",
+            "options": [
+              "novel by Nigerian author Chinua Achebe",
+              "sound used in some spoken languages",
+              "grandson of Okonkwo from Things Fall Apart",
+              "range of ethnic nationalist ideologies relating to the Igbo people of southeastern Nigeria"
+            ],
+            "answer": "novel by Nigerian author Chinua Achebe",
+            "source_url": "https://simple.wikipedia.org/wiki/No_Longer_at_Ease"
+          },
+          {
+            "question": "What is Obi Okonkwo?",
+            "options": [
+              "man of action, Obi is a man who doesn't take much action because he uses thoughts and words more",
+              "sound used in some spoken languages",
+              "location of Oyo State College of Agriculture and Technology",
+              "grandson of Okonkwo from Things Fall Apart"
+            ],
+            "answer": "grandson of Okonkwo from Things Fall Apart",
+            "source_url": "https://simple.wikipedia.org/wiki/No_Longer_at_Ease"
+          },
+          {
+            "question": "Which term is best described as man of action, Obi is a man who doesn't take much action because he uses thoughts and words more?",
+            "options": [
+              "Egusi soup",
+              "Igbo-Ukwu",
+              "While Okonkwo",
+              "The town"
+            ],
+            "answer": "While Okonkwo",
+            "source_url": "https://simple.wikipedia.org/wiki/No_Longer_at_Ease"
+          }
+        ]
       }
     }
   ],

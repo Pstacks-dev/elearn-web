@@ -322,9 +322,16 @@
 .errorIcon { background: #f8eae5; color: #a24e36; }
 .statePanel h3 { margin: 4px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 500; }
 .statePanel p { max-width: 430px; margin: 0 0 6px; color: var(--muted); font-size: 13px; line-height: 1.55; }
-.loadingState { min-height: 350px; grid-template-columns: auto auto; justify-content: center; align-content: center; color: #456753; font-size: 13px; }
-.skeletonGrid { display: grid; width: min(100%, 1280px); grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
-.skeleton { min-height: 210px; border: 1px solid #e5eae6; background: #f7f9f7; }
+.loadingState { width: min(100%, 1280px); min-height: 0; justify-items: stretch; align-content: start; margin: 0 auto 40px; padding: 0; border: 0; background: transparent; text-align: left; }
+.skeletonGrid { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.skeletonCard { overflow: hidden; border: 1px solid #e5eae6; background: #fff; }
+.skeletonArtwork { display: block; height: 145px; background: #edf2ed; }
+.skeletonDetails { display: grid; gap: 10px; padding: 15px; }
+.skeletonTag, .skeletonTitle, .skeletonLine { display: block; height: 9px; border-radius: 5px; background: #edf0ed; }
+.skeletonTag { width: 25%; height: 7px; }
+.skeletonTitle { width: 62%; height: 18px; }
+.skeletonLine { width: 100%; }
+.skeletonLine:last-child { width: 72%; }
 .resultsLine + .loadingState { margin-top: 0; }
 .visuallyHidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
 .footer { display: flex; max-width: 1500px; justify-content: space-between; gap: 14px; margin: 0 auto; padding: 16px clamp(18px, 5vw, 72px) 24px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 10px; }
@@ -361,7 +368,7 @@
   .courseCard { min-height: 225px; }
   .courseArtwork { height: 118px; }
   .skeletonGrid { grid-template-columns: minmax(0, 1fr); }
-  .skeleton:nth-child(n + 4) { display: none; }
+  .skeletonCard:nth-child(n + 4) { display: none; }
   .footer { align-items: flex-start; flex-direction: column; padding: 15px 16px 21px; }
 }
 

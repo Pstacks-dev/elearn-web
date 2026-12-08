@@ -132,7 +132,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as federal constitutional monarchy with a parliamentary democracy?",
+            "options": [
+              "India",
+              "The Commonwealth of Australia",
+              "A government-in-exile",
+              "The written agreement"
+            ],
+            "answer": "The Commonwealth of Australia",
+            "source_url": "https://simple.wikipedia.org/wiki/Government_of_Australia"
+          },
+          {
+            "question": "Which of the following best describes The written agreement?",
+            "options": [
+              "that this Minister has a special role in the lives of all children in the UK",
+              "federal constitutional monarchy with a parliamentary democracy",
+              "Australian Constitution",
+              "parliamentary republic led by the president of India, who, as the head of state, holds formal executive power"
+            ],
+            "answer": "Australian Constitution",
+            "source_url": "https://simple.wikipedia.org/wiki/Government_of_Australia"
+          },
+          {
+            "question": "What is India?",
+            "options": [
+              "parliamentary republic led by the president of India, who, as the head of state, holds formal executive power",
+              "highest judicial forum and final court of appeal under the Constitution of India, the highest constitutional court, with the power of constitutional review",
+              "right to vote, a political responsibility directly associated with this right is deciding whether and how to vote",
+              "Australian Constitution"
+            ],
+            "answer": "parliamentary republic led by the president of India, who, as the head of state, holds formal executive power",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "Which term is best described as world's largest democracy, with a federal parliamentary system that has evolved significantly since independence?",
+            "options": [
+              "The judiciary",
+              "India today",
+              "The District Coordination Officer",
+              "The Lok Sabha"
+            ],
+            "answer": "India today",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "Which of the following best describes The Lok Sabha?",
+            "options": [
+              "parliamentary republic led by the president of India, who, as the head of state, holds formal executive power",
+              "looser alliance of parties, exemplified by Sweden",
+              "temporary house and can be dissolved only when the party in power loses the support of the majority of the house",
+              "administrative head of the District Administration"
+            ],
+            "answer": "temporary house and can be dissolved only when the party in power loses the support of the majority of the house",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "What is The Rajya Sabha?",
+            "options": [
+              "group of people who claim they are the real government of a country, but who live in another country",
+              "de jure commander-in-chief of the Indian Armed Forces",
+              "Australian Constitution",
+              "permanent house and can never be dissolved"
+            ],
+            "answer": "permanent house and can never be dissolved",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "Which term is best described as de jure commander-in-chief of the Indian Armed Forces?",
+            "options": [
+              "An important political right",
+              "The District Coordination Officer",
+              "The president",
+              "India"
+            ],
+            "answer": "The president",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "Which of the following best describes The vice president?",
+            "options": [
+              "the nation in the absence of the president and takes charge as acting president in the case of resignation, impeachment or removal of the president",
+              "world's largest democracy, with a federal parliamentary system that has evolved significantly since independence",
+              "highest judicial forum and final court of appeal under the Constitution of India, the highest constitutional court, with the power of constitutional review",
+              "senior member of the cabinet in the executive government in a parliamentary system"
+            ],
+            "answer": "the nation in the absence of the president and takes charge as acting president in the case of resignation, impeachment or removal of the president",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "What is The prime minister?",
+            "options": [
+              "highest judicial forum and final court of appeal under the Constitution of India, the highest constitutional court, with the power of constitutional review",
+              "financial claim that requires payment of interest and/or principal by the debtor to the creditor in the future",
+              "the nation in the absence of the president and takes charge as acting president in the case of resignation, impeachment or removal of the president",
+              "senior member of the cabinet in the executive government in a parliamentary system"
+            ],
+            "answer": "senior member of the cabinet in the executive government in a parliamentary system",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "Which term is best described as the Supreme Court of India, High Courts at the state level, and District Courts and Sessions Courts at the district level, in addition to various tribunals and special courts?",
+            "options": [
+              "The prime minister",
+              "The judiciary",
+              "A debt instrument",
+              "An important political right"
+            ],
+            "answer": "The judiciary",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          },
+          {
+            "question": "Which of the following best describes The Supreme Court?",
+            "options": [
+              "senior member of the cabinet in the executive government in a parliamentary system",
+              "that this Minister has a special role in the lives of all children in the UK",
+              "group of people who claim they are the real government of a country, but who live in another country",
+              "highest judicial forum and final court of appeal under the Constitution of India, the highest constitutional court, with the power of constitutional review"
+            ],
+            "answer": "highest judicial forum and final court of appeal under the Constitution of India, the highest constitutional court, with the power of constitutional review",
+            "source_url": "https://en.wikipedia.org/wiki/Government_of_India"
+          }
+        ]
       }
     },
     {
@@ -259,7 +381,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Union that does not completely fit either definition?",
+            "options": [
+              "The president",
+              "The Supreme Court",
+              "The US",
+              "An important political right"
+            ],
+            "answer": "The US",
+            "source_url": "https://en.wikibooks.org/wiki/United_States_Government/The_Federal_System"
+          },
+          {
+            "question": "Which of the following best describes The District Coordination Officer?",
+            "options": [
+              "looser alliance of parties, exemplified by Sweden",
+              "administrative head of the District Administration",
+              "financial claim that requires payment of interest and/or principal by the debtor to the creditor in the future",
+              "senior member of the cabinet in the executive government in a parliamentary system"
+            ],
+            "answer": "administrative head of the District Administration",
+            "source_url": "https://simple.wikipedia.org/wiki/Local_government_in_Pakistan"
+          },
+          {
+            "question": "What is The Zila Nazim?",
+            "options": [
+              "looser alliance of parties, exemplified by Sweden",
+              "permanent house and can never be dissolved",
+              "temporary house and can be dissolved only when the party in power loses the support of the majority of the house",
+              "executive head of the District Administration"
+            ],
+            "answer": "executive head of the District Administration",
+            "source_url": "https://simple.wikipedia.org/wiki/Local_government_in_Pakistan"
+          },
+          {
+            "question": "Which term is best described as looser alliance of parties, exemplified by Sweden?",
+            "options": [
+              "An alternative arrangement",
+              "The judiciary",
+              "The president",
+              "India today"
+            ],
+            "answer": "An alternative arrangement",
+            "source_url": "https://en.wikipedia.org/wiki/Minority_government"
+          },
+          {
+            "question": "Which of the following best describes The job?",
+            "options": [
+              "that this Minister has a special role in the lives of all children in the UK",
+              "group of people who claim they are the real government of a country, but who live in another country",
+              "term that has become widely accepted as referring to a legally constituted organization with no participation or representation of any government",
+              "de jure commander-in-chief of the Indian Armed Forces"
+            ],
+            "answer": "that this Minister has a special role in the lives of all children in the UK",
+            "source_url": "https://simple.wikipedia.org/wiki/Minister_(government)"
+          }
+        ]
       }
     },
     {
@@ -382,7 +560,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as group of people who claim they are the real government of a country, but who live in another country?",
+            "options": [
+              "A debt instrument",
+              "India",
+              "The Zila Nazim",
+              "A government-in-exile"
+            ],
+            "answer": "A government-in-exile",
+            "source_url": "https://simple.wikipedia.org/wiki/Government-in-exile"
+          },
+          {
+            "question": "Which of the following best describes An important political right?",
+            "options": [
+              "term that has become widely accepted as referring to a legally constituted organization with no participation or representation of any government",
+              "highest judicial forum and final court of appeal under the Constitution of India, the highest constitutional court, with the power of constitutional review",
+              "de jure commander-in-chief of the Indian Armed Forces",
+              "right to vote, a political responsibility directly associated with this right is deciding whether and how to vote"
+            ],
+            "answer": "right to vote, a political responsibility directly associated with this right is deciding whether and how to vote",
+            "source_url": "https://en.wikiversity.org/wiki/U._S._Government/Citizenship"
+          },
+          {
+            "question": "What is Non-governmental organization?",
+            "options": [
+              "world's largest democracy, with a federal parliamentary system that has evolved significantly since independence",
+              "term that has become widely accepted as referring to a legally constituted organization with no participation or representation of any government",
+              "highest judicial forum and final court of appeal under the Constitution of India, the highest constitutional court, with the power of constitutional review",
+              "senior member of the cabinet in the executive government in a parliamentary system"
+            ],
+            "answer": "term that has become widely accepted as referring to a legally constituted organization with no participation or representation of any government",
+            "source_url": "https://simple.wikipedia.org/wiki/Non-governmental_organization"
+          },
+          {
+            "question": "Which term is best described as financial claim that requires payment of interest and/or principal by the debtor to the creditor in the future?",
+            "options": [
+              "India today",
+              "An important political right",
+              "The prime minister",
+              "A debt instrument"
+            ],
+            "answer": "A debt instrument",
+            "source_url": "https://en.wikipedia.org/wiki/Government_debt"
+          }
+        ]
       }
     }
   ],

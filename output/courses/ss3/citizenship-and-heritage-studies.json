@@ -145,7 +145,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services?",
+            "options": [
+              "It also",
+              "Subjects",
+              "Australia",
+              "Active citizenship"
+            ],
+            "answer": "It also",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(United_Kingdom)"
+          },
+          {
+            "question": "Which of the following best describes That if he?",
+            "options": [
+              "of a Constitutional amendment, but this is a lengthy and difficult process",
+              "legal status afforded to all nationals of member states of the European Union (EU)",
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "citizen of the United States, the Chinese Exclusion Acts do not apply to him"
+            ],
+            "answer": "citizen of the United States, the Chinese Exclusion Acts do not apply to him",
+            "source_url": "https://simple.wikipedia.org/wiki/United_States_v._Wong_Kim_Ark"
+          },
+          {
+            "question": "What is This could change by?",
+            "options": [
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "engagement of citizens in the governance of their daily lives as users of public services",
+              "purity, blue means loyalty, red reminds us of the shed blood of Christ (sacrifice), and gold means excellence",
+              "of a Constitutional amendment, but this is a lengthy and difficult process"
+            ],
+            "answer": "of a Constitutional amendment, but this is a lengthy and difficult process",
+            "source_url": "https://simple.wikipedia.org/wiki/United_States_v._Wong_Kim_Ark"
+          },
+          {
+            "question": "Which term is best described as legal status afforded to all nationals of member states of the European Union (EU)?",
+            "options": [
+              "The European Union citizenship",
+              "That if he",
+              "The Act governing citizenship",
+              "Subjects"
+            ],
+            "answer": "The European Union citizenship",
+            "source_url": "https://en.wikipedia.org/wiki/European_Union_citizenship"
+          },
+          {
+            "question": "Which of the following best describes The situation?",
+            "options": [
+              "CITIZENSHIP ACT 1977",
+              "citizen of the United States, the Chinese Exclusion Acts do not apply to him",
+              "only democratic country in the world without a national bill of rights of some kind",
+              "same when the home state says someone might no longer enjoy these rights"
+            ],
+            "answer": "same when the home state says someone might no longer enjoy these rights",
+            "source_url": "https://en.wikipedia.org/wiki/European_Union_citizenship"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+              "the concept that those within a different regime or status receive different levels of rights and privileges",
+              "purity, blue means loyalty, red reminds us of the shed blood of Christ (sacrifice), and gold means excellence",
+              "most widely spoken language, spoken as a main language by 76.6% of the inhabitants of the region"
+            ],
+            "answer": "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(Zimbabwe)"
+          },
+          {
+            "question": "Which term is best described as most widely spoken language, spoken as a main language by 76.6% of the inhabitants of the region?",
+            "options": [
+              "Romanian",
+              "Contemporary Australia",
+              "Sociology",
+              "Subjects"
+            ],
+            "answer": "Romanian",
+            "source_url": "https://simple.wikipedia.org/wiki/Nord-Vest_(development_region)"
+          },
+          {
+            "question": "Which of the following best describes Other important religions?",
+            "options": [
+              "name for the study of society",
+              "Reformed Church (12.70%), Roman Catholicism (6.86%) and Greek Catholicism (4.20%)",
+              "term to describe human beings together as a collective entity – the sum of their social networks and social interactions",
+              "of a Constitutional amendment, but this is a lengthy and difficult process"
+            ],
+            "answer": "Reformed Church (12.70%), Roman Catholicism (6.86%) and Greek Catholicism (4.20%)",
+            "source_url": "https://simple.wikipedia.org/wiki/Nord-Vest_(development_region)"
+          },
+          {
+            "question": "What is Active citizenship?",
+            "options": [
+              "same when the home state says someone might no longer enjoy these rights",
+              "the concept that those within a different regime or status receive different levels of rights and privileges",
+              "engagement of citizens in the governance of their daily lives as users of public services",
+              "protection of God, the sword is his word, the Bible, and the triangle represents completeness"
+            ],
+            "answer": "engagement of citizens in the governance of their daily lives as users of public services",
+            "source_url": "https://en.wikipedia.org/wiki/Active_citizenship"
+          },
+          {
+            "question": "Which of the following best describes Society?",
+            "options": [
+              "only democratic country in the world without a national bill of rights of some kind",
+              "term to describe human beings together as a collective entity – the sum of their social networks and social interactions",
+              "Reformed Church (12.70%), Roman Catholicism (6.86%) and Greek Catholicism (4.20%)",
+              "the concept that those within a different regime or status receive different levels of rights and privileges"
+            ],
+            "answer": "term to describe human beings together as a collective entity – the sum of their social networks and social interactions",
+            "source_url": "https://simple.wikipedia.org/wiki/Society"
+          },
+          {
+            "question": "What is Sociology?",
+            "options": [
+              "of a Constitutional amendment, but this is a lengthy and difficult process",
+              "parts into which learning can be divided",
+              "legal status afforded to all nationals of member states of the European Union (EU)",
+              "name for the study of society"
+            ],
+            "answer": "name for the study of society",
+            "source_url": "https://simple.wikipedia.org/wiki/Society"
+          },
+          {
+            "question": "Which term is best described as voluntary loss of citizenship?",
+            "options": [
+              "Other important religions",
+              "Contemporary Australia",
+              "Renunciation of citizenship",
+              "Variegated citizenship"
+            ],
+            "answer": "Renunciation of citizenship",
+            "source_url": "https://en.wikipedia.org/wiki/Renunciation_of_citizenship"
+          }
+        ]
       }
     },
     {
@@ -297,7 +430,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as purity, blue means loyalty, red reminds us of the shed blood of Christ (sacrifice), and gold means excellence?",
+            "options": [
+              "The shield",
+              "Society",
+              "Sociology",
+              "White"
+            ],
+            "answer": "White",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(New_Zealand)"
+          },
+          {
+            "question": "Which of the following best describes The shield?",
+            "options": [
+              "protection of God, the sword is his word, the Bible, and the triangle represents completeness",
+              "term to describe human beings together as a collective entity – the sum of their social networks and social interactions",
+              "Reformed Church (12.70%), Roman Catholicism (6.86%) and Greek Catholicism (4.20%)",
+              "name for the study of society"
+            ],
+            "answer": "protection of God, the sword is his word, the Bible, and the triangle represents completeness",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(New_Zealand)"
+          },
+          {
+            "question": "What is White?",
+            "options": [
+              "name for the study of society",
+              "citizen of the United States, the Chinese Exclusion Acts do not apply to him",
+              "the concept that those within a different regime or status receive different levels of rights and privileges",
+              "purity, blue means loyalty, red reminds us of the shed blood of Christ (sacrifice), and gold means excellence"
+            ],
+            "answer": "purity, blue means loyalty, red reminds us of the shed blood of Christ (sacrifice), and gold means excellence",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(New_Zealand)"
+          },
+          {
+            "question": "Which term is best described as protection of God, the sword is his word, the Bible, and the triangle represents completeness?",
+            "options": [
+              "The situation",
+              "The shield",
+              "If one parent",
+              "That if he"
+            ],
+            "answer": "The shield",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(New_Zealand)"
+          },
+          {
+            "question": "Which of the following best describes It also?",
+            "options": [
+              "most widely spoken language, spoken as a main language by 76.6% of the inhabitants of the region",
+              "purity, blue means loyalty, red reminds us of the shed blood of Christ (sacrifice), and gold means excellence",
+              "of a Constitutional amendment, but this is a lengthy and difficult process",
+              "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services"
+            ],
+            "answer": "you will support it with your tithes and offering, show up for business meetings, and not wait to be asked before you volunteer your services",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(New_Zealand)"
+          },
+          {
+            "question": "What is The Act governing citizenship?",
+            "options": [
+              "the concept that those within a different regime or status receive different levels of rights and privileges",
+              "parts into which learning can be divided",
+              "most widely spoken language, spoken as a main language by 76.6% of the inhabitants of the region",
+              "CITIZENSHIP ACT 1977"
+            ],
+            "answer": "CITIZENSHIP ACT 1977",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(New_Zealand)"
+          },
+          {
+            "question": "Which term is best described as parts into which learning can be divided?",
+            "options": [
+              "Romanian",
+              "That if he",
+              "The European Union citizenship",
+              "Subjects"
+            ],
+            "answer": "Subjects",
+            "source_url": "https://simple.wikipedia.org/wiki/Subject_(school)"
+          },
+          {
+            "question": "What is If one parent?",
+            "options": [
+              "non-citizen national, Section 301(d) requires one year of continuous residence in the United States for the US citizen parent",
+              "of a Constitutional amendment, but this is a lengthy and difficult process",
+              "protection of God, the sword is his word, the Bible, and the triangle represents completeness",
+              "Reformed Church (12.70%), Roman Catholicism (6.86%) and Greek Catholicism (4.20%)"
+            ],
+            "answer": "non-citizen national, Section 301(d) requires one year of continuous residence in the United States for the US citizen parent",
+            "source_url": "https://en.wikipedia.org/wiki/United_States_nationality_law"
+          }
+        ]
       }
     },
     {
@@ -432,7 +654,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as liberal democracy and heir to a large post-World War II multicultural program of immigration in which forms of racial discrimination have been prohibited?",
+            "options": [
+              "Sociology",
+              "Active citizenship",
+              "Romanian",
+              "Contemporary Australia"
+            ],
+            "answer": "Contemporary Australia",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(Australia)"
+          },
+          {
+            "question": "Which of the following best describes Australia?",
+            "options": [
+              "only democratic country in the world without a national bill of rights of some kind",
+              "non-citizen national, Section 301(d) requires one year of continuous residence in the United States for the US citizen parent",
+              "voluntary loss of citizenship",
+              "most widely spoken language, spoken as a main language by 76.6% of the inhabitants of the region"
+            ],
+            "answer": "only democratic country in the world without a national bill of rights of some kind",
+            "source_url": "https://en.wikibooks.org/wiki/Adventist_Youth_Honors_Answer_Book/Outreach/Christian_Citizenship_(Australia)"
+          },
+          {
+            "question": "What is Variegated citizenship?",
+            "options": [
+              "name for the study of society",
+              "legal status afforded to all nationals of member states of the European Union (EU)",
+              "Reformed Church (12.70%), Roman Catholicism (6.86%) and Greek Catholicism (4.20%)",
+              "the concept that those within a different regime or status receive different levels of rights and privileges"
+            ],
+            "answer": "the concept that those within a different regime or status receive different levels of rights and privileges",
+            "source_url": "https://en.wikipedia.org/wiki/Economic_citizenship"
+          }
+        ]
       }
     }
   ],

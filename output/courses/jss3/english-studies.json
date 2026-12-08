@@ -123,7 +123,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as expert on teaching and learning English grammar?",
+            "options": [
+              "Canadian English",
+              "The term",
+              "Swedish",
+              "Betty Schrampfer Azar"
+            ],
+            "answer": "Betty Schrampfer Azar",
+            "source_url": "https://simple.wikipedia.org/wiki/Betty_Azar"
+          },
+          {
+            "question": "Which of the following best describes Azar thinks teaching grammar?",
+            "options": [
+              "only nouns in English which always have the first letter capitalized",
+              "fusion of functions to account for a noun phrase that lacks a head noun",
+              "expert on teaching and learning English grammar",
+              "good way to teach a new language"
+            ],
+            "answer": "good way to teach a new language",
+            "source_url": "https://simple.wikipedia.org/wiki/Betty_Azar"
+          },
+          {
+            "question": "What is English Grammar in Use?",
+            "options": [
+              "good way to teach a new language",
+              "Germanic language with some similarities to English because of the Vikings that invaded England in the 10th Century",
+              "self-study reference and practice book for intermediate to advanced students of English",
+              "fusion of determinative and head in an NP where no head noun exists"
+            ],
+            "answer": "self-study reference and practice book for intermediate to advanced students of English",
+            "source_url": "https://en.wikipedia.org/wiki/English_Grammar_in_Use"
+          },
+          {
+            "question": "Which term is best described as Germanic language with some similarities to English because of the Vikings that invaded England in the 10th Century?",
+            "options": [
+              "Note that",
+              "Swedish",
+              "The Italian language",
+              "Articles"
+            ],
+            "answer": "Swedish",
+            "source_url": "https://simple.wikipedia.org/wiki/Swedish_language"
+          },
+          {
+            "question": "Which of the following best describes TEFL?",
+            "options": [
+              "punctuation mark that is usually written in the middle of a line of text",
+              "teaching of English as a foreign language; note that this sort of instruction can take place in any country, English-speaking or not",
+              "book or treatise describing the grammar of one or more languages",
+              "Germanic language with some similarities to English because of the Vikings that invaded England in the 10th Century"
+            ],
+            "answer": "teaching of English as a foreign language; note that this sort of instruction can take place in any country, English-speaking or not",
+            "source_url": "https://en.wikipedia.org/wiki/English_as_a_second_or_foreign_language"
+          },
+          {
+            "question": "What is TESL?",
+            "options": [
+              "function only in noun phrases",
+              "teaching of English as a second language",
+              "only nouns in English which always have the first letter capitalized",
+              "class of words described in this article"
+            ],
+            "answer": "teaching of English as a second language",
+            "source_url": "https://en.wikipedia.org/wiki/English_as_a_second_or_foreign_language"
+          },
+          {
+            "question": "Which term is best described as the use of standard English by speakers of a creole or non-standard variety?",
+            "options": [
+              "Canadian English",
+              "Azar thinks teaching grammar",
+              "TEFL",
+              "The term"
+            ],
+            "answer": "The term",
+            "source_url": "https://en.wikipedia.org/wiki/English_as_a_second_or_foreign_language"
+          },
+          {
+            "question": "Which of the following best describes Note that?",
+            "options": [
+              "pronunciation often used in England and Wales for bet, and also in some dialects of American English",
+              "self-study reference and practice book for intermediate to advanced students of English",
+              "teaching of English as a foreign language; note that this sort of instruction can take place in any country, English-speaking or not",
+              "teaching of English as a second language"
+            ],
+            "answer": "pronunciation often used in England and Wales for bet, and also in some dialects of American English",
+            "source_url": "https://en.wikipedia.org/wiki/English_as_a_second_or_foreign_language"
+          },
+          {
+            "question": "What is The dash?",
+            "options": [
+              "type of English that is used by Canadians",
+              "punctuation mark that is usually written in the middle of a line of text",
+              "basic structure that writers use to make the statements that form a paragraph",
+              "only nouns in English which always have the first letter capitalized"
+            ],
+            "answer": "punctuation mark that is usually written in the middle of a line of text",
+            "source_url": "https://simple.wikipedia.org/wiki/Dash"
+          }
+        ]
       }
     },
     {
@@ -240,7 +340,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as basic structure that writers use to make the statements that form a paragraph?",
+            "options": [
+              "The sentence",
+              "An innovative analysis",
+              "Swedish",
+              "English Grammar in Use"
+            ],
+            "answer": "The sentence",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Subject_and_Predicate/What_is_a_Sentence"
+          },
+          {
+            "question": "Which of the following best describes Canadian English?",
+            "options": [
+              "good way to teach a new language",
+              "book or treatise describing the grammar of one or more languages",
+              "grammatical combination of the present tense and perfect aspect that is used to express a past event that has present consequences",
+              "type of English that is used by Canadians"
+            ],
+            "answer": "type of English that is used by Canadians",
+            "source_url": "https://simple.wikipedia.org/wiki/Canadian_English"
+          },
+          {
+            "question": "What is Reflexive pronouns?",
+            "options": [
+              "words ending in '-self' or '-selves', such as: myself, itself, themselves",
+              "Romance language spoken in Italy",
+              "pronunciation often used in England and Wales for bet, and also in some dialects of American English",
+              "Germanic language with some similarities to English because of the Vikings that invaded England in the 10th Century"
+            ],
+            "answer": "words ending in '-self' or '-selves', such as: myself, itself, themselves",
+            "source_url": "https://simple.wikipedia.org/wiki/Pronoun"
+          },
+          {
+            "question": "Which term is best described as class of words described in this article?",
+            "options": [
+              "The lexical category determiner",
+              "Usually this",
+              "The sentence",
+              "The adjective small"
+            ],
+            "answer": "The lexical category determiner",
+            "source_url": "https://en.wikipedia.org/wiki/English_determiners"
+          },
+          {
+            "question": "Which of the following best describes The adjective small?",
+            "options": [
+              "words ending in '-self' or '-selves', such as: myself, itself, themselves",
+              "function only in noun phrases",
+              "modifier, not a determinative",
+              "and an (indefinite articles) and the (definite articles)"
+            ],
+            "answer": "modifier, not a determinative",
+            "source_url": "https://en.wikipedia.org/wiki/English_determiners"
+          },
+          {
+            "question": "What is A determinative?",
+            "options": [
+              "function only in noun phrases",
+              "good way to teach a new language",
+              "words ending in '-self' or '-selves', such as: myself, itself, themselves",
+              "fusion of functions to account for a noun phrase that lacks a head noun"
+            ],
+            "answer": "function only in noun phrases",
+            "source_url": "https://en.wikipedia.org/wiki/English_determiners"
+          },
+          {
+            "question": "Which term is best described as fusion of determinative and head in an NP where no head noun exists?",
+            "options": [
+              "Usually this",
+              "TEFL",
+              "The Italian language",
+              "Note that"
+            ],
+            "answer": "Usually this",
+            "source_url": "https://en.wikipedia.org/wiki/English_determiners"
+          }
+        ]
       }
     },
     {
@@ -357,7 +535,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as fusion of functions to account for a noun phrase that lacks a head noun?",
+            "options": [
+              "Reflexive pronouns",
+              "An innovative analysis",
+              "The adjective small",
+              "The Italian language"
+            ],
+            "answer": "An innovative analysis",
+            "source_url": "https://en.wikipedia.org/wiki/The_Cambridge_Grammar_of_the_English_Language"
+          },
+          {
+            "question": "Which of the following best describes An adjective?",
+            "options": [
+              "Romance language spoken in Italy",
+              "part of speech used as a modifier that describes a noun or pronoun: 1",
+              "fusion of functions to account for a noun phrase that lacks a head noun",
+              "pronunciation often used in England and Wales for bet, and also in some dialects of American English"
+            ],
+            "answer": "part of speech used as a modifier that describes a noun or pronoun: 1",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Adjectives"
+          },
+          {
+            "question": "What is Articles?",
+            "options": [
+              "teaching of English as a foreign language; note that this sort of instruction can take place in any country, English-speaking or not",
+              "only nouns in English which always have the first letter capitalized",
+              "and an (indefinite articles) and the (definite articles)",
+              "teaching of English as a second language"
+            ],
+            "answer": "and an (indefinite articles) and the (definite articles)",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Adjectives"
+          },
+          {
+            "question": "Which term is best described as Romance language spoken in Italy?",
+            "options": [
+              "The present perfect",
+              "Reflexive pronouns",
+              "An adjective",
+              "The Italian language"
+            ],
+            "answer": "The Italian language",
+            "source_url": "https://simple.wikipedia.org/wiki/Italian_language"
+          },
+          {
+            "question": "Which of the following best describes A grammar book?",
+            "options": [
+              "modifier, not a determinative",
+              "teaching of English as a second language",
+              "grammatical combination of the present tense and perfect aspect that is used to express a past event that has present consequences",
+              "book or treatise describing the grammar of one or more languages"
+            ],
+            "answer": "book or treatise describing the grammar of one or more languages",
+            "source_url": "https://en.wikipedia.org/wiki/Grammar_book"
+          },
+          {
+            "question": "What is Proper nouns?",
+            "options": [
+              "only nouns in English which always have the first letter capitalized",
+              "fusion of determinative and head in an NP where no head noun exists",
+              "punctuation mark that is usually written in the middle of a line of text",
+              "function only in noun phrases"
+            ],
+            "answer": "only nouns in English which always have the first letter capitalized",
+            "source_url": "https://simple.wikipedia.org/wiki/Proper_noun"
+          },
+          {
+            "question": "Which term is best described as grammatical combination of the present tense and perfect aspect that is used to express a past event that has present consequences?",
+            "options": [
+              "An adjective",
+              "The present perfect",
+              "Reflexive pronouns",
+              "English Grammar in Use"
+            ],
+            "answer": "The present perfect",
+            "source_url": "https://en.wikipedia.org/wiki/Present_perfect"
+          }
+        ]
       }
     }
   ],

@@ -124,7 +124,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as type of \"intimate\" or \"personal\" singing made possible because of the microphone?",
+            "options": [
+              "Mor lam",
+              "Ska",
+              "Crooning",
+              "Ragas where Ga"
+            ],
+            "answer": "Crooning",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Pop"
+          },
+          {
+            "question": "Which of the following best describes Reggae?",
+            "options": [
+              "musical style that arose in the U.S",
+              "Samvadi svara - Raga Sohni, etc",
+              "type of \"intimate\" or \"personal\" singing made possible because of the microphone",
+              "style of music which originated in the Caribbean"
+            ],
+            "answer": "style of music which originated in the Caribbean",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Reggae"
+          },
+          {
+            "question": "What is Most common reggae keyboards?",
+            "options": [
+              "the end of a section, and an end bar line represents the end of a work of music",
+              "form of music that originated in Christian churches early in the church's history",
+              "musical style that arose in the U.S",
+              "Hammond Organ, Rhodes and Clav"
+            ],
+            "answer": "Hammond Organ, Rhodes and Clav",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Reggae"
+          },
+          {
+            "question": "Which term is best described as musical style that arose in the U.S?",
+            "options": [
+              "The fourth species",
+              "Along the left-most column",
+              "Rock",
+              "Mor lam"
+            ],
+            "answer": "Rock",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Rock"
+          },
+          {
+            "question": "Which of the following best describes Ska?",
+            "options": [
+              "form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound",
+              "style of music which originated in the Caribbean",
+              "musical style that arose in the U.S",
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner"
+            ],
+            "answer": "form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Ska"
+          },
+          {
+            "question": "What is Plainsong?",
+            "options": [
+              "the end of a section, and an end bar line represents the end of a work of music",
+              "'expert song', or 'expert singer', referring to the music or artist respectively",
+              "musical style that arose in the U.S",
+              "form of music that originated in Christian churches early in the church's history"
+            ],
+            "answer": "form of music that originated in Christian churches early in the church's history",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Plainsong"
+          },
+          {
+            "question": "Which term is best described as twelve-by-twelve grid of pitch classes that visually lays out all of the possible transformations of a tone row?",
+            "options": [
+              "Along the other rows",
+              "Along the top row",
+              "Plainsong",
+              "A tone matrix"
+            ],
+            "answer": "A tone matrix",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          },
+          {
+            "question": "Which of the following best describes Along the top row?",
+            "options": [
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner",
+              "form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound",
+              "Hammond Organ, Rhodes and Clav",
+              "prime form of the row, starting from the top-left corner and ending at the top-right corner"
+            ],
+            "answer": "prime form of the row, starting from the top-left corner and ending at the top-right corner",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          },
+          {
+            "question": "What is Along the left-most column?",
+            "options": [
+              "twelve-by-twelve grid of pitch classes that visually lays out all of the possible transformations of a tone row",
+              "prime form of the row, starting from the top-left corner and ending at the top-right corner",
+              "type of \"intimate\" or \"personal\" singing made possible because of the microphone",
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner"
+            ],
+            "answer": "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          },
+          {
+            "question": "Which term is best described as transpositions of the prime rows, starting with the left-most pitch?",
+            "options": [
+              "The sharp",
+              "Mor lam",
+              "Parallel Motion",
+              "Along the other rows"
+            ],
+            "answer": "Along the other rows",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Serialism"
+          }
+        ]
       }
     },
     {
@@ -247,7 +358,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 'expert song', or 'expert singer', referring to the music or artist respectively?",
+            "options": [
+              "Mor lam",
+              "Rock",
+              "Reggae",
+              "A tone matrix"
+            ],
+            "answer": "Mor lam",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/South_East_Asian"
+          }
+        ]
       }
     },
     {
@@ -370,7 +493,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as more direct way of showing how the instrument should be played, listing finger positions rather than notes?",
+            "options": [
+              "Parallel Motion",
+              "A tablature",
+              "A tone matrix",
+              "Plainsong"
+            ],
+            "answer": "A tablature",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music"
+          },
+          {
+            "question": "Which of the following best describes The flat?",
+            "options": [
+              "prime form of the row, starting from the top-left corner and ending at the top-right corner",
+              "Samvadi svara - Raga Sohni, etc",
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner",
+              "indicator that a pitch is to be lowered one half-step"
+            ],
+            "answer": "indicator that a pitch is to be lowered one half-step",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music/Notation"
+          },
+          {
+            "question": "What is The sharp?",
+            "options": [
+              "type of \"intimate\" or \"personal\" singing made possible because of the microphone",
+              "form of music that originated in Christian churches early in the church's history",
+              "musical style that arose in the U.S",
+              "indicator that a pitch is to be raised one half-step"
+            ],
+            "answer": "indicator that a pitch is to be raised one half-step",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music/Notation"
+          },
+          {
+            "question": "Which term is best described as the end of a section, and an end bar line represents the end of a work of music?",
+            "options": [
+              "The flat",
+              "Along the other rows",
+              "Plainsong",
+              "A double bar line"
+            ],
+            "answer": "A double bar line",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Fundamentals_of_Common_Practice_Music/Notation"
+          },
+          {
+            "question": "Which of the following best describes The fourth species?",
+            "options": [
+              "indicator that a pitch is to be lowered one half-step",
+              "Samvadi svara - Raga Sohni, etc",
+              "form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound",
+              "study of suspensions against a cantus firmus"
+            ],
+            "answer": "study of suspensions against a cantus firmus",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Counterpoint/Species_Counterpoint"
+          },
+          {
+            "question": "What is Parallel Motion?",
+            "options": [
+              "form of Jamaican music combining elements of traditional mento and calypso with an American jazz and rhythm and blues sound",
+              "form of music that originated in Christian churches early in the church's history",
+              "subset of Direct Motion wherein both voices move in the same direction by the same amount (the vertical interval between them does not change)",
+              "row's inversion, starting on the top-left corner (the same place the prime row started) and ending on the bottom-left corner"
+            ],
+            "answer": "subset of Direct Motion wherein both voices move in the same direction by the same amount (the vertical interval between them does not change)",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Counterpoint/Species_Counterpoint/In_Two_Voices"
+          },
+          {
+            "question": "Which term is best described as Samvadi svara - Raga Sohni, etc?",
+            "options": [
+              "Crooning",
+              "Ragas where Ga",
+              "The sharp",
+              "Along the left-most column"
+            ],
+            "answer": "Ragas where Ga",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Indian/G%C4%81ndh%C4%81ra"
+          }
+        ]
       }
     }
   ],

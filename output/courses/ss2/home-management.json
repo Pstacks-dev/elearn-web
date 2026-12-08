@@ -124,7 +124,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as supporter of the microfinance organization FINCA International?",
+            "options": [
+              "Pepper X",
+              "Grace",
+              "She",
+              "Natural capital"
+            ],
+            "answer": "Grace",
+            "source_url": "https://en.wikipedia.org/wiki/Topher_Grace"
+          },
+          {
+            "question": "Which of the following best describes She?",
+            "options": [
+              "great-granddaughter of Leroy Washington Mahon, a formerly enslaved man who founded the town of Fargo, Arkansas",
+              "cultivar of chili pepper recognized by Guinness World Records in 2023 as the world's hottest chili pepper",
+              "way of minimizing vitamin and mineral loss in cooking",
+              "stock of materials or information stored in biodiversity that generates services that can enhance the welfare of communities"
+            ],
+            "answer": "great-granddaughter of Leroy Washington Mahon, a formerly enslaved man who founded the town of Fargo, Arkansas",
+            "source_url": "https://en.wikipedia.org/wiki/Sasheer_Zamata"
+          },
+          {
+            "question": "What is If actuaries think there?",
+            "options": [
+              "central element of Cornell's mission",
+              "MPO approved non government college",
+              "big chance that the company will have to pay out, they will make the premium higher",
+              "manipulating the chemical properties of these molecules"
+            ],
+            "answer": "big chance that the company will have to pay out, they will make the premium higher",
+            "source_url": "https://simple.wikipedia.org/wiki/Insurance"
+          }
+        ]
       }
     },
     {
@@ -245,7 +279,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as central element of Cornell's mission?",
+            "options": [
+              "Open Site",
+              "Poverty",
+              "Research",
+              "Population losses"
+            ],
+            "answer": "Research",
+            "source_url": "https://simple.wikipedia.org/wiki/Cornell_University"
+          },
+          {
+            "question": "Which of the following best describes Cooking?",
+            "options": [
+              "stock of materials or information stored in biodiversity that generates services that can enhance the welfare of communities",
+              "way of minimizing vitamin and mineral loss in cooking",
+              "professional-level college offering numerous highly specialized and technical courses in five different areas of Home Economics – i.e",
+              "aspect of all human societies and a cultural universal"
+            ],
+            "answer": "aspect of all human societies and a cultural universal",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking"
+          },
+          {
+            "question": "What is Cooking?",
+            "options": [
+              "stock of materials or information stored in biodiversity that generates services that can enhance the welfare of communities",
+              "supporter of the microfinance organization FINCA International",
+              "more sensitive indicator of natural capital than are species extinction in the accounting of ecosystem services",
+              "manipulating the chemical properties of these molecules"
+            ],
+            "answer": "manipulating the chemical properties of these molecules",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking"
+          },
+          {
+            "question": "Which term is best described as way of minimizing vitamin and mineral loss in cooking?",
+            "options": [
+              "RLAK-CHE",
+              "Human ecology",
+              "Blanching or steaming vegetables",
+              "Smoking Smoking"
+            ],
+            "answer": "Blanching or steaming vegetables",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking"
+          },
+          {
+            "question": "Which of the following best describes Smoking Smoking?",
+            "options": [
+              "manipulating the chemical properties of these molecules",
+              "widely used tool to find out the impact of human activities on an environmental system",
+              "process of flavoring, cooking, or preserving food by exposing it to smoke from burning or smoldering material, most often wood",
+              "cultivar of chili pepper recognized by Guinness World Records in 2023 as the world's hottest chili pepper"
+            ],
+            "answer": "process of flavoring, cooking, or preserving food by exposing it to smoke from burning or smoldering material, most often wood",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking"
+          },
+          {
+            "question": "What is AGEs?",
+            "options": [
+              "more sensitive indicator of natural capital than are species extinction in the accounting of ecosystem services",
+              "nonprofit global policy think tank first formed to offer research and analysis to the United States Armed Forces",
+              "cultivar of chili pepper recognized by Guinness World Records in 2023 as the world's hottest chili pepper",
+              "group of compounds that are formed between reducing sugars and amino acids via the Maillard reaction"
+            ],
+            "answer": "group of compounds that are formed between reducing sugars and amino acids via the Maillard reaction",
+            "source_url": "https://en.wikipedia.org/wiki/Cooking"
+          },
+          {
+            "question": "Which term is best described as not having enough money for basic needs such as food, drinking water, shelter, or toiletries?",
+            "options": [
+              "RLAK-CHE",
+              "Grace",
+              "AGEs",
+              "Poverty"
+            ],
+            "answer": "Poverty",
+            "source_url": "https://simple.wikipedia.org/wiki/Poverty"
+          },
+          {
+            "question": "Which of the following best describes Gross Domestic Product?",
+            "options": [
+              "central element of Cornell's mission",
+              "widely used tool to find out the impact of human activities on an environmental system",
+              "group of compounds that are formed between reducing sugars and amino acids via the Maillard reaction",
+              "money made from trade from inside the country"
+            ],
+            "answer": "money made from trade from inside the country",
+            "source_url": "https://simple.wikipedia.org/wiki/Poverty"
+          },
+          {
+            "question": "What is Poverty?",
+            "options": [
+              "stock of materials or information stored in biodiversity that generates services that can enhance the welfare of communities",
+              "cultivar of chili pepper recognized by Guinness World Records in 2023 as the world's hottest chili pepper",
+              "hurdle in the way of a country's progress",
+              "group of compounds that are formed between reducing sugars and amino acids via the Maillard reaction"
+            ],
+            "answer": "hurdle in the way of a country's progress",
+            "source_url": "https://simple.wikipedia.org/wiki/Poverty"
+          },
+          {
+            "question": "Which term is best described as interdisciplinary study of the relationships between humans and their natural, social, and built environments?",
+            "options": [
+              "Open Site",
+              "Population losses",
+              "Human ecology",
+              "Blanching or steaming vegetables"
+            ],
+            "answer": "Human ecology",
+            "source_url": "https://en.wikipedia.org/wiki/Human_ecology"
+          },
+          {
+            "question": "Which of the following best describes Natural capital?",
+            "options": [
+              "money made from trade from inside the country",
+              "big chance that the company will have to pay out, they will make the premium higher",
+              "stock of materials or information stored in biodiversity that generates services that can enhance the welfare of communities",
+              "aspect of all human societies and a cultural universal"
+            ],
+            "answer": "stock of materials or information stored in biodiversity that generates services that can enhance the welfare of communities",
+            "source_url": "https://en.wikipedia.org/wiki/Human_ecology"
+          },
+          {
+            "question": "What is Population losses?",
+            "options": [
+              "free internet encyclopedia created by many editors",
+              "more sensitive indicator of natural capital than are species extinction in the accounting of ecosystem services",
+              "money made from trade from inside the country",
+              "widely used tool to find out the impact of human activities on an environmental system"
+            ],
+            "answer": "more sensitive indicator of natural capital than are species extinction in the accounting of ecosystem services",
+            "source_url": "https://en.wikipedia.org/wiki/Human_ecology"
+          },
+          {
+            "question": "Which term is best described as nonprofit global policy think tank first formed to offer research and analysis to the United States Armed Forces?",
+            "options": [
+              "Blanching or steaming vegetables",
+              "Pepper X",
+              "The RAND Corporation",
+              "Cooking"
+            ],
+            "answer": "The RAND Corporation",
+            "source_url": "https://simple.wikipedia.org/wiki/RAND_Corporation"
+          }
+        ]
       }
     },
     {
@@ -366,7 +544,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as widely used tool to find out the impact of human activities on an environmental system?",
+            "options": [
+              "The RAND Corporation",
+              "AGEs",
+              "Research",
+              "Ecosystem valuation"
+            ],
+            "answer": "Ecosystem valuation",
+            "source_url": "https://simple.wikipedia.org/wiki/Ecosystem_valuation"
+          },
+          {
+            "question": "Which of the following best describes RLAK-CHE?",
+            "options": [
+              "interdisciplinary study of the relationships between humans and their natural, social, and built environments",
+              "professional-level college offering numerous highly specialized and technical courses in five different areas of Home Economics – i.e",
+              "free internet encyclopedia created by many editors",
+              "more sensitive indicator of natural capital than are species extinction in the accounting of ecosystem services"
+            ],
+            "answer": "professional-level college offering numerous highly specialized and technical courses in five different areas of Home Economics – i.e",
+            "source_url": "https://en.wikipedia.org/wiki/Ra%27ana_Liaquat_Ali_Khan_Government_College_of_Home_Economics"
+          },
+          {
+            "question": "What is Pepper X?",
+            "options": [
+              "supporter of the microfinance organization FINCA International",
+              "not having enough money for basic needs such as food, drinking water, shelter, or toiletries",
+              "cultivar of chili pepper recognized by Guinness World Records in 2023 as the world's hottest chili pepper",
+              "nonprofit global policy think tank first formed to offer research and analysis to the United States Armed Forces"
+            ],
+            "answer": "cultivar of chili pepper recognized by Guinness World Records in 2023 as the world's hottest chili pepper",
+            "source_url": "https://en.wikipedia.org/wiki/Pepper_X"
+          },
+          {
+            "question": "Which term is best described as free internet encyclopedia created by many editors?",
+            "options": [
+              "Smoking Smoking",
+              "Natural capital",
+              "Population losses",
+              "Open Site"
+            ],
+            "answer": "Open Site",
+            "source_url": "https://simple.wikipedia.org/wiki/Open_Site"
+          },
+          {
+            "question": "Which of the following best describes Bangladesh Home Economics College?",
+            "options": [
+              "hurdle in the way of a country's progress",
+              "interdisciplinary study of the relationships between humans and their natural, social, and built environments",
+              "money made from trade from inside the country",
+              "MPO approved non government college"
+            ],
+            "answer": "MPO approved non government college",
+            "source_url": "https://en.wikipedia.org/wiki/Bangladesh_Home_Economics_College"
+          }
+        ]
       }
     }
   ],

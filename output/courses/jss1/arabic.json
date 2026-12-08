@@ -80,7 +80,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as not writing a tail, because the letter is not at the end of the word?",
+            "options": [
+              "The Arabic script",
+              "Brunei",
+              "The tanween",
+              "Usually this"
+            ],
+            "answer": "Usually this",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/Arabic_alphabet"
+          },
+          {
+            "question": "Which of the following best describes Every letter?",
+            "options": [
+              "a shape with no dots or some dots",
+              "not writing a tail, because the letter is not at the end of the word",
+              "official language of the state as per constitutional law with the name اللغة العربية, al-luġa al-ʿarabiyyah, lit",
+              "language of Tamil Muslims Arabi Malayalam is Malayalam written in the Arabic script"
+            ],
+            "answer": "a shape with no dots or some dots",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/Arabic_alphabet"
+          }
+        ]
       }
     },
     {
@@ -157,7 +180,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as third most widely used script in the world, after the Latin and Chinese scripts?",
+            "options": [
+              "The Arabic script",
+              "The script",
+              "Judeo-Arabic languages",
+              "Arabic"
+            ],
+            "answer": "The script",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_alphabet"
+          },
+          {
+            "question": "Which of the following best describes Brunei?",
+            "options": [
+              "\"n\" sound added to the end of the word in certain circumstances, usually it functions just like the \"a\" and \"an\" in English, indicating an indefinite article",
+              "not writing a tail, because the letter is not at the end of the word",
+              "only Southeast Asian country in which both the Latin and Arabic alphabets are co-official",
+              "standardized language based on the language of the Qur'an, i.e"
+            ],
+            "answer": "only Southeast Asian country in which both the Latin and Arabic alphabets are co-official",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_alphabet"
+          },
+          {
+            "question": "What is The Arabic script?",
+            "options": [
+              "writing system used for Arabic (Arabic alphabet) and several other languages of Asia and Africa",
+              "only Southeast Asian country in which both the Latin and Arabic alphabets are co-official",
+              "third most widely used script in the world, after the Latin and Chinese scripts",
+              "not writing a tail, because the letter is not at the end of the word"
+            ],
+            "answer": "writing system used for Arabic (Arabic alphabet) and several other languages of Asia and Africa",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_script"
+          },
+          {
+            "question": "Which term is best described as national language of Pakistan and a scheduled language in India?",
+            "options": [
+              "Usually this",
+              "Urdu",
+              "The tanween",
+              "Standard Arabic"
+            ],
+            "answer": "Urdu",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_script"
+          },
+          {
+            "question": "Which of the following best describes Arwi language?",
+            "options": [
+              "official language of the state as per constitutional law with the name اللغة العربية, al-luġa al-ʿarabiyyah, lit",
+              "language of Tamil Muslims Arabi Malayalam is Malayalam written in the Arabic script",
+              "only Southeast Asian country in which both the Latin and Arabic alphabets are co-official",
+              "not writing a tail, because the letter is not at the end of the word"
+            ],
+            "answer": "language of Tamil Muslims Arabi Malayalam is Malayalam written in the Arabic script",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_script"
+          },
+          {
+            "question": "What is Judeo-Arabic languages?",
+            "options": [
+              "marginalize/pushing aside, but usually translated as \"nunation\", \"to 'n'\", or \"'n'ing\"; making an \"n\" sound",
+              "collection of Arabic language dialects spoken by Jews living or formerly living in Arabic-speaking countries",
+              "standardized language based on the language of the Qur'an, i.e",
+              "writing system used for Arabic (Arabic alphabet) and several other languages of Asia and Africa"
+            ],
+            "answer": "collection of Arabic language dialects spoken by Jews living or formerly living in Arabic-speaking countries",
+            "source_url": "https://simple.wikipedia.org/wiki/Judeo-Arabic_dialects"
+          },
+          {
+            "question": "Which term is best described as standardized language based on the language of the Qur'an, i.e?",
+            "options": [
+              "Literary Arabic",
+              "Arabic",
+              "Standard Arabic",
+              "The word tanween literally"
+            ],
+            "answer": "Literary Arabic",
+            "source_url": "https://en.wikipedia.org/wiki/Egyptian_Arabic"
+          },
+          {
+            "question": "Which of the following best describes Standard Arabic?",
+            "options": [
+              "standardized language based on the language of the Qur'an, i.e",
+              "marginalize/pushing aside, but usually translated as \"nunation\", \"to 'n'\", or \"'n'ing\"; making an \"n\" sound",
+              "not writing a tail, because the letter is not at the end of the word",
+              "official language of the state as per constitutional law with the name اللغة العربية, al-luġa al-ʿarabiyyah, lit"
+            ],
+            "answer": "official language of the state as per constitutional law with the name اللغة العربية, al-luġa al-ʿarabiyyah, lit",
+            "source_url": "https://en.wikipedia.org/wiki/Egyptian_Arabic"
+          }
+        ]
       }
     },
     {
@@ -236,7 +348,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Semitic language within the Afroasiatic family that originated in the Arabian Peninsula?",
+            "options": [
+              "Judeo-Arabic languages",
+              "Arabic",
+              "Brunei",
+              "Every letter"
+            ],
+            "answer": "Arabic",
+            "source_url": "https://en.wikipedia.org/wiki/Varieties_of_Arabic"
+          },
+          {
+            "question": "Which of the following best describes The tanween?",
+            "options": [
+              "marginalize/pushing aside, but usually translated as \"nunation\", \"to 'n'\", or \"'n'ing\"; making an \"n\" sound",
+              "\"n\" sound added to the end of the word in certain circumstances, usually it functions just like the \"a\" and \"an\" in English, indicating an indefinite article",
+              "writing system used for Arabic (Arabic alphabet) and several other languages of Asia and Africa",
+              "only Southeast Asian country in which both the Latin and Arabic alphabets are co-official"
+            ],
+            "answer": "\"n\" sound added to the end of the word in certain circumstances, usually it functions just like the \"a\" and \"an\" in English, indicating an indefinite article",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/Tanween"
+          },
+          {
+            "question": "What is The word tanween literally?",
+            "options": [
+              "marginalize/pushing aside, but usually translated as \"nunation\", \"to 'n'\", or \"'n'ing\"; making an \"n\" sound",
+              "writing system used for Arabic (Arabic alphabet) and several other languages of Asia and Africa",
+              "\"n\" sound added to the end of the word in certain circumstances, usually it functions just like the \"a\" and \"an\" in English, indicating an indefinite article",
+              "language of Tamil Muslims Arabi Malayalam is Malayalam written in the Arabic script"
+            ],
+            "answer": "marginalize/pushing aside, but usually translated as \"nunation\", \"to 'n'\", or \"'n'ing\"; making an \"n\" sound",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/Tanween"
+          }
+        ]
       }
     }
   ],

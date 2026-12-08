@@ -1,4 +1,6 @@
+import { createHmac } from "node:crypto";
 import { NextResponse } from "next/server";
+import { nodeApiUrl } from "@/lib/node-api";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -10,6 +12,9 @@ type ChatTurn = {
 
 type ChatRequest = {
   messages?: unknown;
+  conversationId?: unknown;
+  courseId?: unknown;
+  courseTitle?: unknown;
 };
 
 const requestsByClient = new Map<string, number[]>();
@@ -84,6 +89,82 @@ function canUseFallback(payload: unknown, status: number) {
   const statusText = typeof error?.status === "string" ? error.status : "";
   const message = typeof error?.message === "string" ? error.message : "";
   return statusText === "RESOURCE_EXHAUSTED" || /quota|rate.?limit|resource exhausted/i.test(message);
+}
+
+async function saveConversation(
+  conversation: {
+    conversationId: string;
+    courseId: string;
+    courseTitle: string;
+    messages: ChatTurn[];
+  },
+  reply: string,
+) {
+  const secret = process.env.AUTH_SESSION_SECRET?.trim();
+  if (!secret || secret.length < 32) {
+    console.error("[chat] Conversation history could not be saved: session signing is not configured.");
+    return false;
+  }
+
+  const payload = {
+    conversationId: conversation.conversationId,
+    courseId: conversation.courseId,
+    courseTitle: conversation.courseTitle,
+    messages: [
+      ...conversation.messages.map((message) => ({
+        role: message.role === "model" ? "assistant" : "user",
+        content: message.content,
+      })),
+      { role: "assistant", content: reply },
+    ].slice(-40),
+  };
+  const body = JSON.stringify(payload);
+  const timestamp = Date.now().toString();
+  const signature = createHmac("sha256", secret)
+    .update(`${timestamp}.${body}`)
+    .digest("hex");
+  const headers = new Headers({
+    "Content-Type": "application/json",
+    "x-chat-timestamp": timestamp,
+    "x-chat-signature": signature,
+  });
+
+  const response = await fetch(nodeApiUrl("/api/chat/conversations"), {
+    method: "POST",
+    headers,
+    body,
+    cache: "no-store",
+    signal: AbortSignal.timeout(6_000),
+  });
+  if (!response.ok) {
+    console.error("[chat] Conversation history save failed.", { status: response.status });
+    return false;
+  }
+  return true;
+}
+
+async function replyWithHistory(
+  conversation: {
+    conversationId: string;
+    courseId: string;
+    courseTitle: string;
+    messages: ChatTurn[];
+  },
+  reply: string,
+) {
+  let historySaved = false;
+  try {
+    historySaved = await saveConversation(conversation, reply);
+  } catch (error) {
+    console.error("[chat] Conversation history save failed.", {
+      error: error instanceof Error ? error.message : "Unknown error",
+    });
+  }
+
+  return NextResponse.json(
+    { reply, historySaved },
+    { headers: { "Cache-Control": "no-store" } },
+  );
 }
 
 async function generateReply(
@@ -269,6 +350,17 @@ export async function POST(request: Request) {
   if (!messages) {
     return NextResponse.json({ message: "Send a message with a valid conversation history." }, { status: 400 });
   }
+  const conversationId = boundedText(body.conversationId, 36);
+  const courseId = boundedText(body.courseId, 120);
+  const courseTitle = boundedText(body.courseTitle, 180);
+  if (
+    !/^[\da-f]{8}-([\da-f]{4}-){3}[\da-f]{12}$/i.test(conversationId) ||
+    !/^[\w.-]{1,120}$/.test(courseId) ||
+    !courseTitle
+  ) {
+    return NextResponse.json({ message: "Send a valid conversation and course identifier." }, { status: 400 });
+  }
+  const conversation = { conversationId, courseId, courseTitle, messages };
 
   const systemInstruction = [
     "You are School Note, a warm, attentive, and accurate learning companion for secondary-school students.",
@@ -296,7 +388,7 @@ export async function POST(request: Request) {
         const result = await generateReply(models[index], geminiApiKey, systemInstruction, messages);
         if (result.response.ok && result.text) {
           if (index > 0) preferredFallbackModel = models[index];
-          return NextResponse.json({ reply: result.text }, { headers: { "Cache-Control": "no-store" } });
+          return replyWithHistory(conversation, result.text);
         }
 
         geminiErrorStatus = getErrorStatus(result.payload) || result.response.status;
@@ -335,7 +427,7 @@ export async function POST(request: Request) {
         messages,
       );
       if (result.response.ok && result.text) {
-        return NextResponse.json({ reply: result.text }, { headers: { "Cache-Control": "no-store" } });
+        return replyWithHistory(conversation, result.text);
       }
       huggingFaceErrorStatus = result.response.status;
       console.error("[chat] Hugging Face returned no usable reply", {
@@ -358,7 +450,7 @@ export async function POST(request: Request) {
         messages,
       );
       if (result.response.ok && result.text) {
-        return NextResponse.json({ reply: result.text }, { headers: { "Cache-Control": "no-store" } });
+        return replyWithHistory(conversation, result.text);
       }
       openAiErrorStatus = result.response.status;
       console.error("[chat] OpenAI returned no usable reply", {

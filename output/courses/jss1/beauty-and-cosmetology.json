@@ -124,7 +124,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as formaldehyde, toluene and dibutyl phthalate (DBP)?",
+            "options": [
+              "The toxic trio",
+              "Waxing",
+              "A hairstyle",
+              "Pumice"
+            ],
+            "answer": "The toxic trio",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetology"
+          },
+          {
+            "question": "Which of the following best describes Toluene?",
+            "options": [
+              "most common type used and maintain or improve the condition of the hair as they do not swell the hairshaft and do not strip the natural oils",
+              "cathode of an electrolytic cell",
+              "industrial solvent and is usually in nail polish removers",
+              "way hair is cut and styled"
+            ],
+            "answer": "industrial solvent and is usually in nail polish removers",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetology"
+          },
+          {
+            "question": "What is Formaldehyde?",
+            "options": [
+              "disease where a child's growth stops abruptly, resulting in an adult dwarf, with shortened and often deformed arms and legs and is regarded as a congenital deformity",
+              "that a user can nominally remain in the sun 15 times longer than would otherwise cause them to have sunburn, but this varies with a number of factors",
+              "item of clothing without sleeves that covers the top part of a woman's body, while a slip or petticoat is a kind of skirt that is worn underneath an outer skirt",
+              "common ingredient in Brazilian blowouts, Cadiveu, and Keratin Complete Smoothing Therapies"
+            ],
+            "answer": "common ingredient in Brazilian blowouts, Cadiveu, and Keratin Complete Smoothing Therapies",
+            "source_url": "https://en.wikipedia.org/wiki/Cosmetology"
+          },
+          {
+            "question": "Which term is best described as that a user can nominally remain in the sun 15 times longer than would otherwise cause them to have sunburn, but this varies with a number of factors?",
+            "options": [
+              "The toxic trio",
+              "Acidic shampoos",
+              "An electrologist",
+              "SPF 15"
+            ],
+            "answer": "SPF 15",
+            "source_url": "https://en.wikibooks.org/wiki/Rosacea/Basic_Skin_Care"
+          },
+          {
+            "question": "Which of the following best describes Another definition?",
+            "options": [
+              "way hair is cut and styled",
+              "chemical that accepts electrons from a reducing agent",
+              "aspect of fashion, and cosmetics, especially for females",
+              "medical practice to correct or modify deformities in the upper and lower extremities of the body"
+            ],
+            "answer": "chemical that accepts electrons from a reducing agent",
+            "source_url": "https://simple.wikipedia.org/wiki/Oxidizing_agent"
+          },
+          {
+            "question": "What is Pumice?",
+            "options": [
+              "largest organ in the human body",
+              "formaldehyde, toluene and dibutyl phthalate (DBP)",
+              "chemical that accepts electrons from a reducing agent",
+              "decently abrasive material, making it useful as an exfoliating agent"
+            ],
+            "answer": "decently abrasive material, making it useful as an exfoliating agent",
+            "source_url": "https://en.wikipedia.org/wiki/Exfoliation_(cosmetology)"
+          },
+          {
+            "question": "Which term is best described as relatively new field, only becoming specialized in the 1970s and 1980s, as preparation a cadaver for viewing has traditionally been the job of an embalmer or funeral director?",
+            "options": [
+              "Centennial High School",
+              "The toxic trio",
+              "Mixa",
+              "Funeral cosmetology"
+            ],
+            "answer": "Funeral cosmetology",
+            "source_url": "https://en.wikipedia.org/wiki/Funeral_cosmetology"
+          },
+          {
+            "question": "Which of the following best describes Barbering?",
+            "options": [
+              "public high school located in Franklin, Tennessee, United States",
+              "cathode of an electrolytic cell",
+              "practitioner of electrology who performs electrolysis",
+              "most ancient and honorable profession, with a very interesting history"
+            ],
+            "answer": "most ancient and honorable profession, with a very interesting history",
+            "source_url": "https://simple.wikipedia.org/wiki/Barber"
+          },
+          {
+            "question": "What is Barbering?",
+            "options": [
+              "cathode of an electrolytic cell",
+              "aspect of fashion, and cosmetics, especially for females",
+              "decently abrasive material, making it useful as an exfoliating agent",
+              "practice of cutting or trimming hair and includes shaving or trimming facial hair"
+            ],
+            "answer": "practice of cutting or trimming hair and includes shaving or trimming facial hair",
+            "source_url": "https://simple.wikipedia.org/wiki/Barber"
+          },
+          {
+            "question": "Which term is best described as medical practice to correct or modify deformities in the upper and lower extremities of the body?",
+            "options": [
+              "An electrologist",
+              "Mixa",
+              "Formaldehyde",
+              "Anthropometric cosmetology"
+            ],
+            "answer": "Anthropometric cosmetology",
+            "source_url": "https://en.wikipedia.org/wiki/Anthropometric_cosmetology"
+          },
+          {
+            "question": "Which of the following best describes Chondrodysplasia?",
+            "options": [
+              "overall term for hygiene and cosmetology involving the hair which grows from the human scalp, and to a lesser extent facial, pubic and other body hair",
+              "most common type used and maintain or improve the condition of the hair as they do not swell the hairshaft and do not strip the natural oils",
+              "medical practice to correct or modify deformities in the upper and lower extremities of the body",
+              "disease where a child's growth stops abruptly, resulting in an adult dwarf, with shortened and often deformed arms and legs and is regarded as a congenital deformity"
+            ],
+            "answer": "disease where a child's growth stops abruptly, resulting in an adult dwarf, with shortened and often deformed arms and legs and is regarded as a congenital deformity",
+            "source_url": "https://en.wikipedia.org/wiki/Anthropometric_cosmetology"
+          }
+        ]
       }
     },
     {
@@ -245,7 +367,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as hairstyle that is mostly worn by girls and women?",
+            "options": [
+              "Acidic shampoos",
+              "Pumice",
+              "SPF 15",
+              "Long hair"
+            ],
+            "answer": "Long hair",
+            "source_url": "https://simple.wikipedia.org/wiki/Long_hair"
+          },
+          {
+            "question": "Which of the following best describes She?",
+            "options": [
+              "decently abrasive material, making it useful as an exfoliating agent",
+              "wife of Muhammadu Buhari, the former President of Nigeria",
+              "important part of staying healthy",
+              "industrial solvent and is usually in nail polish removers"
+            ],
+            "answer": "wife of Muhammadu Buhari, the former President of Nigeria",
+            "source_url": "https://simple.wikipedia.org/wiki/Aisha_Buhari"
+          },
+          {
+            "question": "What is Cosmetic surgery?",
+            "options": [
+              "decently abrasive material, making it useful as an exfoliating agent",
+              "chemical that accepts electrons from a reducing agent",
+              "major driver of medical tourism",
+              "a longitudinal splitting of the hair fiber"
+            ],
+            "answer": "major driver of medical tourism",
+            "source_url": "https://en.wikipedia.org/wiki/Aesthetic_medicine"
+          },
+          {
+            "question": "Which term is best described as method of removing hair from the body?",
+            "options": [
+              "Chondrodysplasia",
+              "Another definition",
+              "Electrology",
+              "Waxing"
+            ],
+            "answer": "Waxing",
+            "source_url": "https://simple.wikipedia.org/wiki/Waxing"
+          },
+          {
+            "question": "Which of the following best describes Electrology?",
+            "options": [
+              "method of removing hair from the body",
+              "science and professional practice of permanent hair removal by electrolysis",
+              "French brand of cosmetics for sensitive skin",
+              "item of clothing without sleeves that covers the top part of a woman's body, while a slip or petticoat is a kind of skirt that is worn underneath an outer skirt"
+            ],
+            "answer": "science and professional practice of permanent hair removal by electrolysis",
+            "source_url": "https://en.wikipedia.org/wiki/Electrology"
+          },
+          {
+            "question": "What is An electrologist?",
+            "options": [
+              "formaldehyde, toluene and dibutyl phthalate (DBP)",
+              "medical practice to correct or modify deformities in the upper and lower extremities of the body",
+              "practitioner of electrology who performs electrolysis",
+              "way hair is cut and styled"
+            ],
+            "answer": "practitioner of electrology who performs electrolysis",
+            "source_url": "https://en.wikipedia.org/wiki/Electrology"
+          },
+          {
+            "question": "Which term is best described as cathode of an electrolytic cell?",
+            "options": [
+              "An electrologist",
+              "Toluene",
+              "Skin care",
+              "The follicular probe"
+            ],
+            "answer": "The follicular probe",
+            "source_url": "https://en.wikipedia.org/wiki/Electrology"
+          },
+          {
+            "question": "Which of the following best describes Hair care or haircare?",
+            "options": [
+              "overall term for hygiene and cosmetology involving the hair which grows from the human scalp, and to a lesser extent facial, pubic and other body hair",
+              "most ancient and honorable profession, with a very interesting history",
+              "decently abrasive material, making it useful as an exfoliating agent",
+              "type of underpants called the kacchera, which are similar to boxer shorts"
+            ],
+            "answer": "overall term for hygiene and cosmetology involving the hair which grows from the human scalp, and to a lesser extent facial, pubic and other body hair",
+            "source_url": "https://en.wikipedia.org/wiki/Hair_care"
+          },
+          {
+            "question": "What is Acidic shampoos?",
+            "options": [
+              "disease where a child's growth stops abruptly, resulting in an adult dwarf, with shortened and often deformed arms and legs and is regarded as a congenital deformity",
+              "most ancient and honorable profession, with a very interesting history",
+              "most common type used and maintain or improve the condition of the hair as they do not swell the hairshaft and do not strip the natural oils",
+              "common ingredient in Brazilian blowouts, Cadiveu, and Keratin Complete Smoothing Therapies"
+            ],
+            "answer": "most common type used and maintain or improve the condition of the hair as they do not swell the hairshaft and do not strip the natural oils",
+            "source_url": "https://en.wikipedia.org/wiki/Hair_care"
+          },
+          {
+            "question": "Which term is best described as a longitudinal splitting of the hair fiber?",
+            "options": [
+              "She",
+              "One of the articles",
+              "Acidic shampoos",
+              "This condition"
+            ],
+            "answer": "This condition",
+            "source_url": "https://en.wikipedia.org/wiki/Hair_care"
+          }
+        ]
       }
     },
     {
@@ -366,7 +599,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as way hair is cut and styled?",
+            "options": [
+              "A hairstyle",
+              "Long hair",
+              "Chondrodysplasia",
+              "The toxic trio"
+            ],
+            "answer": "A hairstyle",
+            "source_url": "https://simple.wikipedia.org/wiki/Hairstyle"
+          },
+          {
+            "question": "Which of the following best describes The fashioning of hair?",
+            "options": [
+              "formaldehyde, toluene and dibutyl phthalate (DBP)",
+              "method of removing hair from the body",
+              "hairstyle that is mostly worn by girls and women",
+              "aspect of fashion, and cosmetics, especially for females"
+            ],
+            "answer": "aspect of fashion, and cosmetics, especially for females",
+            "source_url": "https://simple.wikipedia.org/wiki/Hairstyle"
+          },
+          {
+            "question": "What is A camisole?",
+            "options": [
+              "item of clothing without sleeves that covers the top part of a woman's body, while a slip or petticoat is a kind of skirt that is worn underneath an outer skirt",
+              "relatively new field, only becoming specialized in the 1970s and 1980s, as preparation a cadaver for viewing has traditionally been the job of an embalmer or funeral director",
+              "practice of cutting or trimming hair and includes shaving or trimming facial hair",
+              "science and professional practice of permanent hair removal by electrolysis"
+            ],
+            "answer": "item of clothing without sleeves that covers the top part of a woman's body, while a slip or petticoat is a kind of skirt that is worn underneath an outer skirt",
+            "source_url": "https://simple.wikipedia.org/wiki/Underwear"
+          },
+          {
+            "question": "Which term is best described as type of underpants called the kacchera, which are similar to boxer shorts?",
+            "options": [
+              "Hair care or haircare",
+              "The skin",
+              "One of the articles",
+              "Barbering"
+            ],
+            "answer": "One of the articles",
+            "source_url": "https://simple.wikipedia.org/wiki/Underwear"
+          },
+          {
+            "question": "Which of the following best describes The skin?",
+            "options": [
+              "largest organ in the human body",
+              "practice of cutting or trimming hair and includes shaving or trimming facial hair",
+              "cathode of an electrolytic cell",
+              "outer covering of mammals and some other animals"
+            ],
+            "answer": "outer covering of mammals and some other animals",
+            "source_url": "https://simple.wikipedia.org/wiki/Skin"
+          },
+          {
+            "question": "What is The skin?",
+            "options": [
+              "largest organ in the human body",
+              "outer covering of mammals and some other animals",
+              "chemical that accepts electrons from a reducing agent",
+              "industrial solvent and is usually in nail polish removers"
+            ],
+            "answer": "largest organ in the human body",
+            "source_url": "https://simple.wikipedia.org/wiki/Skin"
+          },
+          {
+            "question": "Which term is best described as important part of staying healthy?",
+            "options": [
+              "SPF 15",
+              "Another definition",
+              "Formaldehyde",
+              "Skin care"
+            ],
+            "answer": "Skin care",
+            "source_url": "https://simple.wikipedia.org/wiki/Skin"
+          },
+          {
+            "question": "Which of the following best describes Mixa?",
+            "options": [
+              "important part of staying healthy",
+              "a longitudinal splitting of the hair fiber",
+              "French brand of cosmetics for sensitive skin",
+              "type of underpants called the kacchera, which are similar to boxer shorts"
+            ],
+            "answer": "French brand of cosmetics for sensitive skin",
+            "source_url": "https://simple.wikipedia.org/wiki/Mixa"
+          },
+          {
+            "question": "What is Centennial High School?",
+            "options": [
+              "major driver of medical tourism",
+              "that a user can nominally remain in the sun 15 times longer than would otherwise cause them to have sunburn, but this varies with a number of factors",
+              "way hair is cut and styled",
+              "public high school located in Franklin, Tennessee, United States"
+            ],
+            "answer": "public high school located in Franklin, Tennessee, United States",
+            "source_url": "https://en.wikipedia.org/wiki/Centennial_High_School_(Tennessee)"
+          }
+        ]
       }
     }
   ],

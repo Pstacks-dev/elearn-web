@@ -124,7 +124,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as mechanical calculator?",
+            "options": [
+              "Right to repair",
+              "The Antikythera mechanism",
+              "The Streets",
+              "This device"
+            ],
+            "answer": "The Antikythera mechanism",
+            "source_url": "https://simple.wikipedia.org/wiki/Antikythera_mechanism"
+          },
+          {
+            "question": "Which of the following best describes This device?",
+            "options": [
+              "third in the Fallout series of games",
+              "M64, a recreation of the Nintendo 64",
+              "most complex device known in Antiquity",
+              "replacement of an item that is still functioning properly"
+            ],
+            "answer": "most complex device known in Antiquity",
+            "source_url": "https://simple.wikipedia.org/wiki/Antikythera_mechanism"
+          },
+          {
+            "question": "What is Its second product?",
+            "options": [
+              "measure of the degree to and ease with which a product can be repaired and maintained, usually by end consumers",
+              "M64, a recreation of the Nintendo 64",
+              "mechanical calculator",
+              "metalsmith who mends kettles, pots and pans"
+            ],
+            "answer": "M64, a recreation of the Nintendo 64",
+            "source_url": "https://en.wikipedia.org/wiki/Palmer_Luckey"
+          },
+          {
+            "question": "Which term is best described as particle which consists of a number of quarks held together by the subatomic strong force?",
+            "options": [
+              "Another typical feature",
+              "A tinker",
+              "A hadron",
+              "An example"
+            ],
+            "answer": "A hadron",
+            "source_url": "https://simple.wikipedia.org/wiki/Large_Hadron_Collider"
+          },
+          {
+            "question": "Which of the following best describes A Hydrogen atom?",
+            "options": [
+              "only one proton and one electron",
+              "action role-playing game computer game",
+              "annual conference exclusively for people attending ChannelCon that attempts to address issues within the IT industry",
+              "'Geek Squad' of the Best Buy company"
+            ],
+            "answer": "only one proton and one electron",
+            "source_url": "https://simple.wikipedia.org/wiki/Large_Hadron_Collider"
+          },
+          {
+            "question": "What is The Grid?",
+            "options": [
+              "practice of keeping computers in a good state of repair",
+              "a race between four drivers in top third-person view on several laps",
+              "computer network that the researchers use to interpret the data",
+              "that the new trains cannot leave the Victoria line except by road as they are too wide to travel on the other London Underground deep level tube lines"
+            ],
+            "answer": "computer network that the researchers use to interpret the data",
+            "source_url": "https://simple.wikipedia.org/wiki/Large_Hadron_Collider"
+          },
+          {
+            "question": "Which term is best described as method for troubleshooting software related problems via remote desktop connections?",
+            "options": [
+              "Predictive replacement",
+              "The Grid",
+              "Remote computer repair",
+              "Beneath the actuator hub"
+            ],
+            "answer": "Remote computer repair",
+            "source_url": "https://en.wikipedia.org/wiki/Technical_support"
+          },
+          {
+            "question": "Which of the following best describes A LAN gaming center?",
+            "options": [
+              "business where one can use a computer connected over a LAN to other computers, primarily for the purpose of playing multiplayer computer games",
+              "first version of macOS to exclusively support 64-bit applications",
+              "ability to browse the Web and use instant messaging clients",
+              "that the new trains cannot leave the Victoria line except by road as they are too wide to travel on the other London Underground deep level tube lines"
+            ],
+            "answer": "business where one can use a computer connected over a LAN to other computers, primarily for the purpose of playing multiplayer computer games",
+            "source_url": "https://en.wikipedia.org/wiki/LAN_gaming_center"
+          },
+          {
+            "question": "What is Another typical feature?",
+            "options": [
+              "online community of board gamers who see themselves as geeks at board game meetings; they call their website \"The Geek\", for short",
+              "ability to browse the Web and use instant messaging clients",
+              "measure of the degree to and ease with which a product can be repaired and maintained, usually by end consumers",
+              "particle which consists of a number of quarks held together by the subatomic strong force"
+            ],
+            "answer": "ability to browse the Web and use instant messaging clients",
+            "source_url": "https://en.wikipedia.org/wiki/LAN_gaming_center"
+          },
+          {
+            "question": "Which term is best described as series of touchscreen personal computers, tablets, and interactive whiteboards made and developed by Microsoft, most of them running the Windows operating system?",
+            "options": [
+              "Repairability",
+              "Microsoft Surface",
+              "Gold",
+              "Remote computer repair"
+            ],
+            "answer": "Microsoft Surface",
+            "source_url": "https://simple.wikipedia.org/wiki/Microsoft_Surface"
+          },
+          {
+            "question": "Which of the following best describes Computer maintenance?",
+            "options": [
+              "M64, a recreation of the Nintendo 64",
+              "machine that makes an amplified, single-color source of light",
+              "practice of keeping computers in a good state of repair",
+              "first to be designed since the Rail Vehicle Accessibility Regulations came into force"
+            ],
+            "answer": "practice of keeping computers in a good state of repair",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_maintenance"
+          },
+          {
+            "question": "What is A laser?",
+            "options": [
+              "machine that makes an amplified, single-color source of light",
+              "'Geek Squad' of the Best Buy company",
+              "fairly good electrical conductor, better than aluminium, but not as good as copper or silver",
+              "particle which consists of a number of quarks held together by the subatomic strong force"
+            ],
+            "answer": "machine that makes an amplified, single-color source of light",
+            "source_url": "https://simple.wikipedia.org/wiki/Laser"
+          },
+          {
+            "question": "Which term is best described as \"stimulated emission of radiation\" part of laser?",
+            "options": [
+              "Releasing photons",
+              "CompTIA Vendor Summit",
+              "Gold",
+              "This device"
+            ],
+            "answer": "Releasing photons",
+            "source_url": "https://simple.wikipedia.org/wiki/Laser"
+          },
+          {
+            "question": "Which of the following best describes Right to repair?",
+            "options": [
+              "online community of board gamers who see themselves as geeks at board game meetings; they call their website \"The Geek\", for short",
+              "first to be designed since the Rail Vehicle Accessibility Regulations came into force",
+              "legal right for owners of devices and equipment to freely maintain, repair, or modify products such as automobiles, electronics, and farm equipment",
+              "code name assigned to represent two separate vulnerabilities that affect many of the cable modems in use around the world in 2020"
+            ],
+            "answer": "legal right for owners of devices and equipment to freely maintain, repair, or modify products such as automobiles, electronics, and farm equipment",
+            "source_url": "https://en.wikipedia.org/wiki/Right_to_repair"
+          }
+        ]
       }
     },
     {
@@ -245,7 +400,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as open source OS called Darwin, but Darwin itself cannot run macOS software?",
+            "options": [
+              "This device",
+              "Beneath the actuator hub",
+              "The core of macOS",
+              "Beneath this plate"
+            ],
+            "answer": "The core of macOS",
+            "source_url": "https://simple.wikipedia.org/wiki/MacOS"
+          },
+          {
+            "question": "Which of the following best describes The current macOS?",
+            "options": [
+              "computer network that the researchers use to interpret the data",
+              "series of touchscreen personal computers, tablets, and interactive whiteboards made and developed by Microsoft, most of them running the Windows operating system",
+              "UNIX operating system built on technology that had been developed at NeXT from the 1980s until Apple purchased the company in early 1997",
+              "business where one can use a computer connected over a LAN to other computers, primarily for the purpose of playing multiplayer computer games"
+            ],
+            "answer": "UNIX operating system built on technology that had been developed at NeXT from the 1980s until Apple purchased the company in early 1997",
+            "source_url": "https://simple.wikipedia.org/wiki/MacOS"
+          },
+          {
+            "question": "What is Catalina?",
+            "options": [
+              "only colors allowed in Geek Squad uniforms",
+              "first version of macOS to exclusively support 64-bit applications",
+              "annual conference exclusively for people attending ChannelCon that attempts to address issues within the IT industry",
+              "the hammering onto the metal using an anvil to support the work"
+            ],
+            "answer": "first version of macOS to exclusively support 64-bit applications",
+            "source_url": "https://simple.wikipedia.org/wiki/MacOS"
+          },
+          {
+            "question": "Which term is best described as rap/garage band whose lead singer, multi-instrumentalist & record producer was Mike Skinner, a British rapper?",
+            "options": [
+              "The Streets",
+              "The game",
+              "Beneath this plate",
+              "Cable Haunt"
+            ],
+            "answer": "The Streets",
+            "source_url": "https://simple.wikipedia.org/wiki/The_Streets"
+          },
+          {
+            "question": "Which of the following best describes White and black?",
+            "options": [
+              "voice coil, which is attached to the actuator hub",
+              "only colors allowed in Geek Squad uniforms",
+              "\"stimulated emission of radiation\" part of laser",
+              "only one proton and one electron"
+            ],
+            "answer": "only colors allowed in Geek Squad uniforms",
+            "source_url": "https://en.wikipedia.org/wiki/Geek_Squad"
+          },
+          {
+            "question": "What is An example?",
+            "options": [
+              "'Geek Squad' of the Best Buy company",
+              "rap/garage band whose lead singer, multi-instrumentalist & record producer was Mike Skinner, a British rapper",
+              "practice of keeping computers in a good state of repair",
+              "annual conference exclusively for people attending ChannelCon that attempts to address issues within the IT industry"
+            ],
+            "answer": "'Geek Squad' of the Best Buy company",
+            "source_url": "https://simple.wikipedia.org/wiki/Geek"
+          },
+          {
+            "question": "Which term is best described as online community of board gamers who see themselves as geeks at board game meetings; they call their website \"The Geek\", for short?",
+            "options": [
+              "The website BoardGameGeek",
+              "The stock",
+              "This device",
+              "A laser"
+            ],
+            "answer": "The website BoardGameGeek",
+            "source_url": "https://simple.wikipedia.org/wiki/Geek"
+          },
+          {
+            "question": "Which of the following best describes Smith or smithy?",
+            "options": [
+              "the hammering onto the metal using an anvil to support the work",
+              "practice of keeping computers in a good state of repair",
+              "most complex device known in Antiquity",
+              "legal right for owners of devices and equipment to freely maintain, repair, or modify products such as automobiles, electronics, and farm equipment"
+            ],
+            "answer": "the hammering onto the metal using an anvil to support the work",
+            "source_url": "https://simple.wikipedia.org/wiki/Smith_(metalwork)"
+          },
+          {
+            "question": "What is A tinker?",
+            "options": [
+              "metalsmith who mends kettles, pots and pans",
+              "M64, a recreation of the Nintendo 64",
+              "online community of board gamers who see themselves as geeks at board game meetings; they call their website \"The Geek\", for short",
+              "first to be designed since the Rail Vehicle Accessibility Regulations came into force"
+            ],
+            "answer": "metalsmith who mends kettles, pots and pans",
+            "source_url": "https://simple.wikipedia.org/wiki/Smith_(metalwork)"
+          },
+          {
+            "question": "Which term is best described as annual conference exclusively for people attending ChannelCon that attempts to address issues within the IT industry?",
+            "options": [
+              "Cable Haunt",
+              "Predictive replacement",
+              "CompTIA Vendor Summit",
+              "The gameplay"
+            ],
+            "answer": "CompTIA Vendor Summit",
+            "source_url": "https://en.wikipedia.org/wiki/CompTIA"
+          },
+          {
+            "question": "Which of the following best describes Beneath this plate?",
+            "options": [
+              "annual conference exclusively for people attending ChannelCon that attempts to address issues within the IT industry",
+              "voice coil, which is attached to the actuator hub",
+              "mechanical calculator",
+              "replacement of an item that is still functioning properly"
+            ],
+            "answer": "voice coil, which is attached to the actuator hub",
+            "source_url": "https://simple.wikipedia.org/wiki/Hard_disk"
+          },
+          {
+            "question": "What is Beneath the actuator hub?",
+            "options": [
+              "particle which consists of a number of quarks held together by the subatomic strong force",
+              "that the new trains cannot leave the Victoria line except by road as they are too wide to travel on the other London Underground deep level tube lines",
+              "\"stimulated emission of radiation\" part of laser",
+              "second NIB magnet, mounted on the bottom plate of the actuator"
+            ],
+            "answer": "second NIB magnet, mounted on the bottom plate of the actuator",
+            "source_url": "https://simple.wikipedia.org/wiki/Hard_disk"
+          },
+          {
+            "question": "Which term is best described as replacement of an item that is still functioning properly?",
+            "options": [
+              "Gold",
+              "Predictive replacement",
+              "The Antikythera mechanism",
+              "Microsoft Surface"
+            ],
+            "answer": "Predictive replacement",
+            "source_url": "https://en.wikipedia.org/wiki/Maintenance"
+          }
+        ]
       }
     },
     {
@@ -366,7 +665,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as code name assigned to represent two separate vulnerabilities that affect many of the cable modems in use around the world in 2020?",
+            "options": [
+              "The larger size",
+              "A laser",
+              "Cable Haunt",
+              "Smith or smithy"
+            ],
+            "answer": "Cable Haunt",
+            "source_url": "https://en.wikipedia.org/wiki/Cable_Haunt"
+          },
+          {
+            "question": "Which of the following best describes Gold?",
+            "options": [
+              "third in the Fallout series of games",
+              "UNIX operating system built on technology that had been developed at NeXT from the 1980s until Apple purchased the company in early 1997",
+              "fairly good electrical conductor, better than aluminium, but not as good as copper or silver",
+              "a race between four drivers in top third-person view on several laps"
+            ],
+            "answer": "fairly good electrical conductor, better than aluminium, but not as good as copper or silver",
+            "source_url": "https://simple.wikipedia.org/wiki/Gold"
+          },
+          {
+            "question": "What is The gameplay?",
+            "options": [
+              "voice coil, which is attached to the actuator hub",
+              "only colors allowed in Geek Squad uniforms",
+              "machine that makes an amplified, single-color source of light",
+              "a race between four drivers in top third-person view on several laps"
+            ],
+            "answer": "a race between four drivers in top third-person view on several laps",
+            "source_url": "https://simple.wikipedia.org/wiki/Antz_Racing"
+          },
+          {
+            "question": "Which term is best described as action role-playing game computer game?",
+            "options": [
+              "Beneath this plate",
+              "Fallout 3",
+              "Catalina",
+              "Smith or smithy"
+            ],
+            "answer": "Fallout 3",
+            "source_url": "https://simple.wikipedia.org/wiki/Fallout_3"
+          },
+          {
+            "question": "Which of the following best describes The game?",
+            "options": [
+              "third in the Fallout series of games",
+              "\"stimulated emission of radiation\" part of laser",
+              "M64, a recreation of the Nintendo 64",
+              "computer network that the researchers use to interpret the data"
+            ],
+            "answer": "third in the Fallout series of games",
+            "source_url": "https://simple.wikipedia.org/wiki/Fallout_3"
+          },
+          {
+            "question": "What is The main story?",
+            "options": [
+              "code name assigned to represent two separate vulnerabilities that affect many of the cable modems in use around the world in 2020",
+              "the player interacting with what used to be the Army, the Brotherhood of Steel, and the Enclave, which used to be the government",
+              "replacement of an item that is still functioning properly",
+              "practice of keeping computers in a good state of repair"
+            ],
+            "answer": "the player interacting with what used to be the Army, the Brotherhood of Steel, and the Enclave, which used to be the government",
+            "source_url": "https://simple.wikipedia.org/wiki/Fallout_3"
+          },
+          {
+            "question": "Which term is best described as that the new trains cannot leave the Victoria line except by road as they are too wide to travel on the other London Underground deep level tube lines?",
+            "options": [
+              "A laser",
+              "The Grid",
+              "Predictive replacement",
+              "The larger size"
+            ],
+            "answer": "The larger size",
+            "source_url": "https://simple.wikipedia.org/wiki/London_Underground_2009_Stock"
+          },
+          {
+            "question": "Which of the following best describes The stock?",
+            "options": [
+              "voice coil, which is attached to the actuator hub",
+              "first to be designed since the Rail Vehicle Accessibility Regulations came into force",
+              "first version of macOS to exclusively support 64-bit applications",
+              "only colors allowed in Geek Squad uniforms"
+            ],
+            "answer": "first to be designed since the Rail Vehicle Accessibility Regulations came into force",
+            "source_url": "https://simple.wikipedia.org/wiki/London_Underground_2009_Stock"
+          },
+          {
+            "question": "What is Repairability?",
+            "options": [
+              "measure of the degree to and ease with which a product can be repaired and maintained, usually by end consumers",
+              "the player interacting with what used to be the Army, the Brotherhood of Steel, and the Enclave, which used to be the government",
+              "computer network that the researchers use to interpret the data",
+              "action role-playing game computer game"
+            ],
+            "answer": "measure of the degree to and ease with which a product can be repaired and maintained, usually by end consumers",
+            "source_url": "https://en.wikipedia.org/wiki/Repairability"
+          }
+        ]
       }
     }
   ],

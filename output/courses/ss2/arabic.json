@@ -82,7 +82,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as initial n- on verbs in the first person singular, a feature shared by many Maghrebi varieties?",
+            "options": [
+              "In its place",
+              "The actual crossing",
+              "Tunisian Arabic",
+              "One example"
+            ],
+            "answer": "One example",
+            "source_url": "https://en.wikipedia.org/wiki/Andalusi_Arabic"
+          },
+          {
+            "question": "Which of the following best describes Its last documents?",
+            "options": [
+              "hamza carried by other letters at all",
+              "few business records and one letter written at the beginning of the 17th century in Valencia",
+              "present tense or present continuous",
+              "straight line that appears above the letter to indicate a short 'aa' sound the follows the letter"
+            ],
+            "answer": "few business records and one letter written at the beginning of the 17th century in Valencia",
+            "source_url": "https://en.wikipedia.org/wiki/Andalusi_Arabic"
+          },
+          {
+            "question": "What is The fatHa?",
+            "options": [
+              "few business records and one letter written at the beginning of the 17th century in Valencia",
+              "straight line that appears above the letter to indicate a short 'aa' sound the follows the letter",
+              "mix of many languages of people that live or lived in Tunisia",
+              "official language of Pakistan and spoken by 71 million people in India"
+            ],
+            "answer": "straight line that appears above the letter to indicate a short 'aa' sound the follows the letter",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/Forming_words_from_letters"
+          },
+          {
+            "question": "Which term is best described as mix of many languages of people that live or lived in Tunisia?",
+            "options": [
+              "The fatHa",
+              "Nastaliq style",
+              "Arabic",
+              "Tunisian Arabic"
+            ],
+            "answer": "Tunisian Arabic",
+            "source_url": "https://simple.wikipedia.org/wiki/Tunisia"
+          },
+          {
+            "question": "Which of the following best describes Urdu?",
+            "options": [
+              "Indo-Aryan language of Pakistan and India",
+              "Semitic language and its grammar has many similarities with the grammar of other Semitic languages",
+              "straight line that appears above the letter to indicate a short 'aa' sound the follows the letter",
+              "indeclinable particle, usually illi or similar"
+            ],
+            "answer": "Indo-Aryan language of Pakistan and India",
+            "source_url": "https://simple.wikipedia.org/wiki/Urdu"
+          },
+          {
+            "question": "What is Nastaliq style?",
+            "options": [
+              "cursive script invented by Mir Ali of Tabriz, a very famous calligrapher during the Timurid period (1402–1502)",
+              "Indo-Aryan language of Pakistan and India",
+              "initial n- on verbs in the first person singular, a feature shared by many Maghrebi varieties",
+              "short explanation: Whenever a word starts with a vowel in Arabic an alif was written"
+            ],
+            "answer": "cursive script invented by Mir Ali of Tabriz, a very famous calligrapher during the Timurid period (1402–1502)",
+            "source_url": "https://simple.wikipedia.org/wiki/Urdu"
+          },
+          {
+            "question": "Which term is best described as official language of Pakistan and spoken by 71 million people in India?",
+            "options": [
+              "The fatHa",
+              "Here",
+              "Urdu",
+              "This is because Islam"
+            ],
+            "answer": "Urdu",
+            "source_url": "https://simple.wikipedia.org/wiki/Urdu"
+          }
+        ]
       }
     },
     {
@@ -166,7 +244,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as final step of the journey, which is then complete?",
+            "options": [
+              "One example",
+              "Often people wonder why",
+              "The actual crossing",
+              "In its place"
+            ],
+            "answer": "The actual crossing",
+            "source_url": "https://simple.wikipedia.org/wiki/Jordan_River"
+          },
+          {
+            "question": "Which of the following best describes Arabic?",
+            "options": [
+              "hamza carried by other letters at all",
+              "official language of Pakistan and spoken by 71 million people in India",
+              "symbol that is a عين (rħain) with no tail",
+              "Semitic language and its grammar has many similarities with the grammar of other Semitic languages"
+            ],
+            "answer": "Semitic language and its grammar has many similarities with the grammar of other Semitic languages",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_grammar"
+          },
+          {
+            "question": "What is In its place?",
+            "options": [
+              "indeclinable particle, usually illi or similar",
+              "Indo-Aryan language of Pakistan and India",
+              "mix of many languages of people that live or lived in Tunisia",
+              "final step of the journey, which is then complete"
+            ],
+            "answer": "indeclinable particle, usually illi or similar",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_grammar"
+          }
+        ]
       }
     },
     {
@@ -243,7 +355,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as symbol that is a عين (rħain) with no tail?",
+            "options": [
+              "In its place",
+              "The hamza",
+              "Used instead",
+              "Tunisian Arabic"
+            ],
+            "answer": "The hamza",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/hamza_and_Superscript_Alif"
+          },
+          {
+            "question": "Which of the following best describes Often people wonder why?",
+            "options": [
+              "present tense or present continuous",
+              "hamza carried by other letters at all",
+              "symbol that is a عين (rħain) with no tail",
+              "Indo-Aryan language of Pakistan and India"
+            ],
+            "answer": "hamza carried by other letters at all",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/hamza_and_Superscript_Alif"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "official language of Pakistan and spoken by 71 million people in India",
+              "short explanation: Whenever a word starts with a vowel in Arabic an alif was written",
+              "straight line that appears above the letter to indicate a short 'aa' sound the follows the letter",
+              "Indo-Aryan language of Pakistan and India"
+            ],
+            "answer": "short explanation: Whenever a word starts with a vowel in Arabic an alif was written",
+            "source_url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/hamza_and_Superscript_Alif"
+          },
+          {
+            "question": "Which term is best described as present tense or present continuous?",
+            "options": [
+              "Used instead",
+              "The fatHa",
+              "The hamza",
+              "Tunisian Arabic"
+            ],
+            "answer": "Used instead",
+            "source_url": "https://en.wikipedia.org/wiki/Algerian_Arabic"
+          },
+          {
+            "question": "Which of the following best describes This is because Islam?",
+            "options": [
+              "initial n- on verbs in the first person singular, a feature shared by many Maghrebi varieties",
+              "Semitic language and its grammar has many similarities with the grammar of other Semitic languages",
+              "state religion, and promoting a religion other than Islam is against the law",
+              "official language of Pakistan and spoken by 71 million people in India"
+            ],
+            "answer": "state religion, and promoting a religion other than Islam is against the law",
+            "source_url": "https://simple.wikipedia.org/wiki/Somaliland"
+          }
+        ]
       }
     }
   ],

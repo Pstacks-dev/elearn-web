@@ -80,7 +80,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as same as in Classical Arabic /aː iː uː/, and the short ones extend this by one: /a i u ə/?",
+            "options": [
+              "Comorian",
+              "Gum arabic",
+              "The long vowels",
+              "Arabic Hip Hop"
+            ],
+            "answer": "The long vowels",
+            "source_url": "https://en.wikipedia.org/wiki/Hassaniya_Arabic"
+          },
+          {
+            "question": "Which of the following best describes Somali?",
+            "options": [
+              "subgenre of Hip Hop music, originated in Arabic-speaking countries",
+              "few examples with the corresponding Arabic words",
+              "same as in Classical Arabic /aː iː uː/, and the short ones extend this by one: /a i u ə/",
+              "most widely used language and contains many Arabic loan words"
+            ],
+            "answer": "most widely used language and contains many Arabic loan words",
+            "source_url": "https://en.wikipedia.org/wiki/Arab_world"
+          },
+          {
+            "question": "What is Comorian?",
+            "options": [
+              "Western-styled songs with Arabic instruments and lyrics",
+              "most widely used language and contains many Arabic loan words",
+              "combination of the syllabic chant and the melismatic style",
+              "most widely spoken language, with Arabic having a religious significance, and French being associated with the educational system"
+            ],
+            "answer": "most widely spoken language, with Arabic having a religious significance, and French being associated with the educational system",
+            "source_url": "https://en.wikipedia.org/wiki/Arab_world"
+          }
+        ]
       }
     },
     {
@@ -157,7 +191,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as complex mixture of glycoproteins and polysaccharides?",
+            "options": [
+              "Gum arabic",
+              "A characteristic in Kuwait",
+              "Arabic Hip Hop",
+              "An example"
+            ],
+            "answer": "Gum arabic",
+            "source_url": "https://simple.wikipedia.org/wiki/Gum_arabic"
+          },
+          {
+            "question": "Which of the following best describes Arabic pop usually?",
+            "options": [
+              "Western-styled songs with Arabic instruments and lyrics",
+              "combination of the syllabic chant and the melismatic style",
+              "use of words and phrases by women exclusively; for example, \"يَا حَافِظ\", roughly translated to \"Oh Saver \", is rarely or never used by men",
+              "subgenre of Hip Hop music, originated in Arabic-speaking countries"
+            ],
+            "answer": "Western-styled songs with Arabic instruments and lyrics",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_music"
+          },
+          {
+            "question": "What is This music?",
+            "options": [
+              "changing from one maqam to another (compatible or closely related) maqam",
+              "combination of the syllabic chant and the melismatic style",
+              "complex mixture of glycoproteins and polysaccharides",
+              "Western-styled songs with Arabic instruments and lyrics"
+            ],
+            "answer": "combination of the syllabic chant and the melismatic style",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_music"
+          }
+        ]
       }
     },
     {
@@ -236,7 +304,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as \"normal\" way of speaking in everyday life and is acquired naturally at home and not taught at schools (as it is considered a mere dialect of the Arabic language by the public)?",
+            "options": [
+              "Kuwaiti",
+              "Arabic pop usually",
+              "In simple terms it",
+              "Below"
+            ],
+            "answer": "Kuwaiti",
+            "source_url": "https://simple.wikipedia.org/wiki/Kuwaiti_Arabic"
+          },
+          {
+            "question": "Which of the following best describes A characteristic in Kuwait?",
+            "options": [
+              "use of words and phrases by women exclusively; for example, \"يَا حَافِظ\", roughly translated to \"Oh Saver \", is rarely or never used by men",
+              "\"normal\" way of speaking in everyday life and is acquired naturally at home and not taught at schools (as it is considered a mere dialect of the Arabic language by the public)",
+              "changing from one maqam to another (compatible or closely related) maqam",
+              "subgenre of Hip Hop music, originated in Arabic-speaking countries"
+            ],
+            "answer": "use of words and phrases by women exclusively; for example, \"يَا حَافِظ\", roughly translated to \"Oh Saver \", is rarely or never used by men",
+            "source_url": "https://simple.wikipedia.org/wiki/Kuwaiti_Arabic"
+          },
+          {
+            "question": "What is Below?",
+            "options": [
+              "few examples with the corresponding Arabic words",
+              "subgenre of Hip Hop music, originated in Arabic-speaking countries",
+              "influence it had on music in the Iberian peninsula during Muslim rule of Al-Andalus",
+              "same as in Classical Arabic /aː iː uː/, and the short ones extend this by one: /a i u ə/"
+            ],
+            "answer": "few examples with the corresponding Arabic words",
+            "source_url": "https://simple.wikipedia.org/wiki/Kuwaiti_Arabic"
+          },
+          {
+            "question": "Which term is best described as subgenre of Hip Hop music, originated in Arabic-speaking countries?",
+            "options": [
+              "Arabic Hip Hop",
+              "Comorian",
+              "An example",
+              "Arabic pop usually"
+            ],
+            "answer": "Arabic Hip Hop",
+            "source_url": "https://simple.wikipedia.org/wiki/Arabic_hip-hop"
+          },
+          {
+            "question": "Which of the following best describes The maqam?",
+            "options": [
+              "most widely spoken language, with Arabic having a religious significance, and French being associated with the educational system",
+              "complex mixture of glycoproteins and polysaccharides",
+              "modal structure that characterizes the art of music of countries in North Africa, the Near East and Central Asia",
+              "combination of the syllabic chant and the melismatic style"
+            ],
+            "answer": "modal structure that characterizes the art of music of countries in North Africa, the Near East and Central Asia",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_maqam"
+          },
+          {
+            "question": "What is In simple terms it?",
+            "options": [
+              "complex mixture of glycoproteins and polysaccharides",
+              "changing from one maqam to another (compatible or closely related) maqam",
+              "modal structure that characterizes the art of music of countries in North Africa, the Near East and Central Asia",
+              "same as in Classical Arabic /aː iː uː/, and the short ones extend this by one: /a i u ə/"
+            ],
+            "answer": "changing from one maqam to another (compatible or closely related) maqam",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_maqam"
+          },
+          {
+            "question": "Which term is best described as influence it had on music in the Iberian peninsula during Muslim rule of Al-Andalus?",
+            "options": [
+              "Arabic Hip Hop",
+              "Somali",
+              "An example",
+              "In simple terms it"
+            ],
+            "answer": "An example",
+            "source_url": "https://en.wikipedia.org/wiki/Arabic_maqam"
+          }
+        ]
       }
     }
   ],

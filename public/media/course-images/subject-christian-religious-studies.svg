@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none">
+  <defs><linearGradient id="bg" x1="24" y1="12" x2="616" y2="388" gradientUnits="userSpaceOnUse"><stop stop-color="#F8EFD9"/><stop offset="1" stop-color="#E9D5B3"/></linearGradient></defs>
+  <rect width="640" height="400" rx="28" fill="url(#bg)"/>
+  <circle cx="500" cy="82" r="43" fill="#F3C65F"/>
+  <path d="M120 275c66-26 126-24 200 11v70c-72-38-137-40-200-12v-69Z" fill="#FFFDF7" stroke="#775B3D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M520 275c-66-26-126-24-200 11v70c72-38 137-40 200-12v-69Z" fill="#FFFDF7" stroke="#775B3D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M320 286v70m-133-52 62 10m-63 12 65 11m216-33-62 10m63 12-65 11" stroke="#C9A97C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M420 190v-98m-30 30h60" stroke="#8D6540" stroke-width="15" stroke-linecap="round"/>
+  <path d="M165 142c25-26 50-26 75 0m-75 0c0 26 25 43 50 51 25-8 50-25 50-51" stroke="#83A788" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M385 230h70" stroke="#D6B989" stroke-width="6" stroke-linecap="round"/>
+</svg>

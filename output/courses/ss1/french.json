@@ -87,7 +87,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as 577 members known as députés (deputies), each elected by a single-member constituency?",
+            "options": [
+              "French/Grammar/Tenses/Past historic",
+              "The National Assembly",
+              "French/Grammar/Verbs/Present participle",
+              "2026 French civil unrest"
+            ],
+            "answer": "The National Assembly",
+            "source_url": "https://simple.wikipedia.org/wiki/National_Assembly_(France)"
+          }
+        ]
       }
     },
     {
@@ -171,7 +183,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as dish of sliced bread soaked in beaten eggs and often milk or cream, then pan-fried?",
+            "options": [
+              "French/Grammar/Tenses/Pluperfect subjunctive",
+              "French/Grammar/Tenses/Past historic",
+              "Kingdom of France",
+              "French toast"
+            ],
+            "answer": "French toast",
+            "source_url": "https://en.wikipedia.org/wiki/French_toast"
+          },
+          {
+            "question": "Which of the following best describes When it?",
+            "options": [
+              "familiar menu item in the hawker centres of Singapore, where it is often part of a breakfast set with soft-boiled eggs or coconut jam (kaya)",
+              "savoury dish, it is generally fried with a pinch of salt or pepper, and it can then be served with a sauce such as ketchup or mayonnaise",
+              "similar recipe traditionally prepared in Spain for Lent and Holy Week",
+              "dish of sliced bread soaked in beaten eggs and often milk or cream, then pan-fried"
+            ],
+            "answer": "savoury dish, it is generally fried with a pinch of salt or pepper, and it can then be served with a sauce such as ketchup or mayonnaise",
+            "source_url": "https://en.wikipedia.org/wiki/French_toast"
+          },
+          {
+            "question": "What is French toast?",
+            "options": [
+              "577 members known as députés (deputies), each elected by a single-member constituency",
+              "familiar menu item in the hawker centres of Singapore, where it is often part of a breakfast set with soft-boiled eggs or coconut jam (kaya)",
+              "dish of sliced bread soaked in beaten eggs and often milk or cream, then pan-fried",
+              "breakfast staple that involves dipping bread in a mixture used for preparing scrambled eggs and frying it"
+            ],
+            "answer": "familiar menu item in the hawker centres of Singapore, where it is often part of a breakfast set with soft-boiled eggs or coconut jam (kaya)",
+            "source_url": "https://en.wikipedia.org/wiki/French_toast"
+          },
+          {
+            "question": "Which term is best described as similar recipe traditionally prepared in Spain for Lent and Holy Week?",
+            "options": [
+              "Torrija",
+              "French/Grammar/Tenses/Pluperfect subjunctive",
+              "2026 French civil unrest",
+              "French/Grammar/Verbs/Present participle"
+            ],
+            "answer": "Torrija",
+            "source_url": "https://en.wikipedia.org/wiki/French_toast"
+          },
+          {
+            "question": "Which of the following best describes This dish?",
+            "options": [
+              "577 members known as députés (deputies), each elected by a single-member constituency",
+              "similar recipe traditionally prepared in Spain for Lent and Holy Week",
+              "breakfast staple that involves dipping bread in a mixture used for preparing scrambled eggs and frying it",
+              "familiar menu item in the hawker centres of Singapore, where it is often part of a breakfast set with soft-boiled eggs or coconut jam (kaya)"
+            ],
+            "answer": "breakfast staple that involves dipping bread in a mixture used for preparing scrambled eggs and frying it",
+            "source_url": "https://en.wikipedia.org/wiki/French_toast"
+          }
+        ]
       }
     },
     {
@@ -248,7 +316,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as the vowel /e/, like ⟨é⟩?",
+            "options": [
+              "French Revolutionary Wars",
+              "French/Grammar/Tenses/Pluperfect subjunctive",
+              "French/Grammar/Verbs/Past participle",
+              "It generally"
+            ],
+            "answer": "It generally",
+            "source_url": "https://en.wikipedia.org/wiki/French_orthography"
+          }
+        ]
       }
     }
   ],

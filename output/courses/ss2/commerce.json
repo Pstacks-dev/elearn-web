@@ -140,7 +140,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as your customers can order online 24 hours a day, seven days a week?",
+            "options": [
+              "A banner ad",
+              "Having an internet site",
+              "Internationally there",
+              "She"
+            ],
+            "answer": "Having an internet site",
+            "source_url": "https://en.wikibooks.org/wiki/Sustainable_Business/E-Commerce"
+          },
+          {
+            "question": "Which of the following best describes Good marketing practice?",
+            "options": [
+              "statement on your website that advises website users of the limitations of the site and the information on it",
+              "that you should keep in touch with your clients at least every 90 days",
+              "city in Hunt County, Texas, United States, situated on the eastern edge of North Texas and the western edge of East Texas, within the Texas Blackland Prairies",
+              "special sort of hypertext link"
+            ],
+            "answer": "that you should keep in touch with your clients at least every 90 days",
+            "source_url": "https://en.wikibooks.org/wiki/Sustainable_Business/E-Commerce"
+          },
+          {
+            "question": "What is A disclaimer?",
+            "options": [
+              "special sort of hypertext link",
+              "the exchange of data to facilitate the financing and payment aspects of business transactions",
+              "statement on your website that advises website users of the limitations of the site and the information on it",
+              "price setter, there may be certain rules or price ceilings that may be in place to prevent extortion of a product"
+            ],
+            "answer": "statement on your website that advises website users of the limitations of the site and the information on it",
+            "source_url": "https://en.wikibooks.org/wiki/Sustainable_Business/E-Commerce"
+          },
+          {
+            "question": "Which term is best described as website that consumers sell to other consumers?",
+            "options": [
+              "Click Fraud Click fraud",
+              "If there",
+              "Good marketing practice",
+              "C2C"
+            ],
+            "answer": "C2C",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Computer_Information_Systems/E-Commerce"
+          },
+          {
+            "question": "Which of the following best describes B2G?",
+            "options": [
+              "businesses working with the government",
+              "website that consumers sell to other consumers",
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+              "GIF-animated banner which displays several different images in succession, sometimes to create the effect of animation motion"
+            ],
+            "answer": "businesses working with the government",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Computer_Information_Systems/E-Commerce"
+          },
+          {
+            "question": "What is A typical supply chain?",
+            "options": [
+              "multiple business to business transactions, as companies purchase components and other raw materials for use in its manufacturing processes",
+              "founder, chairman and CEO of PSP Capital Partners and Pritzker Realty Group",
+              "GIF-animated banner which displays several different images in succession, sometimes to create the effect of animation motion",
+              "that you should keep in touch with your clients at least every 90 days"
+            ],
+            "answer": "multiple business to business transactions, as companies purchase components and other raw materials for use in its manufacturing processes",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Computer_Information_Systems/E-Commerce"
+          },
+          {
+            "question": "Which term is best described as the exchange of data to facilitate the financing and payment aspects of business transactions?",
+            "options": [
+              "More common",
+              "It also",
+              "She",
+              "Good marketing practice"
+            ],
+            "answer": "It also",
+            "source_url": "https://en.wikibooks.org/wiki/Strategy_for_Information_Markets/e-Commerce"
+          },
+          {
+            "question": "Which of the following best describes Internationally there?",
+            "options": [
+              "the exchange of data to facilitate the financing and payment aspects of business transactions",
+              "field that requires an experience and a day to day operation in setting up website such as an online store",
+              "strongest part of the storm season as thunderstorms are very common and tornadoes have been known to form in and around the area",
+              "International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations"
+            ],
+            "answer": "International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations",
+            "source_url": "https://en.wikibooks.org/wiki/Strategy_for_Information_Markets/e-Commerce"
+          },
+          {
+            "question": "What is Email marketing?",
+            "options": [
+              "reduced cost of doing the business as some of the expenses that are present with the brick and mortar businesses (such as rent) are being eliminated",
+              "one-to-one communication which sends offer, ads, reminder or other items to consumers",
+              "strongest part of the storm season as thunderstorms are very common and tornadoes have been known to form in and around the area",
+              "the exchange of data to facilitate the financing and payment aspects of business transactions"
+            ],
+            "answer": "one-to-one communication which sends offer, ads, reminder or other items to consumers",
+            "source_url": "https://en.wikibooks.org/wiki/Strategy_for_Information_Markets/e-Commerce"
+          },
+          {
+            "question": "Which term is best described as field that requires an experience and a day to day operation in setting up website such as an online store?",
+            "options": [
+              "Having an internet site",
+              "During the spring",
+              "E-Commerce",
+              "Internationally there"
+            ],
+            "answer": "E-Commerce",
+            "source_url": "https://en.wikibooks.org/wiki/Web_Science/E-Commerce"
+          }
+        ]
       }
     },
     {
@@ -261,7 +372,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as part of the United States Department of Commerce?",
+            "options": [
+              "The Census Bureau",
+              "More common",
+              "One of the advantages",
+              "Email marketing"
+            ],
+            "answer": "The Census Bureau",
+            "source_url": "https://simple.wikipedia.org/wiki/United_States_Census_Bureau"
+          },
+          {
+            "question": "Which of the following best describes The Faculty?",
+            "options": [
+              "founder, chairman and CEO of PSP Capital Partners and Pritzker Realty Group",
+              "the world’s leading practitioners from fields as disparate as engineering, furniture, fashion and textiles, graphics, theatre and movie design",
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+              "reduced cost of doing the business as some of the expenses that are present with the brick and mortar businesses (such as rent) are being eliminated"
+            ],
+            "answer": "the world’s leading practitioners from fields as disparate as engineering, furniture, fashion and textiles, graphics, theatre and movie design",
+            "source_url": "https://simple.wikipedia.org/wiki/Royal_Society_of_Arts"
+          },
+          {
+            "question": "What is They also?",
+            "options": [
+              "major force in Missouri philanthropies, with their names attached to numerous buildings throughout the state, including Kemper Arena",
+              "the world’s leading practitioners from fields as disparate as engineering, furniture, fashion and textiles, graphics, theatre and movie design",
+              "International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations",
+              "field that requires an experience and a day to day operation in setting up website such as an online store"
+            ],
+            "answer": "major force in Missouri philanthropies, with their names attached to numerous buildings throughout the state, including Kemper Arena",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce_Bancshares"
+          },
+          {
+            "question": "Which term is best described as founder, chairman and CEO of PSP Capital Partners and Pritzker Realty Group?",
+            "options": [
+              "During the spring",
+              "C2C",
+              "She",
+              "Good marketing practice"
+            ],
+            "answer": "She",
+            "source_url": "https://simple.wikipedia.org/wiki/Penny_Pritzker"
+          }
+        ]
       }
     },
     {
@@ -382,7 +538,162 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as ability to shop 24/7?",
+            "options": [
+              "Another benefit of e-commerce",
+              "Online shopping",
+              "Email marketing",
+              "The Faculty"
+            ],
+            "answer": "Another benefit of e-commerce",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Benefits"
+          },
+          {
+            "question": "Which of the following best describes One of the advantages?",
+            "options": [
+              "one-to-one communication which sends offer, ads, reminder or other items to consumers",
+              "your customers can order online 24 hours a day, seven days a week",
+              "strongest part of the storm season as thunderstorms are very common and tornadoes have been known to form in and around the area",
+              "reduced cost of doing the business as some of the expenses that are present with the brick and mortar businesses (such as rent) are being eliminated"
+            ],
+            "answer": "reduced cost of doing the business as some of the expenses that are present with the brick and mortar businesses (such as rent) are being eliminated",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Benefits"
+          },
+          {
+            "question": "What is Commerce?",
+            "options": [
+              "founder, chairman and CEO of PSP Capital Partners and Pritzker Realty Group",
+              "strongest part of the storm season as thunderstorms are very common and tornadoes have been known to form in and around the area",
+              "city in Hunt County, Texas, United States, situated on the eastern edge of North Texas and the western edge of East Texas, within the Texas Blackland Prairies",
+              "field that requires an experience and a day to day operation in setting up website such as an online store"
+            ],
+            "answer": "city in Hunt County, Texas, United States, situated on the eastern edge of North Texas and the western edge of East Texas, within the Texas Blackland Prairies",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce,_Texas"
+          },
+          {
+            "question": "Which term is best described as strongest part of the storm season as thunderstorms are very common and tornadoes have been known to form in and around the area?",
+            "options": [
+              "During the spring",
+              "If there",
+              "Email marketing",
+              "The Faculty"
+            ],
+            "answer": "During the spring",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce,_Texas"
+          },
+          {
+            "question": "Which of the following best describes Online shopping?",
+            "options": [
+              "city in Jackson County, Georgia, 70 miles (110 km) northeast of Atlanta",
+              "statement on your website that advises website users of the limitations of the site and the information on it",
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+              "lot of \"likes\" of a particular product, then the consumer will feel more confident and justified in making this purchase"
+            ],
+            "answer": "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+            "source_url": "https://en.wikibooks.org/wiki/Intellectual_Property_and_the_Internet/Electronic_commerce"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "the exchange of data to facilitate the financing and payment aspects of business transactions",
+              "special sort of hypertext link",
+              "International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations",
+              "reduced cost of doing the business as some of the expenses that are present with the brick and mortar businesses (such as rent) are being eliminated"
+            ],
+            "answer": "the exchange of data to facilitate the financing and payment aspects of business transactions",
+            "source_url": "https://en.wikibooks.org/wiki/Intellectual_Property_and_the_Internet/Electronic_commerce"
+          },
+          {
+            "question": "Which term is best described as lot of \"likes\" of a particular product, then the consumer will feel more confident and justified in making this purchase?",
+            "options": [
+              "Commerce",
+              "Commerce Court",
+              "It also",
+              "If there"
+            ],
+            "answer": "If there",
+            "source_url": "https://en.wikipedia.org/wiki/Social_commerce"
+          },
+          {
+            "question": "Which of the following best describes A banner ad?",
+            "options": [
+              "office building complex on King and Bay Streets in the financial district of Toronto, Ontario, Canada",
+              "businesses working with the government",
+              "special sort of hypertext link",
+              "mix of Art Deco, International, and early Modernism architectural styles"
+            ],
+            "answer": "special sort of hypertext link",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Advertising"
+          },
+          {
+            "question": "What is More common?",
+            "options": [
+              "statement on your website that advises website users of the limitations of the site and the information on it",
+              "GIF-animated banner which displays several different images in succession, sometimes to create the effect of animation motion",
+              "major force in Missouri philanthropies, with their names attached to numerous buildings throughout the state, including Kemper Arena",
+              "reduced cost of doing the business as some of the expenses that are present with the brick and mortar businesses (such as rent) are being eliminated"
+            ],
+            "answer": "GIF-animated banner which displays several different images in succession, sometimes to create the effect of animation motion",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Advertising"
+          },
+          {
+            "question": "Which term is best described as term used within the advertising sector to describe violations in the legitimacy of a website's generated ad revenue?",
+            "options": [
+              "A banner ad",
+              "Email marketing",
+              "One of the advantages",
+              "Click Fraud Click fraud"
+            ],
+            "answer": "Click Fraud Click fraud",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/Advertising"
+          },
+          {
+            "question": "Which of the following best describes Commerce?",
+            "options": [
+              "reduced cost of doing the business as some of the expenses that are present with the brick and mortar businesses (such as rent) are being eliminated",
+              "city in Jackson County, Georgia, 70 miles (110 km) northeast of Atlanta",
+              "one-to-one communication which sends offer, ads, reminder or other items to consumers",
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet"
+            ],
+            "answer": "city in Jackson County, Georgia, 70 miles (110 km) northeast of Atlanta",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce,_Georgia"
+          },
+          {
+            "question": "What is Commerce Court?",
+            "options": [
+              "ability to shop 24/7",
+              "that you should keep in touch with your clients at least every 90 days",
+              "office building complex on King and Bay Streets in the financial district of Toronto, Ontario, Canada",
+              "the exchange of data to facilitate the financing and payment aspects of business transactions"
+            ],
+            "answer": "office building complex on King and Bay Streets in the financial district of Toronto, Ontario, Canada",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce_Court"
+          },
+          {
+            "question": "Which term is best described as mix of Art Deco, International, and early Modernism architectural styles?",
+            "options": [
+              "The Faculty",
+              "The four-building complex",
+              "A banner ad",
+              "During the spring"
+            ],
+            "answer": "The four-building complex",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce_Court"
+          },
+          {
+            "question": "Which of the following best describes Although the seller?",
+            "options": [
+              "International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations",
+              "price setter, there may be certain rules or price ceilings that may be in place to prevent extortion of a product",
+              "mix of Art Deco, International, and early Modernism architectural styles",
+              "your customers can order online 24 hours a day, seven days a week"
+            ],
+            "answer": "price setter, there may be certain rules or price ceilings that may be in place to prevent extortion of a product",
+            "source_url": "https://en.wikibooks.org/wiki/The_Computer_Revolution/E_commerce/E-bay"
+          }
+        ]
       }
     }
   ],

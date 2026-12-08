@@ -28,7 +28,8 @@
 }
 
 .header nav a,
-.textLink {
+.textLink,
+.header nav button {
   color: #53685b;
   font-size: 13px;
   font-weight: 600;
@@ -36,8 +37,22 @@
 }
 
 .header nav a:hover,
-.textLink:hover {
+.textLink:hover,
+.header nav button:hover {
   color: #176346;
+}
+
+.header nav button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.header nav button:disabled {
+  cursor: wait;
+  opacity: .65;
 }
 
 .content {
@@ -471,10 +486,71 @@
   color: #356344;
 }
 
-.loading {
-  padding: 55px 20px;
-  color: #718176;
-  text-align: center;
+.profileSkeleton {
+  display: grid;
+  gap: 16px;
+}
+
+.profileSkeletonIdentity,
+.profileSkeletonPanel {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 20px 23px;
+  border: 1px solid #e1e9e3;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.profileSkeletonAvatar {
+  width: 74px;
+  height: 74px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.profileSkeletonCopy,
+.profileSkeletonPanel {
+  display: grid;
+  gap: 11px;
+}
+
+.profileSkeletonCopy {
+  flex: 1;
+}
+
+.profileSkeletonShape {
+  display: block;
+  height: 12px;
+  border-radius: 6px;
+  background: #e7eee8;
+}
+
+.profileSkeletonName {
+  width: min(230px, 70%);
+  height: 20px;
+}
+
+.profileSkeletonLine {
+  width: min(330px, 90%);
+}
+
+.profileSkeletonSections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+}
+
+.profileSkeletonPanel {
+  display: grid;
+  min-height: 120px;
+  align-content: start;
+}
+
+.profileSkeletonHeading {
+  width: 45%;
+  height: 17px;
+  margin-bottom: 5px;
 }
 
 .signedOut {
@@ -489,15 +565,18 @@
 
 @media (max-width: 540px) {
   .header {
+    flex-wrap: wrap;
     min-height: 60px;
     padding: 0 17px;
   }
 
   .header nav {
-    gap: 14px;
+    flex-wrap: wrap;
+    gap: 10px 14px;
   }
 
-  .header nav a {
+  .header nav a,
+  .header nav button {
     font-size: 11px;
   }
 

@@ -124,7 +124,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as abbreviated list, with an emphasis on economically important species?",
+            "options": [
+              "Propagation through seed",
+              "The plant",
+              "The following",
+              "Behind the mandibles"
+            ],
+            "answer": "The following",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Brassica"
+          },
+          {
+            "question": "Which of the following best describes The fruit?",
+            "options": [
+              "sweet seasoning and cooking oil made by pressing the seeds of Camellia sinensis or Camellia oleifera",
+              "much slower way, but is possible",
+              "small capsule 0.5-1.5 cm long (to 3 cm in B",
+              "abbreviated list, with an emphasis on economically important species"
+            ],
+            "answer": "small capsule 0.5-1.5 cm long (to 3 cm in B",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Buxus"
+          },
+          {
+            "question": "What is The fruit?",
+            "options": [
+              "only species in the genus Chelidonium, and is not closely related to the lesser celandine (Ranunculus ficaria)",
+              "berry, 2–5 mm diameter and pink to red-purple with a highly distinctive metallic lustre, are very conspicuous in clusters on the bare branches after the leaves fall",
+              "member of the mustard family (Brassicaceae), and is edible as a bitter herb",
+              "sweet seasoning and cooking oil made by pressing the seeds of Camellia sinensis or Camellia oleifera"
+            ],
+            "answer": "berry, 2–5 mm diameter and pink to red-purple with a highly distinctive metallic lustre, are very conspicuous in clusters on the bare branches after the leaves fall",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Callicarpa"
+          },
+          {
+            "question": "Which term is best described as dry capsule subdivided into 1–5 compartments, each containing 1–8 seeds?",
+            "options": [
+              "Propagation through seed",
+              "Wind",
+              "The fruit",
+              "The following"
+            ],
+            "answer": "The fruit",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Camellia"
+          },
+          {
+            "question": "Which of the following best describes Tea oil?",
+            "options": [
+              "primary means by which diffuse knapweed seeds are spread",
+              "only species in the genus Chelidonium, and is not closely related to the lesser celandine (Ranunculus ficaria)",
+              "member of the mustard family (Brassicaceae), and is edible as a bitter herb",
+              "sweet seasoning and cooking oil made by pressing the seeds of Camellia sinensis or Camellia oleifera"
+            ],
+            "answer": "sweet seasoning and cooking oil made by pressing the seeds of Camellia sinensis or Camellia oleifera",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Camellia"
+          }
+        ]
       }
     },
     {
@@ -245,7 +301,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as member of the mustard family (Brassicaceae), and is edible as a bitter herb?",
+            "options": [
+              "The plant",
+              "The following",
+              "Wind",
+              "The greater celandine"
+            ],
+            "answer": "The plant",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Cardamine_hirsuta"
+          },
+          {
+            "question": "Which of the following best describes Behind the mandibles?",
+            "options": [
+              "only species in the genus Chelidonium, and is not closely related to the lesser celandine (Ranunculus ficaria)",
+              "dry capsule subdivided into 1–5 compartments, each containing 1–8 seeds",
+              "spinnerets, for manipulating silk",
+              "small capsule 0.5-1.5 cm long (to 3 cm in B"
+            ],
+            "answer": "spinnerets, for manipulating silk",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Caterpillars"
+          },
+          {
+            "question": "What is If there?",
+            "options": [
+              "sweet seasoning and cooking oil made by pressing the seeds of Camellia sinensis or Camellia oleifera",
+              "abbreviated list, with an emphasis on economically important species",
+              "large colony of them the recommended course of action is to cut at the root, and apply glyphosphate, as most herbicides have no effect on the vine",
+              "only species in the genus Chelidonium, and is not closely related to the lesser celandine (Ranunculus ficaria)"
+            ],
+            "answer": "large colony of them the recommended course of action is to cut at the root, and apply glyphosphate, as most herbicides have no effect on the vine",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Celastrus_orbiculatus"
+          },
+          {
+            "question": "Which term is best described as primary means by which diffuse knapweed seeds are spread?",
+            "options": [
+              "Wind",
+              "If there",
+              "The greater celandine",
+              "The plant"
+            ],
+            "answer": "Wind",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Centaurea_diffusa"
+          },
+          {
+            "question": "Which of the following best describes Propagation through seed?",
+            "options": [
+              "much slower way, but is possible",
+              "spinnerets, for manipulating silk",
+              "small capsule 0.5-1.5 cm long (to 3 cm in B",
+              "sweet seasoning and cooking oil made by pressing the seeds of Camellia sinensis or Camellia oleifera"
+            ],
+            "answer": "much slower way, but is possible",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Cephalotus"
+          }
+        ]
       }
     },
     {
@@ -366,7 +478,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as only species in the genus Chelidonium, and is not closely related to the lesser celandine (Ranunculus ficaria)?",
+            "options": [
+              "If there",
+              "Behind the mandibles",
+              "Wind",
+              "The greater celandine"
+            ],
+            "answer": "The greater celandine",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Chelidonium_majus"
+          }
+        ]
       }
     }
   ],

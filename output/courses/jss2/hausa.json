@@ -58,7 +58,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as sound used in some spoken languages?",
+            "options": [
+              "Baidu",
+              "An alveolar ejective fricative",
+              "The lowest point",
+              "Possession in this context"
+            ],
+            "answer": "An alveolar ejective fricative",
+            "source_url": "https://simple.wikipedia.org/wiki/Alveolar_ejective_fricative"
+          },
+          {
+            "question": "Which of the following best describes Malady and manifestation?",
+            "options": [
+              "two main methods of communication the bori have",
+              "family reunion that restores health and balance (lafiya), and spirit and human are complementary opposites",
+              "stereotype of the Gwari, being a pagan who does not conform to a halal diet",
+              "Niger River, with an elevation of 200 metres (656 ft)"
+            ],
+            "answer": "two main methods of communication the bori have",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_animism"
+          },
+          {
+            "question": "What is Possession in this context?",
+            "options": [
+              "integral part of how Hausa people construct a sense of interrelatedness with their physical environment",
+              "stereotype of the Gwari, being a pagan who does not conform to a halal diet",
+              "family reunion that restores health and balance (lafiya), and spirit and human are complementary opposites",
+              "son of Sarkin Filani, but he is treated more like a grandson, being joked with by Sarkin Filani instead of avoided, and this has made him immature"
+            ],
+            "answer": "family reunion that restores health and balance (lafiya), and spirit and human are complementary opposites",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_animism"
+          },
+          {
+            "question": "Which term is best described as son of Sarkin Filani, but he is treated more like a grandson, being joked with by Sarkin Filani instead of avoided, and this has made him immature?",
+            "options": [
+              "Possession in this context",
+              "Hausa traditional architecture",
+              "Buba",
+              "An alveolar ejective fricative"
+            ],
+            "answer": "Buba",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_animism"
+          },
+          {
+            "question": "Which of the following best describes She?",
+            "options": [
+              "architecture of the Hausa people of Northern Nigeria and Niger",
+              "stereotype of the Gwari, being a pagan who does not conform to a halal diet",
+              "spirit of the Fulani house, younger brother to Sarkin Filani and Zurkalene",
+              "third largest city in Nigeria, after Ibadan and Lagos"
+            ],
+            "answer": "stereotype of the Gwari, being a pagan who does not conform to a halal diet",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_animism"
+          },
+          {
+            "question": "What is Baidu?",
+            "options": [
+              "spirit of the Fulani house, younger brother to Sarkin Filani and Zurkalene",
+              "integral part of how Hausa people construct a sense of interrelatedness with their physical environment",
+              "third largest city in Nigeria, after Ibadan and Lagos",
+              "architecture of the Hausa people of Northern Nigeria and Niger"
+            ],
+            "answer": "spirit of the Fulani house, younger brother to Sarkin Filani and Zurkalene",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_animism"
+          },
+          {
+            "question": "Which term is best described as younger sister of Sarkin Filani and belongs to the house of the hunters?",
+            "options": [
+              "Malady and manifestation",
+              "Barhaza",
+              "Hausa traditional architecture",
+              "Hausa architecture"
+            ],
+            "answer": "Barhaza",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_animism"
+          },
+          {
+            "question": "Which of the following best describes Her sacrifice?",
+            "options": [
+              "integral part of how Hausa people construct a sense of interrelatedness with their physical environment",
+              "white sheep, and her medicine includes milk from a white cow and a white goat",
+              "only giraffes in West Africa that exist in Niger",
+              "stereotype of the Gwari, being a pagan who does not conform to a halal diet"
+            ],
+            "answer": "white sheep, and her medicine includes milk from a white cow and a white goat",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_animism"
+          }
+        ]
       }
     },
     {
@@ -113,7 +202,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as only giraffes in West Africa that exist in Niger?",
+            "options": [
+              "Hausa architecture",
+              "West African giraffes",
+              "Malady and manifestation",
+              "This perhaps"
+            ],
+            "answer": "West African giraffes",
+            "source_url": "https://simple.wikipedia.org/wiki/Niger"
+          },
+          {
+            "question": "Which of the following best describes The lowest point?",
+            "options": [
+              "stereotype of the Gwari, being a pagan who does not conform to a halal diet",
+              "Niger River, with an elevation of 200 metres (656 ft)",
+              "spirit of the Fulani house, younger brother to Sarkin Filani and Zurkalene",
+              "reason for the city's wealth and power in the 14th century, when Islam gained a growing following"
+            ],
+            "answer": "Niger River, with an elevation of 200 metres (656 ft)",
+            "source_url": "https://simple.wikipedia.org/wiki/Niger"
+          },
+          {
+            "question": "What is Hausa architecture?",
+            "options": [
+              "only giraffes in West Africa that exist in Niger",
+              "family reunion that restores health and balance (lafiya), and spirit and human are complementary opposites",
+              "two main methods of communication the bori have",
+              "architecture of the Hausa people of Northern Nigeria and Niger"
+            ],
+            "answer": "architecture of the Hausa people of Northern Nigeria and Niger",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_architecture"
+          },
+          {
+            "question": "Which term is best described as integral part of how Hausa people construct a sense of interrelatedness with their physical environment?",
+            "options": [
+              "Hausa traditional architecture",
+              "Possession in this context",
+              "This perhaps",
+              "Her sacrifice"
+            ],
+            "answer": "Hausa traditional architecture",
+            "source_url": "https://en.wikipedia.org/wiki/Hausa_architecture"
+          },
+          {
+            "question": "Which of the following best describes Kano?",
+            "options": [
+              "third largest city in Nigeria, after Ibadan and Lagos",
+              "architecture of the Hausa people of Northern Nigeria and Niger",
+              "integral part of how Hausa people construct a sense of interrelatedness with their physical environment",
+              "two main methods of communication the bori have"
+            ],
+            "answer": "third largest city in Nigeria, after Ibadan and Lagos",
+            "source_url": "https://simple.wikipedia.org/wiki/Kano"
+          },
+          {
+            "question": "What is This perhaps?",
+            "options": [
+              "spirit of the Fulani house, younger brother to Sarkin Filani and Zurkalene",
+              "stereotype of the Gwari, being a pagan who does not conform to a halal diet",
+              "reason for the city's wealth and power in the 14th century, when Islam gained a growing following",
+              "family reunion that restores health and balance (lafiya), and spirit and human are complementary opposites"
+            ],
+            "answer": "reason for the city's wealth and power in the 14th century, when Islam gained a growing following",
+            "source_url": "https://simple.wikipedia.org/wiki/Kano"
+          }
+        ]
       }
     },
     {

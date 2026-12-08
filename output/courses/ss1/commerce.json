@@ -138,7 +138,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as exchange of raw materials, intermediate and finished goods between buyers and sellers in return for an agreed-upon price at traditional or online marketplaces?",
+            "options": [
+              "Although business enterprises",
+              "Trade in goods",
+              "Sending bulk junk e-mail",
+              "Trade"
+            ],
+            "answer": "Trade in goods",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce"
+          },
+          {
+            "question": "Which of the following best describes Although business enterprises?",
+            "options": [
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+              "5 main chapters: General Provisions, Commercial Transactions, Company, Insurance, and Maritime Commerce",
+              "principal actors engaging in commercial dealings, commerce refers to the entire system of transactions through which economic resources are exchanged",
+              "exchange of raw materials, intermediate and finished goods between buyers and sellers in return for an agreed-upon price at traditional or online marketplaces"
+            ],
+            "answer": "principal actors engaging in commercial dealings, commerce refers to the entire system of transactions through which economic resources are exchanged",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce"
+          },
+          {
+            "question": "What is Trade?",
+            "options": [
+              "exchange of raw materials, intermediate and finished goods between buyers and sellers in return for an agreed-upon price at traditional or online marketplaces",
+              "transaction (buying and selling) of goods and services that aims to generate profit for the seller and satisfies the want or need of the buyer",
+              "French Chambre de métiers et de l’artisanat (CMA), the chamber of trades and artisans",
+              "principal actors engaging in commercial dealings, commerce refers to the entire system of transactions through which economic resources are exchanged"
+            ],
+            "answer": "transaction (buying and selling) of goods and services that aims to generate profit for the seller and satisfies the want or need of the buyer",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce"
+          },
+          {
+            "question": "Which term is best described as broad picture of e-banking in three ASEAN countries?",
+            "options": [
+              "Below",
+              "Although business enterprises",
+              "Internationally there",
+              "It also"
+            ],
+            "answer": "Below",
+            "source_url": "https://en.wikibooks.org/wiki/E-Commerce_and_E-Business/E-Commerce_Applications:_Issues_and_Prospects"
+          },
+          {
+            "question": "Which of the following best describes Sending bulk junk e-mail?",
+            "options": [
+              "public property of the nation, and subject to all the requisite legislation by Congress.\" United States v",
+              "fundamental component of commerce and trade, and involves transport and distribution",
+              "lot cheaper compared to receiving the same",
+              "one of the most fundamental powers delegated to the Congress by the founders"
+            ],
+            "answer": "lot cheaper compared to receiving the same",
+            "source_url": "https://en.wikibooks.org/wiki/E-Commerce_and_E-Business/E-Commerce_Applications:_Issues_and_Prospects"
+          },
+          {
+            "question": "What is Online shopping?",
+            "options": [
+              "key factor in the growth of e-commerce",
+              "list of things Congress can do",
+              "lot cheaper compared to receiving the same",
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet"
+            ],
+            "answer": "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+            "source_url": "https://en.wikiversity.org/wiki/E-Commerce"
+          },
+          {
+            "question": "Which term is best described as the exchange of data to facilitate the financing and payment aspects of the business transactions?",
+            "options": [
+              "Below",
+              "The development of ICT",
+              "Another reason",
+              "It also"
+            ],
+            "answer": "It also",
+            "source_url": "https://en.wikiversity.org/wiki/E-Commerce"
+          },
+          {
+            "question": "Which of the following best describes Internationally there?",
+            "options": [
+              "exchange of raw materials, intermediate and finished goods between buyers and sellers in return for an agreed-upon price at traditional or online marketplaces",
+              "small battery electric vehicle (BEV), specifically designed for the delivery of fresh milk",
+              "process of transporting goods from a source location to a predefined destination",
+              "International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations"
+            ],
+            "answer": "International Consumer Protection and Enforcement Network (ICPEN), which was formed in 1991 from an informal network of government customer fair trade organisations",
+            "source_url": "https://en.wikipedia.org/wiki/E-commerce"
+          },
+          {
+            "question": "What is The Constitution?",
+            "options": [
+              "the exchange of data to facilitate the financing and payment aspects of the business transactions",
+              "list of things Congress can do",
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+              "source of federal drug prohibition laws under the Controlled Substances Act"
+            ],
+            "answer": "list of things Congress can do",
+            "source_url": "https://en.wikiversity.org/wiki/Law_School_101/Legal_Reasoning_%26_The_Survey_Course/Class_5_-_Introduction_to_Constitutional_Law:_The_Commerce_Clause_%26_The_Farmer%27s_Wheat"
+          }
+        ]
       }
     },
     {
@@ -268,7 +368,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as source of federal drug prohibition laws under the Controlled Substances Act?",
+            "options": [
+              "Although business enterprises",
+              "The Commerce Clause",
+              "The development of ICT",
+              "Internationally there"
+            ],
+            "answer": "The Commerce Clause",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce_Clause"
+          },
+          {
+            "question": "Which of the following best describes The Commerce Clause?",
+            "options": [
+              "broad picture of e-banking in three ASEAN countries",
+              "principal actors engaging in commercial dealings, commerce refers to the entire system of transactions through which economic resources are exchanged",
+              "one of the most fundamental powers delegated to the Congress by the founders",
+              "list of things Congress can do"
+            ],
+            "answer": "one of the most fundamental powers delegated to the Congress by the founders",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce_Clause"
+          },
+          {
+            "question": "What is For this purpose they?",
+            "options": [
+              "transaction (buying and selling) of goods and services that aims to generate profit for the seller and satisfies the want or need of the buyer",
+              "first woman to be Governor of Rhode Island",
+              "the exchange of data to facilitate the financing and payment aspects of the business transactions",
+              "public property of the nation, and subject to all the requisite legislation by Congress.\" United States v"
+            ],
+            "answer": "public property of the nation, and subject to all the requisite legislation by Congress.\" United States v",
+            "source_url": "https://en.wikipedia.org/wiki/Commerce_Clause"
+          },
+          {
+            "question": "Which term is best described as fact that most SMEs in developing countries cater to local markets and therefore rely heavily on local content and information?",
+            "options": [
+              "Online shopping",
+              "Trade in goods",
+              "Underlying this",
+              "Although business enterprises"
+            ],
+            "answer": "Underlying this",
+            "source_url": "https://en.wikibooks.org/wiki/E-Commerce_and_E-Business/E-Commerce_in_Developing_Countries"
+          },
+          {
+            "question": "Which of the following best describes Another reason?",
+            "options": [
+              "broad picture of e-banking in three ASEAN countries",
+              "key factor in the growth of e-commerce",
+              "challenge of anonymity for SMEs",
+              "5 main chapters: General Provisions, Commercial Transactions, Company, Insurance, and Maritime Commerce"
+            ],
+            "answer": "challenge of anonymity for SMEs",
+            "source_url": "https://en.wikibooks.org/wiki/E-Commerce_and_E-Business/E-Commerce_in_Developing_Countries"
+          },
+          {
+            "question": "What is An example?",
+            "options": [
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+              "French Chambre de métiers et de l’artisanat (CMA), the chamber of trades and artisans",
+              "particular subgroup; a related variant is Autorack, which involves the transport of autos by railroads",
+              "list of things Congress can do"
+            ],
+            "answer": "French Chambre de métiers et de l’artisanat (CMA), the chamber of trades and artisans",
+            "source_url": "https://en.wikipedia.org/wiki/Chamber_of_commerce"
+          }
+        ]
       }
     },
     {
@@ -396,7 +563,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as key factor in the growth of e-commerce?",
+            "options": [
+              "Although business enterprises",
+              "A milk float",
+              "Trade",
+              "The development of ICT"
+            ],
+            "answer": "The development of ICT",
+            "source_url": "https://en.wikibooks.org/wiki/E-Commerce_and_E-Business/Concepts_and_Definitions"
+          },
+          {
+            "question": "Which of the following best describes She?",
+            "options": [
+              "process of transporting goods from a source location to a predefined destination",
+              "broad picture of e-banking in three ASEAN countries",
+              "first woman to be Governor of Rhode Island",
+              "the exchange of data to facilitate the financing and payment aspects of the business transactions"
+            ],
+            "answer": "first woman to be Governor of Rhode Island",
+            "source_url": "https://simple.wikipedia.org/wiki/Gina_Raimondo"
+          },
+          {
+            "question": "What is It currently?",
+            "options": [
+              "form of electronic commerce where the buyer is directly online to the seller's computer usually via the internet",
+              "small battery electric vehicle (BEV), specifically designed for the delivery of fresh milk",
+              "transaction (buying and selling) of goods and services that aims to generate profit for the seller and satisfies the want or need of the buyer",
+              "5 main chapters: General Provisions, Commercial Transactions, Company, Insurance, and Maritime Commerce"
+            ],
+            "answer": "5 main chapters: General Provisions, Commercial Transactions, Company, Insurance, and Maritime Commerce",
+            "source_url": "https://simple.wikipedia.org/wiki/Commercial_Act_of_South_Korea"
+          },
+          {
+            "question": "Which term is best described as process of transporting goods from a source location to a predefined destination?",
+            "options": [
+              "Internationally there",
+              "Although business enterprises",
+              "Delivery",
+              "Car transport"
+            ],
+            "answer": "Delivery",
+            "source_url": "https://en.wikipedia.org/wiki/Delivery_(commerce)"
+          },
+          {
+            "question": "Which of the following best describes Car transport?",
+            "options": [
+              "principal actors engaging in commercial dealings, commerce refers to the entire system of transactions through which economic resources are exchanged",
+              "challenge of anonymity for SMEs",
+              "small battery electric vehicle (BEV), specifically designed for the delivery of fresh milk",
+              "particular subgroup; a related variant is Autorack, which involves the transport of autos by railroads"
+            ],
+            "answer": "particular subgroup; a related variant is Autorack, which involves the transport of autos by railroads",
+            "source_url": "https://en.wikipedia.org/wiki/Delivery_(commerce)"
+          },
+          {
+            "question": "What is Delivery?",
+            "options": [
+              "fundamental component of commerce and trade, and involves transport and distribution",
+              "French Chambre de métiers et de l’artisanat (CMA), the chamber of trades and artisans",
+              "5 main chapters: General Provisions, Commercial Transactions, Company, Insurance, and Maritime Commerce",
+              "lot cheaper compared to receiving the same"
+            ],
+            "answer": "fundamental component of commerce and trade, and involves transport and distribution",
+            "source_url": "https://en.wikipedia.org/wiki/Delivery_(commerce)"
+          },
+          {
+            "question": "Which term is best described as small battery electric vehicle (BEV), specifically designed for the delivery of fresh milk?",
+            "options": [
+              "It currently",
+              "An example",
+              "A milk float",
+              "Another reason"
+            ],
+            "answer": "A milk float",
+            "source_url": "https://en.wikipedia.org/wiki/Delivery_(commerce)"
+          }
+        ]
       }
     }
   ],

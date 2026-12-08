@@ -124,7 +124,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as function of the climatic conditions, the equipment used and the system configuration?",
+            "options": [
+              "MPPT",
+              "But water cleaning",
+              "Manual cleaning",
+              "Photovoltaic system performance"
+            ],
+            "answer": "Photovoltaic system performance",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_system_performance"
+          },
+          {
+            "question": "Which of the following best describes The primary energy input?",
+            "options": [
+              "function of the climatic conditions, the equipment used and the system configuration",
+              "both the process of accumulation and the accumulated material itself",
+              "global light irradiance in the plane of the solar arrays, and this in turn is a combination of the direct and the diffuse radiation",
+              "same (−I/V=IΔ/VΔ), the output voltage is the MPP voltage"
+            ],
+            "answer": "global light irradiance in the plane of the solar arrays, and this in turn is a combination of the direct and the diffuse radiation",
+            "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_system_performance"
+          },
+          {
+            "question": "What is Another example?",
+            "options": [
+              "nation that is most able to afford investment in clean alternatives",
+              "people using brushes or mops",
+              "function of the climatic conditions, the equipment used and the system configuration",
+              "word “quark,” which is used for tiny particles that make up protons and neutrons"
+            ],
+            "answer": "word “quark,” which is used for tiny particles that make up protons and neutrons",
+            "source_url": "https://simple.wikipedia.org/wiki/Science"
+          },
+          {
+            "question": "Which term is best described as acronym (a short word made from initials) for “Clustered Regularly Interspaced Short Palindromic Repeats.” It shows how scientists create short terms to explain big, complex ideas?",
+            "options": [
+              "Soiling",
+              "The primary energy input",
+              "These farming skills",
+              "The word CRISPR"
+            ],
+            "answer": "The word CRISPR",
+            "source_url": "https://simple.wikipedia.org/wiki/Science"
+          },
+          {
+            "question": "Which of the following best describes This careful choosing?",
+            "options": [
+              "both the process of accumulation and the accumulated material itself",
+              "beginning of genetics (even though they did not know that word), and their work helped people settle down, build villages, and eventually start civilizations",
+              "word “quark,” which is used for tiny particles that make up protons and neutrons",
+              "function of the climatic conditions, the equipment used and the system configuration"
+            ],
+            "answer": "beginning of genetics (even though they did not know that word), and their work helped people settle down, build villages, and eventually start civilizations",
+            "source_url": "https://simple.wikipedia.org/wiki/Science"
+          },
+          {
+            "question": "What is These farming skills?",
+            "options": [
+              "most commonly used method due to its ease of implementation",
+              "same (−I/V=IΔ/VΔ), the output voltage is the MPP voltage",
+              "resource which can be used repeatedly and replaced naturally",
+              "beginning of what we now call agricultural science"
+            ],
+            "answer": "beginning of what we now call agricultural science",
+            "source_url": "https://simple.wikipedia.org/wiki/Science"
+          },
+          {
+            "question": "Which term is best described as Lebombo bone from about 35,000 BCE, and another is the Ishango bone from around 20,000 BCE?",
+            "options": [
+              "Perturb and observe",
+              "Biological photovoltaic devices",
+              "One of the oldest",
+              "Semi-automatic cleaning"
+            ],
+            "answer": "One of the oldest",
+            "source_url": "https://simple.wikipedia.org/wiki/Science"
+          },
+          {
+            "question": "Which of the following best describes Biological photovoltaic devices?",
+            "options": [
+              "type of biological electrochemical system, or microbial fuel cell, and are sometimes also called photo-microbial fuel cells or “living solar cells”",
+              "nation that is most able to afford investment in clean alternatives",
+              "a 5 kW FPV system that powers an AEM electrolyser under outdoor environmental conditions",
+              "most widely used technique so far due to absence of antisoiling coatings in past"
+            ],
+            "answer": "type of biological electrochemical system, or microbial fuel cell, and are sometimes also called photo-microbial fuel cells or “living solar cells”",
+            "source_url": "https://en.wikipedia.org/wiki/Biological_photovoltaics"
+          }
+        ]
       }
     },
     {
@@ -245,7 +334,118 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as light and energy that comes from the Sun?",
+            "options": [
+              "Another example",
+              "Biological photovoltaic devices",
+              "Sunlight",
+              "Semi-automatic cleaning"
+            ],
+            "answer": "Sunlight",
+            "source_url": "https://simple.wikipedia.org/wiki/Sunlight"
+          },
+          {
+            "question": "Which of the following best describes MPPT?",
+            "options": [
+              "a 5 kW FPV system that powers an AEM electrolyser under outdoor environmental conditions",
+              "extremely important power supply for critical electrical loads that consistently require usage",
+              "process of adjusting the load characteristic as the conditions change",
+              "light and energy that comes from the Sun"
+            ],
+            "answer": "process of adjusting the load characteristic as the conditions change",
+            "source_url": "https://en.wikipedia.org/wiki/Maximum_power_point_tracking"
+          },
+          {
+            "question": "What is Perturb and observe?",
+            "options": [
+              "function of the climatic conditions, the equipment used and the system configuration",
+              "soiling loss (SL), which is defined as SL=1−SR",
+              "most commonly used method due to its ease of implementation",
+              "the use of robots that clean the solar panels at night"
+            ],
+            "answer": "most commonly used method due to its ease of implementation",
+            "source_url": "https://en.wikipedia.org/wiki/Maximum_power_point_tracking"
+          },
+          {
+            "question": "Which term is best described as same (−I/V=IΔ/VΔ), the output voltage is the MPP voltage?",
+            "options": [
+              "When these two",
+              "MPPT",
+              "Semi-automatic cleaning",
+              "The discharge rate"
+            ],
+            "answer": "When these two",
+            "source_url": "https://en.wikipedia.org/wiki/Maximum_power_point_tracking"
+          },
+          {
+            "question": "Which of the following best describes A waterpump - this?",
+            "options": [
+              "both the process of accumulation and the accumulated material itself",
+              "beginning of what we now call agricultural science",
+              "load that does not need to be operational at specific times, and hence, is only operating when there is enough sunlight to power the pump",
+              "the number of days a battery system will provide a given load without being recharged by the pv array or another source"
+            ],
+            "answer": "load that does not need to be operational at specific times, and hence, is only operating when there is enough sunlight to power the pump",
+            "source_url": "https://www.appropedia.org/How_to_install_a_photovoltaic_system"
+          },
+          {
+            "question": "What is Batteries?",
+            "options": [
+              "extremely important power supply for critical electrical loads that consistently require usage",
+              "soiling loss (SL), which is defined as SL=1−SR",
+              "acronym (a short word made from initials) for “Clustered Regularly Interspaced Short Palindromic Repeats.” It shows how scientists create short terms to explain big, complex ideas",
+              "accumulation of material on light-collecting surfaces in solar power systems"
+            ],
+            "answer": "extremely important power supply for critical electrical loads that consistently require usage",
+            "source_url": "https://www.appropedia.org/How_to_install_a_photovoltaic_system"
+          },
+          {
+            "question": "Which term is best described as the number of days a battery system will provide a given load without being recharged by the pv array or another source?",
+            "options": [
+              "Days of Autonomy Autonomy",
+              "When these two",
+              "Insolation",
+              "Biological photovoltaic devices"
+            ],
+            "answer": "Days of Autonomy Autonomy",
+            "source_url": "https://www.appropedia.org/How_to_install_a_photovoltaic_system"
+          },
+          {
+            "question": "Which of the following best describes The discharge rate?",
+            "options": [
+              "period of time at which the battery discharge was tested",
+              "light and energy that comes from the Sun",
+              "beginning of what we now call agricultural science",
+              "word “quark,” which is used for tiny particles that make up protons and neutrons"
+            ],
+            "answer": "period of time at which the battery discharge was tested",
+            "source_url": "https://www.appropedia.org/How_to_install_a_photovoltaic_system"
+          },
+          {
+            "question": "What is Insolation?",
+            "options": [
+              "most widely used technique so far due to absence of antisoiling coatings in past",
+              "load that does not need to be operational at specific times, and hence, is only operating when there is enough sunlight to power the pump",
+              "solar radiation that reaches the earth's surface",
+              "the fraction of energy lost due to soiling"
+            ],
+            "answer": "solar radiation that reaches the earth's surface",
+            "source_url": "https://simple.wikipedia.org/wiki/Insolation"
+          },
+          {
+            "question": "Which term is best described as nation that is most able to afford investment in clean alternatives?",
+            "options": [
+              "Note that soiling",
+              "Soiling",
+              "The primary energy input",
+              "Yet we"
+            ],
+            "answer": "Yet we",
+            "source_url": "https://www.appropedia.org/Photovoltaic_system_at_St._Jude%27s_church"
+          }
+        ]
       }
     },
     {
@@ -366,7 +566,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as resource which can be used repeatedly and replaced naturally?",
+            "options": [
+              "Batteries",
+              "One of the oldest",
+              "EnergyX DY-Building",
+              "A renewable resource"
+            ],
+            "answer": "A renewable resource",
+            "source_url": "https://simple.wikipedia.org/wiki/Renewable_resource"
+          },
+          {
+            "question": "Which of the following best describes EnergyX DY-Building?",
+            "options": [
+              "beginning of what we now call agricultural science",
+              "nation that is most able to afford investment in clean alternatives",
+              "world's first certified Plus Zero Energy Building",
+              "the use of robots that clean the solar panels at night"
+            ],
+            "answer": "world's first certified Plus Zero Energy Building",
+            "source_url": "https://en.wikipedia.org/wiki/EnergyX_DY-Building"
+          },
+          {
+            "question": "What is Soiling?",
+            "options": [
+              "accumulation of material on light-collecting surfaces in solar power systems",
+              "soiling loss (SL), which is defined as SL=1−SR",
+              "period of time at which the battery discharge was tested",
+              "nation that is most able to afford investment in clean alternatives"
+            ],
+            "answer": "accumulation of material on light-collecting surfaces in solar power systems",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "Which term is best described as both the process of accumulation and the accumulated material itself?",
+            "options": [
+              "Sunlight",
+              "One of the oldest",
+              "Note that soiling",
+              "MPPT"
+            ],
+            "answer": "Note that soiling",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "Which of the following best describes But water cleaning?",
+            "options": [
+              "people using machines to aid the cleaning, typically a tractor equipped with a rotating brush",
+              "solar radiation that reaches the earth's surface",
+              "most widely used technique so far due to absence of antisoiling coatings in past",
+              "load that does not need to be operational at specific times, and hence, is only operating when there is enough sunlight to power the pump"
+            ],
+            "answer": "most widely used technique so far due to absence of antisoiling coatings in past",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "What is An alternative metric?",
+            "options": [
+              "the number of days a battery system will provide a given load without being recharged by the pv array or another source",
+              "most commonly used method due to its ease of implementation",
+              "function of the climatic conditions, the equipment used and the system configuration",
+              "soiling loss (SL), which is defined as SL=1−SR"
+            ],
+            "answer": "soiling loss (SL), which is defined as SL=1−SR",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "Which term is best described as the fraction of energy lost due to soiling?",
+            "options": [
+              "The soiling loss",
+              "Perturb and observe",
+              "The primary energy input",
+              "Sunlight"
+            ],
+            "answer": "The soiling loss",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "Which of the following best describes Another important factor?",
+            "options": [
+              "Lebombo bone from about 35,000 BCE, and another is the Ishango bone from around 20,000 BCE",
+              "the use of robots that clean the solar panels at night",
+              "light and energy that comes from the Sun",
+              "inclination angle of the solar panels"
+            ],
+            "answer": "inclination angle of the solar panels",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "What is Manual cleaning?",
+            "options": [
+              "beginning of what we now call agricultural science",
+              "people using brushes or mops",
+              "nation that is most able to afford investment in clean alternatives",
+              "most commonly used method due to its ease of implementation"
+            ],
+            "answer": "people using brushes or mops",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "Which term is best described as people using machines to aid the cleaning, typically a tractor equipped with a rotating brush?",
+            "options": [
+              "Semi-automatic cleaning",
+              "The experimental setup",
+              "The soiling loss",
+              "Note that soiling"
+            ],
+            "answer": "Semi-automatic cleaning",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "Which of the following best describes Fully automatic cleaning?",
+            "options": [
+              "a 5 kW FPV system that powers an AEM electrolyser under outdoor environmental conditions",
+              "the use of robots that clean the solar panels at night",
+              "solar radiation that reaches the earth's surface",
+              "inclination angle of the solar panels"
+            ],
+            "answer": "the use of robots that clean the solar panels at night",
+            "source_url": "https://en.wikipedia.org/wiki/Soiling_(solar_energy)"
+          },
+          {
+            "question": "What is The experimental setup?",
+            "options": [
+              "a 5 kW FPV system that powers an AEM electrolyser under outdoor environmental conditions",
+              "Lebombo bone from about 35,000 BCE, and another is the Ishango bone from around 20,000 BCE",
+              "accumulation of material on light-collecting surfaces in solar power systems",
+              "load that does not need to be operational at specific times, and hence, is only operating when there is enough sunlight to power the pump"
+            ],
+            "answer": "a 5 kW FPV system that powers an AEM electrolyser under outdoor environmental conditions",
+            "source_url": "https://www.appropedia.org/Performance_of_Off-grid_Floating_Photovoltaic-Battery_System_Powering_an_Anion_Exchange_Membrane_Electrolyser_for_Green_Hydrogen_Production"
+          }
+        ]
       }
     }
   ],

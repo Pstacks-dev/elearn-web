@@ -80,7 +80,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as superscript for a nasal on the syllable?",
+            "options": [
+              "Cheese and wine",
+              "French",
+              "Also there",
+              "While Portuguese"
+            ],
+            "answer": "Also there",
+            "source_url": "https://en.wikibooks.org/wiki/French/Appendices/Pronunciation"
+          },
+          {
+            "question": "Which of the following best describes Cheese and wine?",
+            "options": [
+              "only official language of Quebec",
+              "only provinces in Canada that are officially bilingual",
+              "major part of the cuisine, playing different roles regionally and nationally",
+              "default language for work in several sectors"
+            ],
+            "answer": "major part of the cuisine, playing different roles regionally and nationally",
+            "source_url": "https://simple.wikipedia.org/wiki/French_food"
+          },
+          {
+            "question": "What is French maid?",
+            "options": [
+              "term first applied in the Victorian and early 20th-century periods to a lady's maid of French nationality",
+              "superscript for a nasal on the syllable",
+              "other widely spoken language of Benin",
+              "mother tongue of about 7.3 million Canadians"
+            ],
+            "answer": "term first applied in the Victorian and early 20th-century periods to a lady's maid of French nationality",
+            "source_url": "https://en.wikipedia.org/wiki/French_maid"
+          }
+        ]
       }
     },
     {
@@ -167,7 +201,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as mother tongue of about 7.3 million Canadians?",
+            "options": [
+              "While Portuguese",
+              "Cheese and wine",
+              "French",
+              "Also there"
+            ],
+            "answer": "French",
+            "source_url": "https://simple.wikipedia.org/wiki/Canadian_French"
+          },
+          {
+            "question": "Which of the following best describes French?",
+            "options": [
+              "superscript for a nasal on the syllable",
+              "term first applied in the Victorian and early 20th-century periods to a lady's maid of French nationality",
+              "major part of the cuisine, playing different roles regionally and nationally",
+              "only official language of Quebec"
+            ],
+            "answer": "only official language of Quebec",
+            "source_url": "https://simple.wikipedia.org/wiki/Canadian_French"
+          },
+          {
+            "question": "What is Manitoba and New Brunswick?",
+            "options": [
+              "only official language of Quebec",
+              "only provinces in Canada that are officially bilingual",
+              "term first applied in the Victorian and early 20th-century periods to a lady's maid of French nationality",
+              "major part of the cuisine, playing different roles regionally and nationally"
+            ],
+            "answer": "only provinces in Canada that are officially bilingual",
+            "source_url": "https://simple.wikipedia.org/wiki/Canadian_French"
+          },
+          {
+            "question": "Which term is best described as official language, French is understood and spoken, especially among the Kongo people in the north and by Angolans with French ancestry?",
+            "options": [
+              "When it",
+              "French",
+              "While Portuguese",
+              "Also there"
+            ],
+            "answer": "While Portuguese",
+            "source_url": "https://en.wikipedia.org/wiki/African_French"
+          },
+          {
+            "question": "What is Fongbe?",
+            "options": [
+              "mother tongue of about 7.3 million Canadians",
+              "other widely spoken language of Benin",
+              "major part of the cuisine, playing different roles regionally and nationally",
+              "superscript for a nasal on the syllable"
+            ],
+            "answer": "other widely spoken language of Benin",
+            "source_url": "https://en.wikipedia.org/wiki/African_French"
+          },
+          {
+            "question": "Which term is best described as \"thank you\", it can offend some French speakers who are not aware of its special meaning in Kinshasa?",
+            "options": [
+              "French maid",
+              "While Portuguese",
+              "When it",
+              "French"
+            ],
+            "answer": "When it",
+            "source_url": "https://en.wikipedia.org/wiki/African_French"
+          }
+        ]
       }
     },
     {

@@ -367,7 +367,223 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Jeremy is deeply in love with Jasmine. Jasmine lives where cell phone coverage is poor, so he can either call her on the land-line phone for five cents per minute or he can drive to see her, at a round-trip cost of $2 in gasoline money. He has a total of $10 per week to spend on staying in touch. To make his preferred choice, Jeremy uses a handy utilimometer that measures his total utility from personal visits and from phone minutes. Using the values in , figure out the points on Jeremy’s consumption choice budget constraint (it may be helpful to do a sketch) and identify his utility-maximizing point. Round Trips Total Utility Phone Minutes Total Utility 0 0 0 0 1 80 20 200 2 150 40 380 3 210 60 540 4 260 80 680 5 300 100 800 6 330 120 900 7 200 140 980 8 180 160 1040 9 160 180 1080 10 140 200 1100",
+            "answer": "The rows of the table in the problem do not represent the actual choices available on the budget set; that is, the combinations of round trips and phone minutes that Jeremy can afford with his budget. One of the choices listed in the problem, the six round trips, is not even available on the budget set. If Jeremy has only $10 to spend and a round trip costs $2 and phone calls cost $0.05 per minute, he could spend his entire budget on five round trips but no phone calls or 200 minutes of phone calls, but no round trips or any combination of the two in between. It is easy to see all of his budget options with a little algebra. The equation for a budget line is: Budget=PRT× QRT + PPC × QPCwhere P and Q are price and quantity of round trips (RT) and phone calls (PC) (per minute). In Jeremy’s case the equation for the budget line is: $10=$2 × QRT + $.05 × QPC$10$.05=$2QRT + $.05QPC $.05200=40QRT + QPCQPC=200 - 40QRTIf we choose zero through five round trips (column 1), the table below shows how many phone minutes can be afforded with the budget (column 3). The total utility figures are given in the table below. Round Trips Total Utility for Trips Phone Minutes Total Utility for Minutes Total Utility 0 0 200 1100 1100 1 80 160 1040 1120 2 150 120 900 1050 3 210 80 680 890 4 260 40 380 640 5 300 0 0 300 Adding up total utility for round trips and phone minutes at different points on the budget line gives total utility at each point on the budget line. The highest possible utility is at the combination of one trip and 160 minutes of phone time, with a total utility of 1120.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63893/index.cnxml"
+          },
+          {
+            "question": "Take Jeremy’s total utility information in , and use the marginal utility approach to confirm the choice of phone minutes and round trips that maximize Jeremy’s utility.",
+            "answer": "The first step is to use the total utility figures, shown in the table below, to calculate marginal utility, remembering that marginal utility is equal to the change in total utility divided by the change in trips or minutes. Round Trips Total Utility Marginal Utility (per trip) Phone Minutes Total Utility Marginal Utility (per minute) 0 0 - 200 1100 - 1 80 80 160 1040 60/40 = 1.5 2 150 70 120 900 140/40 = 3.5 3 210 60 80 680 220/40 = 5.5 4 260 50 40 380 300/40 = 7.5 5 300 40 0 0 380/40 = 9.5 Note that we cannot directly compare marginal utilities, since the units are trips versus phone minutes. We need a common denominator for comparison, which is price. Dividing MU by the price, yields columns 4 and 8 in the table below. Round Trips Total Utility Marginal Utility (per trip) MU/P Phone Minutes Total Utility Marginal utility (per minute) MU/P 0 0 - - 200 1100 60/40 = 1.5 1.5/$0.05 = 30 1 80 80 80/$2 = 40 160 1040 140/40 = 3.5 3.5/$0.05 = 70 2 150 70 70/$2 = 35 120 900 220/40 = 5.5 5.5/$0.05 = 110 3 210 60 60/$2 = 30 80 680 300/40 =7.5 7.5/$0.05 = 150 4 260 50 50/$2 = 25 40 380 380/40 = 9.5 9.5/$0.05 = 190 5 300 40 40/$2 = 20 0 0 - - Start at the bottom of the table where the combination of round trips and phone minutes is (5, 0). This starting point is arbitrary, but the numbers in this example work best starting from the bottom. Suppose we consider moving to the next point up. At (4, 40), the marginal utility per dollar spent on a round trip is 25. The marginal utility per dollar spent on phone minutes is 190. Since 25 < 190, we are getting much more utility per dollar spent on phone minutes, so let’s choose more of those. At (3, 80), MU/PRT is 30 < 150 (the MU/PM), but notice that the difference is narrowing. We keep trading round trips for phone minutes until we get to (1, 160), which is the best we can do. The MU/P comparison is as close as it is going to get (40 vs. 70). Often in the real world, it is not possible to get MU/P exactly equal for both products, so you get as close as you can.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63893/index.cnxml"
+          },
+          {
+            "question": "Explain all the reasons why a decrease in a product's price would lead to an increase in purchases.",
+            "answer": "This is the opposite of the example explained in the text. A decrease in price has a substitution effect and an income effect. The substitution effect says that because the product is cheaper relative to other things the consumer purchases, the consumer will tend to buy more of the product (and less of the other things). The income effect says that after the price decline, the consumer could purchase the same goods as before, and still have money left over to purchase more. For both reasons, a decrease in price causes an increase in quantity demanded.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63894/index.cnxml"
+          },
+          {
+            "question": "As a college student you work at a part-time job, but your parents also send you a monthly “allowance.” Suppose one month your parents forgot to send the check. Show graphically how your budget constraint is affected. Assuming you only buy normal goods, what would happen to your purchases of goods?",
+            "answer": "This is a negative income effect. Because your parents’ check failed to arrive, your monthly income is less than normal and your budget constraint shifts in toward the origin. If you only buy normal goods, the decrease in your income means you will buy less of every product.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63894/index.cnxml"
+          },
+          {
+            "question": "A firm had sales revenue of $1 million last year. It spent $600,000 on labor, $150,000 on capital and $200,000 on materials. What was the firm’s accounting profit?",
+            "answer": "Accounting profit = total revenues minus explicit costs = $1,000,000 – ($600,000 + $150,000 + $200,000) = $50,000.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63677/index.cnxml"
+          },
+          {
+            "question": "Continuing from , the firm’s factory sits on land owned by the firm that it could rent for $30,000 per year. What was the firm’s economic profit last year?",
+            "answer": "Economic profit = accounting profit minus implicit cost = $50,000 – $30,000 = $20,000.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63677/index.cnxml"
+          },
+          {
+            "question": "The WipeOut Ski Company manufactures skis for beginners. Fixed costs are $30. Fill in for total cost, average variable cost, average total cost, and marginal cost. Quantity Variable Cost Fixed Cost Total Cost Average Variable Cost Average Total Cost Marginal Cost 0 0 $30 1 $10 $30 2 $25 $30 3 $45 $30 4 $70 $30 5 $100 $30 6 $135 $30",
+            "answer": "Quantity Variable Cost Fixed Cost Total Cost Average Variable Cost Average Total Cost Marginal Cost 0 0 $30 $30 - - 1 $10 $30 $40 $10.00 $40.00 $10 2 $25 $30 $55 $12.50 $27.50 $15 3 $45 $30 $75 $15.00 $25.00 $20 4 $70 $30 $100 $17.50 $25.00 $25 5 $100 $30 $130 $20.00 $26.00 $30 6 $135 $30 $165 $22.50 $27.50 $35",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+          },
+          {
+            "question": "Based on your answers to the WipeOut Ski Company in , now imagine a situation where the firm produces a quantity of 5 units that it sells for a price of $25 each. What will be the company’s profits or losses? How can you tell at a glance whether the company is making or losing money at this price by looking at average cost? At the given quantity and price, is the marginal unit produced adding to profits?",
+            "answer": "Total revenues in this example will be a quantity of five units multiplied by the price of $25/unit, which equals $125. Total costs when producing five units are $130. Thus, at this level of quantity and output the firm experiences losses (or negative profits) of $5. If price is less than average cost, the firm is not making a profit. At an output of five units, the average cost is $26/unit. Thus, at a glance you can see the firm is making losses. At a second glance, you can see that it must be losing $1 for each unit produced (that is, average cost of $26/unit minus the price of $25/unit). With five units produced, this observation implies total losses of $5. When producing five units, marginal costs are $30/unit. Price is $25/unit. Thus, the marginal unit is not adding to profits, but is actually subtracting from profits, which suggests that the firm should reduce its quantity produced.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+          },
+          {
+            "question": "If two painters can paint 200 square feet of wall in an hour, and three painters can paint 275 square feet, what is the marginal product of the third painter?",
+            "answer": "The marginal product of the third painter is 75 square feet. marginal product=change in total product/change in variable output change in total product=275 square feet−200square feet change in total product=75 square feet marginal product=75 square feet/1worker marginal product=75",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63681/index.cnxml"
+          },
+          {
+            "question": "Return to the problem explained in and . If the cost of labor remains at $40, but the cost of a machine decreases to $50, what would be the total cost of each method of production? Which method should the firm use, and why?",
+            "answer": "The new table should look like this: Labor Cost Machine Cost Total Cost Cost of technology 1 10 × $40 = $400 2 × $50 = $100 $500 Cost of technology 2 7 × $40 = $280 4 × $50 = $200 $480 Cost of technology 3 3 × $40 = $120 7 × $50 = $350 $470 The firm should choose production technology 3 since it has the lowest total cost. This makes sense since, with cheaper machine hours, one would expect a shift in the direction of more machines and less labor.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63682/index.cnxml"
+          },
+          {
+            "question": "Suppose the cost of machines increases to $55, while the cost of labor stays at $40. How would that affect the total cost of the three methods? Which method should the firm choose now?",
+            "answer": "Labor Cost Machine Cost Total Cost Cost of technology 1 10 × $40 = $400 2 × $55 = $110 $510 Cost of technology 2 7 × $40 = $280 4 × $55 = $220 $500 Cost of technology 3 3 × $40 = $120 7 × $55 = $385 $505 The firm should choose production technology 2 since it has the lowest total cost. Because the cost of machines increased (relative to the previous question), you would expect a shift toward less capital and more labor.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63682/index.cnxml"
+          },
+          {
+            "question": "Automobile manufacturing is an industry subject to significant economies of scale. Suppose there are four domestic auto manufacturers, but the demand for domestic autos is no more than 2.5 times the quantity produced at the bottom of the long-run average cost curve. What do you expect will happen to the domestic auto industry in the long run?",
+            "answer": "This is the situation that existed in the United States in the 1970s. Since there is only demand enough for 2.5 firms to reach the bottom of the average cost curve, you would expect one firm will not be around in the long run, and at least one firm will be struggling.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63682/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as amount of additional utility José receives divided by the product's price?",
+            "options": [
+              "Marginal utility per dollar",
+              "You",
+              "A conglomerate merger",
+              "This choice"
+            ],
+            "answer": "Marginal utility per dollar",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63893/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Individuals?",
+            "options": [
+              "cost on average of producing a given quantity",
+              "legal, technological, or market forces that discourage or prevent potential competitors from entering a market",
+              "only judge of their own utility",
+              "major reason for economies of scale in chemical production, which uses a large quantity of pipes"
+            ],
+            "answer": "only judge of their own utility",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63893/index.cnxml"
+          },
+          {
+            "question": "What is A choice like P?",
+            "options": [
+              "government regulation of a firm where the government sets a price level several years in advance",
+              "hypothetical extreme; however, producers in a number of industries do face many competitor firms selling highly similar goods, in which case they must often act as price takers",
+              "that a rise in income caused her quantity consumed of overnight stays to decline, while a choice like Q would mean that a rise in income caused her quantity of concerts to decline",
+              "process (or processes) a firm uses to transform inputs (e.g., labor, capital, raw materials) into outputs, i.e"
+            ],
+            "answer": "that a rise in income caused her quantity consumed of overnight stays to decline, while a choice like Q would mean that a rise in income caused her quantity of concerts to decline",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63894/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as point K on the new budget constraint, straight below the original choice M?",
+            "options": [
+              "This choice",
+              "Because the monopolist",
+              "Another issue",
+              "A cost function"
+            ],
+            "answer": "This choice",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63894/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes You?",
+            "options": [
+              "use of market-oriented tools, which we discussed in the next section",
+              "the situation where, as the quantity of output goes up, the cost per unit goes down",
+              "same financially as you were before",
+              "additional output a firm obtains by employing more labor in production"
+            ],
+            "answer": "same financially as you were before",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63892/index.cnxml"
+          },
+          {
+            "question": "What is Production?",
+            "options": [
+              "a number of important decisions that define a firm's behavior",
+              "fixed factor of production, while the water that the farmer can add to the land is the key variable cost",
+              "period of time during which at least some factors of production are fixed",
+              "same financially as you were before"
+            ],
+            "answer": "a number of important decisions that define a firm's behavior",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63680/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as multidimensional concept that involves how competitive the industry is?",
+            "options": [
+              "Market structure",
+              "A monopoly",
+              "If average cost",
+              "Cost-plus regulation"
+            ],
+            "answer": "Market structure",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63680/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Recall that production?",
+            "options": [
+              "the firm converting inputs to outputs",
+              "use of market-oriented tools, which we discussed in the next section",
+              "measurement that determines whether a business stays operating or not",
+              "cost on average of producing a given quantity"
+            ],
+            "answer": "the firm converting inputs to outputs",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63677/index.cnxml"
+          },
+          {
+            "question": "What is Profit?",
+            "options": [
+              "difference between revenues and costs",
+              "period of time during which at least some factors of production are fixed",
+              "sum of fixed plus variable costs",
+              "merger between firms that are involved in totally unrelated business activities"
+            ],
+            "answer": "difference between revenues and costs",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63677/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as process (or processes) a firm uses to transform inputs (e.g., labor, capital, raw materials) into outputs, i.e?",
+            "options": [
+              "The variable costs",
+              "Productive efficiency",
+              "Production",
+              "Economies of scale"
+            ],
+            "answer": "Production",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63678/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes The short run?",
+            "options": [
+              "the situation where, as the quantity of output goes up, the cost per unit goes down",
+              "period of time during which at least some factors of production are fixed",
+              "both numerical tools and some judgments that are difficult to quantify",
+              "firm that sells all or nearly all of the goods and services in a given market"
+            ],
+            "answer": "period of time during which at least some factors of production are fixed",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63678/index.cnxml"
+          },
+          {
+            "question": "What is The long run?",
+            "options": [
+              "period of time during which all factors are variable",
+              "firm that sells all or nearly all of the goods and services in a given market",
+              "additional cost of producing one more unit of output",
+              "period of time during which at least some factors of production are fixed"
+            ],
+            "answer": "period of time during which all factors are variable",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63678/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as additional output of one more worker?",
+            "options": [
+              "You",
+              "Marginal product",
+              "If this",
+              "A trademark"
+            ],
+            "answer": "Marginal product",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63678/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -827,7 +1043,193 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Firms in a perfectly competitive market are said to be “price takers”—that is, once the market determines an equilibrium price for the product, firms must accept this price. If you sell a product in a perfectly competitive market, but you are not happy with its price, would you raise the price, even by a cent?",
+            "answer": "No, you would not raise the price. Your product is exactly the same as the product of the many other firms in the market. If your price is greater than that of your competitors, then your customers would switch to them and stop buying from you. You would lose all your sales.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63837/index.cnxml"
+          },
+          {
+            "question": "Would independent trucking fit the characteristics of a perfectly competitive industry?",
+            "answer": "Possibly. Independent truckers are by definition small and numerous. All that is required to get into the business is a truck (not an inexpensive asset, though) and a commercial driver’s license. To exit, one need only sell the truck. All trucks are essentially the same, providing transportation from point A to point B. (We’re assuming we not talking about specialized trucks.) Independent truckers must take the going rate for their service, so independent trucking does seem to have most of the characteristics of perfect competition.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63837/index.cnxml"
+          },
+          {
+            "question": "Look at . What would happen to the firm’s profits if the market price increases to $6 per pack of raspberries? Quantity Total Cost Fixed Cost Variable Cost Total Revenue Profit 0 $62 $62 - $0 −$62 10 $90 $62 $28 $60 −$30 20 $110 $62 $48 $120 $10 30 $126 $62 $64 $180 $54 40 $144 $62 $82 $240 $96 50 $166 $62 $104 $300 $134 60 $192 $62 $130 $360 $168 70 $224 $62 $162 $420 $196 80 $264 $62 $202 $480 $216 90 $324 $62 $262 $540 $216 100 $404 $62 $342 $600 $196",
+            "answer": "Holding total cost constant, profits at every output level would increase.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63906/index.cnxml"
+          },
+          {
+            "question": "Suppose that the market price increases to $6, as shows. What would happen to the profit-maximizing output level? Quantity Total Cost Fixed Cost Variable Cost Marginal Cost Total Revenue Marginal Revenue 0 $62 $62 - - $0 - 10 $90 $62 $28 $2.80 $60 $6.00 20 $110 $62 $48 $2.00 $120 $6.00 30 $126 $62 $64 $1.60 $180 $6.00 40 $144 $62 $82 $1.80 $240 $6.00 50 $166 $62 $104 $2.20 $300 $6.00 60 $192 $62 $130 $2.60 $360 $6.00 70 $224 $62 $162 $3.20 $420 $6.00 80 $264 $62 $202 $4.00 $480 $6.00 90 $324 $62 $262 $6.00 $540 $6.00 100 $404 $62 $342 $8.00 $600 $6.00",
+            "answer": "When the market price increases, marginal revenue increases. The firm would then increase production up to the point where the new price equals marginal cost, at a quantity of 90.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63906/index.cnxml"
+          },
+          {
+            "question": "Explain in words why a profit-maximizing firm will not choose to produce at a quantity where marginal cost exceeds marginal revenue.",
+            "answer": "If marginal costs exceeds marginal revenue, then the firm will reduce its profits for every additional unit of output it produces. Profit would be greatest if it reduces output to where MR = MC.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63906/index.cnxml"
+          },
+          {
+            "question": "A firm’s marginal cost curve above the average variable cost curve is equal to the firm’s individual supply curve. This means that every time a firm receives a price from the market it will be willing to supply the amount of output where the price equals marginal cost. What happens to the firm’s individual supply curve if marginal costs increase?",
+            "answer": "The firm will be willing to supply fewer units at every price level. In other words, the firm’s individual supply curve decreases and shifts to the left.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63906/index.cnxml"
+          },
+          {
+            "question": "If new technology in a perfectly competitive market brings about a substantial reduction in costs of production, how will this affect the market?",
+            "answer": "With a technological improvement that brings about a reduction in costs of production, an adjustment process will take place in the market. The technological improvement will result in an increase in supply curves, by individual firms and at the market level. The existing firms will experience higher profits for a while, which will attract other firms into the market. This entry process will stop whenever the market supply increases enough (both by existing and new firms) so profits are driven back to zero.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63836/index.cnxml"
+          },
+          {
+            "question": "A market in perfect competition is in long-run equilibrium. What happens to the market if labor unions are able to increase wages for workers?",
+            "answer": "When wages increase, costs of production increase. Some firms would now be making economic losses and would shut down. The supply curve then starts shifting to the left, pushing the market price up. This process ends when all firms remaining in the market earn zero economic profits. The result is a contraction in the output produced in the market.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63836/index.cnxml"
+          },
+          {
+            "question": "Productive efficiency and allocative efficiency are two concepts achieved in the long run in a perfectly competitive market. These are the two reasons why we call them “perfect.” How would you use these two concepts to analyze other market structures and label them “imperfect?”",
+            "answer": "Perfect competition is considered to be “perfect” because both allocative and productive efficiency are met at the same time in a long-run equilibrium. If a market structure results in long-run equilibrium that does not minimize average total costs and/or does not charge a price equal to marginal cost, then either allocative or productive (or both) efficiencies are not met, and therefore the market cannot be labeled “perfect.”",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63896/index.cnxml"
+          },
+          {
+            "question": "Explain how the profit-maximizing rule of setting P = MC leads a perfectly competitive market to be allocatively efficient.",
+            "answer": "Think of the market price as representing the gain to society from a purchase, since it represents what someone is willing to pay. Think of the marginal cost as representing the cost to society from making the last unit of a good. If P > MC, then the benefits from producing more of a good exceed the costs, and society would gain from producing more of the good. If P < MC, then the social costs of producing the marginal good exceed the social benefits, and society should produce less of the good. Only if P = MC, the rule applied by a profit-maximizing perfectly competitive firm, will society’s costs and benefits be in balance. This choice will be the option that brings the greatest overall benefit to society.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63896/index.cnxml"
+          },
+          {
+            "question": "Classify the following as a government-enforced barrier to entry, a barrier to entry that is not government-enforced, or a situation that does not involve a barrier to entry. A patented invention A popular but easily copied restaurant recipe An industry where economies of scale are very small compared to the size of demand in the market A well-established reputation for slashing prices in response to new entry A well-respected brand name that has been carefully built up over many years",
+            "answer": "A patent is a government-enforced barrier to entry. This is not a barrier to entry. This is not a barrier to entry. This is a barrier to entry, but it is not government-enforced. This is a barrier to entry, but it is not directly government enforced.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+          },
+          {
+            "question": "Classify the following as a government-enforced barrier to entry, a barrier to entry that is not government-enforced, or a situation that does not involve a barrier to entry. A city passes a law on how many licenses it will issue for taxicabs A city passes a law that all taxicab drivers must pass a driving safety test and have insurance A well-known trademark Owning a spring that offers very pure water An industry where economies of scale are very large compared to the size of demand in the market",
+            "answer": "This is a government-enforced barrier to entry. This is an example of a government law, but perhaps it is not much of a barrier to entry if most people can pass the safety test and get insurance. Trademarks are enforced by government, and therefore are a barrier to entry. This is probably not a barrier to entry, since there are a number of different ways of getting pure water. This is a barrier to entry, but it is not government-enforced.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+          },
+          {
+            "question": "Suppose the local electrical utility, a legal monopoly based on economies of scale, was split into four firms of equal size, with the idea that eliminating the monopoly would promote competitive pricing of electricity. What do you anticipate would happen to prices?",
+            "answer": "Because of economies of scale, each firm would produce at a higher average cost than before. (They would each have to build their own power lines.) As a result, they would each have to raise prices to cover their higher costs. The policy would fail.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+          },
+          {
+            "question": "If Congress reduced the period of patent protection from 20 years to 10 years, what would likely happen to the amount of private research and development?",
+            "answer": "Shorter patent protection would make innovation less lucrative, so the amount of research and development would likely decline.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+          },
+          {
+            "question": "Suppose demand for a monopoly’s product falls so that its profit-maximizing price is below average variable cost. How much output should the firm supply? Hint: Draw the graph.",
+            "answer": "If price falls below AVC, the firm will not be able to earn enough revenues even to cover its variable costs. In such a case, it will suffer a smaller loss if it shuts down and produces no output. By contrast, if it stayed in operation and produced the level of output where MR = MC, it would lose all of its fixed costs plus some variable costs. If it shuts down, it only loses its fixed costs.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63942/index.cnxml"
+          },
+          {
+            "question": "Imagine a monopolist could charge a different price to every customer based on how much the customer is willing to pay. How would this affect monopoly profits?",
+            "answer": "This scenario is called “perfect price discrimination.” The result would be that the monopolist would produce more output, the same amount in fact as would be produced by a perfectly competitive industry. However, there would be no consumer surplus since each buyer is paying exactly what they think the product is worth. Therefore, the monopolist would be earning the maximum possible profits.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63942/index.cnxml"
+          },
+          {
+            "question": "Consider the curve in the figure below, which shows the market demand, marginal cost, and marginal revenue curve for firms in an oligopolistic industry. In this example, we assume firms have zero fixed costs. Suppose the firms collude to form a cartel. What price will the cartel charge? What quantity will the cartel supply? How much profit will the cartel earn? Suppose now that the cartel breaks up and the oligopolistic firms compete as vigorously as possible by cutting the price and increasing sales. What will be the industry quantity and price? What will be the collective profits of all firms in the industry? Compare the equilibrium price, quantity, and profit for the cartel and cutthroat competition outcomes.",
+            "answer": "If the firms form a cartel, they will act like a monopoly, choosing the quantity of output where MR = MC. Drawing a line from the monopoly quantity up to the demand curve shows the monopoly price. Assuming that fixed costs are zero, and with an understanding of cost and profit, we can infer that when the marginal cost curve is horizontal, average cost is the same as marginal cost. Thus, the cartel will earn positive economic profits equal to the area of the rectangle, with a base equal to the monopoly quantity and a height equal to the difference between price (on the demand above the monopoly quantity) and average cost, as shown in the following figure. The firms will expand output and cut price as long as there are profits remaining. The long-run equilibrium will occur at the point where average cost equals demand. As a result, the oligopoly will earn zero economic profits due to “cutthroat competition,” as shown in the next figure. Pc > Pcc. Qc < Qcc. Profit for the cartel is positive and large. Profit for cutthroat competition is zero.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63856/index.cnxml"
+          },
+          {
+            "question": "Sometimes oligopolies in the same industry are very different in size. Suppose we have a duopoly where one firm (Firm A) is large and the other firm (Firm B) is small, as the prisoner’s dilemma box in shows. Firm B colludes with Firm A Firm B cheats by selling more output Firm A colludes with Firm B A gets $1,000, B gets $100 A gets $800, B gets $200 Firm A cheats by selling more output A gets $1,050, B gets $50 A gets $500, B gets $20 Assuming that both firms know the payoffs, what is the likely outcome in this case?",
+            "answer": "Firm B reasons that if it cheats and Firm A does not notice, it will double its money. Since Firm A’s profits will decline substantially, however, it is likely that Firm A will notice and if so, Firm A will cheat also, with the result that Firm B will lose 90% of what it gained by cheating. Firm A will reason that Firm B is unlikely to risk cheating. If neither firm cheats, Firm A earns $1000. If Firm A cheats, assuming Firm B does not cheat, A can boost its profits only a little, since Firm B is so small. If both firms cheat, then Firm A loses at least 50% of what it could have earned. The possibility of a small gain ($50) is probably not enough to induce Firm A to cheat, so in this case it is likely that both firms will collude.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63856/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as hypothetical extreme; however, producers in a number of industries do face many competitor firms selling highly similar goods, in which case they must often act as price takers?",
+            "options": [
+              "Losses",
+              "A perfectly competitive market",
+              "A choice like P",
+              "Individuals"
+            ],
+            "answer": "A perfectly competitive market",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63837/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Perfect competition?",
+            "options": [
+              "that there are many sellers, there is easy entry and exiting of firms, products are identical from one seller to another, and sellers are price takers",
+              "a number of important decisions that define a firm's behavior",
+              "additional output a firm obtains by employing more labor in production",
+              "period of time during which at least some factors of production are fixed"
+            ],
+            "answer": "that there are many sellers, there is easy entry and exiting of firms, products are identical from one seller to another, and sellers are price takers",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63837/index.cnxml"
+          },
+          {
+            "question": "What is So the loss?",
+            "options": [
+              "the long-run average cost curve where all inputs are allowed to increase together",
+              "the part of the fixed costs the farm can’t pay, which is less than the entire fixed costs",
+              "enemy.” That slogan could stand as the motto of cartels everywhere",
+              "economic concept regarding efficiency at the social or societal level"
+            ],
+            "answer": "the part of the fixed costs the farm can’t pay, which is less than the entire fixed costs",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63906/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as black thundercloud that causes businesses to flee?",
+            "options": [
+              "The long run",
+              "If perfect competition",
+              "Losses",
+              "You"
+            ],
+            "answer": "Losses",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63836/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes Profits?",
+            "options": [
+              "enemy.” That slogan could stand as the motto of cartels everywhere",
+              "commodity, a perfect substitute, generally sold in 7- or 22-pound bags",
+              "challenge of preserving biodiversity, which includes the full spectrum of animal and plant genetic material",
+              "measurement that determines whether a business stays operating or not"
+            ],
+            "answer": "measurement that determines whether a business stays operating or not",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63836/index.cnxml"
+          },
+          {
+            "question": "What is Productive efficiency?",
+            "options": [
+              "measurement that determines whether a business stays operating or not",
+              "both numerical tools and some judgments that are difficult to quantify",
+              "producing without waste, so that the choice is on the production possibility frontier",
+              "point K on the new budget constraint, straight below the original choice M"
+            ],
+            "answer": "producing without waste, so that the choice is on the production possibility frontier",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63896/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as that among the points on the production possibility frontier, the chosen point is socially preferred—at least in a particular and specific sense?",
+            "options": [
+              "Profits",
+              "Allocative efficiency",
+              "A choice like P",
+              "Because the monopolist"
+            ],
+            "answer": "Allocative efficiency",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63896/index.cnxml"
+          }
+        ]
       }
     },
     {
@@ -1269,12 +1671,509 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Is it true that a merger between two firms that are not already in the top four by size can affect both the four-firm concentration ratio and the Herfindahl-Hirschman Index? Explain briefly.",
+            "answer": "Yes, it is true. The HHI example is easy enough: since the market shares of all firms are included in the HHI calculation, a merger between two of the firms will change the HHI. For the four-firm concentration ratio, it is quite possible that a merger between, say, the fifth and sixth largest firms in the market could create a new firm that is then ranked in the top four in the market. In this case, a merger of two firms, neither in the top four, would still change the four-firm concentration ratio.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63887/index.cnxml"
+          },
+          {
+            "question": "Is it true that the four-firm concentration ratio puts more emphasis on one or two very large firms, while the Herfindahl-Hirschman Index puts more emphasis on all the firms in the entire market? Explain briefly.",
+            "answer": "No, it is not true. The HHI includes the market shares of all firms in its calculation, but the squaring of the market shares has the effect of making the impact of the largest firms relatively bigger than in the 4-firm or 8-firm ratio.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63887/index.cnxml"
+          },
+          {
+            "question": "Some years ago, two intercity bus companies, Greyhound Lines, Inc. and Trailways Transportation System, wanted to merge. One possible definition of the market in this case was “the market for intercity bus service.” Another possible definition was “the market for intercity transportation, including personal cars, car rentals, passenger trains, and commuter air flights.” Which definition do you think the bus companies preferred, and why?",
+            "answer": "The bus companies wanted the broader market definition (i.e., the second definition). If the narrow definition had been used, the combined bus companies would have had a near-monopoly on the market for intercity bus service. But they had only a sliver of the market for intercity transportation when everything else was included. The merger was allowed.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63887/index.cnxml"
+          },
+          {
+            "question": "As a result of globalization and new information and communications technology, would you expect that the definitions of markets that antitrust authorities use will become broader or narrower?",
+            "answer": "The common expectation is that the definition of markets will become broader because of greater competition from faraway places. However, this broadening doesn’t necessarily mean that antitrust authorities can relax. There is also a fear that companies with a local or national monopoly may use the new opportunities to extend their reach across national borders, and that it will be difficult for national authorities to respond.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63887/index.cnxml"
+          },
+          {
+            "question": "Why would a firm choose to use one or more of the anticompetitive practices described in Regulating Anticompetitive Behavior?",
+            "answer": "Because outright collusion to raise profits is illegal and because existing regulations include gray areas which firms may be able to exploit.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63888/index.cnxml"
+          },
+          {
+            "question": "Urban transit systems, especially those with rail systems, typically experience significant economies of scale in operation. Consider the transit system data in . Note that the quantity is in millions of riders. Demand: Quantity 1 2 3 4 5 6 7 8 9 10 Price 10 9 8 7 6 5 4 3 2 1 Marginal Revenue 10 8 6 4 2 0 –2 –4 –6 –8 Costs: Marginal Cost 9 6 5 3 2 3 4 5 7 10 Average Cost 9 7.5 6.7 5.8 5 4.7 4.6 4.6 4.9 5.4 Draw the demand, marginal revenue, marginal cost, and average cost curves. Do they have the normal shapes?",
+            "answer": "Yes, all curves have normal shapes.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63889/index.cnxml"
+          },
+          {
+            "question": "From the graph you drew to answer , would you say this transit system is a natural monopoly? Justify.",
+            "answer": "Yes it is a natural monopoly because average costs decline over the range that satisfies the market demand. For example, at the point where the demand curve and the average cost curve meet, there are economies of scale.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63889/index.cnxml"
+          },
+          {
+            "question": "What real-world changes made the deregulation possible?",
+            "answer": "Improvements in technology that allowed phone calls to be made via microwave transmission, communications satellites, and other wireless technologies.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63891/index.cnxml"
+          },
+          {
+            "question": "What are some of the benefits of the deregulation?",
+            "answer": "More consumer choice. Cheaper phone calls, especially long distance. Better-quality phone service in many cases. Cheaper, faster, and better-quality data transmission. Spin-off technologies like free Internet-based calling and video calling.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63891/index.cnxml"
+          },
+          {
+            "question": "What might some of the negatives of deregulation be?",
+            "answer": "More choice can sometimes make for difficult decisions—not knowing if you got the best plan for your situation, for example. Some phone service providers are less reliable than AT&T used to be.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63891/index.cnxml"
+          },
+          {
+            "question": "Identify the following situations as an example of a negative or a positive externality: You are a birder (bird watcher), and your neighbor has put up several birdhouses in the yard as well as planting trees and flowers that attract birds. Your neighbor paints his house a hideous color. Investments in private education raise your country’s standard of living. Trash dumped upstream flows downstream right past your home. Your roommate is a smoker, but you are a nonsmoker.",
+            "answer": "positive externality negative externality positive externality negative externality negative externality",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63689/index.cnxml"
+          },
+          {
+            "question": "Identify whether the market supply curve will shift right or left or will stay the same for the following: Firms in an industry are required to pay a fine for their carbon dioxide emissions. Companies are sued for polluting the water in a river. Power plants in a specific city are not required to address the impact of their air quality emissions. Companies that use fracking to remove oil and gas from rock are required to clean up the damage.",
+            "answer": "supply shifts left supply shifts left supply stays the same supply shifts left",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63689/index.cnxml"
+          },
+          {
+            "question": "For each of your answers to , will equilibrium price rise or fall or stay the same?",
+            "answer": "price will rise price will rise price stays the same price will rise.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63689/index.cnxml"
+          },
+          {
+            "question": "provides the supply and demand conditions for a manufacturing firm. The third column represents a supply curve without accounting for the social cost of pollution. The fourth column represents the supply curve when the firm is required to account for the social cost of pollution. Identify the equilibrium before the social cost of production is included and after the social cost of production is included. Price Quantity Demanded Quantity Supplied without paying the cost of the pollution Quantity Supplied after paying the cost of the pollution $10 450 400 250 $15 440 440 290 $20 430 480 330 $25 420 520 370 $30 410 560 410",
+            "answer": "The original equilibrium (before the external social cost of pollution is taken into account) is where the private supply curve crosses the demand curve. This original equilibrium is at a price of $15 and a quantity of 440. After taking into account the additional external cost of pollution, the production becomes more costly, and the supply curve shifts up. The new equilibrium will be at a price of $30 and a quantity of 410.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63689/index.cnxml"
+          },
+          {
+            "question": "Consider two approaches to reducing emissions of CO2 into the environment from manufacturing industries in the United States. In the first approach, the U.S. government makes it a policy to use only predetermined technologies. In the second approach, the U.S. government determines which technologies are cleaner and subsidizes their use. Of the two approaches, which is the command-and-control policy?",
+            "answer": "The first policy is command-and-control because it is a requirement that applies to all producers.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63690/index.cnxml"
+          },
+          {
+            "question": "Classify the following pollution-control policies as command-and-control or market incentive based. A state emissions tax on the quantity of carbon emitted by each firm. The federal government requires domestic auto companies to improve car emissions by 2020. The EPA sets national standards for water quality. A city sells permits to firms that allow them to emit a specified quantity of pollution. The federal government pays fishermen to preserve salmon.",
+            "answer": "market-based command-and-control command-and-control market-based market-based",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63691/index.cnxml"
+          },
+          {
+            "question": "An emissions tax on a quantity of emissions from a firm is not a command-and-control approach to reducing pollution. Why?",
+            "answer": "Even though state or local governments impose these taxes, a company has the flexibility to adopt technologies that will help it avoid the tax.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63691/index.cnxml"
+          },
+          {
+            "question": "Four firms called Elm, Maple, Oak, and Cherry, produce wooden chairs. However, they also produce a great deal of garbage (a mixture of glue, varnish, sandpaper, and wood scraps). The first row of shows the total amount of garbage (in tons) that each firm currently produces. The other rows of the table show the cost of reducing garbage produced by the first five tons, the second five tons, and so on. First, calculate the cost of requiring each firm to reduce the weight of its garbage by one-fourth. Now, imagine that the government issues marketable permits for the current level of garbage, but the permits will shrink the weight of allowable garbage for each firm by one-fourth. What will be the result of this alternative approach to reducing pollution? Elm Maple Oak Cherry Current production of garbage (in tons) 20 40 60 80 Cost of reducing garbage by first five tons $5,500 $6,300 $7,200 $3,000 Cost of reducing garbage by second five tons $6,000 $7,200 $7,500 $4,000 Cost of reducing garbage by third five tons $6,500 $8,100 $7,800 $5,000 Cost of reducing garbage by fourth five tons $7,000 $9,000 $8,100 $6,000 Cost of reducing garbage by fifth five tons $0 $9,900 $8,400 $7,000",
+            "answer": "First, if each firm is required to reduce its garbage output by one-fourth, then Elm will reduce five tons at a cost of $5,500; Maple will reduce 10 tons at a cost of $13,500; Oak will reduce three tons at a cost of $22,500; and Cherry will reduce four tons at a cost of $18,000. Total cost of this approach: $59,500. If the system of marketable permits is put in place, and those permits shrink the weight of allowable garbage by one-quarter, then pollution must still be reduced by the same overall amount. However, now the reduction in pollution will take place where it is least expensive. Reductions in Garbage Who does the reducing? At what cost? First 5 tons Cherry $3,000 Second 5 tons Cherry $4,000 Third 5 tons Cherry $5,000 Fourth 5 tons Elm $5,500 Fifth and sixth 5 tons Elm and Cherry $6,000 each Seventh 5 tons Maple $6,300 Eighth 5 tons Elm $6,500 Ninth and tenth 5 tons Elm and Cherry $7,000 each Thus, the overall pattern of reductions here will be that Elm reduces garbage by 20 tons and has 15 tons of permits to sell. Maple reduces by five tons and needs to buy five tons of permits. Oak does not reduce garbage at all, and needs to buy 15 tons of permits. Cherry reduces garbage by 25 tons, which leaves it with five tons of permits to sell. The total cost of these reductions would be $56,300, a definite reduction in costs from the $59,500 cost of the command-and-control option.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63691/index.cnxml"
+          },
+          {
+            "question": "The rows in show three market-oriented tools for reducing pollution. The columns of the table show three complaints about command-and-control regulation. Fill in the table by stating briefly how each market-oriented tool addresses each of the three concerns. Incentives to Go Beyond Flexibility about Where and How Pollution Will Be Reduced Political Process Creates Loopholes and Exceptions Pollution Charges Marketable Permits Property Rights",
+            "answer": "Incentives to Go Beyond Flexibility about Where and How Pollution Will Be Reduced Political Process Creates Loopholes and Exceptions Pollution Charges If you keep reducing pollution you reduce your charge Reducing pollution by any method is fine If charge applies to all emissions of pollution then no loopholes Marketable Permits If you reduce your pollution you can sell your extra pollution permits Reductions of pollution will happen at firms where it is cheapest to do so, by the least expensive methods If all polluters are required to have permits then there are no loopholes Property Rights The party that has to pay for the pollution has incentive to do so in a cost effect way Reducing pollution by any method is fine If the property rights are clearly defined, then it is not legally possible to avoid cleanup",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63691/index.cnxml"
+          },
+          {
+            "question": "Suppose a city releases 16 million gallons of raw sewage into a nearby lake. shows the total costs of cleaning up the sewage to different levels, together with the total benefits of doing so. (Benefits include environmental, recreational, health, and industrial benefits.) Total Cost (in thousands of dollars) Total Benefits (in thousands of dollars) 16 million gallons Current situation Current situation 12 million gallons 50 800 8 million gallons 150 1300 4 million gallons 500 1650 0 gallons 1200 1900 Using the information in , calculate the marginal costs and marginal benefits of reducing sewage emissions for this city. See Production, Costs and Industry Structure if you need a refresher on how to calculate marginal costs. What is the optimal level of sewage for this city? Why not just pass a law that firms can emit zero sewage? After all, the total benefits of zero emissions exceed the total costs.",
+            "answer": "See the answers in the following table. The marginal cost is calculated as the change in total cost divided by the change in quantity. Total Cost (in thousands of dollars) [marginal cost] Total Benefits (in thousands of dollars) [marginal benefit] 16 million gallons Current situation Current situation 12 million gallons 50 [50] 800 [800] 8 million gallons 150 [100] 1,300 [500] 4 million gallons 500 [350] 1,850 [350] 0 gallons 1,200 [700] 2,000 [150] The “optimal” level of pollution is where the marginal benefits of reducing it are equal to the marginal cost. This is at four million gallons. Marginal analysis tells us if the marginal costs of cleanup are greater than the marginal benefit, society could use those resources more efficiently elsewhere in the economy.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63693/index.cnxml"
+          },
+          {
+            "question": "The state of Colorado requires oil and gas companies who use fracking techniques to return the land to its original condition after the oil and gas extractions. shows the total cost and total benefits (in dollars) of this policy. Land Restored (in acres) Total Cost Total Benefit 0 $0 $0 100 $20 $140 200 $80 $240 300 $160 $320 400 $280 $380 Calculate the marginal cost and the marginal benefit at each quantity (acre) of land restored. See Production, Costs and Industry Structure if you need a refresher on how to calculate marginal costs and benefits. If we apply marginal analysis, what is the optimal amount of land to be restored?",
+            "answer": "See the next table for the answers, which were calculated using the traditional calculation of marginal cost equal to change in total cost divided by change in quantity. Land Restored (in acres) Total Cost [marginal cost] Total Benefit [marginal benefit] 0 $0 $0 100 $20 [0.2] $140 [1.4] 200 $80 [0.6] $240 [1] 300 $160 [0.8] $320 [0.8] 400 $280 [1.2] $480 [0.6] The optimal amount of restored land is 300 acres. Beyond this quantity the marginal costs are greater than the marginal benefits.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63693/index.cnxml"
+          },
+          {
+            "question": "Consider the case of global environmental problems that spill across international borders as a prisoner’s dilemma of the sort studied in Monopolistic Competition and Oligopoly. Say that there are two countries, A and B. Each country can choose whether to protect the environment, at a cost of 10, or not to protect it, at a cost of zero. If one country decides to protect the environment, there is a benefit of 16, but the benefit is divided equally between the two countries. If both countries decide to protect the environment, there is a benefit of 32, which is divided equally between the two countries.In , fill in the costs, benefits, and total payoffs to the countries of the following decisions. Explain why, without some international agreement, they are likely to end up with neither country acting to protect the environment. Country B Protect Not Protect Country A Protect Not Protect",
+            "answer": "Country B Protect Not Protect Country A Protect Both A and B have a cost of 10 and a benefit of 16; each country has net = 6 A has a cost of 10 and a benefit of 8 (net = –2); B has a cost of 0 and a benefit of 8 ( net = 8) Not Protect A has a cost of 0 and a benefit of 8 (net = 8); B has a cost of 10 and a benefit of 8 (net = –2) Both A and B have a zero cost and a zero benefit; each country has net = 0 Country B will reason this way: If A protects the environment, then we will have benefits of 6 if we act to protect the environment, but 8 if we do not, so we will not protect it. If A is not protecting the environment, we will have losses of 2 if we protect, but have zero if we do not protect, so again, we will not protect it. Country A will reason in a similar manner. The result is that both countries choose to not protect, even though they will achieve the largest social benefits—a combined benefit of 12 for the two countries—if they both choose to protect. Environmental treaties can be viewed as a way for countries to try to extricate themselves from this situation.",
+            "options": [],
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63695/index.cnxml"
+          },
+          {
+            "question": "Which term is best described as both numerical tools and some judgments that are difficult to quantify?",
+            "options": [
+              "The long run",
+              "Recall that production",
+              "Perfect competition",
+              "This decision"
+            ],
+            "answer": "This decision",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63887/index.cnxml"
+          },
+          {
+            "question": "Which of the following best describes A conglomerate merger?",
+            "options": [
+              "merger between firms that are involved in totally unrelated business activities",
+              "same financially as you were before",
+              "mathematical expression or equation that shows the cost of producing different levels of output",
+              "amount of additional utility José receives divided by the product's price"
+            ],
+            "answer": "merger between firms that are involved in totally unrelated business activities",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63887/index.cnxml"
+          },
+          {
+            "question": "What is An acquisition?",
+            "options": [
+              "one firm buying another firm",
+              "the part of the fixed costs the farm can’t pay, which is less than the entire fixed costs",
+              "firm that sells all or nearly all of the goods and services in a given market",
+              "measurement that determines whether a business stays operating or not"
+            ],
+            "answer": "one firm buying another firm",
+            "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63887/index.cnxml"
+          }
+        ]
       }
     }
   ],
   "final_exam": {
-    "questions": []
+    "questions": [
+      {
+        "question": "Which of the following best describes Marginal product?",
+        "options": [
+          "additional output a firm obtains by employing more labor in production",
+          "commodity, a perfect substitute, generally sold in 7- or 22-pound bags",
+          "cost on average of producing a given quantity",
+          "additional output of one more worker"
+        ],
+        "answer": "additional output a firm obtains by employing more labor in production",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63678/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes If perfect competition?",
+        "options": [
+          "formula for Coca-Cola, which is not protected under copyright or patent law, but is simply kept secret by the company",
+          "government regulating a firm which sets the price that a firm can charge over a period of time by looking at the firm’s accounting costs and then adding a normal rate of profit",
+          "market where firms have no market power and they simply respond to the market price, monopoly is a market with no competition at all, and firms have a great deal of market power",
+          "that there are many sellers, there is easy entry and exiting of firms, products are identical from one seller to another, and sellers are price takers"
+        ],
+        "answer": "market where firms have no market power and they simply respond to the market price, monopoly is a market with no competition at all, and firms have a great deal of market power",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63911/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as government regulating a firm which sets the price that a firm can charge over a period of time by looking at the firm’s accounting costs and then adding a normal rate of profit?",
+        "options": [
+          "Another issue",
+          "An acquisition",
+          "Cost-plus regulation",
+          "If perfect competition"
+        ],
+        "answer": "Cost-plus regulation",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63889/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as mathematical expression or equation that shows the cost of producing different levels of output?",
+        "options": [
+          "A cost function",
+          "Recall that production",
+          "The short run",
+          "Market structure"
+        ],
+        "answer": "A cost function",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "What is Barriers to entry?",
+        "options": [
+          "legal, technological, or market forces that discourage or prevent potential competitors from entering a market",
+          "period of time during which all factors are variable",
+          "amount of additional utility José receives divided by the product's price",
+          "the firm converting inputs to outputs"
+        ],
+        "answer": "legal, technological, or market forces that discourage or prevent potential competitors from entering a market",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Price cap regulation?",
+        "options": [
+          "government regulating a firm which sets the price that a firm can charge over a period of time by looking at the firm’s accounting costs and then adding a normal rate of profit",
+          "government regulation of a firm where the government sets a price level several years in advance",
+          "multidimensional concept that involves how competitive the industry is",
+          "economic concept regarding efficiency at the social or societal level"
+        ],
+        "answer": "government regulation of a firm where the government sets a price level several years in advance",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63889/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Average cost?",
+        "options": [
+          "costs of the variable inputs (e.g., labor)",
+          "cost on average of producing a given quantity",
+          "period of time during which all factors are variable",
+          "firm that sells all or nearly all of the goods and services in a given market"
+        ],
+        "answer": "cost on average of producing a given quantity",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as identifying symbol or name for a particular good, like Chiquita bananas, Chevrolet cars, or the Nike “swoosh” that appears on shoes and athletic gear?",
+        "options": [
+          "A cost function",
+          "Variable costs",
+          "One famous trade secret",
+          "A trademark"
+        ],
+        "answer": "A trademark",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+      },
+      {
+        "question": "What is If this?",
+        "options": [
+          "cost on average of producing a given quantity",
+          "case, then markets would tend to under produce output because suppliers are not aware of the additional demand from others",
+          "period of time during which at least some factors of production are fixed",
+          "that a rise in income caused her quantity consumed of overnight stays to decline, while a choice like Q would mean that a rise in income caused her quantity of concerts to decline"
+        ],
+        "answer": "case, then markets would tend to under produce output because suppliers are not aware of the additional demand from others",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63689/index.cnxml"
+      },
+      {
+        "question": "What is If average cost?",
+        "options": [
+          "legally guaranteed ownership of an idea, rather than a physical item",
+          "only firm in the market, its demand curve is the same as the market demand curve, which is, unlike that for a perfectly competitive firm, downward-sloping",
+          "cost of the average unit of output produced, marginal cost is the cost of each individual unit produced",
+          "point K on the new budget constraint, straight below the original choice M"
+        ],
+        "answer": "cost of the average unit of output produced, marginal cost is the cost of each individual unit produced",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes One famous trade secret?",
+        "options": [
+          "both numerical tools and some judgments that are difficult to quantify",
+          "amount of additional utility José receives divided by the product's price",
+          "only firm in the market, its demand curve is the same as the market demand curve, which is, unlike that for a perfectly competitive firm, downward-sloping",
+          "formula for Coca-Cola, which is not protected under copyright or patent law, but is simply kept secret by the company"
+        ],
+        "answer": "formula for Coca-Cola, which is not protected under copyright or patent law, but is simply kept secret by the company",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as use of market-oriented tools, which we discussed in the next section?",
+        "options": [
+          "If this",
+          "Production",
+          "Intellectual property",
+          "A different approach"
+        ],
+        "answer": "A different approach",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63690/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as costs of the fixed inputs (e.g., capital)?",
+        "options": [
+          "Allocative efficiency",
+          "Losses",
+          "Fixed costs",
+          "The long run"
+        ],
+        "answer": "Fixed costs",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "What is Intellectual property?",
+        "options": [
+          "the situation where, as the quantity of output goes up, the cost per unit goes down",
+          "legally guaranteed ownership of an idea, rather than a physical item",
+          "residual, what’s left over from revenues after the firm pays all the other costs",
+          "multidimensional concept that involves how competitive the industry is"
+        ],
+        "answer": "legally guaranteed ownership of an idea, rather than a physical item",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63913/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Another issue?",
+        "options": [
+          "black thundercloud that causes businesses to flee",
+          "point K on the new budget constraint, straight below the original choice M",
+          "cost on average of producing a given quantity",
+          "challenge of preserving biodiversity, which includes the full spectrum of animal and plant genetic material"
+        ],
+        "answer": "challenge of preserving biodiversity, which includes the full spectrum of animal and plant genetic material",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63695/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes One example?",
+        "options": [
+          "rent on a factory or a retail space",
+          "enemy.” That slogan could stand as the motto of cartels everywhere",
+          "black thundercloud that causes businesses to flee",
+          "period of time during which all factors are variable"
+        ],
+        "answer": "rent on a factory or a retail space",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as firm that sells all or nearly all of the goods and services in a given market?",
+        "options": [
+          "So the loss",
+          "Recall that production",
+          "Average cost",
+          "A monopoly"
+        ],
+        "answer": "A monopoly",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63942/index.cnxml"
+      },
+      {
+        "question": "What is Variable costs?",
+        "options": [
+          "costs of the variable inputs (e.g., labor)",
+          "additional cost of producing one more unit of output",
+          "case, then markets would tend to under produce output because suppliers are not aware of the additional demand from others",
+          "period of time during which all factors are variable"
+        ],
+        "answer": "costs of the variable inputs (e.g., labor)",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Because the monopolist?",
+        "options": [
+          "legally guaranteed ownership of an idea, rather than a physical item",
+          "only firm in the market, its demand curve is the same as the market demand curve, which is, unlike that for a perfectly competitive firm, downward-sloping",
+          "multidimensional concept that involves how competitive the industry is",
+          "fixed factor of production, while the water that the farmer can add to the land is the key variable cost"
+        ],
+        "answer": "only firm in the market, its demand curve is the same as the market demand curve, which is, unlike that for a perfectly competitive firm, downward-sloping",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63942/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as sum of fixed plus variable costs?",
+        "options": [
+          "A different approach",
+          "Total costs",
+          "Marginal utility per dollar",
+          "If this"
+        ],
+        "answer": "Total costs",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "What is Allocative efficiency?",
+        "options": [
+          "economic concept regarding efficiency at the social or societal level",
+          "additional cost of producing one more unit of output",
+          "use of market-oriented tools, which we discussed in the next section",
+          "producing without waste, so that the choice is on the production possibility frontier"
+        ],
+        "answer": "economic concept regarding efficiency at the social or societal level",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63942/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes The variable costs?",
+        "options": [
+          "legally guaranteed ownership of an idea, rather than a physical item",
+          "only judge of their own utility",
+          "same financially as you were before",
+          "costs of hiring barbers, which in our example is $80 per barber each day"
+        ],
+        "answer": "costs of hiring barbers, which in our example is $80 per barber each day",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as enemy.” That slogan could stand as the motto of cartels everywhere?",
+        "options": [
+          "Fixed costs",
+          "This decision",
+          "Our customers",
+          "Productive efficiency"
+        ],
+        "answer": "Our customers",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63856/index.cnxml"
+      },
+      {
+        "question": "What is The plot of land?",
+        "options": [
+          "fixed factor of production, while the water that the farmer can add to the land is the key variable cost",
+          "that a rise in income caused her quantity consumed of overnight stays to decline, while a choice like Q would mean that a rise in income caused her quantity of concerts to decline",
+          "additional cost of producing one more unit of output",
+          "only judge of their own utility"
+        ],
+        "answer": "fixed factor of production, while the water that the farmer can add to the land is the key variable cost",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Bagged ice?",
+        "options": [
+          "commodity, a perfect substitute, generally sold in 7- or 22-pound bags",
+          "identifying symbol or name for a particular good, like Chiquita bananas, Chevrolet cars, or the Nike “swoosh” that appears on shoes and athletic gear",
+          "difference between revenues and costs",
+          "multidimensional concept that involves how competitive the industry is"
+        ],
+        "answer": "commodity, a perfect substitute, generally sold in 7- or 22-pound bags",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63856/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as additional cost of producing one more unit of output?",
+        "options": [
+          "A different approach",
+          "Marginal cost",
+          "The short run",
+          "The plot of land"
+        ],
+        "answer": "Marginal cost",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63679/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes The long run?",
+        "options": [
+          "period of time during which at least some factors of production are fixed",
+          "period of time when all costs are variable",
+          "economic concept regarding efficiency at the social or societal level",
+          "cost on average of producing a given quantity"
+        ],
+        "answer": "period of time when all costs are variable",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63682/index.cnxml"
+      },
+      {
+        "question": "What is Economies of scale?",
+        "options": [
+          "difference between revenues and costs",
+          "the situation where, as the quantity of output goes up, the cost per unit goes down",
+          "costs of the variable inputs (e.g., labor)",
+          "a number of important decisions that define a firm's behavior"
+        ],
+        "answer": "the situation where, as the quantity of output goes up, the cost per unit goes down",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63682/index.cnxml"
+      },
+      {
+        "question": "Which term is best described as major reason for economies of scale in chemical production, which uses a large quantity of pipes?",
+        "options": [
+          "This pattern",
+          "The plot of land",
+          "Total costs",
+          "Perfect competition"
+        ],
+        "answer": "This pattern",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63682/index.cnxml"
+      },
+      {
+        "question": "Which of the following best describes Each SRAC curve?",
+        "options": [
+          "challenge of preserving biodiversity, which includes the full spectrum of animal and plant genetic material",
+          "additional cost of producing one more unit of output",
+          "cost of the average unit of output produced, marginal cost is the cost of each individual unit produced",
+          "a different level of fixed costs"
+        ],
+        "answer": "a different level of fixed costs",
+        "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/blob/main/modules/m63682/index.cnxml"
+      }
+    ]
   },
   "status": "missing_questions",
   "course_title": "Economics (SS2)"

@@ -58,7 +58,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as sign of respect and humility?",
+            "options": [
+              "The Olu",
+              "This physical gesture",
+              "The state",
+              "Its official name"
+            ],
+            "answer": "This physical gesture",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_architecture"
+          },
+          {
+            "question": "Which of the following best describes Thatching?",
+            "options": [
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "common feature in traditional Igbo architecture it is utilized on fences, gateways, and buildings",
+              "smaller Gong and is about eight inches long",
+              "first-class Oba and he is the supreme head of Ijebu-Igbo"
+            ],
+            "answer": "common feature in traditional Igbo architecture it is utilized on fences, gateways, and buildings",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_architecture"
+          }
+        ]
       }
     },
     {
@@ -113,7 +136,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as Republic of Panama, and it's most famous for the Panama Canal?",
+            "options": [
+              "This physical gesture",
+              "Its official name",
+              "Thatching",
+              "Akwaeke Emezi"
+            ],
+            "answer": "Its official name",
+            "source_url": "https://simple.wikipedia.org/wiki/Panama"
+          },
+          {
+            "question": "Which of the following best describes The Orimolusi?",
+            "options": [
+              "sign of respect and humility",
+              "large Gong, about four feet long",
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "first-class Oba and he is the supreme head of Ijebu-Igbo"
+            ],
+            "answer": "first-class Oba and he is the supreme head of Ijebu-Igbo",
+            "source_url": "https://en.wikipedia.org/wiki/Ijebu_Igbo"
+          },
+          {
+            "question": "What is The state?",
+            "options": [
+              "ancestral homeland of the Ijaw people, who later spread to other areas",
+              "smaller Gong and is about eight inches long",
+              "sign of respect and humility",
+              "Republic of Panama, and it's most famous for the Panama Canal"
+            ],
+            "answer": "ancestral homeland of the Ijaw people, who later spread to other areas",
+            "source_url": "https://simple.wikipedia.org/wiki/Bayelsa_State"
+          }
+        ]
       }
     },
     {
@@ -168,7 +225,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as large Gong, about four feet long?",
+            "options": [
+              "Its official name",
+              "The Olu",
+              "The Ogene",
+              "Thatching"
+            ],
+            "answer": "The Olu",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_music"
+          },
+          {
+            "question": "Which of the following best describes The Ogene?",
+            "options": [
+              "regional power in Africa and a middle power in international affairs",
+              "smaller Gong and is about eight inches long",
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "ancestral homeland of the Ijaw people, who later spread to other areas"
+            ],
+            "answer": "smaller Gong and is about eight inches long",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_music"
+          },
+          {
+            "question": "What is Akwaeke Emezi?",
+            "options": [
+              "first-class Oba and he is the supreme head of Ijebu-Igbo",
+              "large Gong, about four feet long",
+              "Nigerian Igbo and Tamil writer and video artist, best known for their 2018 debut novel Freshwater",
+              "common feature in traditional Igbo architecture it is utilized on fences, gateways, and buildings"
+            ],
+            "answer": "Nigerian Igbo and Tamil writer and video artist, best known for their 2018 debut novel Freshwater",
+            "source_url": "https://simple.wikipedia.org/wiki/Akwaeke_Emezi"
+          },
+          {
+            "question": "Which term is best described as federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located?",
+            "options": [
+              "Nigeria",
+              "This physical gesture",
+              "Thatching",
+              "The state"
+            ],
+            "answer": "Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Nigeria?",
+            "options": [
+              "regional power in Africa and a middle power in international affairs",
+              "multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages, all identifying with a wide variety of cultures",
+              "federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located",
+              "common feature in traditional Igbo architecture it is utilized on fences, gateways, and buildings"
+            ],
+            "answer": "multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages, all identifying with a wide variety of cultures",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria"
+          },
+          {
+            "question": "What is Nigeria?",
+            "options": [
+              "multinational state inhabited by more than 250 ethnic groups speaking 500 distinct languages, all identifying with a wide variety of cultures",
+              "Nigerian Igbo and Tamil writer and video artist, best known for their 2018 debut novel Freshwater",
+              "smaller Gong and is about eight inches long",
+              "regional power in Africa and a middle power in international affairs"
+            ],
+            "answer": "regional power in Africa and a middle power in international affairs",
+            "source_url": "https://en.wikipedia.org/wiki/Nigeria"
+          }
+        ]
       }
     }
   ],

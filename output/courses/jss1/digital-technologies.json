@@ -133,7 +133,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as ability to fully utilize capabilities of computers?",
+            "options": [
+              "An embedded system",
+              "Computer literacy",
+              "Protecting different structures",
+              "This for them"
+            ],
+            "answer": "Computer literacy",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Contributing"
+          },
+          {
+            "question": "Which of the following best describes Text mostly?",
+            "options": [
+              "the content that one posts online",
+              "the security measures that are used to maintain the trust and integrity established by the Root of Trust",
+              "same regardless of the world we apply them in whether they are real, digital worlds",
+              "instructions to follow and ideas to try"
+            ],
+            "answer": "instructions to follow and ideas to try",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Contributing"
+          },
+          {
+            "question": "What is The operating system?",
+            "options": [
+              "essential key to trust",
+              "first thing you see on the screen when you turn on the computer",
+              "sanctuary investigation team which was founded under Google Inc",
+              "channels implemented in hardware on the device, but it may also describe channels established with external devices and resources"
+            ],
+            "answer": "first thing you see on the screen when you turn on the computer",
+            "source_url": "https://en.wikibooks.org/wiki/Computer_Literacy/Operating_system"
+          }
+        ]
       }
     },
     {
@@ -256,7 +290,151 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as part of every aspect of human life?",
+            "options": [
+              "Social media",
+              "Fraud typically",
+              "Protecting different structures",
+              "Information technology"
+            ],
+            "answer": "Information technology",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_for_IT_Professionals"
+          },
+          {
+            "question": "Which of the following best describes The above?",
+            "options": [
+              "form of a cyberattack, developed for political reasons, in order to steal or/and corrupt government or corporate computers and network data",
+              "channels implemented in hardware on the device, but it may also describe channels established with external devices and resources",
+              "excerpt from CompTIA’s Candidate Code of Ethics, a code that it asserts all CompTIA certificate holders must abide by",
+              "same regardless of the world we apply them in whether they are real, digital worlds"
+            ],
+            "answer": "excerpt from CompTIA’s Candidate Code of Ethics, a code that it asserts all CompTIA certificate holders must abide by",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Ethics_for_IT_Professionals"
+          },
+          {
+            "question": "What is Google Project Zero?",
+            "options": [
+              "sanctuary investigation team which was founded under Google Inc",
+              "part of every aspect of human life",
+              "ability to fully utilize capabilities of computers",
+              "first thing you see on the screen when you turn on the computer"
+            ],
+            "answer": "sanctuary investigation team which was founded under Google Inc",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Whistleblowing"
+          },
+          {
+            "question": "Which term is best described as he must take certain precautions when he is out in public?",
+            "options": [
+              "Below",
+              "It all",
+              "Text mostly",
+              "Such fundamental concepts"
+            ],
+            "answer": "It all",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Whistleblowing"
+          },
+          {
+            "question": "Which of the following best describes Fraud typically?",
+            "options": [
+              "crime that does not require much thought to actually commit",
+              "same regardless of the world we apply them in whether they are real, digital worlds",
+              "part of every aspect of human life",
+              "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok"
+            ],
+            "answer": "crime that does not require much thought to actually commit",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cyber-Crimes"
+          },
+          {
+            "question": "What is Cyber Terrorism?",
+            "options": [
+              "form of a cyberattack, developed for political reasons, in order to steal or/and corrupt government or corporate computers and network data",
+              "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok",
+              "channels implemented in hardware on the device, but it may also describe channels established with external devices and resources",
+              "major concern and is related to a major controversial topic of how to address Digital Piracy, a new term popping up with the growth of the internet"
+            ],
+            "answer": "form of a cyberattack, developed for political reasons, in order to steal or/and corrupt government or corporate computers and network data",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Cyber-Crimes"
+          },
+          {
+            "question": "Which term is best described as major concern and is related to a major controversial topic of how to address Digital Piracy, a new term popping up with the growth of the internet?",
+            "options": [
+              "This for them",
+              "Fraud typically",
+              "Text mostly",
+              "Protecting different structures"
+            ],
+            "answer": "This for them",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Digital_Piracy"
+          },
+          {
+            "question": "Which of the following best describes Fair use?",
+            "options": [
+              "excerpt from CompTIA’s Candidate Code of Ethics, a code that it asserts all CompTIA certificate holders must abide by",
+              "same regardless of the world we apply them in whether they are real, digital worlds",
+              "form of a cyberattack, developed for political reasons, in order to steal or/and corrupt government or corporate computers and network data",
+              "means of defense; a lawsuit claiming copyright infringement must be present before the use of a work can be assessed as fair and within legal boundaries"
+            ],
+            "answer": "means of defense; a lawsuit claiming copyright infringement must be present before the use of a work can be assessed as fair and within legal boundaries",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Digital_Piracy"
+          },
+          {
+            "question": "What is Such fundamental concepts?",
+            "options": [
+              "that the information provided can only be seen by certain people, and making sure anyone unauthorized can not view or access the information",
+              "the security measures that are used to maintain the trust and integrity established by the Root of Trust",
+              "Privacy policy created by FTC in USA",
+              "same regardless of the world we apply them in whether they are real, digital worlds"
+            ],
+            "answer": "same regardless of the world we apply them in whether they are real, digital worlds",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Digital_Piracy"
+          },
+          {
+            "question": "Which term is best described as technique for gaining unwanted network access to conduct a cyberattack in cybersecurity?",
+            "options": [
+              "It basically",
+              "An attack vector",
+              "Google Project Zero",
+              "This typically"
+            ],
+            "answer": "An attack vector",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Security_Breach"
+          },
+          {
+            "question": "Which of the following best describes An embedded system?",
+            "options": [
+              "channels implemented in hardware on the device, but it may also describe channels established with external devices and resources",
+              "sanctuary investigation team which was founded under Google Inc",
+              "specially designed computer systems, hardware and software, that perform specific functions within larger electrical or mechanical systems",
+              "first thing you see on the screen when you turn on the computer"
+            ],
+            "answer": "specially designed computer systems, hardware and software, that perform specific functions within larger electrical or mechanical systems",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Types_of_Security"
+          },
+          {
+            "question": "What is This typically?",
+            "options": [
+              "form of a cyberattack, developed for political reasons, in order to steal or/and corrupt government or corporate computers and network data",
+              "channels implemented in hardware on the device, but it may also describe channels established with external devices and resources",
+              "he must take certain precautions when he is out in public",
+              "ability to fully utilize capabilities of computers"
+            ],
+            "answer": "channels implemented in hardware on the device, but it may also describe channels established with external devices and resources",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Types_of_Security"
+          },
+          {
+            "question": "Which term is best described as the security measures that are used to maintain the trust and integrity established by the Root of Trust?",
+            "options": [
+              "Fair use",
+              "Social networking sites which",
+              "Social media",
+              "Chain of Trust"
+            ],
+            "answer": "Chain of Trust",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Types_of_Security"
+          }
+        ]
       }
     },
     {
@@ -380,7 +558,96 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as synopsis of the subjects that will be explored in relation to privacy in information technology?",
+            "options": [
+              "The above",
+              "The content that follows",
+              "This for them",
+              "Google Project Zero"
+            ],
+            "answer": "The content that follows",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Introduction"
+          },
+          {
+            "question": "Which of the following best describes Below?",
+            "options": [
+              "Privacy policy created by FTC in USA",
+              "excerpt from CompTIA’s Candidate Code of Ethics, a code that it asserts all CompTIA certificate holders must abide by",
+              "sanctuary investigation team which was founded under Google Inc",
+              "technique for gaining unwanted network access to conduct a cyberattack in cybersecurity"
+            ],
+            "answer": "Privacy policy created by FTC in USA",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_Policies_and_Principles"
+          },
+          {
+            "question": "What is Social media?",
+            "options": [
+              "synopsis of the subjects that will be explored in relation to privacy in information technology",
+              "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok",
+              "the content that one posts online",
+              "he must take certain precautions when he is out in public"
+            ],
+            "answer": "the content that one posts online",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Social_Networking_sites"
+          },
+          {
+            "question": "Which term is best described as medium via which a person can create relationships, communities, followers etc?",
+            "options": [
+              "Below",
+              "Fair use",
+              "Whereas social networking site",
+              "This typically"
+            ],
+            "answer": "Whereas social networking site",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Social_Networking_sites"
+          },
+          {
+            "question": "Which of the following best describes Social networking sites which?",
+            "options": [
+              "ability to fully utilize capabilities of computers",
+              "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok",
+              "technique for gaining unwanted network access to conduct a cyberattack in cybersecurity",
+              "synopsis of the subjects that will be explored in relation to privacy in information technology"
+            ],
+            "answer": "most popular today are Facebook, Messenger ,Instagram, Snapchat ,Twitter, Whatsapp and TikTok",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Social_Networking_sites"
+          },
+          {
+            "question": "What is Below?",
+            "options": [
+              "relevant laws related to social networking: 1",
+              "essential key to trust",
+              "crime that does not require much thought to actually commit",
+              "excerpt from CompTIA’s Candidate Code of Ethics, a code that it asserts all CompTIA certificate holders must abide by"
+            ],
+            "answer": "relevant laws related to social networking: 1",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Social_Networking_sites"
+          },
+          {
+            "question": "Which term is best described as essential key to trust?",
+            "options": [
+              "Such fundamental concepts",
+              "Information technology",
+              "Protecting different structures",
+              "Social networking sites which"
+            ],
+            "answer": "Protecting different structures",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Health_Care"
+          },
+          {
+            "question": "Which of the following best describes It basically?",
+            "options": [
+              "first thing you see on the screen when you turn on the computer",
+              "excerpt from CompTIA’s Candidate Code of Ethics, a code that it asserts all CompTIA certificate holders must abide by",
+              "that the information provided can only be seen by certain people, and making sure anyone unauthorized can not view or access the information",
+              "technique for gaining unwanted network access to conduct a cyberattack in cybersecurity"
+            ],
+            "answer": "that the information provided can only be seen by certain people, and making sure anyone unauthorized can not view or access the information",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_and_Data_Protection"
+          }
+        ]
       }
     }
   ],

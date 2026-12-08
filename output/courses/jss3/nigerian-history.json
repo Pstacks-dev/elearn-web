@@ -91,7 +91,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as severe and long-standing issue?",
+            "options": [
+              "Badagry",
+              "The House of Representatives",
+              "The Kito scheme often",
+              "Corruption in Nigeria"
+            ],
+            "answer": "Corruption in Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Corruption_in_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Corruption?",
+            "options": [
+              "coastal town, historical city and also a Local Government Area in Lagos State",
+              "anti-social attitude awarding improper privileges contrary to legal and moral norms and impairs the authorities' capacity to secure the welfare of all citizens",
+              "significant transnational crime, which is seen as similar to a modern day slave trade",
+              "African nation that mainly produces and exports oil and gas as well as other petroleum products to the United States of America"
+            ],
+            "answer": "anti-social attitude awarding improper privileges contrary to legal and moral norms and impairs the authorities' capacity to secure the welfare of all citizens",
+            "source_url": "https://en.wikipedia.org/wiki/Corruption_in_Nigeria"
+          },
+          {
+            "question": "What is Human trafficking?",
+            "options": [
+              "severe and long-standing issue",
+              "fastest-growing form of slavery",
+              "360 members, each representing a federal constituency",
+              "significant transnational crime, which is seen as similar to a modern day slave trade"
+            ],
+            "answer": "fastest-growing form of slavery",
+            "source_url": "https://en.wikipedia.org/wiki/Slavery_in_Nigeria"
+          },
+          {
+            "question": "Which term is best described as significant transnational crime, which is seen as similar to a modern day slave trade?",
+            "options": [
+              "Corruption in Nigeria",
+              "The Kito scheme often",
+              "The House of Representatives",
+              "Human trafficking"
+            ],
+            "answer": "Human trafficking",
+            "source_url": "https://en.wikipedia.org/wiki/Slavery_in_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes The Senate?",
+            "options": [
+              "significant transnational crime, which is seen as similar to a modern day slave trade",
+              "severe and long-standing issue",
+              "head of state and head of the executive of Nigeria",
+              "three members from each Nigerian state and one member from the Federal Capital Territory, Abuja"
+            ],
+            "answer": "three members from each Nigerian state and one member from the Federal Capital Territory, Abuja",
+            "source_url": "https://en.wikipedia.org/wiki/House_of_Representatives_(Nigeria)"
+          },
+          {
+            "question": "What is The House of Representatives?",
+            "options": [
+              "head of state and head of the executive of Nigeria",
+              "African nation that mainly produces and exports oil and gas as well as other petroleum products to the United States of America",
+              "360 members, each representing a federal constituency",
+              "fastest-growing form of slavery"
+            ],
+            "answer": "360 members, each representing a federal constituency",
+            "source_url": "https://en.wikipedia.org/wiki/House_of_Representatives_(Nigeria)"
+          },
+          {
+            "question": "Which term is best described as coastal town, historical city and also a Local Government Area in Lagos State?",
+            "options": [
+              "Human trafficking",
+              "Badagry",
+              "The President of Nigeria",
+              "Corruption"
+            ],
+            "answer": "Badagry",
+            "source_url": "https://simple.wikipedia.org/wiki/Badagry"
+          }
+        ]
       }
     },
     {
@@ -179,7 +257,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as head of state and head of the executive of Nigeria?",
+            "options": [
+              "Human trafficking",
+              "The Kito scheme often",
+              "Nigeria",
+              "The President of Nigeria"
+            ],
+            "answer": "The President of Nigeria",
+            "source_url": "https://simple.wikipedia.org/wiki/President_of_Nigeria"
+          }
+        ]
       }
     },
     {
@@ -267,7 +357,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as extortion, outing, and physical harm?",
+            "options": [
+              "Badagry",
+              "The House of Representatives",
+              "The Kito scheme often",
+              "The President of Nigeria"
+            ],
+            "answer": "The Kito scheme often",
+            "source_url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Nigeria"
+          },
+          {
+            "question": "Which of the following best describes Nigeria?",
+            "options": [
+              "African nation that mainly produces and exports oil and gas as well as other petroleum products to the United States of America",
+              "anti-social attitude awarding improper privileges contrary to legal and moral norms and impairs the authorities' capacity to secure the welfare of all citizens",
+              "360 members, each representing a federal constituency",
+              "three members from each Nigerian state and one member from the Federal Capital Territory, Abuja"
+            ],
+            "answer": "African nation that mainly produces and exports oil and gas as well as other petroleum products to the United States of America",
+            "source_url": "https://simple.wikipedia.org/wiki/Petroleum_industry_in_Nigeria"
+          }
+        ]
       }
     }
   ],

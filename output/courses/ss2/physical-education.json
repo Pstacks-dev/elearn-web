@@ -113,7 +113,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as study of the teaching and learning of chemistry?",
+            "options": [
+              "Luc Collard",
+              "Chemistry education",
+              "The University Court",
+              "DePaul University"
+            ],
+            "answer": "Chemistry education",
+            "source_url": "https://simple.wikipedia.org/wiki/Chemistry_education"
+          },
+          {
+            "question": "Which of the following best describes Korea University?",
+            "options": [
+              "a wide array of religious, ethnic, and geographic backgrounds, including over 118 foreign countries",
+              "private university in Seoul, South Korea",
+              "main hub and one of the 5 institutions to be granted the DIC project in the first round",
+              "collegiate research central university located in Delhi, India"
+            ],
+            "answer": "private university in Seoul, South Korea",
+            "source_url": "https://simple.wikipedia.org/wiki/Korea_University"
+          },
+          {
+            "question": "What is All 49 instructors?",
+            "options": [
+              "study of the teaching and learning of chemistry",
+              "eating most food groups in every meal",
+              "member of one of the four committees",
+              "a wide array of religious, ethnic, and geographic backgrounds, including over 118 foreign countries"
+            ],
+            "answer": "member of one of the four committees",
+            "source_url": "https://en.wikipedia.org/wiki/Department_of_Physical_Education"
+          },
+          {
+            "question": "Which term is best described as 19 lesson course in the basics of health and wellness?",
+            "options": [
+              "A well-rounded diet",
+              "Indian physical culture",
+              "This course",
+              "The first floor"
+            ],
+            "answer": "This course",
+            "source_url": "https://en.wikipedia.org/wiki/Department_of_Physical_Education"
+          },
+          {
+            "question": "Which of the following best describes A well-rounded diet?",
+            "options": [
+              "open colonnade with Corinthian columns surrounding the (empty) sarcophagus",
+              "College of Computing and Digital Media",
+              "main hub and one of the 5 institutions to be granted the DIC project in the first round",
+              "eating most food groups in every meal"
+            ],
+            "answer": "eating most food groups in every meal",
+            "source_url": "https://simple.wikipedia.org/wiki/Healthy_lifestyle"
+          }
+        ]
       }
     },
     {
@@ -223,7 +279,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as collegiate research central university located in Delhi, India?",
+            "options": [
+              "Wentworth Woodhouse",
+              "The ground floor",
+              "The University of Delhi",
+              "Indian physical culture"
+            ],
+            "answer": "The University of Delhi",
+            "source_url": "https://en.wikipedia.org/wiki/Delhi_University"
+          },
+          {
+            "question": "Which of the following best describes The University Court?",
+            "options": [
+              "highest academic body of the university and is responsible for the maintenance of standards of instruction, education, and examination within the university",
+              "supreme authority of the university and has the power to review the acts of the Executive Council and the Academic Council",
+              "French academic and researcher in the field of Physical education, Sports science, and Motor praxeology",
+              "only university in China with the Category I discipline of sport science (a national key discipline)"
+            ],
+            "answer": "supreme authority of the university and has the power to review the acts of the Executive Council and the Academic Council",
+            "source_url": "https://en.wikipedia.org/wiki/Delhi_University"
+          },
+          {
+            "question": "What is The Executive Council?",
+            "options": [
+              "highest executive body of the university",
+              "enclosed hall containing a statue of the former prime minister by Joseph Nollekens, plus busts of his eight closest friends",
+              "study of the teaching and learning of chemistry",
+              "French academic and researcher in the field of Physical education, Sports science, and Motor praxeology"
+            ],
+            "answer": "highest executive body of the university",
+            "source_url": "https://en.wikipedia.org/wiki/Delhi_University"
+          },
+          {
+            "question": "Which term is best described as highest academic body of the university and is responsible for the maintenance of standards of instruction, education, and examination within the university?",
+            "options": [
+              "The Academic Council",
+              "Korea University",
+              "The grand East Front",
+              "Indian physical culture"
+            ],
+            "answer": "The Academic Council",
+            "source_url": "https://en.wikipedia.org/wiki/Delhi_University"
+          },
+          {
+            "question": "Which of the following best describes The University of Delhi?",
+            "options": [
+              "supreme authority of the university and has the power to review the acts of the Executive Council and the Academic Council",
+              "study of the teaching and learning of chemistry",
+              "main hub and one of the 5 institutions to be granted the DIC project in the first round",
+              "open colonnade with Corinthian columns surrounding the (empty) sarcophagus"
+            ],
+            "answer": "main hub and one of the 5 institutions to be granted the DIC project in the first round",
+            "source_url": "https://en.wikipedia.org/wiki/Delhi_University"
+          },
+          {
+            "question": "What is Wentworth Woodhouse?",
+            "options": [
+              "Grade I listed country house in the village of Wentworth, in the Metropolitan Borough of Rotherham in South Yorkshire, England",
+              "private Catholic research university in Chicago, Illinois, United States",
+              "only university in China with the Category I discipline of sport science (a national key discipline)",
+              "supreme authority of the university and has the power to review the acts of the Executive Council and the Academic Council"
+            ],
+            "answer": "Grade I listed country house in the village of Wentworth, in the Metropolitan Borough of Rotherham in South Yorkshire, England",
+            "source_url": "https://en.wikipedia.org/wiki/Wentworth_Woodhouse"
+          },
+          {
+            "question": "Which term is best described as more often illustrated?",
+            "options": [
+              "DePaul University",
+              "Korea University",
+              "The grand East Front",
+              "The University of Delhi"
+            ],
+            "answer": "The grand East Front",
+            "source_url": "https://en.wikipedia.org/wiki/Wentworth_Woodhouse"
+          },
+          {
+            "question": "Which of the following best describes The ground floor?",
+            "options": [
+              "member of one of the four committees",
+              "collegiate research central university located in Delhi, India",
+              "French academic and researcher in the field of Physical education, Sports science, and Motor praxeology",
+              "enclosed hall containing a statue of the former prime minister by Joseph Nollekens, plus busts of his eight closest friends"
+            ],
+            "answer": "enclosed hall containing a statue of the former prime minister by Joseph Nollekens, plus busts of his eight closest friends",
+            "source_url": "https://en.wikipedia.org/wiki/Wentworth_Woodhouse"
+          },
+          {
+            "question": "What is The first floor?",
+            "options": [
+              "highest executive body of the university",
+              "private university in Seoul, South Korea",
+              "open colonnade with Corinthian columns surrounding the (empty) sarcophagus",
+              "a wide array of religious, ethnic, and geographic backgrounds, including over 118 foreign countries"
+            ],
+            "answer": "open colonnade with Corinthian columns surrounding the (empty) sarcophagus",
+            "source_url": "https://en.wikipedia.org/wiki/Wentworth_Woodhouse"
+          },
+          {
+            "question": "Which term is best described as private Catholic research university in Chicago, Illinois, United States?",
+            "options": [
+              "Luc Collard",
+              "The first floor",
+              "The grand East Front",
+              "DePaul University"
+            ],
+            "answer": "DePaul University",
+            "source_url": "https://en.wikipedia.org/wiki/DePaul_University"
+          },
+          {
+            "question": "Which of the following best describes The student body?",
+            "options": [
+              "a wide array of religious, ethnic, and geographic backgrounds, including over 118 foreign countries",
+              "Grade I listed country house in the village of Wentworth, in the Metropolitan Borough of Rotherham in South Yorkshire, England",
+              "eating most food groups in every meal",
+              "supreme authority of the university and has the power to review the acts of the Executive Council and the Academic Council"
+            ],
+            "answer": "a wide array of religious, ethnic, and geographic backgrounds, including over 118 foreign countries",
+            "source_url": "https://en.wikipedia.org/wiki/DePaul_University"
+          },
+          {
+            "question": "What is Cater-corner across the street?",
+            "options": [
+              "eating most food groups in every meal",
+              "collegiate research central university located in Delhi, India",
+              "supreme authority of the university and has the power to review the acts of the Executive Council and the Academic Council",
+              "College of Computing and Digital Media"
+            ],
+            "answer": "College of Computing and Digital Media",
+            "source_url": "https://en.wikipedia.org/wiki/DePaul_University"
+          }
+        ]
       }
     },
     {
@@ -333,7 +522,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as French academic and researcher in the field of Physical education, Sports science, and Motor praxeology?",
+            "options": [
+              "DePaul University",
+              "Luc Collard",
+              "All 49 instructors",
+              "Indian physical culture"
+            ],
+            "answer": "Luc Collard",
+            "source_url": "https://simple.wikipedia.org/wiki/Luc_Collard"
+          },
+          {
+            "question": "Which of the following best describes Indian physical culture?",
+            "options": [
+              "main hub and one of the 5 institutions to be granted the DIC project in the first round",
+              "form of physical culture originating in ancient Indian society",
+              "Grade I listed country house in the village of Wentworth, in the Metropolitan Borough of Rotherham in South Yorkshire, England",
+              "a wide array of religious, ethnic, and geographic backgrounds, including over 118 foreign countries"
+            ],
+            "answer": "form of physical culture originating in ancient Indian society",
+            "source_url": "https://en.wikipedia.org/wiki/Indian_physical_culture"
+          },
+          {
+            "question": "What is Beijing Sport University?",
+            "options": [
+              "only university in China with the Category I discipline of sport science (a national key discipline)",
+              "open colonnade with Corinthian columns surrounding the (empty) sarcophagus",
+              "highest academic body of the university and is responsible for the maintenance of standards of instruction, education, and examination within the university",
+              "highest executive body of the university"
+            ],
+            "answer": "only university in China with the Category I discipline of sport science (a national key discipline)",
+            "source_url": "https://en.wikipedia.org/wiki/Beijing_Sport_University"
+          }
+        ]
       }
     }
   ],

@@ -124,7 +124,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as figured bass ### Words and music 1?",
+            "options": [
+              "Currently this",
+              "The bass clef",
+              "Asymmetric meters",
+              "The basso"
+            ],
+            "answer": "The basso",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Baroque_Period"
+          },
+          {
+            "question": "Which of the following best describes Minuet?",
+            "options": [
+              "F-clef, so the line between the two dots is the note F",
+              "type of compound meter where beats are divided into duples and triples",
+              "typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions",
+              "social dance of French origin for two persons 2"
+            ],
+            "answer": "social dance of French origin for two persons 2",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Classical_Period"
+          },
+          {
+            "question": "What is The mass ordinary?",
+            "options": [
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "conversation (call and response) between the piano and the orchestra",
+              "five prayers set to music as five different movements",
+              "Baroque Opera \"Dido and Aeneas\""
+            ],
+            "answer": "five prayers set to music as five different movements",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Medieval_Period"
+          },
+          {
+            "question": "Which term is best described as dance in the form of A BB AA?",
+            "options": [
+              "Renaissance",
+              "Theory of affection",
+              "Sometimes there",
+              "The ballata"
+            ],
+            "answer": "The ballata",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Medieval_Period"
+          },
+          {
+            "question": "Which of the following best describes Progressive tonality?",
+            "options": [
+              "name given to the compositional practice whereby a piece of music does not finish in the key in which it began, but instead 'progresses' to an ending in a different key",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale"
+            ],
+            "answer": "name given to the compositional practice whereby a piece of music does not finish in the key in which it began, but instead 'progresses' to an ending in a different key",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_History/Romantic_Period"
+          },
+          {
+            "question": "What is Currently this?",
+            "options": [
+              "Baroque Opera \"Dido and Aeneas\"",
+              "five prayers set to music as five different movements",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "stresses on notes or words in passages of text or music"
+            ],
+            "answer": "Baroque Opera \"Dido and Aeneas\"",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_Theory/Introduction"
+          },
+          {
+            "question": "Which term is best described as typically baroque characteristic as musical theorists of the time believed different keys could conjure different emotions?",
+            "options": [
+              "Theory of affection",
+              "The minor scale",
+              "A musical scale",
+              "Sometimes there"
+            ],
+            "answer": "Theory of affection",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_Theory/Introduction"
+          }
+        ]
       }
     },
     {
@@ -245,7 +323,30 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as stresses on notes or words in passages of text or music?",
+            "options": [
+              "Metre",
+              "The Listening Paper",
+              "The minor scale",
+              "Progressive tonality"
+            ],
+            "answer": "Metre",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Music_Theory/Meter"
+          },
+          {
+            "question": "Which of the following best describes Sometimes there?",
+            "options": [
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "conversation (call and response) between the piano and the orchestra",
+              "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively",
+              "dance in the form of A BB AA"
+            ],
+            "answer": "conversation (call and response) between the piano and the orchestra",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Prescribed_Works-2014/Texture"
+          }
+        ]
       }
     },
     {
@@ -366,7 +467,107 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as study of music from different areas and times?",
+            "options": [
+              "The ballata",
+              "A musical scale",
+              "The major pentatonic",
+              "Ethnomusicology"
+            ],
+            "answer": "Ethnomusicology",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Exam/Investigation"
+          },
+          {
+            "question": "Which of the following best describes The Listening Paper?",
+            "options": [
+              "stresses on notes or words in passages of text or music",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively"
+            ],
+            "answer": "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Music/Exam/Listening_Paper"
+          },
+          {
+            "question": "What is The bass clef?",
+            "options": [
+              "down-beat and the arsis is the up-beat",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+              "F-clef, so the line between the two dots is the note F",
+              "Baroque Opera \"Dido and Aeneas\""
+            ],
+            "answer": "F-clef, so the line between the two dots is the note F",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/How_to_read_Music"
+          },
+          {
+            "question": "Which term is best described as down-beat and the arsis is the up-beat?",
+            "options": [
+              "The basso",
+              "Renaissance",
+              "The Listening Paper",
+              "Traditionally the thesis"
+            ],
+            "answer": "Traditionally the thesis",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Rhythm"
+          },
+          {
+            "question": "Which of the following best describes Asymmetric meters?",
+            "options": [
+              "stresses on notes or words in passages of text or music",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+              "dance in the form of A BB AA",
+              "type of compound meter where beats are divided into duples and triples"
+            ],
+            "answer": "type of compound meter where beats are divided into duples and triples",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Rhythm"
+          },
+          {
+            "question": "What is A musical scale?",
+            "options": [
+              "name given to the compositional practice whereby a piece of music does not finish in the key in which it began, but instead 'progresses' to an ending in a different key",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "type of compound meter where beats are divided into duples and triples",
+              "study of music from different areas and times"
+            ],
+            "answer": "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          },
+          {
+            "question": "Which term is best described as French word for \"rebirth\"?",
+            "options": [
+              "Renaissance",
+              "Asymmetric meters",
+              "Progressive tonality",
+              "The minor scale"
+            ],
+            "answer": "Renaissance",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          },
+          {
+            "question": "Which of the following best describes The minor scale?",
+            "options": [
+              "social dance of French origin for two persons 2",
+              "down-beat and the arsis is the up-beat",
+              "study of music from different areas and times",
+              "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale"
+            ],
+            "answer": "sixth mode of the major scale; that is, the minor scale starts on the 6th note of the relative major scale",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          },
+          {
+            "question": "What is The major pentatonic?",
+            "options": [
+              "same as the major scale with the 4 and 7 notes removed, while the minor pentatonic has the 2 and 6 notes removed, that is, the minor pentatonic is relative to the major pentatonic",
+              "set of notes, usually not arbitrary, of which most notes in a piece of music might be chosen",
+              "name given to the compositional practice whereby a piece of music does not finish in the key in which it began, but instead 'progresses' to an ending in a different key",
+              "4 questions for Standard Level candidates and 5 questions Higher Level candidates, to be answered in 2 hours and 2 hours 30 minutes respectively"
+            ],
+            "answer": "same as the major scale with the 4 and 7 notes removed, while the minor pentatonic has the 2 and 6 notes removed, that is, the minor pentatonic is relative to the major pentatonic",
+            "source_url": "https://en.wikibooks.org/wiki/Music_Theory/Scales_and_Intervals"
+          }
+        ]
       }
     }
   ],

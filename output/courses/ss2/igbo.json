@@ -58,7 +58,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as the centre building for receiving visitors within an Igbo leader's or man's homestead?",
+            "options": [
+              "Yam",
+              "Eze",
+              "Igbo art",
+              "Obi usually"
+            ],
+            "answer": "Obi usually",
+            "source_url": "https://en.wikipedia.org/wiki/Eze"
+          },
+          {
+            "question": "Which of the following best describes Igbo cuisine?",
+            "options": [
+              "staple food for the Igbos and is eaten boiled or pounded with soups",
+              "various foods of the Igbo people of southeastern Nigeria",
+              "example of the stereotype of enslaved Igbo people in the Americas",
+              "contemporary musical genre that combines highlife and Igbo traditional music"
+            ],
+            "answer": "various foods of the Igbo people of southeastern Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_cuisine"
+          },
+          {
+            "question": "What is Yam?",
+            "options": [
+              "contemporary musical genre that combines highlife and Igbo traditional music",
+              "the centre building for receiving visitors within an Igbo leader's or man's homestead",
+              "example of the stereotype of enslaved Igbo people in the Americas",
+              "staple food for the Igbos and is eaten boiled or pounded with soups"
+            ],
+            "answer": "staple food for the Igbos and is eaten boiled or pounded with soups",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_cuisine"
+          }
+        ]
       }
     },
     {
@@ -113,7 +147,19 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as example of the stereotype of enslaved Igbo people in the Americas?",
+            "options": [
+              "Igbo highlife",
+              "Igbo art",
+              "The poem",
+              "Igbo people in Jamaica"
+            ],
+            "answer": "The poem",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_people_in_Jamaica"
+          }
+        ]
       }
     },
     {
@@ -168,7 +214,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as various customs and rituals that formalize the union between a man and a woman, emphasizing family involvement, cultural heritage, and communal celebration part of the Igbo culture?",
+            "options": [
+              "Igbo highlife",
+              "The poem",
+              "This multi-step process",
+              "Igbo literature"
+            ],
+            "answer": "This multi-step process",
+            "source_url": "https://en.wikipedia.org/wiki/Traditional_marriage_in_Igbo_culture"
+          },
+          {
+            "question": "Which of the following best describes Igbo highlife?",
+            "options": [
+              "example of the stereotype of enslaved Igbo people in the Americas",
+              "Nigerian secondary teacher who wrote Okpa Aku Eri Eri in 1981",
+              "contemporary musical genre that combines highlife and Igbo traditional music",
+              "staple food for the Igbos and is eaten boiled or pounded with soups"
+            ],
+            "answer": "contemporary musical genre that combines highlife and Igbo traditional music",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_highlife"
+          },
+          {
+            "question": "What is Ude Odilora?",
+            "options": [
+              "Nigerian secondary teacher who wrote Okpa Aku Eri Eri in 1981",
+              "example of the stereotype of enslaved Igbo people in the Americas",
+              "the centre building for receiving visitors within an Igbo leader's or man's homestead",
+              "contemporary musical genre that combines highlife and Igbo traditional music"
+            ],
+            "answer": "Nigerian secondary teacher who wrote Okpa Aku Eri Eri in 1981",
+            "source_url": "https://en.wikipedia.org/wiki/Igbo_literature"
+          }
+        ]
       }
     }
   ],

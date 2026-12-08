@@ -172,7 +172,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as legally recognized organizational entity designed to provide goods or services?",
+            "options": [
+              "Business and Management",
+              "FRS 105",
+              "A business",
+              "Another option they have"
+            ],
+            "answer": "A business",
+            "source_url": "https://en.wikiversity.org/wiki/Business"
+          },
+          {
+            "question": "Which of the following best describes B2B?",
+            "options": [
+              "rigorous and critical study of the ways in which individuals and groups interact in a dynamic business environment",
+              "legally recognized organizational entity designed to provide goods or services",
+              "activities that run from \"huge transactions\" to the more general \"doing big things\"",
+              "specific challenges at different stages"
+            ],
+            "answer": "specific challenges at different stages",
+            "source_url": "https://en.wikipedia.org/wiki/Business-to-business"
+          },
+          {
+            "question": "What is A business jet?",
+            "options": [
+              "twin-turbojet aircraft, but some are tri-jet (such as Falcon 50), or four-engine (like the Jetstar)",
+              "essential element in understanding how society is organised",
+              "aircraft designed and built for transporting a small group of passengers, between four and twenty people",
+              "same as per the application screen for Importing Resource Pool Master Data"
+            ],
+            "answer": "aircraft designed and built for transporting a small group of passengers, between four and twenty people",
+            "source_url": "https://simple.wikipedia.org/wiki/Business_jet"
+          },
+          {
+            "question": "Which term is best described as twin-turbojet aircraft, but some are tri-jet (such as Falcon 50), or four-engine (like the Jetstar)?",
+            "options": [
+              "Generally it",
+              "A business school",
+              "Analysing these relationships",
+              "Another option they have"
+            ],
+            "answer": "Generally it",
+            "source_url": "https://simple.wikipedia.org/wiki/Business_jet"
+          }
+        ]
       }
     },
     {
@@ -310,7 +355,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as large-scale and corporate-controlled business activities?",
+            "options": [
+              "Big business",
+              "Presented",
+              "B2B",
+              "A business jet"
+            ],
+            "answer": "Big business",
+            "source_url": "https://simple.wikipedia.org/wiki/Big_business"
+          },
+          {
+            "question": "Which of the following best describes The term big business?",
+            "options": [
+              "rigorous and critical study of the ways in which individuals and groups interact in a dynamic business environment",
+              "essential element in understanding how society is organised",
+              "activities that run from \"huge transactions\" to the more general \"doing big things\"",
+              "large-scale and corporate-controlled business activities"
+            ],
+            "answer": "activities that run from \"huge transactions\" to the more general \"doing big things\"",
+            "source_url": "https://simple.wikipedia.org/wiki/Big_business"
+          },
+          {
+            "question": "What is FRS 105?",
+            "options": [
+              "large-scale and corporate-controlled business activities",
+              "same as per the application screen for Importing Resource Pool Master Data",
+              "Financial Reporting Standard applicable to the Micro-entities Regime",
+              "intrusion detection system"
+            ],
+            "answer": "Financial Reporting Standard applicable to the Micro-entities Regime",
+            "source_url": "https://en.wikipedia.org/wiki/Small_business"
+          },
+          {
+            "question": "Which term is best described as intrusion detection system?",
+            "options": [
+              "The MBA",
+              "B2B",
+              "Another option they have",
+              "Generally it"
+            ],
+            "answer": "Another option they have",
+            "source_url": "https://en.wikipedia.org/wiki/Electronic_business"
+          }
+        ]
       }
     },
     {
@@ -440,7 +530,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as same as per the application screen for Importing Resource Pool Master Data?",
+            "options": [
+              "A business jet",
+              "The columns",
+              "The MBA",
+              "Generally it"
+            ],
+            "answer": "The columns",
+            "source_url": "https://en.wikibooks.org/wiki/RCA_Open_Source_Application:_ROSA_Manual/Unit_5_-_Populating_Your_Own_RCA_Database/Step_3/Importing_of_Resource_Pool_%26_Business_Process_Master_Data_from_a_source_file"
+          },
+          {
+            "question": "Which of the following best describes Analysing these relationships?",
+            "options": [
+              "essential element in understanding how society is organised",
+              "terminal degree and a professional degree",
+              "same as per the application screen for Importing Resource Pool Master Data",
+              "twin-turbojet aircraft, but some are tri-jet (such as Falcon 50), or four-engine (like the Jetstar)"
+            ],
+            "answer": "essential element in understanding how society is organised",
+            "source_url": "https://en.wikiversity.org/wiki/Government-Business_Relations"
+          },
+          {
+            "question": "What is The MBA?",
+            "options": [
+              "large-scale and corporate-controlled business activities",
+              "same as per the application screen for Importing Resource Pool Master Data",
+              "terminal degree and a professional degree",
+              "twin-turbojet aircraft, but some are tri-jet (such as Falcon 50), or four-engine (like the Jetstar)"
+            ],
+            "answer": "terminal degree and a professional degree",
+            "source_url": "https://simple.wikipedia.org/wiki/Master_of_Business_Administration"
+          },
+          {
+            "question": "Which term is best described as rigorous and critical study of the ways in which individuals and groups interact in a dynamic business environment?",
+            "options": [
+              "The MBA",
+              "Analysing these relationships",
+              "Business and Management",
+              "The term big business"
+            ],
+            "answer": "Business and Management",
+            "source_url": "https://en.wikibooks.org/wiki/IB_Business_Management"
+          },
+          {
+            "question": "Which of the following best describes A business school?",
+            "options": [
+              "university-level school that offers degrees in a variety of business-related subjects",
+              "same as per the application screen for Importing Resource Pool Master Data",
+              "aircraft designed and built for transporting a small group of passengers, between four and twenty people",
+              "large-scale and corporate-controlled business activities"
+            ],
+            "answer": "university-level school that offers degrees in a variety of business-related subjects",
+            "source_url": "https://simple.wikipedia.org/wiki/Business_school"
+          },
+          {
+            "question": "What is Presented?",
+            "options": [
+              "critical requirements for each piece of the engine",
+              "activities that run from \"huge transactions\" to the more general \"doing big things\"",
+              "specific challenges at different stages",
+              "university-level school that offers degrees in a variety of business-related subjects"
+            ],
+            "answer": "critical requirements for each piece of the engine",
+            "source_url": "https://en.wikiversity.org/wiki/Business_process_management/Charter_for_the_bpm_engine"
+          }
+        ]
       }
     }
   ],

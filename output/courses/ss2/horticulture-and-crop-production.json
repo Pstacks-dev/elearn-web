@@ -124,7 +124,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as excellent source of organic matter to add to your garden or potted plants?",
+            "options": [
+              "Corydalis ochroleuca",
+              "Cornus mas",
+              "Compost",
+              "Cotinus coggygria"
+            ],
+            "answer": "Compost",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Compost_Introduction"
+          },
+          {
+            "question": "Which of the following best describes Horseweed?",
+            "options": [
+              "common weed of fields, meadows, wastes, and gardens throughout its native range, colonizing areas where perennials are not established",
+              "pruning technique used for creating informal hedges out of trees and/or shrubs",
+              "globose pink to red amalgamate of drupes containing several 1-2 seeded stones, 2–3 cm diameter, and resembling a pom-pom",
+              "cluster of three to eight 10–15 mm diameter drupes which ripen to a bright red in the fall; they are eaten by birds which distribute the seeds"
+            ],
+            "answer": "common weed of fields, meadows, wastes, and gardens throughout its native range, colonizing areas where perennials are not established",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Conyza_canadensis"
+          },
+          {
+            "question": "What is Coppicing?",
+            "options": [
+              "dry capsule 10–12 mm long, containing two glossy black seeds",
+              "pruning technique used for creating informal hedges out of trees and/or shrubs",
+              "oblong red drupe 2 cm long and 1.5 cm in diameter, containing a single seed",
+              "cluster of three to eight 10–15 mm diameter drupes which ripen to a bright red in the fall; they are eaten by birds which distribute the seeds"
+            ],
+            "answer": "pruning technique used for creating informal hedges out of trees and/or shrubs",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Coppicing_for_Weed_Control"
+          }
+        ]
       }
     },
     {
@@ -245,7 +279,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as cluster of three to eight 10–15 mm diameter drupes which ripen to a bright red in the fall; they are eaten by birds which distribute the seeds?",
+            "options": [
+              "The fruit",
+              "Cultivation for Weed Control",
+              "Conyza canadensis",
+              "Corydalis lutea"
+            ],
+            "answer": "The fruit",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Cornus_florida"
+          },
+          {
+            "question": "Which of the following best describes The fruit?",
+            "options": [
+              "pruning technique used for creating informal hedges out of trees and/or shrubs",
+              "oblong red drupe 2 cm long and 1.5 cm in diameter, containing a single seed",
+              "dry capsule 10–12 mm long, containing two glossy black seeds",
+              "globose pink to red amalgamate of drupes containing several 1-2 seeded stones, 2–3 cm diameter, and resembling a pom-pom"
+            ],
+            "answer": "globose pink to red amalgamate of drupes containing several 1-2 seeded stones, 2–3 cm diameter, and resembling a pom-pom",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Cornus_kousa"
+          },
+          {
+            "question": "What is The fruit?",
+            "options": [
+              "pruning technique used for creating informal hedges out of trees and/or shrubs",
+              "cluster of three to eight 10–15 mm diameter drupes which ripen to a bright red in the fall; they are eaten by birds which distribute the seeds",
+              "oblong red drupe 2 cm long and 1.5 cm in diameter, containing a single seed",
+              "small pome 5–12 mm diameter, bright red when mature, containing one to three (rarely up to five) seeds"
+            ],
+            "answer": "oblong red drupe 2 cm long and 1.5 cm in diameter, containing a single seed",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Cornus_mas"
+          },
+          {
+            "question": "Which term is best described as dry capsule 10–12 mm long, containing two glossy black seeds?",
+            "options": [
+              "Cyperus esculentus",
+              "The fruit",
+              "Cucumber",
+              "Cultural Controls for Plant Pathogens"
+            ],
+            "answer": "The fruit",
+            "source_url": "https://en.wikibooks.org/wiki/Horticulture/Corylopsis"
+          }
+        ]
       }
     },
     {

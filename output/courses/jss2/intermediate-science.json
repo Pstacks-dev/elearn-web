@@ -136,7 +136,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as common, non-fatal disease usually acquired in adolescence and caused by the varicella zoster virus?",
+            "options": [
+              "To educate",
+              "Chicken pox",
+              "A third",
+              "Chemistry"
+            ],
+            "answer": "Chicken pox",
+            "source_url": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Viruses"
+          },
+          {
+            "question": "Which of the following best describes One example?",
+            "options": [
+              "École des Ponts et Chaussées in France, which taught people how to design roads, bridges, and canals using math and science",
+              "study of the properties of codes (systems for converting information from one form to another) and their fitness for a specific application",
+              "recent addition to practice of academic publications",
+              "branch of science that deals with properties of matter and energy along with the interaction between them"
+            ],
+            "answer": "École des Ponts et Chaussées in France, which taught people how to design roads, bridges, and canals using math and science",
+            "source_url": "https://simple.wikipedia.org/wiki/Applied_science"
+          },
+          {
+            "question": "What is Physics?",
+            "options": [
+              "very practical based subject meaning most of class time is spent working or completing experiments",
+              "few examples: (Missing Picture) Also, kala can be used as an adjective",
+              "study of living organisms, through different fields including morphology, physiology, anatomy, behavior, origin, and distribution",
+              "science of how things move in space and time and how the universe works"
+            ],
+            "answer": "science of how things move in space and time and how the universe works",
+            "source_url": "https://simple.wikipedia.org/wiki/Physics"
+          },
+          {
+            "question": "Which term is best described as branch of science that deals with properties of matter and energy along with the interaction between them?",
+            "options": [
+              "Physics",
+              "Video papers",
+              "An economist",
+              "One example"
+            ],
+            "answer": "Physics",
+            "source_url": "https://simple.wikipedia.org/wiki/Physics"
+          },
+          {
+            "question": "Which of the following best describes String theory?",
+            "options": [
+              "forerunner of IBM's Research Division, which today operates research facilities around the world",
+              "few soweli: (Missing Picture) If you're eating meat that comes from a soweli (such as beef or pork), it is still called soweli",
+              "science of how things move in space and time and how the universe works",
+              "theory that says the basic parts of The Universe are not point-like particles, but rather tiny, one-dimensional vibrating “strings” of energy"
+            ],
+            "answer": "theory that says the basic parts of The Universe are not point-like particles, but rather tiny, one-dimensional vibrating “strings” of energy",
+            "source_url": "https://simple.wikipedia.org/wiki/Physics"
+          }
+        ]
       }
     },
     {
@@ -259,7 +315,85 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as that scientific ideas and measurements are tested?",
+            "options": [
+              "Objectivity in science",
+              "Video papers",
+              "Here",
+              "One example"
+            ],
+            "answer": "Objectivity in science",
+            "source_url": "https://simple.wikipedia.org/wiki/Objectivity_(science)"
+          },
+          {
+            "question": "Which of the following best describes Publishing research results?",
+            "options": [
+              "that scientific ideas and measurements are tested",
+              "few: (Missing Picture) Like soweli, if you're eating meat that comes from a bird, you still call it waso",
+              "essential part of helping science to advance",
+              "asking big questions, making guesses (called conjectures), and thinking about the assumptions we use when studying nature"
+            ],
+            "answer": "essential part of helping science to advance",
+            "source_url": "https://en.wikipedia.org/wiki/Academic_journal"
+          },
+          {
+            "question": "What is Video papers?",
+            "options": [
+              "particular kind of mathematically based technique for the specification, development and verification of software and hardware systems",
+              "theory that says the basic parts of The Universe are not point-like particles, but rather tiny, one-dimensional vibrating “strings” of energy",
+              "recent addition to practice of academic publications",
+              "study of the properties of codes (systems for converting information from one form to another) and their fitness for a specific application"
+            ],
+            "answer": "recent addition to practice of academic publications",
+            "source_url": "https://en.wikipedia.org/wiki/Academic_journal"
+          },
+          {
+            "question": "Which term is best described as small sample of animals that would be called akesi: (Missing Picture) Many monsters would also fall under akesi?",
+            "options": [
+              "To educate",
+              "Here",
+              "Chemistry",
+              "Objectivity in science"
+            ],
+            "answer": "Here",
+            "source_url": "https://en.wikibooks.org/wiki/Updated_jan_Pije%27s_lessons/Lesson_14_Living_Things"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "few: (Missing Picture) Like soweli, if you're eating meat that comes from a bird, you still call it waso",
+              "few examples: (Missing Picture) Also, kala can be used as an adjective",
+              "few soweli: (Missing Picture) If you're eating meat that comes from a soweli (such as beef or pork), it is still called soweli",
+              "study of chemicals and the elements and their effects and attributes"
+            ],
+            "answer": "few examples: (Missing Picture) Also, kala can be used as an adjective",
+            "source_url": "https://en.wikibooks.org/wiki/Updated_jan_Pije%27s_lessons/Lesson_14_Living_Things"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "small sample of animals that would be called akesi: (Missing Picture) Many monsters would also fall under akesi",
+              "branch of science that deals with properties of matter and energy along with the interaction between them",
+              "essential part of helping science to advance",
+              "few soweli: (Missing Picture) If you're eating meat that comes from a soweli (such as beef or pork), it is still called soweli"
+            ],
+            "answer": "few soweli: (Missing Picture) If you're eating meat that comes from a soweli (such as beef or pork), it is still called soweli",
+            "source_url": "https://en.wikibooks.org/wiki/Updated_jan_Pije%27s_lessons/Lesson_14_Living_Things"
+          },
+          {
+            "question": "Which term is best described as few: (Missing Picture) Like soweli, if you're eating meat that comes from a bird, you still call it waso?",
+            "options": [
+              "Publishing research results",
+              "The lab",
+              "An economist",
+              "Here"
+            ],
+            "answer": "Here",
+            "source_url": "https://en.wikibooks.org/wiki/Updated_jan_Pije%27s_lessons/Lesson_14_Living_Things"
+          }
+        ]
       }
     },
     {
@@ -380,7 +514,173 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as developed, arising from the methodological dichotomy present, in which social phenomena were identified with and understood; this was championed by figures such as Max Weber?",
+            "options": [
+              "A third",
+              "The subject of chemistry",
+              "To educate",
+              "Formal methods"
+            ],
+            "answer": "A third",
+            "source_url": "https://en.wikipedia.org/wiki/Social_science"
+          },
+          {
+            "question": "Which of the following best describes An economist?",
+            "options": [
+              "few soweli: (Missing Picture) If you're eating meat that comes from a soweli (such as beef or pork), it is still called soweli",
+              "person using economic concepts and data in the course of employment, or someone who has earned a degree in the subject",
+              "study of chemicals and the elements and their effects and attributes",
+              "recent addition to practice of academic publications"
+            ],
+            "answer": "person using economic concepts and data in the course of employment, or someone who has earned a degree in the subject",
+            "source_url": "https://en.wikipedia.org/wiki/Social_science"
+          },
+          {
+            "question": "What is To educate?",
+            "options": [
+              "common, non-fatal disease usually acquired in adolescence and caused by the varicella zoster virus",
+              "study of chemicals and the elements and their effects and attributes",
+              "branch of science that deals with properties of matter and energy along with the interaction between them",
+              "'to draw out', from the Latineducare, or to facilitate the realization of an individual's potential and talents"
+            ],
+            "answer": "'to draw out', from the Latineducare, or to facilitate the realization of an individual's potential and talents",
+            "source_url": "https://en.wikipedia.org/wiki/Social_science"
+          },
+          {
+            "question": "Which term is best described as all-encompassing discipline, closely related to Geographic Information Science, that seeks to understand humanity and its natural environment?",
+            "options": [
+              "Computer science",
+              "Natural science",
+              "Modern geography",
+              "Video papers"
+            ],
+            "answer": "Modern geography",
+            "source_url": "https://en.wikipedia.org/wiki/Social_science"
+          },
+          {
+            "question": "Which of the following best describes Natural science?",
+            "options": [
+              "teaching and learning of science to school children, college students, or adults within the general public",
+              "small sample of animals that would be called akesi: (Missing Picture) Many monsters would also fall under akesi",
+              "'to draw out', from the Latineducare, or to facilitate the realization of an individual's potential and talents",
+              "study of the natural world around us"
+            ],
+            "answer": "study of the natural world around us",
+            "source_url": "https://simple.wikipedia.org/wiki/Natural_science"
+          },
+          {
+            "question": "What is Philosophy?",
+            "options": [
+              "very practical based subject meaning most of class time is spent working or completing experiments",
+              "recent addition to practice of academic publications",
+              "developed, arising from the methodological dichotomy present, in which social phenomena were identified with and understood; this was championed by figures such as Max Weber",
+              "asking big questions, making guesses (called conjectures), and thinking about the assumptions we use when studying nature"
+            ],
+            "answer": "asking big questions, making guesses (called conjectures), and thinking about the assumptions we use when studying nature",
+            "source_url": "https://simple.wikipedia.org/wiki/Natural_science"
+          },
+          {
+            "question": "Which term is best described as study of computation, information, and automation, together with their associated phenomena?",
+            "options": [
+              "Objectivity in science",
+              "Computer science",
+              "Modern geography",
+              "Chemistry"
+            ],
+            "answer": "Computer science",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_science"
+          },
+          {
+            "question": "Which of the following best describes The lab?",
+            "options": [
+              "forerunner of IBM's Research Division, which today operates research facilities around the world",
+              "recent addition to practice of academic publications",
+              "branch of science that deals with properties of matter and energy along with the interaction between them",
+              "essential part of helping science to advance"
+            ],
+            "answer": "forerunner of IBM's Research Division, which today operates research facilities around the world",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_science"
+          },
+          {
+            "question": "What is Coding theory?",
+            "options": [
+              "useful adjunct to software testing since they help avoid errors and can also give a framework for testing",
+              "teaching and learning of science to school children, college students, or adults within the general public",
+              "few examples: (Missing Picture) Also, kala can be used as an adjective",
+              "study of the properties of codes (systems for converting information from one form to another) and their fitness for a specific application"
+            ],
+            "answer": "study of the properties of codes (systems for converting information from one form to another) and their fitness for a specific application",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_science"
+          },
+          {
+            "question": "Which term is best described as particular kind of mathematically based technique for the specification, development and verification of software and hardware systems?",
+            "options": [
+              "An economist",
+              "Natural science",
+              "A third",
+              "Formal methods"
+            ],
+            "answer": "Formal methods",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_science"
+          },
+          {
+            "question": "Which of the following best describes Formal methods?",
+            "options": [
+              "study of the properties of codes (systems for converting information from one form to another) and their fitness for a specific application",
+              "study of living organisms, through different fields including morphology, physiology, anatomy, behavior, origin, and distribution",
+              "useful adjunct to software testing since they help avoid errors and can also give a framework for testing",
+              "particular kind of mathematically based technique for the specification, development and verification of software and hardware systems"
+            ],
+            "answer": "useful adjunct to software testing since they help avoid errors and can also give a framework for testing",
+            "source_url": "https://en.wikipedia.org/wiki/Computer_science"
+          },
+          {
+            "question": "What is Science education?",
+            "options": [
+              "forerunner of IBM's Research Division, which today operates research facilities around the world",
+              "study of the properties of codes (systems for converting information from one form to another) and their fitness for a specific application",
+              "teaching and learning of science to school children, college students, or adults within the general public",
+              "particular kind of mathematically based technique for the specification, development and verification of software and hardware systems"
+            ],
+            "answer": "teaching and learning of science to school children, college students, or adults within the general public",
+            "source_url": "https://en.wikipedia.org/wiki/Science_education"
+          },
+          {
+            "question": "Which term is best described as study of chemicals and the elements and their effects and attributes?",
+            "options": [
+              "To educate",
+              "Computer science",
+              "Modern geography",
+              "Chemistry"
+            ],
+            "answer": "Chemistry",
+            "source_url": "https://en.wikipedia.org/wiki/Science_education"
+          },
+          {
+            "question": "Which of the following best describes The subject of chemistry?",
+            "options": [
+              "very practical based subject meaning most of class time is spent working or completing experiments",
+              "teaching and learning of science to school children, college students, or adults within the general public",
+              "École des Ponts et Chaussées in France, which taught people how to design roads, bridges, and canals using math and science",
+              "few examples: (Missing Picture) Also, kala can be used as an adjective"
+            ],
+            "answer": "very practical based subject meaning most of class time is spent working or completing experiments",
+            "source_url": "https://en.wikipedia.org/wiki/Science_education"
+          },
+          {
+            "question": "What is Biology itself?",
+            "options": [
+              "essential part of helping science to advance",
+              "study of living organisms, through different fields including morphology, physiology, anatomy, behavior, origin, and distribution",
+              "theory that says the basic parts of The Universe are not point-like particles, but rather tiny, one-dimensional vibrating “strings” of energy",
+              "person using economic concepts and data in the course of employment, or someone who has earned a degree in the subject"
+            ],
+            "answer": "study of living organisms, through different fields including morphology, physiology, anatomy, behavior, origin, and distribution",
+            "source_url": "https://en.wikipedia.org/wiki/Science_education"
+          }
+        ]
       }
     }
   ],

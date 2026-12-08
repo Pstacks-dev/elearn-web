@@ -58,7 +58,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as word for the Nigerian film industry?",
+            "options": [
+              "While suya",
+              "Nollywood",
+              "The garaya or komo",
+              "Ayu"
+            ],
+            "answer": "Nollywood",
+            "source_url": "https://simple.wikipedia.org/wiki/Nollywood"
+          },
+          {
+            "question": "Which of the following best describes The word?",
+            "options": [
+              "best discipline of Yakubu, the first Emir of Bauchi",
+              "traditional Hausa Nigerian dish, it has permeated the Nigerian society, being affordable for all and available everywhere",
+              "mix of \"Nigeria\" and \"Hollywood\"",
+              "oval-bodied, two-string spike lute from Niger and Northern Nigeria"
+            ],
+            "answer": "mix of \"Nigeria\" and \"Hollywood\"",
+            "source_url": "https://simple.wikipedia.org/wiki/Nollywood"
+          },
+          {
+            "question": "What is YouTube Nollywood?",
+            "options": [
+              "best discipline of Yakubu, the first Emir of Bauchi",
+              "mix of \"Nigeria\" and \"Hollywood\"",
+              "traditional Hausa Nigerian dish, it has permeated the Nigerian society, being affordable for all and available everywhere",
+              "films made just for this video platform"
+            ],
+            "answer": "films made just for this video platform",
+            "source_url": "https://simple.wikipedia.org/wiki/Nollywood"
+          },
+          {
+            "question": "Which term is best described as social networking service owned by the American technology conglomerate Meta Platforms?",
+            "options": [
+              "Facebook",
+              "Although Suya",
+              "Madaki Hasan",
+              "Gajjimare"
+            ],
+            "answer": "Facebook",
+            "source_url": "https://en.wikipedia.org/wiki/Facebook"
+          }
+        ]
       }
     },
     {
@@ -113,7 +158,74 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as best discipline of Yakubu, the first Emir of Bauchi?",
+            "options": [
+              "The garaya or komo",
+              "Madaki Hasan",
+              "The word",
+              "This gate"
+            ],
+            "answer": "Madaki Hasan",
+            "source_url": "https://en.wikipedia.org/wiki/Gates_of_Hausa_kingdoms"
+          },
+          {
+            "question": "Which of the following best describes Tukur Tukur?",
+            "options": [
+              "spirit which kills the mother and her new-born child",
+              "oval-bodied, two-string spike lute from Niger and Northern Nigeria",
+              "spirit living in the water, which drags people down",
+              "old town outside Zaria; during the reign of Sarkin Zazzau Sambo, a battle took place close to Tukur Tukur alongside the gate"
+            ],
+            "answer": "old town outside Zaria; during the reign of Sarkin Zazzau Sambo, a battle took place close to Tukur Tukur alongside the gate",
+            "source_url": "https://en.wikipedia.org/wiki/Gates_of_Hausa_kingdoms"
+          },
+          {
+            "question": "What is This gate?",
+            "options": [
+              "traditional Hausa Nigerian dish, it has permeated the Nigerian society, being affordable for all and available everywhere",
+              "best discipline of Yakubu, the first Emir of Bauchi",
+              "main gate entrance to the palace of Sarkin Zazzau",
+              "god of rain and storms, which has the shape of a snake, and is double-gendered, the male part being red, the female blue"
+            ],
+            "answer": "main gate entrance to the palace of Sarkin Zazzau",
+            "source_url": "https://en.wikipedia.org/wiki/Gates_of_Hausa_kingdoms"
+          },
+          {
+            "question": "Which term is best described as spirit living in the water, which drags people down?",
+            "options": [
+              "Nollywood",
+              "Tukur Tukur",
+              "YouTube Nollywood",
+              "Ayu"
+            ],
+            "answer": "Ayu",
+            "source_url": "https://en.wikipedia.org/wiki/%C6%B3an_daudu"
+          },
+          {
+            "question": "Which of the following best describes Uwayara?",
+            "options": [
+              "social networking service owned by the American technology conglomerate Meta Platforms",
+              "oval-bodied, two-string spike lute from Niger and Northern Nigeria",
+              "god of rain and storms, which has the shape of a snake, and is double-gendered, the male part being red, the female blue",
+              "spirit which kills the mother and her new-born child"
+            ],
+            "answer": "spirit which kills the mother and her new-born child",
+            "source_url": "https://en.wikipedia.org/wiki/%C6%B3an_daudu"
+          },
+          {
+            "question": "What is Gajjimare?",
+            "options": [
+              "best discipline of Yakubu, the first Emir of Bauchi",
+              "god of rain and storms, which has the shape of a snake, and is double-gendered, the male part being red, the female blue",
+              "more widely recognized name in many areas of Nigeria, the Hausa community still predominantly uses the original name, 'tsire'",
+              "spirit living in the water, which drags people down"
+            ],
+            "answer": "god of rain and storms, which has the shape of a snake, and is double-gendered, the male part being red, the female blue",
+            "source_url": "https://en.wikipedia.org/wiki/%C6%B3an_daudu"
+          }
+        ]
       }
     },
     {
@@ -168,7 +280,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as more widely recognized name in many areas of Nigeria, the Hausa community still predominantly uses the original name, 'tsire'?",
+            "options": [
+              "Ayu",
+              "YouTube Nollywood",
+              "Tukur Tukur",
+              "While suya"
+            ],
+            "answer": "While suya",
+            "source_url": "https://en.wikipedia.org/wiki/Suya"
+          },
+          {
+            "question": "Which of the following best describes Although Suya?",
+            "options": [
+              "old town outside Zaria; during the reign of Sarkin Zazzau Sambo, a battle took place close to Tukur Tukur alongside the gate",
+              "social networking service owned by the American technology conglomerate Meta Platforms",
+              "word for the Nigerian film industry",
+              "traditional Hausa Nigerian dish, it has permeated the Nigerian society, being affordable for all and available everywhere"
+            ],
+            "answer": "traditional Hausa Nigerian dish, it has permeated the Nigerian society, being affordable for all and available everywhere",
+            "source_url": "https://en.wikipedia.org/wiki/Suya"
+          },
+          {
+            "question": "What is The garaya or komo?",
+            "options": [
+              "old town outside Zaria; during the reign of Sarkin Zazzau Sambo, a battle took place close to Tukur Tukur alongside the gate",
+              "social networking service owned by the American technology conglomerate Meta Platforms",
+              "best discipline of Yakubu, the first Emir of Bauchi",
+              "oval-bodied, two-string spike lute from Niger and Northern Nigeria"
+            ],
+            "answer": "oval-bodied, two-string spike lute from Niger and Northern Nigeria",
+            "source_url": "https://en.wikipedia.org/wiki/Garaya_(lute)"
+          }
+        ]
       }
     }
   ],

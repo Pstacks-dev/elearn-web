@@ -83,7 +83,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as example conjugation of a reflexive verb: ^ 1?",
+            "options": [
+              "The municipal arrondissement",
+              "Whether lui",
+              "If it",
+              "Here"
+            ],
+            "answer": "Here",
+            "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Verbs"
+          },
+          {
+            "question": "Which of the following best describes The new organisation?",
+            "options": [
+              "two combined divisions (carrying the heritage of 1st Armored and 3rd Armored divisions) and given three combat brigades to supervise each",
+              "brass instrument in the horn family, made of tubing wrapped into a coil with a large flared bell and rotary valves",
+              "only administrative unit below the commune in the French Republic but exists only in these three communes",
+              "unlikely mode of transmission of infection by gonorrhea"
+            ],
+            "answer": "two combined divisions (carrying the heritage of 1st Armored and 3rd Armored divisions) and given three combat brigades to supervise each",
+            "source_url": "https://en.wikipedia.org/wiki/French_Army"
+          },
+          {
+            "question": "What is If it?",
+            "options": [
+              "unlikely mode of transmission of infection by gonorrhea",
+              "set of specific pictures, the French statement should be Je regarde les photographies.I am looking at the photographs",
+              "fourth-level administrative divisions of France",
+              "example conjugation of a reflexive verb: ^ 1"
+            ],
+            "answer": "set of specific pictures, the French statement should be Je regarde les photographies.I am looking at the photographs",
+            "source_url": "https://en.wikibooks.org/wiki/French/Lessons/People_and_things"
+          },
+          {
+            "question": "Which term is best described as unlikely mode of transmission of infection by gonorrhea?",
+            "options": [
+              "The French Open",
+              "French kissing",
+              "The first",
+              "The first of these"
+            ],
+            "answer": "French kissing",
+            "source_url": "https://en.wikipedia.org/wiki/French_kiss"
+          }
+        ]
       }
     },
     {
@@ -169,7 +214,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as noun that receives the action of a verb?",
+            "options": [
+              "Whether lui",
+              "A direct object",
+              "French kissing",
+              "Here"
+            ],
+            "answer": "A direct object",
+            "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Pronouns"
+          },
+          {
+            "question": "Which of the following best describes An indirect object?",
+            "options": [
+              "noun that receives the action of a verb",
+              "fourth-level administrative divisions of France",
+              "premier clay court tournament in the world and the only Grand Slam tournament currently held on this surface",
+              "example conjugation of a reflexive verb: ^ 1"
+            ],
+            "answer": "noun that receives the action of a verb",
+            "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Pronouns"
+          },
+          {
+            "question": "What is Whether lui?",
+            "options": [
+              "fourth-level administrative divisions of France",
+              "to him or to her is given by context",
+              "brass instrument in the horn family, made of tubing wrapped into a coil with a large flared bell and rotary valves",
+              "example conjugation of a reflexive verb: ^ 1"
+            ],
+            "answer": "to him or to her is given by context",
+            "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Pronouns"
+          },
+          {
+            "question": "Which term is best described as brass instrument in the horn family, made of tubing wrapped into a coil with a large flared bell and rotary valves?",
+            "options": [
+              "The horn",
+              "The first of these",
+              "The first",
+              "The new organisation"
+            ],
+            "answer": "The horn",
+            "source_url": "https://en.wikipedia.org/wiki/French_horn"
+          },
+          {
+            "question": "Which of the following best describes The first?",
+            "options": [
+              "two combined divisions (carrying the heritage of 1st Armored and 3rd Armored divisions) and given three combat brigades to supervise each",
+              "instrument shaped somewhat like a horn, in that it is formed in a circle and is often referred to as a \"classic\" or \"concert\" mellophone",
+              "subject area of the chansons de geste (\"songs of exploits\" or \"songs of (heroic) deeds\"), epic poems typically composed in ten-syllable assonanced (occasionally rhymed) laisses",
+              "unlikely mode of transmission of infection by gonorrhea"
+            ],
+            "answer": "instrument shaped somewhat like a horn, in that it is formed in a circle and is often referred to as a \"classic\" or \"concert\" mellophone",
+            "source_url": "https://en.wikipedia.org/wiki/French_horn"
+          }
+        ]
       }
     },
     {
@@ -235,7 +336,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as premier clay court tournament in the world and the only Grand Slam tournament currently held on this surface?",
+            "options": [
+              "The new organisation",
+              "The first of these",
+              "The French Open",
+              "If it"
+            ],
+            "answer": "The French Open",
+            "source_url": "https://en.wikipedia.org/wiki/French_Open"
+          },
+          {
+            "question": "Which of the following best describes The communes?",
+            "options": [
+              "brass instrument in the horn family, made of tubing wrapped into a coil with a large flared bell and rotary valves",
+              "only administrative unit below the commune in the French Republic but exists only in these three communes",
+              "fourth-level administrative divisions of France",
+              "example conjugation of a reflexive verb: ^ 1"
+            ],
+            "answer": "fourth-level administrative divisions of France",
+            "source_url": "https://en.wikipedia.org/wiki/Communes_of_France"
+          },
+          {
+            "question": "What is This uniformity of status?",
+            "options": [
+              "only administrative unit below the commune in the French Republic but exists only in these three communes",
+              "legacy of the French Revolution, which wanted to do away with the local idiosyncrasies and tremendous differences in status that existed in the kingdom of France",
+              "set of specific pictures, the French statement should be Je regarde les photographies.I am looking at the photographs",
+              "subject area of the chansons de geste (\"songs of exploits\" or \"songs of (heroic) deeds\"), epic poems typically composed in ten-syllable assonanced (occasionally rhymed) laisses"
+            ],
+            "answer": "legacy of the French Revolution, which wanted to do away with the local idiosyncrasies and tremendous differences in status that existed in the kingdom of France",
+            "source_url": "https://en.wikipedia.org/wiki/Communes_of_France"
+          },
+          {
+            "question": "Which term is best described as only administrative unit below the commune in the French Republic but exists only in these three communes?",
+            "options": [
+              "The communes",
+              "The municipal arrondissement",
+              "French kissing",
+              "The first"
+            ],
+            "answer": "The municipal arrondissement",
+            "source_url": "https://en.wikipedia.org/wiki/Communes_of_France"
+          },
+          {
+            "question": "Which of the following best describes The first of these?",
+            "options": [
+              "subject area of the chansons de geste (\"songs of exploits\" or \"songs of (heroic) deeds\"), epic poems typically composed in ten-syllable assonanced (occasionally rhymed) laisses",
+              "legacy of the French Revolution, which wanted to do away with the local idiosyncrasies and tremendous differences in status that existed in the kingdom of France",
+              "only administrative unit below the commune in the French Republic but exists only in these three communes",
+              "instrument shaped somewhat like a horn, in that it is formed in a circle and is often referred to as a \"classic\" or \"concert\" mellophone"
+            ],
+            "answer": "subject area of the chansons de geste (\"songs of exploits\" or \"songs of (heroic) deeds\"), epic poems typically composed in ten-syllable assonanced (occasionally rhymed) laisses",
+            "source_url": "https://en.wikipedia.org/wiki/Old_French"
+          }
+        ]
       }
     }
   ],

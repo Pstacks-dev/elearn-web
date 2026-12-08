@@ -126,7 +126,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as concern because there is valuable information that is sent and received online?",
+            "options": [
+              "Computer hardware",
+              "The host machine",
+              "An example",
+              "Privacy on the Internet"
+            ],
+            "answer": "Privacy on the Internet",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_Policies"
+          },
+          {
+            "question": "Which of the following best describes Wikileaks?",
+            "options": [
+              "parts not visible without opening the device, while external components are components on or attached to the outside of the device",
+              "different elements preceded by an opening tag, <tag>, and a closing tag, </tag>",
+              "website founded by an Australian man named Julian Assange",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots"
+            ],
+            "answer": "website founded by an Australian man named Julian Assange",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Privacy_in_the_News"
+          },
+          {
+            "question": "What is Protective wear?",
+            "options": [
+              "telephone call, in which one telephone is connected with one other, and what is said by one caller can only be heard by the other",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+              "Local Area Network (LAN)",
+              "sanctuary investigation team which was founded under Google Inc"
+            ],
+            "answer": "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Robotic_Ethics"
+          },
+          {
+            "question": "Which term is best described as artificial human made just like a person?",
+            "options": [
+              "Accounting",
+              "Android",
+              "The byte",
+              "It all"
+            ],
+            "answer": "Android",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Robotic_Ethics"
+          },
+          {
+            "question": "Which of the following best describes Cyborg?",
+            "options": [
+              "term used for all links, whether it appears as texts or other graphical part",
+              "parts not visible without opening the device, while external components are components on or attached to the outside of the device",
+              "hardware or software network device that is responsible for controlling network access and security",
+              "creation that wherein an organism is incorporated into machinery, whether it is a human being or an animal"
+            ],
+            "answer": "creation that wherein an organism is incorporated into machinery, whether it is a human being or an animal",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Robotic_Ethics"
+          },
+          {
+            "question": "What is Humanoid?",
+            "options": [
+              "“Dark Matter” release, which mostly revolved around exploits found in Apple products",
+              "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+              "vast amount more costly than personal computers also; the prices are potentially hundreds of times as that of a generic computer",
+              "base of the World Wide Web, because it enables user to click on other links to get more information"
+            ],
+            "answer": "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Robotic_Ethics"
+          },
+          {
+            "question": "Which term is best described as technique of making an apparatus, a process, or a system operate automatically?",
+            "options": [
+              "Here",
+              "Automation",
+              "An example",
+              "A Firewall"
+            ],
+            "answer": "Automation",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Robotic_Ethics"
+          },
+          {
+            "question": "Which of the following best describes The authors involved?",
+            "options": [
+              "“Dark Matter” release, which mostly revolved around exploits found in Apple products",
+              "control unit (CU), which directs all of the processor's operations for the various components of the computer",
+              "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+              "mix of undergraduate and graduate students pursuing information technology degrees with specifications in cyber forensics and security and information technology management"
+            ],
+            "answer": "mix of undergraduate and graduate students pursuing information technology degrees with specifications in cyber forensics and security and information technology management",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Robotic_Ethics"
+          },
+          {
+            "question": "What is An example?",
+            "options": [
+              "collection of computer programs and related data that provides the instructions for telling a computer what to do and how to do it",
+              "“Dark Matter” release, which mostly revolved around exploits found in Apple products",
+              "different elements preceded by an opening tag, <tag>, and a closing tag, </tag>",
+              "a column containing several repeated values and high cardinality represents when a column has several unique values"
+            ],
+            "answer": "“Dark Matter” release, which mostly revolved around exploits found in Apple products",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Surveillance"
+          },
+          {
+            "question": "Which term is best described as sanctuary investigation team which was founded under Google Inc?",
+            "options": [
+              "Protective wear",
+              "The authors involved",
+              "Google Project Zero",
+              "Bisection"
+            ],
+            "answer": "Google Project Zero",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Whistleblowing:_Advantages_and_Disadvantages"
+          },
+          {
+            "question": "Which of the following best describes It all?",
+            "options": [
+              "base of the World Wide Web, because it enables user to click on other links to get more information",
+              "theatrical statement, making the groups go to extreme lengths",
+              "management of how users can interact with the system, or what resources they can access",
+              "he must take certain precautions when he is out in public"
+            ],
+            "answer": "he must take certain precautions when he is out in public",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Whistleblowing:_Advantages_and_Disadvantages"
+          }
+        ]
       }
     },
     {
@@ -247,7 +369,206 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "What is Hacktivism?",
+            "options": [
+              "theatrical statement, making the groups go to extreme lengths",
+              "hardware or software network device that is responsible for controlling network access and security",
+              "process used by a server when it needs to know exactly who is trying to access information or website that is present on the particular server",
+              "set of fields from which primary keys can be selected"
+            ],
+            "answer": "theatrical statement, making the groups go to extreme lengths",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Who_commits_cyber_crimes%3F"
+          },
+          {
+            "question": "Which term is best described as only key that can be used to decrypt data, whereas those with public keys can only encrypt data to be received by the owner of the private key?",
+            "options": [
+              "Sublime Sublime",
+              "It all",
+              "The private key",
+              "An example"
+            ],
+            "answer": "The private key",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Encryption/Cryptography_and_Privacy"
+          },
+          {
+            "question": "Which of the following best describes Email Encryption Email encryption?",
+            "options": [
+              "base of the World Wide Web, because it enables user to click on other links to get more information",
+              "actual computer that runs the virtual machine and the virtual machine is the guest machine",
+              "combination of asymmetric and symmetric encryption",
+              "different elements preceded by an opening tag, <tag>, and a closing tag, </tag>"
+            ],
+            "answer": "combination of asymmetric and symmetric encryption",
+            "source_url": "https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Encryption/Cryptography_and_Privacy"
+          },
+          {
+            "question": "What is Internal components?",
+            "options": [
+              "parts not visible without opening the device, while external components are components on or attached to the outside of the device",
+              "text editor that allows the web developers, programmers, software engineers, etc",
+              "telephone call, in which one telephone is connected with one other, and what is said by one caller can only be heard by the other",
+              "tool that links a piece of data to another table"
+            ],
+            "answer": "parts not visible without opening the device, while external components are components on or attached to the outside of the device",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Computing_Hardware"
+          },
+          {
+            "question": "Which term is best described as control unit (CU), which directs all of the processor's operations for the various components of the computer?",
+            "options": [
+              "The second component",
+              "A modern digital computer",
+              "The byte",
+              "A key"
+            ],
+            "answer": "The second component",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Computing_Hardware"
+          },
+          {
+            "question": "Which of the following best describes A video card typically?",
+            "options": [
+              "_____ search for the _____ of a problem so that it can be solved, and so the product or process can be made operational again",
+              "set of fields from which primary keys can be selected",
+              "these components mounted on a printed circuit board",
+              "tool that links a piece of data to another table"
+            ],
+            "answer": "these components mounted on a printed circuit board",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Computing_Hardware"
+          },
+          {
+            "question": "What is Mainframe computers?",
+            "options": [
+              "a column containing several repeated values and high cardinality represents when a column has several unique values",
+              "process of verifying access to a system has been granted",
+              "vast amount more costly than personal computers also; the prices are potentially hundreds of times as that of a generic computer",
+              "base of the World Wide Web, because it enables user to click on other links to get more information"
+            ],
+            "answer": "vast amount more costly than personal computers also; the prices are potentially hundreds of times as that of a generic computer",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Computing_Hardware"
+          },
+          {
+            "question": "Which term is best described as Local Area Network (LAN)?",
+            "options": [
+              "Software",
+              "An example of this",
+              "Bisection",
+              "Low cardinality"
+            ],
+            "answer": "An example of this",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Networking"
+          },
+          {
+            "question": "Which of the following best describes A star network?",
+            "options": [
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+              "management of how users can interact with the system, or what resources they can access",
+              "text editor that allows the web developers, programmers, software engineers, etc",
+              "a central component such as a hub, switch or computer, that connects to all systems and transmits messages"
+            ],
+            "answer": "a central component such as a hub, switch or computer, that connects to all systems and transmits messages",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Networking"
+          },
+          {
+            "question": "Which term is best described as hardware or software network device that is responsible for controlling network access and security?",
+            "options": [
+              "Serial substitution",
+              "A Firewall",
+              "Privacy on the Internet",
+              "A star network"
+            ],
+            "answer": "A Firewall",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Networking"
+          },
+          {
+            "question": "Which of the following best describes Examples?",
+            "options": [
+              "combination of asymmetric and symmetric encryption",
+              "separating a larger system into two or more subsystems to isolate and identify problems and causes",
+              "unit of digital information that consists of _____, historically used to encode _____ in a computer",
+              "operating system, storage, disk drives, etc"
+            ],
+            "answer": "operating system, storage, disk drives, etc",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Virtualization"
+          },
+          {
+            "question": "What is The host machine?",
+            "options": [
+              "data using the binary numeral system",
+              "easier one where there will be Text and Photographs.The second one is more advance and will include charts and spread sheets using files from the previous lessons",
+              "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+              "actual computer that runs the virtual machine and the virtual machine is the guest machine"
+            ],
+            "answer": "actual computer that runs the virtual machine and the virtual machine is the guest machine",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Virtualization"
+          },
+          {
+            "question": "Which term is best described as base of the World Wide Web, because it enables user to click on other links to get more information?",
+            "options": [
+              "Privacy on the Internet",
+              "Hypertext",
+              "Humanoid",
+              "Internal components"
+            ],
+            "answer": "Hypertext",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Web_Technologies"
+          },
+          {
+            "question": "Which of the following best describes Hypertext?",
+            "options": [
+              "term used for all links, whether it appears as texts or other graphical part",
+              "these components mounted on a printed circuit board",
+              "process used by a server when it needs to know exactly who is trying to access information or website that is present on the particular server",
+              "only key that can be used to decrypt data, whereas those with public keys can only encrypt data to be received by the owner of the private key"
+            ],
+            "answer": "term used for all links, whether it appears as texts or other graphical part",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Web_Technologies"
+          },
+          {
+            "question": "What is HTML?",
+            "options": [
+              "unit of digital information that consists of _____, historically used to encode _____ in a computer",
+              "creation that wherein an organism is incorporated into machinery, whether it is a human being or an animal",
+              "vast amount more costly than personal computers also; the prices are potentially hundreds of times as that of a generic computer",
+              "different elements preceded by an opening tag, <tag>, and a closing tag, </tag>"
+            ],
+            "answer": "different elements preceded by an opening tag, <tag>, and a closing tag, </tag>",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Web_Technologies"
+          },
+          {
+            "question": "Which term is best described as most commonly used HTML tags: Tag | Description <h1> - <h6> | Gives a web page a heading?",
+            "options": [
+              "A key",
+              "Here",
+              "Protective wear",
+              "Hypertext"
+            ],
+            "answer": "Here",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Web_Technologies"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "most commonly used CSS tags: Tag | Description background | A shorthand property for setting all the background properties in one declaration",
+              "technique of making an apparatus, a process, or a system operate automatically",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+              "sanctuary investigation team which was founded under Google Inc"
+            ],
+            "answer": "most commonly used CSS tags: Tag | Description background | A shorthand property for setting all the background properties in one declaration",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Web_Technologies"
+          },
+          {
+            "question": "What is Sublime Sublime?",
+            "options": [
+              "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+              "text editor that allows the web developers, programmers, software engineers, etc",
+              "vast amount more costly than personal computers also; the prices are potentially hundreds of times as that of a generic computer"
+            ],
+            "answer": "text editor that allows the web developers, programmers, software engineers, etc",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Web_Technologies"
+          }
+        ]
       }
     },
     {
@@ -383,7 +704,239 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as tool that links a piece of data to another table?",
+            "options": [
+              "A key",
+              "Here",
+              "An example",
+              "A star network"
+            ],
+            "answer": "A key",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Relational_Databases"
+          },
+          {
+            "question": "Which of the following best describes The candidate key?",
+            "options": [
+              "of authentication could be through the use of PIN",
+              "set of fields from which primary keys can be selected",
+              "form of authentication and knowledge of both guarantees the user's authenticity",
+              "record keeping of what users do while connected to the system"
+            ],
+            "answer": "set of fields from which primary keys can be selected",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Relational_Databases"
+          },
+          {
+            "question": "What is Low cardinality?",
+            "options": [
+              "a column containing several repeated values and high cardinality represents when a column has several unique values",
+              "process used by a server when it needs to know exactly who is trying to access information or website that is present on the particular server",
+              "text editor that allows the web developers, programmers, software engineers, etc",
+              "telephone call, in which one telephone is connected with one other, and what is said by one caller can only be heard by the other"
+            ],
+            "answer": "a column containing several repeated values and high cardinality represents when a column has several unique values",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Relational_Databases"
+          },
+          {
+            "question": "Which term is best described as management of how users can interact with the system, or what resources they can access?",
+            "options": [
+              "Software",
+              "Access control",
+              "Authentication",
+              "The second component"
+            ],
+            "answer": "Access control",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Cybersecurity"
+          },
+          {
+            "question": "Which of the following best describes Accounting?",
+            "options": [
+              "term used for all links, whether it appears as texts or other graphical part",
+              "most commonly used HTML tags: Tag | Description <h1> - <h6> | Gives a web page a heading",
+              "record keeping of what users do while connected to the system",
+              "data using the _____ numeral system"
+            ],
+            "answer": "record keeping of what users do while connected to the system",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Cybersecurity"
+          },
+          {
+            "question": "What is Authentication?",
+            "options": [
+              "he must take certain precautions when he is out in public",
+              "concern because there is valuable information that is sent and received online",
+              "process used by a server when it needs to know exactly who is trying to access information or website that is present on the particular server",
+              "logical, systematic search for the source of a problem so that it can be solved, and so the product or process can be made operational again"
+            ],
+            "answer": "process used by a server when it needs to know exactly who is trying to access information or website that is present on the particular server",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Cybersecurity"
+          },
+          {
+            "question": "Which term is best described as of authentication could be through the use of PIN?",
+            "options": [
+              "Android",
+              "Hypertext",
+              "Another",
+              "The operating system"
+            ],
+            "answer": "Another",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Cybersecurity"
+          },
+          {
+            "question": "Which of the following best describes Authorization?",
+            "options": [
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+              "a column containing several repeated values and high cardinality represents when a column has several unique values",
+              "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+              "process of verifying access to a system has been granted"
+            ],
+            "answer": "process of verifying access to a system has been granted",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Cybersecurity"
+          },
+          {
+            "question": "What is User names and passwords?",
+            "options": [
+              "form of authentication and knowledge of both guarantees the user's authenticity",
+              "robot that has a shape similar to a human body, such as a head, a trunk, an arm, and a leg",
+              "of authentication could be through the use of PIN",
+              "Local Area Network (LAN)"
+            ],
+            "answer": "form of authentication and knowledge of both guarantees the user's authenticity",
+            "source_url": "https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Cybersecurity"
+          },
+          {
+            "question": "Which term is best described as easier one where there will be Text and Photographs.The second one is more advance and will include charts and spread sheets using files from the previous lessons?",
+            "options": [
+              "The first one",
+              "Automation",
+              "The candidate key",
+              "Here"
+            ],
+            "answer": "The first one",
+            "source_url": "https://en.wikiversity.org/wiki/Computer_literacy"
+          },
+          {
+            "question": "Which of the following best describes Computer hardware?",
+            "options": [
+              "artificial human made just like a person",
+              "“Dark Matter” release, which mostly revolved around exploits found in Apple products",
+              "the physical parts or components of a computer",
+              "actual computer that runs the virtual machine and the virtual machine is the guest machine"
+            ],
+            "answer": "the physical parts or components of a computer",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "What is A modern digital computer?",
+            "options": [
+              "set of fields from which primary keys can be selected",
+              "data using the _____ numeral system",
+              "Local Area Network (LAN)",
+              "combination of asymmetric and symmetric encryption"
+            ],
+            "answer": "data using the _____ numeral system",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which term is best described as data using the binary numeral system?",
+            "options": [
+              "A modern digital computer",
+              "Low cardinality",
+              "Troubleshooting",
+              "An example of this"
+            ],
+            "answer": "A modern digital computer",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which of the following best describes The byte?",
+            "options": [
+              "unit of digital information that consists of _____, historically used to encode _____ in a computer",
+              "helmet, ear and eye protection, long pants and long sleeved shirt as well as boots",
+              "most commonly used CSS tags: Tag | Description background | A shorthand property for setting all the background properties in one declaration",
+              "website founded by an Australian man named Julian Assange"
+            ],
+            "answer": "unit of digital information that consists of _____, historically used to encode _____ in a computer",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "What is The byte?",
+            "options": [
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+              "operating system, storage, disk drives, etc",
+              "vital component of the system software in a computer system",
+              "creation that wherein an organism is incorporated into machinery, whether it is a human being or an animal"
+            ],
+            "answer": "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which term is best described as _____ search for the _____ of a problem so that it can be solved, and so the product or process can be made operational again?",
+            "options": [
+              "Android",
+              "Troubleshooting",
+              "Google Project Zero",
+              "Bisection"
+            ],
+            "answer": "Troubleshooting",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which of the following best describes Troubleshooting?",
+            "options": [
+              "technique of making an apparatus, a process, or a system operate automatically",
+              "process used by a server when it needs to know exactly who is trying to access information or website that is present on the particular server",
+              "logical, systematic search for the source of a problem so that it can be solved, and so the product or process can be made operational again",
+              "sanctuary investigation team which was founded under Google Inc"
+            ],
+            "answer": "logical, systematic search for the source of a problem so that it can be solved, and so the product or process can be made operational again",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "What is Serial substitution?",
+            "options": [
+              "text editor that allows the web developers, programmers, software engineers, etc",
+              "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+              "telephone call, in which one telephone is connected with one other, and what is said by one caller can only be heard by the other",
+              "set of fields from which primary keys can be selected"
+            ],
+            "answer": "checking each component in a system one by one, substituting known good components for each potentially suspect one",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which term is best described as separating a larger system into two or more subsystems to isolate and identify problems and causes?",
+            "options": [
+              "Bisection",
+              "Troubleshooting",
+              "A video card typically",
+              "An example"
+            ],
+            "answer": "Bisection",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Hardware"
+          },
+          {
+            "question": "Which of the following best describes Software?",
+            "options": [
+              "operating system, storage, disk drives, etc",
+              "unit of digital information that consists of eight bits, historically used to encode a single character of text in a computer",
+              "collection of computer programs and related data that provides the instructions for telling a computer what to do and how to do it",
+              "management of how users can interact with the system, or what resources they can access"
+            ],
+            "answer": "collection of computer programs and related data that provides the instructions for telling a computer what to do and how to do it",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Computer_Software"
+          },
+          {
+            "question": "What is The operating system?",
+            "options": [
+              "vital component of the system software in a computer system",
+              "collection of computer programs and related data that provides the instructions for telling a computer what to do and how to do it",
+              "operating system, storage, disk drives, etc",
+              "base of the World Wide Web, because it enables user to click on other links to get more information"
+            ],
+            "answer": "vital component of the system software in a computer system",
+            "source_url": "https://en.wikiversity.org/wiki/IC3/Using_an_Operating_System"
+          }
+        ]
       }
     }
   ],

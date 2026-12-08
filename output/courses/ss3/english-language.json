@@ -120,7 +120,129 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as definite article the and the indefinite article a (which takes the alternate form an when followed by a vowel sound)?",
+            "options": [
+              "Feminist pedagogy",
+              "The most common determiners",
+              "The articles in English",
+              "The definite article the"
+            ],
+            "answer": "The articles in English",
+            "source_url": "https://en.wikipedia.org/wiki/English_articles"
+          },
+          {
+            "question": "Which of the following best describes The indefinite article?",
+            "options": [
+              "reading texts written by women, and taking care to understand those texts are not simply appropriations of texts written by men, without any sort of critique of androcentrism",
+              "longest single-word country name in English, and the second-longest is Turkmenistan",
+              "default determiner for other singular, countable, common nouns, while no determiner is the default for other common nouns",
+              "artistic decision within the overall design language of the typeface (or computer font): the two more commonly seen forms are shown here"
+            ],
+            "answer": "default determiner for other singular, countable, common nouns, while no determiner is the default for other common nouns",
+            "source_url": "https://en.wikipedia.org/wiki/English_articles"
+          },
+          {
+            "question": "What is The most common determiners?",
+            "options": [
+              "definite article the and the indefinite article a (which takes the alternate form an when followed by a vowel sound)",
+              "default when the referent of the noun phrase headed by a common noun is assumed to be unique or known from the context",
+              "articles the and a(n), which specify the presence or absence of definiteness of the noun",
+              "longest single-word country name in English, and the second-longest is Turkmenistan"
+            ],
+            "answer": "articles the and a(n), which specify the presence or absence of definiteness of the noun",
+            "source_url": "https://en.wikipedia.org/wiki/English_articles"
+          },
+          {
+            "question": "Which term is best described as default when the referent of the noun phrase headed by a common noun is assumed to be unique or known from the context?",
+            "options": [
+              "Noteworthy to the discipline",
+              "His best-known composition",
+              "The definite article the",
+              "Composition VII"
+            ],
+            "answer": "The definite article the",
+            "source_url": "https://en.wikipedia.org/wiki/English_articles"
+          },
+          {
+            "question": "Which of the following best describes One example?",
+            "options": [
+              "gap between one's real and one's declared aims, one turns as it were instinctively to long words and exhausted idioms, like a cuttlefish spurting out ink",
+              "1913 abstract oil painting by Russian-born painter Wassily Kandinsky",
+              "text \"smot hym on the hede with a nege tool\" from 1448 in the Paston Letters, meaning \"smote him on the head with an edge tool\"",
+              "default when the referent of the noun phrase headed by a common noun is assumed to be unique or known from the context"
+            ],
+            "answer": "text \"smot hym on the hede with a nege tool\" from 1448 in the Paston Letters, meaning \"smote him on the head with an edge tool\"",
+            "source_url": "https://en.wikipedia.org/wiki/English_articles"
+          },
+          {
+            "question": "What is Another approach?",
+            "options": [
+              "definite article the and the indefinite article a (which takes the alternate form an when followed by a vowel sound)",
+              "longest word in the English language containing only one vowel letter",
+              "social view which shows the importance of teaching writing by making students learn the different languages of discourse communities",
+              "influence of classical Ancient Greece and its treatment of rhetoric as a persuasive tool"
+            ],
+            "answer": "social view which shows the importance of teaching writing by making students learn the different languages of discourse communities",
+            "source_url": "https://en.wikipedia.org/wiki/Composition_studies"
+          },
+          {
+            "question": "Which term is best described as gap between one's real and one's declared aims, one turns as it were instinctively to long words and exhausted idioms, like a cuttlefish spurting out ink?",
+            "options": [
+              "A verb",
+              "The most common determiners",
+              "When there",
+              "The indefinite article"
+            ],
+            "answer": "When there",
+            "source_url": "https://en.wikipedia.org/wiki/Politics_and_the_English_Language"
+          },
+          {
+            "question": "Which of the following best describes Noteworthy to the discipline?",
+            "options": [
+              "large area of the land on Earth that is joined",
+              "social view which shows the importance of teaching writing by making students learn the different languages of discourse communities",
+              "influence of classical Ancient Greece and its treatment of rhetoric as a persuasive tool",
+              "longest single-word country name in English, and the second-longest is Turkmenistan"
+            ],
+            "answer": "influence of classical Ancient Greece and its treatment of rhetoric as a persuasive tool",
+            "source_url": "https://en.wikipedia.org/wiki/Theories_of_rhetoric_and_composition_pedagogy"
+          },
+          {
+            "question": "What is Antidisestablishmentarianism?",
+            "options": [
+              "longest common example of a word formed by agglutinative construction",
+              "region which includes Australia, New Zealand and the Pacific Islands",
+              "artistic decision within the overall design language of the typeface (or computer font): the two more commonly seen forms are shown here",
+              "social view which shows the importance of teaching writing by making students learn the different languages of discourse communities"
+            ],
+            "answer": "longest common example of a word formed by agglutinative construction",
+            "source_url": "https://en.wikipedia.org/wiki/Longest_word_in_English"
+          },
+          {
+            "question": "Which term is best described as longest single-word country name in English, and the second-longest is Turkmenistan?",
+            "options": [
+              "Noteworthy to the discipline",
+              "Liechtenstein",
+              "The indefinite article",
+              "A verb"
+            ],
+            "answer": "Liechtenstein",
+            "source_url": "https://en.wikipedia.org/wiki/Longest_word_in_English"
+          },
+          {
+            "question": "Which of the following best describes Strengths?",
+            "options": [
+              "longest word in the English language containing only one vowel letter",
+              "large area of the land on Earth that is joined",
+              "gap between one's real and one's declared aims, one turns as it were instinctively to long words and exhausted idioms, like a cuttlefish spurting out ink",
+              "longest single-word country name in English, and the second-longest is Turkmenistan"
+            ],
+            "answer": "longest word in the English language containing only one vowel letter",
+            "source_url": "https://en.wikipedia.org/wiki/Longest_word_in_English"
+          }
+        ]
       }
     },
     {
@@ -237,7 +359,52 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as word or group of words expressing an action or a state?",
+            "options": [
+              "Another approach",
+              "A verb",
+              "Strengths",
+              "The articles in English"
+            ],
+            "answer": "A verb",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Verbs"
+          },
+          {
+            "question": "Which of the following best describes Following?",
+            "options": [
+              "1913 abstract oil painting by Russian-born painter Wassily Kandinsky",
+              "list of some regular verbs in their different parts",
+              "articles the and a(n), which specify the presence or absence of definiteness of the noun",
+              "social view which shows the importance of teaching writing by making students learn the different languages of discourse communities"
+            ],
+            "answer": "list of some regular verbs in their different parts",
+            "source_url": "https://en.wikibooks.org/wiki/English_Grammar/Basic_Parts_of_Speech/Verbs"
+          },
+          {
+            "question": "What is College English?",
+            "options": [
+              "influence of classical Ancient Greece and its treatment of rhetoric as a persuasive tool",
+              "official publication of the American National Council of Teachers of English and is aimed at college-level teachers and scholars of English",
+              "default when the referent of the noun phrase headed by a common noun is assumed to be unique or known from the context",
+              "reading texts written by women, and taking care to understand those texts are not simply appropriations of texts written by men, without any sort of critique of androcentrism"
+            ],
+            "answer": "official publication of the American National Council of Teachers of English and is aimed at college-level teachers and scholars of English",
+            "source_url": "https://en.wikipedia.org/wiki/College_English"
+          },
+          {
+            "question": "Which term is best described as choral work called African Sanctus?",
+            "options": [
+              "Representation of the sign",
+              "Oceania",
+              "His best-known composition",
+              "Antidisestablishmentarianism"
+            ],
+            "answer": "His best-known composition",
+            "source_url": "https://simple.wikipedia.org/wiki/David_Fanshawe"
+          }
+        ]
       }
     },
     {
@@ -354,7 +521,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as artistic decision within the overall design language of the typeface (or computer font): the two more commonly seen forms are shown here?",
+            "options": [
+              "Composition VII",
+              "Antidisestablishmentarianism",
+              "Representation of the sign",
+              "Another approach"
+            ],
+            "answer": "Representation of the sign",
+            "source_url": "https://en.wikipedia.org/wiki/Section_sign"
+          },
+          {
+            "question": "Which of the following best describes A continent?",
+            "options": [
+              "large area of the land on Earth that is joined",
+              "list of some regular verbs in their different parts",
+              "1913 abstract oil painting by Russian-born painter Wassily Kandinsky",
+              "influence of classical Ancient Greece and its treatment of rhetoric as a persuasive tool"
+            ],
+            "answer": "large area of the land on Earth that is joined",
+            "source_url": "https://simple.wikipedia.org/wiki/Continent"
+          },
+          {
+            "question": "What is Oceania?",
+            "options": [
+              "word or group of words expressing an action or a state",
+              "default determiner for other singular, countable, common nouns, while no determiner is the default for other common nouns",
+              "definite article the and the indefinite article a (which takes the alternate form an when followed by a vowel sound)",
+              "region which includes Australia, New Zealand and the Pacific Islands"
+            ],
+            "answer": "region which includes Australia, New Zealand and the Pacific Islands",
+            "source_url": "https://simple.wikipedia.org/wiki/Continent"
+          },
+          {
+            "question": "Which term is best described as reading texts written by women, and taking care to understand those texts are not simply appropriations of texts written by men, without any sort of critique of androcentrism?",
+            "options": [
+              "Representation of the sign",
+              "Feminist pedagogy",
+              "Another approach",
+              "Strengths"
+            ],
+            "answer": "Feminist pedagogy",
+            "source_url": "https://en.wikipedia.org/wiki/Feminist_theory_in_composition_studies"
+          },
+          {
+            "question": "Which of the following best describes Composition VII?",
+            "options": [
+              "1913 abstract oil painting by Russian-born painter Wassily Kandinsky",
+              "longest common example of a word formed by agglutinative construction",
+              "list of some regular verbs in their different parts",
+              "longest single-word country name in English, and the second-longest is Turkmenistan"
+            ],
+            "answer": "1913 abstract oil painting by Russian-born painter Wassily Kandinsky",
+            "source_url": "https://en.wikipedia.org/wiki/Composition_VII"
+          }
+        ]
       }
     }
   ],

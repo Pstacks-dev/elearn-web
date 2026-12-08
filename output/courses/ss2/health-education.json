@@ -138,7 +138,63 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as substance that changes the way the body and the mind function?",
+            "options": [
+              "A heat detector",
+              "Gender",
+              "Now",
+              "A drug"
+            ],
+            "answer": "A drug",
+            "source_url": "https://en.wikibooks.org/wiki/Teaching_Elementary_School_Health_Education/Alcohol%2C_Tobacco%2C_and_Other_Drugs/Drug_Misuse"
+          },
+          {
+            "question": "Which of the following best describes Drug misuse?",
+            "options": [
+              "alarm that sounds when the room temperature resis above a certain level",
+              "alarm that sounds when it detects smoke",
+              "wrong way to use prescription or OTC drugs",
+              "much discussed dimension of our lives"
+            ],
+            "answer": "wrong way to use prescription or OTC drugs",
+            "source_url": "https://en.wikibooks.org/wiki/Teaching_Elementary_School_Health_Education/Alcohol%2C_Tobacco%2C_and_Other_Drugs/Drug_Misuse"
+          },
+          {
+            "question": "What is A smoke detector?",
+            "options": [
+              "alarm that sounds when it detects smoke",
+              "alarm that sounds when the room temperature resis above a certain level",
+              "male-led campaign to stop violence against women",
+              "very helpful resource in this regard"
+            ],
+            "answer": "alarm that sounds when it detects smoke",
+            "source_url": "https://en.wikibooks.org/wiki/Teaching_Elementary_School_Health_Education/Injury_Prevention_and_Safety/Unintentional_Injuries/Fires"
+          },
+          {
+            "question": "Which term is best described as alarm that sounds when the room temperature resis above a certain level?",
+            "options": [
+              "Here",
+              "Friends",
+              "Gender",
+              "A heat detector"
+            ],
+            "answer": "A heat detector",
+            "source_url": "https://en.wikibooks.org/wiki/Teaching_Elementary_School_Health_Education/Injury_Prevention_and_Safety/Unintentional_Injuries/Fires"
+          },
+          {
+            "question": "Which of the following best describes Now?",
+            "options": [
+              "allowing 'marginalised' groups to have a greater voice in creating and transferring the knowledge that influences their lives (Kana'iaupuni 2004)",
+              "link to an older, but useful explanation and elaboration that covers a number of the topics of use in the subject",
+              "allowing them a greater freedom to govern themselves",
+              "time to gather your materials, start your reading, and begin to develop your own thoughts"
+            ],
+            "answer": "time to gather your materials, start your reading, and begin to develop your own thoughts",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Critical_essay"
+          }
+        ]
       }
     },
     {
@@ -272,7 +328,140 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "Which term is best described as more than credentialing or, merely, gaining a degree?",
+            "options": [
+              "White Ribbon",
+              "Now",
+              "Your education",
+              "Devise appropriate"
+            ],
+            "answer": "Your education",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/How_to_get_good_marks"
+          },
+          {
+            "question": "Which of the following best describes Friends?",
+            "options": [
+              "alarm that sounds when the room temperature resis above a certain level",
+              "lecture involving audience participation",
+              "very helpful resource in this regard",
+              "wrong way to use prescription or OTC drugs"
+            ],
+            "answer": "very helpful resource in this regard",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/How_to_get_good_marks"
+          },
+          {
+            "question": "What is Here?",
+            "options": [
+              "allowing 'marginalised' groups to have a greater voice in creating and transferring the knowledge that influences their lives (Kana'iaupuni 2004)",
+              "good article that introduces the Ottawa Charter in terms of the salutogenic approach of Aaron Antonovsky who will also feature this semester (Eriksson & Lindstrom 2008)",
+              "link to an older, but useful explanation and elaboration that covers a number of the topics of use in the subject",
+              "good background video in low resolution for people with slower IT resources, Coming Home: EF Schumacher and the Reinvention of the Local Economy]"
+            ],
+            "answer": "good article that introduces the Ottawa Charter in terms of the salutogenic approach of Aaron Antonovsky who will also feature this semester (Eriksson & Lindstrom 2008)",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/How_to_get_good_marks"
+          },
+          {
+            "question": "Which term is best described as good background video in low resolution for people with slower IT resources, Coming Home: EF Schumacher and the Reinvention of the Local Economy]?",
+            "options": [
+              "A drug",
+              "Devise appropriate",
+              "Here",
+              "A smoke detector"
+            ],
+            "answer": "Here",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/How_to_get_good_marks"
+          },
+          {
+            "question": "Which of the following best describes Here?",
+            "options": [
+              "alarm that sounds when it detects smoke",
+              "link to an older, but useful explanation and elaboration that covers a number of the topics of use in the subject",
+              "male-led campaign to stop violence against women",
+              "substance that changes the way the body and the mind function"
+            ],
+            "answer": "link to an older, but useful explanation and elaboration that covers a number of the topics of use in the subject",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/What_is_Health_Education%3F"
+          },
+          {
+            "question": "What is The lectorial?",
+            "options": [
+              "more than credentialing or, merely, gaining a degree",
+              "alarm that sounds when it detects smoke",
+              "male-led campaign to stop violence against women",
+              "lecture involving audience participation"
+            ],
+            "answer": "lecture involving audience participation",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Settings_or_Environments"
+          },
+          {
+            "question": "Which term is best described as lecture involving audience participation?",
+            "options": [
+              "This often",
+              "A smoke detector",
+              "The lectorial",
+              "Drug misuse"
+            ],
+            "answer": "The lectorial",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Strengths-based_approach"
+          },
+          {
+            "question": "Which of the following best describes This often?",
+            "options": [
+              "allowing 'marginalised' groups to have a greater voice in creating and transferring the knowledge that influences their lives (Kana'iaupuni 2004)",
+              "assembly line of young uniformed girls in the earlier form of their school",
+              "good article that introduces the Ottawa Charter in terms of the salutogenic approach of Aaron Antonovsky who will also feature this semester (Eriksson & Lindstrom 2008)",
+              "time to gather your materials, start your reading, and begin to develop your own thoughts"
+            ],
+            "answer": "allowing 'marginalised' groups to have a greater voice in creating and transferring the knowledge that influences their lives (Kana'iaupuni 2004)",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Strengths-based_approach"
+          },
+          {
+            "question": "What is It also?",
+            "options": [
+              "more than credentialing or, merely, gaining a degree",
+              "allowing them a greater freedom to govern themselves",
+              "male-led campaign to stop violence against women",
+              "for evaluating ‘in the moment’ both teaching and learning activities that accounts for issues relating to gender, ethnicity and class"
+            ],
+            "answer": "allowing them a greater freedom to govern themselves",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Strengths-based_approach"
+          },
+          {
+            "question": "Which of the following best describes Select an appropriate?",
+            "options": [
+              "alarm that sounds when it detects smoke",
+              "link to an older, but useful explanation and elaboration that covers a number of the topics of use in the subject",
+              "of assessing the needs (e.g",
+              "substance that changes the way the body and the mind function"
+            ],
+            "answer": "of assessing the needs (e.g",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Planning_a_group-based_lesson"
+          },
+          {
+            "question": "Which term is best described as for evaluating ‘in the moment’ both teaching and learning activities that accounts for issues relating to gender, ethnicity and class?",
+            "options": [
+              "Devise appropriate",
+              "A drug",
+              "White Ribbon",
+              "A heat detector"
+            ],
+            "answer": "Devise appropriate",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Implementing_a_group-based_lesson"
+          },
+          {
+            "question": "Which of the following best describes The lectorial?",
+            "options": [
+              "assembly line of young uniformed girls in the earlier form of their school",
+              "much discussed dimension of our lives",
+              "substance that changes the way the body and the mind function",
+              "lecture involving audience participation"
+            ],
+            "answer": "lecture involving audience participation",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Evaluating_a_group-based_lesson"
+          }
+        ]
       }
     },
     {
@@ -393,7 +582,41 @@
         }
       ],
       "test": {
-        "questions": []
+        "questions": [
+          {
+            "question": "What is Gender?",
+            "options": [
+              "more than credentialing or, merely, gaining a degree",
+              "allowing them a greater freedom to govern themselves",
+              "very helpful resource in this regard",
+              "much discussed dimension of our lives"
+            ],
+            "answer": "much discussed dimension of our lives",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Funding_gender_equity"
+          },
+          {
+            "question": "Which of the following best describes White Ribbon?",
+            "options": [
+              "much discussed dimension of our lives",
+              "alarm that sounds when it detects smoke",
+              "male-led campaign to stop violence against women",
+              "alarm that sounds when the room temperature resis above a certain level"
+            ],
+            "answer": "male-led campaign to stop violence against women",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Funding_gender_equity"
+          },
+          {
+            "question": "Which term is best described as assembly line of young uniformed girls in the earlier form of their school?",
+            "options": [
+              "Here",
+              "Friends",
+              "Drug misuse",
+              "White Ribbon"
+            ],
+            "answer": "Here",
+            "source_url": "https://en.wikiversity.org/wiki/Health_Education_Development/Funding_class_equality"
+          }
+        ]
       }
     }
   ],
